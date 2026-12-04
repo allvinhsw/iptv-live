@@ -1,0 +1,47 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Apsua TV (1080p)" tvg-logo="https://i.imgur.com/TJowroY.png" group-title="格鲁吉亚·综合",Apsua TV (1080p)
+https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null
+#EXTINF:-1 tvg-name="BMG TV (1080p)" tvg-logo="https://i.imgur.com/vGLkTPA.png" group-title="格鲁吉亚·综合",BMG TV (1080p)
+https://tv.nucast.tv/lb/ge/bmg/index.m3u8
+#EXTINF:-1 tvg-name="Formula (1080p)" tvg-logo="https://i.imgur.com/fsqBn8G.png" group-title="格鲁吉亚·综合",Formula (1080p)
+https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
+#EXTINF:-1 tvg-name="Imedi TV (1080p)" tvg-logo="https://i.imgur.com/94hNyxZ.png" group-title="格鲁吉亚·综合",Imedi TV (1080p)
+https://tv.cdn.xsg.ge/imedihd/index.m3u8
+#EXTINF:-1 tvg-name="Setanta Sports 3 (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013" group-title="格鲁吉亚·综合",Setanta Sports 3 (1080p)
+http://85.117.61.84/setanta3/index.m3u8
+#EXTINF:-1 tvg-name="Setanta Sports+ Georgia (1080p)" tvg-logo="https://i.imgur.com/ZtoZQUV.png" group-title="格鲁吉亚·综合",Setanta Sports+ Georgia (1080p)
+http://85.117.61.84/setanta2/index.m3u8
+#EXTINF:-1 tvg-name="1TV (720p)" tvg-logo="https://i.imgur.com/FSkYLPK.png" group-title="格鲁吉亚·综合",1TV (720p)
+https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
+#EXTINF:-1 tvg-name="2 TV (720p)" tvg-logo="https://i.imgur.com/FJBL6zI.png" group-title="格鲁吉亚·综合",2 TV (720p)
+https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
+#EXTINF:-1 tvg-name="Ertsulovneba (720p)" tvg-logo="https://i.imgur.com/KuuODMM.png" group-title="格鲁吉亚·综合",Ertsulovneba (720p)
+https://stream.sstv.ge/live/sstv/playlist.m3u8
+#EXTINF:-1 tvg-name="Rioni TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/ogMqmth.png" group-title="格鲁吉亚·综合",Rioni TV (720p) [Not 24/7]
+https://video.rionitv.com/hls/live/rioni.m3u8
+#EXTINF:-1 tvg-name="Euronews Georgia" tvg-logo="https://i.imgur.com/VNJ4soR.png" group-title="格鲁吉亚·综合",Euronews Georgia
+http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts
+#EXTINF:-1 tvg-name="Euronews Georgia Ⓖ" tvg-logo="https://i.imgur.com/VNJ4soR.png" group-title="格鲁吉亚·综合",Euronews Georgia Ⓖ
+http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts
+#EXTINF:-1 tvg-name="First Channel (1TV)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Pirveli_Arkhi_Logo_2022.svg/500px-Pirveli_Arkhi_Logo_2022.svg.png" group-title="格鲁吉亚·综合",First Channel (1TV)
+https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
+#EXTINF:-1 tvg-name="First Channel /Education/ (2TV)" tvg-logo="https://upload.wikimedia.org/wikipedia/ka/c/c9/2_Tv_Logo.jpg" group-title="格鲁吉亚·综合",First Channel /Education/ (2TV)
+https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
+#EXTINF:-1 tvg-name="Formula" tvg-logo="https://i.imgur.com/fsqBn8G.png" group-title="格鲁吉亚·综合",Formula
+https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
+#EXTINF:-1 tvg-name="GDS" tvg-logo="https://i.imgur.com/gv61tFf.png" group-title="格鲁吉亚·综合",GDS
+http://31.146.5.178:8087/play/a00a/index.m3u8
+#EXTINF:-1 tvg-name="Imedi TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2a/Imlogo_2020.png" group-title="格鲁吉亚·综合",Imedi TV
+https://tv.cdn.xsg.ge/imedihd/index.m3u8
+#EXTINF:-1 tvg-name="Mtavari Arkhi" tvg-logo="https://i.imgur.com/tLtGnJW.png" group-title="格鲁吉亚·综合",Mtavari Arkhi
+https://bozztv.com/36bay2/mtavariarxi/playlist.m3u8
+#EXTINF:-1 tvg-name="Obieqtivi" tvg-logo="https://i.imgur.com/Kqc8H8X.png" group-title="格鲁吉亚·综合",Obieqtivi
+https://live20.bozztv.com/dvrfl05/gin-obieqtivitv/index.m3u8
+#EXTINF:-1 tvg-name="Palitra News (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/BW95PMF.png" group-title="格鲁吉亚·综合",Palitra News (480p) [Not 24/7]
+https://live.palitranews.ge/hls/palitratv/index.m3u8
+#EXTINF:-1 tvg-name="Pos TV" tvg-logo="https://i.imgur.com/UOiXFEW.png" group-title="格鲁吉亚·综合",Pos TV
+https://live.postv.media/stream/index.m3u8
+#EXTINF:-1 tvg-name="Rustavi 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f8/Rustavi_2_logo.png" group-title="格鲁吉亚·综合",Rustavi 2
+http://nue01-edge01.itdc.ge/rustavi2hqnew/mpegts
+#EXTINF:-1 tvg-name="TV Pirveli" tvg-logo="https://i.imgur.com/cGHsM1x.png" group-title="格鲁吉亚·综合",TV Pirveli
+http://nue01-edge01.itdc.ge/pirvelitv/mpegts

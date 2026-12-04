@@ -1,0 +1,28 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="RCN Mas (1080p)" tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="哥伦比亚·娱乐",RCN Mas (1080p)
+http://45.224.96.220:18000/play/a098/index.m3u8
+#EXTINF:-1 tvg-name="RCN Novelas (1080p)" tvg-logo="https://i.imgur.com/9wxdWNQ.png" group-title="哥伦比亚·娱乐",RCN Novelas (1080p)
+https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
+#EXTINF:-1 tvg-name="StreamForce 360 (1080p)" tvg-logo="https://streamforce360.com/wp-content/uploads/2026/06/logo-streamforce-30-20026-e1782248482848.png" group-title="哥伦比亚·娱乐",StreamForce 360 (1080p)
+https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/16.m3u8
+#EXTINF:-1 tvg-name="Ultra Casanare TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/1voWgLI.png" group-title="哥伦比亚·娱乐",Ultra Casanare TV (1080p) [Not 24/7]
+https://eu1.servers10.com:8081/8072/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="Entertainment",Canal TRO + (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/Vs1H6bK.png" group-title="哥伦比亚·娱乐",like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="Entertainment",Canal TRO + (1080p) [Geo-blocked]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
+https://liveingesta118.cdnmedia.tv/canaltro2live/smil:troplus.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="ANC Television (720p)" tvg-logo="https://i.imgur.com/xjTU14t.jpg" group-title="哥伦比亚·娱乐",ANC Television (720p)
+https://live.amelbatv.co:81/anctvlive/index.m3u8
+#EXTINF:-1 tvg-name="Canal 14 Codazzi (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/wNSUMhJ.png" group-title="哥伦比亚·娱乐",Canal 14 Codazzi (720p) [Not 24/7]
+https://eu1.servers10.com:8081/8056/index.m3u8
+#EXTINF:-1 tvg-name="Canal Nets (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/edaAexc.png" group-title="哥伦比亚·娱乐",Canal Nets (720p) [Not 24/7]
+https://movil.ejeserver.com/live/nets.m3u8
+#EXTINF:-1 tvg-name="Canal Womtv (720p)" tvg-logo="https://i.imgur.com/Nr4muMP.jpeg" group-title="哥伦比亚·娱乐",Canal Womtv (720p)
+https://live.amelbatv.co:81/womtvlive/index.m3u8
+#EXTINF:-1 tvg-name="TeveColombia (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/vPwiJTw.png" group-title="哥伦比亚·娱乐",TeveColombia (720p) [Not 24/7]
+https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8
+#EXTINF:-1 tvg-name="Canica TV (240p)" tvg-logo="https://i.imgur.com/RuQDwTt.jpeg" group-title="哥伦比亚·娱乐",Canica TV (240p)
+https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8
+#EXTINF:-1 tvg-name="MaxTV [Not 24/7]" tvg-logo="https://gia.tv/streams/pstream/209851.png" group-title="哥伦比亚·娱乐",MaxTV [Not 24/7]
+https://inliveserver.com:1936/8078/8078/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Golfo Uraba" tvg-logo="https://i.imgur.com/Nd5axnS.png" group-title="哥伦比亚·娱乐",TV Golfo Uraba
+https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8

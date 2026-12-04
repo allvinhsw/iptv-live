@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Namayesh TV (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Namayesh_TV_logo.svg/960px-Namayesh_TV_logo.svg.png" group-title="伊朗·娱乐",Namayesh TV (1080p)
+https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Nasim (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Nasim_TV_logo.svg/960px-Nasim_TV_logo.svg.png" group-title="伊朗·娱乐",Nasim (1080p)
+https://ncdn.telewebion.ir/nasim/live/playlist.m3u8
+#EXTINF:-1 tvg-name="247 Box TV" tvg-logo="https://i.imgur.com/t5AUthL.png" group-title="伊朗·娱乐",247 Box TV
+https://hls.247box.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="FX 1" group-title="伊朗·娱乐",FX 1
+https://fxtvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="FX 2" group-title="伊朗·娱乐",FX 2
+https://toonixhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="OXIR TV" tvg-logo="https://i.imgur.com/MGMhUDx.png" group-title="伊朗·娱乐",OXIR TV
+https://hls.oxir.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="TV ITN" tvg-logo="https://i.imgur.com/U4sKHWy.png" group-title="伊朗·娱乐",TV ITN
+https://itnhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="YourTime TV" tvg-logo="https://i.imgur.com/X38vWJ1.png" group-title="伊朗·娱乐",YourTime TV
+https://hls.yourtime.live/hls/stream.m3u8

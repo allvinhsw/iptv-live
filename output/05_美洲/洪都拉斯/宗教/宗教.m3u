@@ -1,0 +1,34 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CCI Channel (1080p)" tvg-logo="https://i.imgur.com/c6hm03f.png" group-title="洪都拉斯·宗教",CCI Channel (1080p)
+https://livestream.mediacci.com/ccitv/index.m3u8
+#EXTINF:-1 tvg-name="Choluteca TV (1080p)" tvg-logo="https://i.imgur.com/mpc4Isd.png" group-title="洪都拉斯·宗教",Choluteca TV (1080p)
+https://s.emisoras.tv:8081/cholutecatv/index.m3u8
+#EXTINF:-1 tvg-name="Dios Tv Talanga (1080p)" tvg-logo="https://i.ibb.co/mb8F7R1/Db52f621d30793337de1cdcfc4f02be1.png" group-title="洪都拉斯·宗教",Dios Tv Talanga (1080p)
+https://tv.webmedialive.com/unciontv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Ebenezer TV (1080p)" tvg-logo="https://i.imgur.com/IC30j61.png" group-title="洪都拉斯·宗教",Ebenezer TV (1080p)
+https://5e85d90130e77.streamlock.net/6010/ngrp:6010_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Emanuel TV (1080p)" tvg-logo="https://i.imgur.com/I9ChVMD.png" group-title="洪都拉斯·宗教",Emanuel TV (1080p)
+https://live2.teve.pro/live/emanueltv/index.m3u8
+#EXTINF:-1 tvg-name="JBN TV (1080p)" tvg-logo="https://i.imgur.com/4EbHIvf.png" group-title="洪都拉斯·宗教",JBN TV (1080p)
+https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8
+#EXTINF:-1 tvg-name="JEMR TV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/CnR2m66.png" group-title="洪都拉斯·宗教",JEMR TV (1080p) [Geo-blocked]
+https://tv.webmedialive.com/jmrtv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Fiesta de Milagros TV (1080p)" tvg-logo="https://i.imgur.com/hqYPAYL.png" group-title="洪都拉斯·宗教",Radio Fiesta de Milagros TV (1080p)
+https://tv.webmedialive.com/fiestatv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Suyapa TV (1080p)" tvg-logo="https://i.imgur.com/I7GuToz.png" group-title="洪都拉斯·宗教",Suyapa TV (1080p)
+https://streamingcws30.com/suyapa2/videosuyapa2/playlist.m3u8
+#EXTINF:-1 tvg-name="Uncion TV (1080p)" tvg-logo="https://i.imgur.com/Amf1a0C.jpeg" group-title="洪都拉斯·宗教",Uncion TV (1080p)
+#EXTVLCOPT:http-referrer=https://multicablemas.com/
+https://restreamer.multicable.hn/memfs/2846d90c-9817-4032-bf07-c1f8f4e54c4f.m3u8
+#EXTINF:-1 tvg-name="Dios Te Ve (720p)" tvg-logo="https://i.imgur.com/7hNwUV2.png" group-title="洪都拉斯·宗教",Dios Te Ve (720p)
+https://s.emisoras.tv:8081/diostevetv/index.m3u8
+#EXTINF:-1 tvg-name="Inmaculada TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/2lisFJV.png" group-title="洪都拉斯·宗教",Inmaculada TV (720p) [Not 24/7]
+https://live20.bozztv.com/akamaissh101/ssh101/radiotvcholy/playlist.m3u8
+#EXTINF:-1 tvg-name="Kerusso TV (720p)" tvg-logo="https://i.imgur.com/S79uof0.png" group-title="洪都拉斯·宗教",Kerusso TV (720p)
+https://s.emisoras.tv:8081/kerussotv/index.m3u8
+#EXTINF:-1 tvg-name="TV Estrella (720p)" tvg-logo="https://i.imgur.com/QqSR7l7.png" group-title="洪都拉斯·宗教",TV Estrella (720p)
+https://s.emisoras.tv:8081/tve/index.m3u8
+#EXTINF:-1 tvg-name="Jehova TV" tvg-logo="https://i.imgur.com/ylZKG57.png" group-title="洪都拉斯·宗教",Jehova TV
+https://mp.panelchs.com:1936/8038/8038/playlist.m3u8
+#EXTINF:-1 tvg-name="TDV TV (240p)" tvg-logo="https://i.ibb.co/C2mr74y/Ee0f72e3708fb045177dd894cc93ae99.png" group-title="洪都拉斯·宗教",TDV TV (240p)
+https://stream.oursnetworktv.com/latin/TierraDeValientes/playlist.m3u8

@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="One TV E-School Cambodia (1080p)" tvg-logo="https://i.imgur.com/wLzVdeT.png" group-title="柬埔寨·教育",One TV E-School Cambodia (1080p)
+http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
+#EXTINF:-1 tvg-name="EBC General Education (720p) [Not 24/7]" tvg-logo="https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png" group-title="柬埔寨·教育",EBC General Education (720p) [Not 24/7]
+https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
+#EXTINF:-1 tvg-name="EBC Lifelong Learning (720p)" tvg-logo="https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png" group-title="柬埔寨·教育",EBC Lifelong Learning (720p)
+https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
+#EXTINF:-1 tvg-name="TVK 2 (720p)" tvg-logo="https://i.imgur.com/L36ptO2.png" group-title="柬埔寨·教育",TVK 2 (720p)
+https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Wiki TV (720p)" tvg-logo="https://i.imgur.com/rnV0Ui1.png" group-title="柬埔寨·教育",Wiki TV (720p)
+https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8

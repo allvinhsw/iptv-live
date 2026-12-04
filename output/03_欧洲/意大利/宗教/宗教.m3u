@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Giovanni Paolo TV (1080p)" group-title="意大利·宗教",Giovanni Paolo TV (1080p)
+https://media2021.rtvweb.com/giovannipaolotv/web/playlist.m3u8
+#EXTINF:-1 tvg-name="Maria Vision Italia (1080p)" tvg-logo="https://i.imgur.com/gP3XAlV.jpeg" group-title="意大利·宗教",Maria Vision Italia (1080p)
+https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:CHANNEL_2/playlist.m3u8
+#EXTINF:-1 tvg-name="Padre Pio TV (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a4/Padre_Pio_TV.jpg" group-title="意大利·宗教",Padre Pio TV (1080p)
+https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Parole di Vita (1080p)" tvg-logo="https://i.imgur.com/vkFlXbR.png" group-title="意大利·宗教",Parole di Vita (1080p)
+https://stream.paroledivita.org/paroledivita.m3u8
+#EXTINF:-1 tvg-name="TeleSanDomenico (1080p)" tvg-logo="https://i.imgur.com/l52v9uv.png" group-title="意大利·宗教",TeleSanDomenico (1080p)
+https://stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Telepace 1 (1080p)" tvg-logo="https://i.imgur.com/TpdsPWG.png" group-title="意大利·宗教",Telepace 1 (1080p)
+https://jk3lz2bwlw79-hls-live.mariatvcdn.it/teleradiopace1/efcc8fc46cab26315ce3f5845d76008f.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Telepace 4 (1080p)" tvg-logo="https://i.imgur.com/JKHEL1H.png" group-title="意大利·宗教",Telepace 4 (1080p)
+https://j78dpr7nyq5r-hls-live.mariatvcdn.it/teleradiopace4/13d74f2cfe921bfbc262697203d47d8f.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="TV2000 (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0d/Logo_tv2000_2015.svg/960px-Logo_tv2000_2015.svg.png" group-title="意大利·宗教",TV2000 (720p)
+https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
+#EXTINF:-1 tvg-name="Medjugorje Italia TV (480p)" group-title="意大利·宗教",Medjugorje Italia TV (480p)
+https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8
+#EXTINF:-1 tvg-name="Telepace Trento (540p)" tvg-logo="https://tvtvtv.ru/icons/telepace_trento.png" group-title="意大利·宗教",Telepace Trento (540p)
+https://5a1178b42cc03.streamlock.net/telepacetrento/telepacetrento/playlist.m3u8

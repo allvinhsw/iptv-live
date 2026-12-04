@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Alalam News Channel Syria (1080p)" tvg-logo="https://i.imgur.com/WQKYPKD.png" group-title="叙利亚·新闻",Alalam News Channel Syria (1080p)
+http://live2.alalam.ir/alalam.m3u8
+#EXTINF:-1 tvg-name="Alikhbaria Syria (1080p)" tvg-logo="https://alikhbariah.com/wp-content/themes/alekhbariah-custom-theme/img/logo.webp" group-title="叙利亚·新闻",Alikhbaria Syria (1080p)
+http://185.9.2.18/chid_423/index.m3u8
+#EXTINF:-1 tvg-name="Halab Today TV (1080p)" tvg-logo="https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png" group-title="叙利亚·新闻",Halab Today TV (1080p)
+https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Syria TV (1080p)" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" group-title="叙利亚·新闻",Syria TV (1080p)
+https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="Welat TV (1080i)" tvg-logo="https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4" group-title="叙利亚·新闻",Welat TV (1080i)
+https://stream.badinan.xyz/welat/tv/playlist.m3u8

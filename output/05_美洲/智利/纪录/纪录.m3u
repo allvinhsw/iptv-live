@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="13C (1080p)" tvg-logo="https://i.imgur.com/Zfe2f5j.png" group-title="智利·纪录",13C (1080p)
+https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
+#EXTINF:-1 tvg-name="Mega 2 (1080p)" tvg-logo="https://i.imgur.com/c1ME00r.png" group-title="智利·纪录",Mega 2 (1080p)
+http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
+#EXTINF:-1 tvg-name="Suyai TV (1080p)" tvg-logo="https://suyaitv.cl/wp-content/uploads/2024/10/ico_Suyai_TV_512.png" group-title="智利·纪录",Suyai TV (1080p)
+https://trun.suyaitv.cl/memfs/1255a743-cd41-40a8-86c4-d264ee16ebf3.m3u8
+#EXTINF:-1 tvg-name="Chiloe Red 25 (720p)" tvg-logo="https://i.imgur.com/3tqrImm.png" group-title="智利·纪录",Chiloe Red 25 (720p)
+https://v2.tustreaming.cl/chiloered/index.m3u8
+#EXTINF:-1 tvg-name="Holvoet TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/9JKRO3R.png" group-title="智利·纪录",Holvoet TV (720p) [Not 24/7]
+https://unlimited1-us.dps.live/holvoettv/holvoettv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="UCV TV (720p)" tvg-logo="https://i.postimg.cc/jjGpZf4T/UCV-Logo.png" group-title="智利·纪录",UCV TV (720p)
+https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Verso TV" tvg-logo="https://i.imgur.com/zdv4IF8.png" group-title="智利·纪录",Verso TV
+https://verso.coopcom.cl/live/SHf6GLCpn4hDSpWdzaDzgX0ciU82/index.m3u8

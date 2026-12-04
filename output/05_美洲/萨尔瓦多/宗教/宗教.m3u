@@ -1,0 +1,28 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Canal 65 (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/P15QovY.png" group-title="萨尔瓦多·宗教",Canal 65 (1080p) [Not 24/7]
+https://panel.streamingtv-mediacp.online:1936/tv65/tv65/playlist.m3u8
+#EXTINF:-1 tvg-name="Josue TV (1080p)" tvg-logo="https://i.imgur.com/LNWGe1D.jpg" group-title="萨尔瓦多·宗教",Josue TV (1080p)
+https://videoserver.tmcreativos.com:19360/abbftuhxxs/abbftuhxxs.m3u8
+#EXTINF:-1 tvg-name="TV CRET (1080p)" tvg-logo="https://i.imgur.com/ChonoKb.png" group-title="萨尔瓦多·宗教",TV CRET (1080p)
+https://radiocret.net:8082/hls/tvcret.m3u8
+#EXTINF:-1 tvg-name="Agape TV (720p)" tvg-logo="https://i.imgur.com/DsGmrnc.png" group-title="萨尔瓦多·宗教",Agape TV (720p)
+https://5fc584f3f19c9.streamlock.net/agape/smil:agape.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 63 TV Catolico Corinto (720p)" tvg-logo="https://i.imgur.com/SJigdlY.jpeg" group-title="萨尔瓦多·宗教",Canal 63 TV Catolico Corinto (720p)
+http://167.249.23.102:8000/play/TvCatolico_CO/index.m3u8
+#EXTINF:-1 tvg-name="Elim TV (720p)" tvg-logo="https://i.imgur.com/payIg0N.png" group-title="萨尔瓦多·宗教",Elim TV (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://stream.soporteccrtv.xyz/live/elimtv/main_stream.m3u8
+#EXTINF:-1 tvg-name="GSG TV (720p)" tvg-logo="https://i.imgur.com/Naj8yUN.png" group-title="萨尔瓦多·宗教",GSG TV (720p)
+https://schurch1.bozztv.com/livecdn69/live/playlist.m3u8
+#EXTINF:-1 tvg-name="JFV TV (720p)" tvg-logo="https://i.imgur.com/SrmI6nU.jpeg" group-title="萨尔瓦多·宗教",JFV TV (720p)
+https://2nbyj587d53k-hls-live.5centscdn.com/09/25b94ec89b2aa708c3c4ad0014b09845.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Getsemani (720p)" tvg-logo="https://i.imgur.com/C9SJCcE.jpg" group-title="萨尔瓦多·宗教",TV Getsemani (720p)
+https://serversv.com:8080/hls/tvgetsemani.m3u8
+#EXTINF:-1 tvg-name="TV Leon de Juda (720p)" tvg-logo="https://i.imgur.com/ZUCppwi.png" group-title="萨尔瓦多·宗教",TV Leon de Juda (720p)
+https://6110f70ea8d0e.streamlock.net/1838/1838/playlist.m3u8
+#EXTINF:-1 tvg-name="TVCa (720p)" tvg-logo="https://i.imgur.com/uPWWtCA.png" group-title="萨尔瓦多·宗教",TVCa (720p)
+https://live20.bozztv.com/akamaissh101/ssh101/tvcaelsalvador/playlist.m3u8
+#EXTINF:-1 tvg-name="Arbol de Vida TV (240p) [Not 24/7]" tvg-logo="https://i.imgur.com/4sGDc4X.jpg" group-title="萨尔瓦多·宗教",Arbol de Vida TV (240p) [Not 24/7]
+https://yupistream.top:19360/livearbol/livearbol.m3u8
+#EXTINF:-1 tvg-name="El Camino TV (480p)" tvg-logo="https://i.imgur.com/ZSktjGB.png" group-title="萨尔瓦多·宗教",El Camino TV (480p)
+https://5d32e2b9b7eed.streamlock.net:4443/ectv/ectv/playlist.m3u8

@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="A2 CNN (1080p)" tvg-logo="https://i.imgur.com/TgO3Lzi.png" group-title="阿尔巴尼亚·新闻",A2 CNN (1080p)
+https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="CNA (Albania) (1080p)" tvg-logo="https://codeit.al/wp-content/uploads/2020/08/cna.png" group-title="阿尔巴尼亚·新闻",CNA (Albania) (1080p)
+https://live1.mediadesk.al/cnatvlive.m3u8
+#EXTINF:-1 tvg-name="RTSH 24 (1080p)" tvg-logo="https://i.imgur.com/H6tCoGW.png" group-title="阿尔巴尼亚·新闻",RTSH 24 (1080p)
+http://178.33.11.6:8696/live/rtsh24/playlist.m3u8
+#EXTINF:-1 tvg-name="Ora News (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ora_News_%28Albania%29.svg/960px-Ora_News_%28Albania%29.svg.png" group-title="阿尔巴尼亚·新闻",Ora News (720p)
+https://live1.mediadesk.al/oranews.m3u8
+#EXTINF:-1 tvg-name="Report TV (720p)" tvg-logo="https://i.imgur.com/C9lM1KP.png" group-title="阿尔巴尼亚·新闻",Report TV (720p)
+https://deb10stream.duckdns.org/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Syri (720p)" tvg-logo="https://i.imgur.com/EEHyKdL.jpeg" group-title="阿尔巴尼亚·新闻",Syri (720p)
+https://stream.syritv.al/live/syritv/playlist.m3u8
+#EXTINF:-1 tvg-name="ntv (720p)" tvg-logo="https://i.imgur.com/gtZLzxq.png" group-title="阿尔巴尼亚·新闻",ntv (720p)
+https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
+#EXTINF:-1 tvg-name="News 24 (Albania) (392p)" tvg-logo="https://i.imgur.com/eG33jue.png" group-title="阿尔巴尼亚·新闻",News 24 (Albania) (392p)
+http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Panorama TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Panorama_logo.svg/960px-Panorama_logo.svg.png" group-title="阿尔巴尼亚·新闻",Panorama TV
+https://159.69.221.56/panorama/livestream/playlist.m3u8

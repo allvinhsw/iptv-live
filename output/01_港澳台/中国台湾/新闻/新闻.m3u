@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="EBC Financial News (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/uFDkOhV.png" group-title="中国台湾·新闻",EBC Financial News (1080p) [Not 24/7]
+http://seb.sason.top/sc/dscjxw_fhd.m3u8
+#EXTINF:-1 tvg-name="EBC News (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/QFZs80p.png" group-title="中国台湾·新闻",EBC News (1080p) [Not 24/7]
+http://seb.sason.top/sc/dsxw_fhd.m3u8
+#EXTINF:-1 tvg-name="SET News (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/EGVbAvJ.png" group-title="中国台湾·新闻",SET News (1080p) [Geo-blocked]
+http://seb.sason.top/sc/sllive_fhd.m3u8
+#EXTINF:-1 tvg-name="FTV Taiwan (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/p108I5g.png" group-title="中国台湾·新闻",FTV Taiwan (720p) [Not 24/7]
+http://seb.sason.top/ptv/ftv.php?id=tw
+#EXTINF:-1 tvg-name="CTS News [Geo-blocked]" tvg-logo="https://i.imgur.com/V1EVtRm.png" group-title="中国台湾·新闻",CTS News [Geo-blocked]
+http://seb.sason.top/sc/hsxw_fhd.m3u8
+#EXTINF:-1 tvg-name="TTV News" tvg-logo="https://i.imgur.com/AfkK0gv.png" group-title="中国台湾·新闻",TTV News
+https://live.wcetv.com/hls/master-ttvnews.m3u8
+#EXTINF:-1 tvg-name="TVBS News [Geo-blocked]" tvg-logo="https://i.imgur.com/171lwfg.png" group-title="中国台湾·新闻",TVBS News [Geo-blocked]
+http://seb.sason.top/sc/tvbsxw_fhd.m3u8
+#EXTINF:-1 tvg-name="Taiwan+" tvg-logo="https://i.imgur.com/SfcZyqm.png" group-title="中国台湾·新闻",Taiwan+
+https://ythls.armelin.one/channel/UC7c6rvyAZLpKGk8ttVnpnLA.m3u8
+#EXTINF:-1 tvg-name="寰宇新闻台湾台" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@88@2133_20261029072811.png" group-title="中国台湾·新闻",寰宇新闻台湾台
+https://hami.gxdx.org/hami/2133.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1

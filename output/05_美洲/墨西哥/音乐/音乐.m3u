@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Bandamax (1080p)" tvg-logo="https://i.imgur.com/4DfnOTA.png" group-title="墨西哥·音乐",Bandamax (1080p)
+http://181.78.106.127:5000/play/ca064/index.m3u8
+#EXTINF:-1 tvg-name="TeleHit (1080p)" tvg-logo="https://i.imgur.com/NVxHxJn.png" group-title="墨西哥·音乐",TeleHit (1080p)
+http://186.148.196.100:8000/play/a01s
+#EXTINF:-1 tvg-name="Conecta TV (720p)" tvg-logo="https://i.imgur.com/qEk0QGa.png" group-title="墨西哥·音乐",Conecta TV (720p)
+https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
+#EXTINF:-1 tvg-name="Lobo TV (720p)" tvg-logo="https://i.imgur.com/3fA50RJ.png" group-title="墨西哥·音乐",Lobo TV (720p)
+https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
+#EXTINF:-1 tvg-name="Vision Television (720p)" tvg-logo="https://i.imgur.com/HV5tgcM.png" group-title="墨西哥·音乐",Vision Television (720p)
+https://cloudvideo.servers10.com:8081/8016/index.m3u8
+#EXTINF:-1 tvg-name="Telehit Musica" tvg-logo="https://i.imgur.com/CofYjWh.png" group-title="墨西哥·音乐",Telehit Musica
+http://190.61.55.34:2401/play/a06t/index.m3u8

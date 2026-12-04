@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="GEM Bollywood" tvg-logo="https://i.imgur.com/2XASeBk.png" group-title="土耳其·影视",GEM Bollywood
+https://ca-rt.onetv.app/gembollywood/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-name="GEM Drama" tvg-logo="https://i.imgur.com/k2pGyRH.png" group-title="土耳其·影视",GEM Drama
+https://ca-rt.onetv.app/gemdrama/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-name="GEM Drama +" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_7.png" group-title="土耳其·影视",GEM Drama +
+https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-name="GEM Film" tvg-logo="https://i.imgur.com/nrFz3LU.png" group-title="土耳其·影视",GEM Film
+https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-name="GEM Onyx" tvg-logo="https://i.imgur.com/gXRIAw4.png" group-title="土耳其·影视",GEM Onyx
+https://ca-rt.onetv.app/gemonyx/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-name="GEM Pixel" tvg-logo="https://i.ibb.co/Q3tkbPrn/icon-27.png" group-title="土耳其·影视",GEM Pixel
+https://glserver1.tamashaland.com/live/aBCH96886YznRbGOiqTnnQ__/stream_0.m3u8
+#EXTINF:-1 tvg-name="GEM Rubix" tvg-logo="https://i.imgur.com/cDjOj58.png" group-title="土耳其·影视",GEM Rubix
+https://ca-rt.onetv.app/gemrubix/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-name="GEM Rubix +" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_31.png" group-title="土耳其·影视",GEM Rubix +
+https://ca-rt.onetv.app/gemrubixplus/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-name="GEM TV" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_16.png" group-title="土耳其·影视",GEM TV
+https://ca-rt.onetv.app/gem/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-name="GEM TV +" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_17.png" group-title="土耳其·影视",GEM TV +
+https://ca-rt.onetv.app/gemtvplus/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-name="Grand Cinema" group-title="土耳其·影视",Grand Cinema
+https://gcinemahls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="MovieSmart Turk (576p)" tvg-logo="https://i.imgur.com/DWN9ulT.png" group-title="土耳其·影视",MovieSmart Turk (576p)
+http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174

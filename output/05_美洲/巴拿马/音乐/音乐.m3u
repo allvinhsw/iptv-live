@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Planet 100.9 FM (1080p)" tvg-logo="https://i.imgur.com/8ZIBs8l.png" group-title="巴拿马·音乐",Planet 100.9 FM (1080p)
+https://streamlov.alsolnet.com/planet1009fm/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Super Q Panama (1080p)" tvg-logo="https://i.imgur.com/ocTnqi7.png" group-title="巴拿马·音乐",Super Q Panama (1080p)
+https://vcp8.myplaytv.com:1936/superq/superq/playlist.m3u8
+#EXTINF:-1 tvg-name="Tropi Q 99.7 FM (1080p)" tvg-logo="https://i.imgur.com/5rPdHhb.png" group-title="巴拿马·音乐",Tropi Q 99.7 FM (1080p)
+https://www.streaming507.net:19360/videotropiq/videotropiq.m3u8
+#EXTINF:-1 tvg-name="Corazon TV (720p)" tvg-logo="https://i.imgur.com/HVdbXku.png" group-title="巴拿马·音乐",Corazon TV (720p)
+http://181.79.86.130:8000/play/a05d/index.m3u8
+#EXTINF:-1 tvg-name="Fabulosa Estereo 100.5 FM (720p)" tvg-logo="https://i.imgur.com/YFmzkOp.png" group-title="巴拿马·音乐",Fabulosa Estereo 100.5 FM (720p)
+https://www.streaming507.net:19360/videofabulosa/videofabulosa.m3u8
+#EXTINF:-1 tvg-name="Tropical Moon Cumbia TV (720p)" tvg-logo="https://i.imgur.com/jL1kLyS.png" group-title="巴拿马·音乐",Tropical Moon Cumbia TV (720p)
+https://srv2.tropicalmoonmedia.com/cumbiatv/cumbiatv/playlist.m3u8
+#EXTINF:-1 tvg-name="LaXitosa Panama (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/Pt4F9Xz.png" group-title="巴拿马·音乐",LaXitosa Panama (360p) [Not 24/7]
+https://stmvideo2.livecastv.com/lax953/lax953/playlist.m3u8
+#EXTINF:-1 tvg-name="Mas23 TV" tvg-logo="https://i.imgur.com/y0h8dlX.png" group-title="巴拿马·音乐",Mas23 TV
+https://movil.ejeserver.com/live/mas23tv.m3u8
+#EXTINF:-1 tvg-name="Pindin TV" tvg-logo="https://i.imgur.com/UaQC0l8.jpeg" group-title="巴拿马·音乐",Pindin TV
+https://sistemastr.tropicalmoonmedia.com/live/7C452409423F57ADC960F6405635267F/7.m3u8
+#EXTINF:-1 tvg-name="Tropical Moon Urban TV [Not 24/7]" tvg-logo="https://i.imgur.com/WcM7BP5.png" group-title="巴拿马·音乐",Tropical Moon Urban TV [Not 24/7]
+https://sistemastr.tropicalmoonmedia.com/live/D8E123ACA054EF85B153C354A481A406/4.m3u8

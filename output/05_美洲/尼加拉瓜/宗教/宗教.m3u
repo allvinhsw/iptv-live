@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Escuchame Radio TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/gt6UvG8.png" group-title="尼加拉瓜·宗教",Escuchame Radio TV (720p) [Not 24/7]
+https://stmv1.transmissaodigital.com/pedro9800/pedro9800/playlist.m3u8
+#EXTINF:-1 tvg-name="JBN (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/vFi0FMZ.png" group-title="尼加拉瓜·宗教",JBN (720p) [Not 24/7]
+https://hdbox.chunklistv.com/live?stream=jbn39
+#EXTINF:-1 tvg-name="Olam Metro TV (720p)" tvg-logo="https://i.imgur.com/dDZnyUA.jpeg" group-title="尼加拉瓜·宗教",Olam Metro TV (720p)
+https://netzerstreaming.com:4433/hls/olammetro/index.m3u8
+#EXTINF:-1 tvg-name="Radio Vision de Dios Stereo (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/ckY8DRW.jpg" group-title="尼加拉瓜·宗教",Radio Vision de Dios Stereo (720p) [Not 24/7]
+https://live.tvcontrolcp.com:1936/8286/8286/playlist.m3u8
+#EXTINF:-1 tvg-name="TV 45 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/sI0msrn.png" group-title="尼加拉瓜·宗教",TV 45 (720p) [Not 24/7]
+https://hdbox.chunklistv.com/live?stream=3abn-nicaragua

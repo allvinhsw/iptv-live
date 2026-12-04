@@ -1,0 +1,30 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Al Sharqiya News (1080p)" tvg-logo="https://i.imgur.com/PeAcXB9.png" group-title="伊拉克·新闻",Al Sharqiya News (1080p)
+https://indexforce.com/newshighres/mystream/playlist.m3u8
+#EXTINF:-1 tvg-name="Alghadeer TV (1080p)" tvg-logo="https://i.imgur.com/YPj6kXq.png" group-title="伊拉克·新闻",Alghadeer TV (1080p)
+https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
+#EXTINF:-1 tvg-name="Dijlah TV (1080p)" tvg-logo="https://i.imgur.com/kyzH3G5.png" group-title="伊拉克·新闻",Dijlah TV (1080p)
+https://ghaasiflu.online/Dijlah/index.m3u8
+#EXTINF:-1 tvg-name="I News (1080p)" tvg-logo="https://i.imgur.com/9lOuzHQ.png" group-title="伊拉克·新闻",I News (1080p)
+https://live.i-news.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Kurdistan 24 (1080p)" tvg-logo="https://i.imgur.com/9QWs2ms.png" group-title="伊拉克·新闻",Kurdistan 24 (1080p)
+https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
+#EXTINF:-1 tvg-name="Kurdsat News (1080p)" tvg-logo="https://i.imgur.com/F3XRwkt.png" group-title="伊拉克·新闻",Kurdsat News (1080p)
+https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
+#EXTINF:-1 tvg-name="Payam TV (1080p)" tvg-logo="https://i.imgur.com/qySEibb.png" group-title="伊拉克·新闻",Payam TV (1080p)
+https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
+#EXTINF:-1 tvg-name="Rudaw TV (1080p)" tvg-logo="https://i.imgur.com/Zo3IWOn.png" group-title="伊拉克·新闻",Rudaw TV (1080p)
+https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
+#EXTINF:-1 tvg-name="Shams TV (Iraq) (1080p)" tvg-logo="https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg" group-title="伊拉克·新闻",Shams TV (Iraq) (1080p)
+https://stream.shams.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Al Iraqia News (720p)" tvg-logo="https://i.imgur.com/feQTXeZ.jpg" group-title="伊拉克·新闻",Al Iraqia News (720p)
+https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
+#EXTINF:-1 tvg-name="Anwar TV2 (720p)" tvg-logo="https://i.imgur.com/yHZXPcn.png" group-title="伊拉克·新闻",Anwar TV2 (720p)
+#EXTVLCOPT:http-referrer=https://odysee.com/
+https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
+#EXTINF:-1 tvg-name="Channel8 (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png" group-title="伊拉克·新闻",Channel8 (720p)
+https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="NRT TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/uGKGtbW.png" group-title="伊拉克·新闻",NRT TV (720p) [Not 24/7]
+https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
+#EXTINF:-1 tvg-name="Al Janoub TV" tvg-logo="https://i.imgur.com/rxDh6W1.png" group-title="伊拉克·新闻",Al Janoub TV
+https://live.alissahost.net/hls/test.m3u8

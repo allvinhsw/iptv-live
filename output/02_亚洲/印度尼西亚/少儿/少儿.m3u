@@ -1,0 +1,12 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Biznet Kids (1080p)" tvg-logo="https://i.imgur.com/J5QNqJ0.png" group-title="印度尼西亚·少儿",Biznet Kids (1080p)
+http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8
+#EXTINF:-1 tvg-name="VTV (Indonesia) HD (1080p)" tvg-logo="https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png" group-title="印度尼西亚·少儿",VTV (Indonesia) HD (1080p)
+http://202.150.172.59/VTVHD/index.m3u8
+#EXTINF:-1 tvg-name="My Kidz (720p)" tvg-logo="https://i.imgur.com/qzZFU6d.png" group-title="印度尼西亚·少儿",My Kidz (720p)
+https://cdn10jtedge.indihometv.com/atm/DASH/mykids/manifest.mpd
+#EXTINF:-1 tvg-name="VTV (Indonesia) (720p)" tvg-logo="https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png" group-title="印度尼西亚·少儿",VTV (Indonesia) (720p)
+#EXTVLCOPT:http-referrer=https://youtv.live/
+https://flv.intechmedia.net/live/ch107.m3u8
+#EXTINF:-1 tvg-name="Kids TV" tvg-logo="https://i.imgur.com/B5YiUIP.png" group-title="印度尼西亚·少儿",Kids TV
+http://origin5.mediacdn.ru/live/kidstv/index.m3u8

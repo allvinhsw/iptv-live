@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Addis TV (720p)" tvg-logo="https://i.imgur.com/kqHWrZ9.png" group-title="埃塞俄比亚·综合",Addis TV (720p)
+https://rrsatrtmp.tulix.tv/addis1/addis1multi.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Nesiha TV (720p)" tvg-logo="https://i.imgur.com/rqEyzjE.png" group-title="埃塞俄比亚·综合",Nesiha TV (720p)
+https://stream.cisk.tech/nasihatv/index.m3u8
+#EXTINF:-1 tvg-name="Mereja TV" tvg-logo="https://i.imgur.com/PaAacxF.png" group-title="埃塞俄比亚·综合",Mereja TV
+https://g4wlkqp8l23a-hls-live.5centscdn.com/MerejaTV/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8

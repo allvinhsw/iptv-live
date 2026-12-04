@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Cablenoticias (1080p)" tvg-logo="https://i.imgur.com/FfhOGR9.png" group-title="哥伦比亚·新闻",Cablenoticias (1080p)
+http://181.78.211.244:8005/play/a09u/index.m3u8
+#EXTINF:-1 tvg-name="NTN24 (1080p)" tvg-logo="https://i.imgur.com/UoKmSAP.png" group-title="哥伦比亚·新闻",NTN24 (1080p)
+https://stream1.bitred.cl/ntn24/index.m3u8
+#EXTINF:-1 tvg-name="Noticiero 90 Minutos (1080p)" tvg-logo="https://i.imgur.com/ThaRRCN.png" group-title="哥伦比亚·新闻",Noticiero 90 Minutos (1080p)
+https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8
+#EXTINF:-1 tvg-name="Red+ (1080p)" tvg-logo="https://i.imgur.com/kuqkTMC.png" group-title="哥伦比亚·新闻",Red+ (1080p)
+https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
+#EXTINF:-1 tvg-name="Canal PyC (720p)" tvg-logo="https://i.imgur.com/3qxBDhV.png" group-title="哥伦比亚·新闻",Canal PyC (720p)
+https://live20.bozztv.com/akamaissh101/ssh101/pyctelevision/playlist.m3u8
+#EXTINF:-1 tvg-name="Noticias RCN (720p)" tvg-logo="https://i.imgur.com/FMX4QCM.png" group-title="哥伦比亚·新闻",Noticias RCN (720p)
+https://jmp2.uk/plu-67d9b0ebc290c9499046e88f.m3u8
+#EXTINF:-1 tvg-name="Momento24" tvg-logo="https://i.imgur.com/kLy6w9e.jpeg" group-title="哥伦比亚·新闻",Momento24
+https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8

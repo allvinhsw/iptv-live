@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="TVMax (1080p)" tvg-logo="https://i.imgur.com/XcrkfGh.png" group-title="巴拿马·综合",TVMax (1080p)
+http://186.33.57.100:8000/play/a27a/index.m3u8
+#EXTINF:-1 tvg-name="BTV Panama (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/CiYVtgB.png" group-title="巴拿马·综合",BTV Panama (720p) [Not 24/7]
+https://stream.oursnetworktv.com/latin/btvpanama/playlist.m3u8
+#EXTINF:-1 tvg-name="Dreiko TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/k8U0e0b.png" group-title="巴拿马·综合",Dreiko TV (720p) [Not 24/7]
+https://cloudvideo.servers10.com:8081/8020/index.m3u8
+#EXTINF:-1 tvg-name="Plus TV (Panama) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/MmpwhAG.png" group-title="巴拿马·综合",Plus TV (Panama) (720p) [Not 24/7]
+https://vcp4.myplaytv.com:1936/plustv/plustv/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Ancon (720p)" tvg-logo="https://i.imgur.com/xum8PNe.jpg" group-title="巴拿马·综合",Radio Ancon (720p)
+https://www.streaming507.net:19360/anconvideo/anconvideo.m3u8
+#EXTINF:-1 tvg-name="TVN (Panama) (720p)" tvg-logo="https://i.imgur.com/tGeHwxd.png" group-title="巴拿马·综合",TVN (Panama) (720p)
+https://bcovlive-a.akamaihd.net/628aecb4fccb4c52b4f9c8d5cc57fb73/us-west-2/6058004209001/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="Telemetro (720p)" tvg-logo="https://i.imgur.com/vJJrGgV.png" group-title="巴拿马·综合",Telemetro (720p)
+http://181.78.121.15:8000/play/a001/index.m3u8
+#EXTINF:-1 tvg-name="Tropical Moon Eventos TV (720p)" tvg-logo="https://i.imgur.com/RklPmml.png" group-title="巴拿马·综合",Tropical Moon Eventos TV (720p)
+https://srv2.tropicalmoonmedia.com/eventostv/eventostv/playlist.m3u8
+#EXTINF:-1 tvg-name="Nex TV Canal 21" tvg-logo="https://i.imgur.com/QQBd052.png" group-title="巴拿马·综合",Nex TV Canal 21
+https://movil.ejeserver.com/live/nextv.m3u8

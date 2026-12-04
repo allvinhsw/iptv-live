@@ -1,0 +1,49 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Puntland TV (720p)" tvg-logo="https://i.imgur.com/C8EvQUo.png" group-title="索马里·综合",Puntland TV (720p)
+http://cdn.mediavisionuae.com:1935/live/putlandtv2.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="SBC TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/VLhgTIA.png" group-title="索马里·综合",SBC TV (720p) [Not 24/7]
+http://cdn.mediavisionuae.com:1935/live/sbctv.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Arlaadi TV" tvg-logo="https://i.imgur.com/2tlFMXF.png" group-title="索马里·综合",Arlaadi TV
+https://ap02.iqplay.tv:8082/iqb8002/alr114iapp/playlist.m3u8
+#EXTINF:-1 tvg-name="Banaadir TV Ⓨ" tvg-logo="https://www.lyngsat.com/logo/tv/bb/banaadir-tv-so.png" group-title="索马里·综合",Banaadir TV Ⓨ
+https://www.youtube.com/channel/UC_IzgGt0bVMXBR_Eu6AcqRw/live
+#EXTINF:-1 tvg-name="Bulsho TV Ⓨ" tvg-logo="https://i.imgur.com/7qo4rb7.png" group-title="索马里·综合",Bulsho TV Ⓨ
+https://www.youtube.com/@Bulshotv/live
+#EXTINF:-1 tvg-name="Dacwa TV Ⓢ" tvg-logo="https://i.imgur.com/rMqrLzV.png" group-title="索马里·综合",Dacwa TV Ⓢ
+https://ap02.iqplay.tv:8082/iqb8002/d13w1/playlist.m3u8
+#EXTINF:-1 tvg-name="Galmudug TV Ⓨ" tvg-logo="https://www.lyngsat.com/logo/tv/gg/galmudug-tv-so.png" group-title="索马里·综合",Galmudug TV Ⓨ
+https://www.youtube.com/channel/UCaEZkCJVKUoQNK42y-bC2Uw/live
+#EXTINF:-1 tvg-name="Hirshabelle TV" tvg-logo="https://www.lyngsat.com/logo/tv/hh/hirshabelle-tvjpg-so.png" group-title="索马里·综合",Hirshabelle TV
+https://cd198.anystream.uk:9092/iqapp/h1rshbe1iptv/playlist.m3u8
+#EXTINF:-1 tvg-name="Hirshabelle TV (576p)" tvg-logo="https://i.imgur.com/Kk0A2o7.png" group-title="索马里·综合",Hirshabelle TV (576p)
+http://ap02.iqplay.tv:8081/iqb8002/h1rshbe1iptv/playlist.m3u8
+#EXTINF:-1 tvg-name="Horn Cable TV Ⓨ" tvg-logo="https://i.imgur.com/qUqQCjP.png" group-title="索马里·综合",Horn Cable TV Ⓨ
+https://www.youtube.com/@HornCableTV1/live
+#EXTINF:-1 tvg-name="Jubbaland TV Ⓨ" tvg-logo="https://i.imgur.com/SEgEYjV.png" group-title="索马里·综合",Jubbaland TV Ⓨ
+https://www.youtube.com/@JLTVOfficial1/live
+#EXTINF:-1 tvg-name="KGS TV Ⓨ" tvg-logo="https://i.imgur.com/MCDFlCk.png" group-title="索马里·综合",KGS TV Ⓨ
+https://www.youtube.com/channel/UCiaAZAG_vm6cx3znkIqYErQ/live
+#EXTINF:-1 tvg-name="Puntland TV Ⓢ" tvg-logo="https://i.imgur.com/C8EvQUo.png" group-title="索马里·综合",Puntland TV Ⓢ
+http://cdn.mediavisionuae.com:1935/live/putlandtv2.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Rejo TV Ⓨ" tvg-logo="https://www.lyngsat.com/logo/tv/rr/rejo-tv-so.png" group-title="索马里·综合",Rejo TV Ⓨ
+https://www.youtube.com/channel/UCf_ntY4qKz0jFV2dRTWselQ/live
+#EXTINF:-1 tvg-name="SBC Somalia Ⓢ" tvg-logo="https://i.imgur.com/VLhgTIA.png" group-title="索马里·综合",SBC Somalia Ⓢ
+http://cdn.mediavisionuae.com:1935/live/sbctv.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="SNTV Daljir (576p)" tvg-logo="https://i.imgur.com/zmVKI26.jpg" group-title="索马里·综合",SNTV Daljir (576p)
+https://ap02.iqplay.tv:8082/iqb8002/s2tve/playlist.m3u8
+#EXTINF:-1 tvg-name="SNTV Daljir Ⓢ" tvg-logo="https://i.imgur.com/Re3ur88.png" group-title="索马里·综合",SNTV Daljir Ⓢ
+https://cd198.anystream.uk:9092/iqapp/s2tve/playlist.m3u8
+#EXTINF:-1 tvg-name="Saab TV (576p)" tvg-logo="https://i.imgur.com/JEC1J89.png" group-title="索马里·综合",Saab TV (576p)
+https://ap02.iqplay.tv:8082/iqb8002/s03btv/playlist.m3u8
+#EXTINF:-1 tvg-name="Saab TV Ⓢ" tvg-logo="https://i.imgur.com/JEC1J89.png" group-title="索马里·综合",Saab TV Ⓢ
+https://cd198.anystream.uk:9092/iqapp/s03btv/playlist.m3u8
+#EXTINF:-1 tvg-name="Sahan TV Ⓨ" tvg-logo="https://i.imgur.com/fOvHhX2.png" group-title="索马里·综合",Sahan TV Ⓨ
+https://www.youtube.com/channel/UCGn3y_geehf1ZgAlwtbNt2w/live
+#EXTINF:-1 tvg-name="Shabelle TV Ⓨ" tvg-logo="https://www.lyngsat.com/logo/tv/ss/shabelle-tv-so.png" group-title="索马里·综合",Shabelle TV Ⓨ
+https://www.youtube.com/channel/UCXSorfoPFZbMraJP4XCtDQw/live
+#EXTINF:-1 tvg-name="Somali National TV (576p)" tvg-logo="https://i.imgur.com/2y8gv7V.png" group-title="索马里·综合",Somali National TV (576p)
+https://ap02.iqplay.tv:8082/iqb8002/s4ne/playlist.m3u8
+#EXTINF:-1 tvg-name="Somali National TV Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/SNTV_REBRANDED_LOGO.png" group-title="索马里·综合",Somali National TV Ⓢ
+https://cd198.anystream.uk:9092/iqapp/s4ne/playlist.m3u8
+#EXTINF:-1 tvg-name="Somaliland National TV Ⓨ" tvg-logo="https://i.imgur.com/FIuQNWN.png" group-title="索马里·综合",Somaliland National TV Ⓨ
+https://www.youtube.com/c/SLNTVLIVESTREAM/live

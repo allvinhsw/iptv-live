@@ -1,0 +1,29 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Dushanbe HD (1080p)" tvg-logo="https://i.imgur.com/WWPIziG.png" group-title="塔吉克斯坦·综合",Dushanbe HD (1080p)
+http://185.121.1.163:8083/DushanbeHD/index.m3u8
+#EXTINF:-1 tvg-name="Futbol (1080p)" tvg-logo="https://i.imgur.com/RngmCDn.png" group-title="塔吉克斯坦·综合",Futbol (1080p)
+http://185.121.1.163:8083/FootballHD/index.m3u8
+#EXTINF:-1 tvg-name="Ilm va Tabiat (1080p)" tvg-logo="https://i.imgur.com/MDULX7X.png" group-title="塔吉克斯坦·综合",Ilm va Tabiat (1080p)
+https://live.teleradiocom.tj/15/3m.m3u8
+#EXTINF:-1 tvg-name="Jahonnamo (1080p)" tvg-logo="https://i.imgur.com/ffqdD8W.png" group-title="塔吉克斯坦·综合",Jahonnamo (1080p)
+https://live.teleradiocom.tj/4/3m.m3u8
+#EXTINF:-1 tvg-name="TMT (1080p)" tvg-logo="https://i.imgur.com/Dg0UkNR.png" group-title="塔吉克斯坦·综合",TMT (1080p)
+https://live.teleradiocom.tj/9/3m.m3u8
+#EXTINF:-1 tvg-name="TV Bahoriston (1080p)" tvg-logo="https://i.imgur.com/Dacai5z.png" group-title="塔吉克斯坦·综合",TV Bahoriston (1080p)
+https://live.teleradiocom.tj/3/3m.m3u8
+#EXTINF:-1 tvg-name="TV Safina (1080p)" tvg-logo="https://i.imgur.com/Ho2vKZJ.png" group-title="塔吉克斯坦·综合",TV Safina (1080p)
+https://live.teleradiocom.tj/2/3m.m3u8
+#EXTINF:-1 tvg-name="TV Sayohi (1080p)" tvg-logo="https://i.imgur.com/lAkMrtr.png" group-title="塔吉克斯坦·综合",TV Sayohi (1080p)
+https://live.teleradiocom.tj/16/3m.m3u8
+#EXTINF:-1 tvg-name="TV Sinamo (1080p)" tvg-logo="https://i.imgur.com/W2qz5a4.png" group-title="塔吉克斯坦·综合",TV Sinamo (1080p)
+https://live.teleradiocom.tj/6/3m.m3u8
+#EXTINF:-1 tvg-name="TV Sugd (1080p)" tvg-logo="https://i.imgur.com/YzkwTHb.png" group-title="塔吉克斯坦·综合",TV Sugd (1080p)
+https://live.teleradiocom.tj/14/3m.m3u8
+#EXTINF:-1 tvg-name="Tojikiston (1080p)" tvg-logo="https://i.imgur.com/sEXCFNk.png" group-title="塔吉克斯坦·综合",Tojikiston (1080p)
+https://live.teleradiocom.tj/1/3m.m3u8
+#EXTINF:-1 tvg-name="Badakhshon (576p)" tvg-logo="https://i.imgur.com/iK6AmkZ.png" group-title="塔吉克斯坦·综合",Badakhshon (576p)
+http://185.121.1.163:8083/Badakhshon/index.m3u8
+#EXTINF:-1 tvg-name="Khatlon (576p)" tvg-logo="https://i.imgur.com/X4xVpBj.png" group-title="塔吉克斯坦·综合",Khatlon (576p)
+https://live.teleradiocom.tj/10/3m.m3u8
+#EXTINF:-1 tvg-name="TV Kulob (576p)" tvg-logo="https://i.imgur.com/AFgEYFp.png" group-title="塔吉克斯坦·综合",TV Kulob (576p)
+https://live.teleradiocom.tj/12/3m.m3u8

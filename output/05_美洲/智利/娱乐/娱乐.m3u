@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="13 Realities (1080p)" tvg-logo="https://i.imgur.com/m0SuwMU.png" group-title="智利·娱乐",13 Realities (1080p)
+https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
+#EXTINF:-1 tvg-name="Girovisual (1080p)" tvg-logo="https://i.imgur.com/BYBMuhf.png" group-title="智利·娱乐",Girovisual (1080p)
+https://live-evg8.tv360.bitel.com.pe/bitel/girovisualSRT-TRA/playlist.m3u8
+#EXTINF:-1 tvg-name="La Nuestra (1080p)" tvg-logo="https://i.imgur.com/WExojSG.png" group-title="智利·娱乐",La Nuestra (1080p)
+https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="13E (720p)" tvg-logo="https://i.imgur.com/utI1tJV.png" group-title="智利·娱乐",13E (720p)
+https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8
+#EXTINF:-1 tvg-name="Canal Chilote (720p)" tvg-logo="https://i.imgur.com/mdYIKyt.png" group-title="智利·娱乐",Canal Chilote (720p)
+https://videostream.chileservidores.com:8081/chiloe2/index.m3u8
+#EXTINF:-1 tvg-name="Chile Channel (720p)" tvg-logo="https://i.imgur.com/F1it6fh.png" group-title="智利·娱乐",Chile Channel (720p)
+https://v2.tustreaming.cl/chilechannel/index.m3u8
+#EXTINF:-1 tvg-name="El Canal Feliz (720p)" tvg-logo="https://i.imgur.com/UlmYraS.png" group-title="智利·娱乐",El Canal Feliz (720p)
+http://streaming.multicontenidos.cl:8081/live/canalfeliz/playlist.m3u8
+#EXTINF:-1 tvg-name="Emocion TV (720p)" tvg-logo="https://i.imgur.com/OJ3omla.jpeg" group-title="智利·娱乐",Emocion TV (720p)
+https://v1.tustreaming.cl/emociontv/index.m3u8
+#EXTINF:-1 tvg-name="Estacion Limache TV (720p)" tvg-logo="https://i.imgur.com/YAADx7P.png" group-title="智利·娱乐",Estacion Limache TV (720p)
+https://v4.tustreaming.cl/limachemovil/index.m3u8
+#EXTINF:-1 tvg-name="La Melinkana TV (720p)" tvg-logo="https://i.imgur.com/I0nzI1y.png" group-title="智利·娱乐",La Melinkana TV (720p)
+https://v1.tustreaming.cl/melinkana/index.m3u8
+#EXTINF:-1 tvg-name="Zona Play TV (720p)" tvg-logo="https://i.imgur.com/GewcpHv.png" group-title="智利·娱乐",Zona Play TV (720p)
+https://tv1.mediacp.eu:3131/live/dilxbgxylive.m3u8
+#EXTINF:-1 tvg-name="Nada Es Imposible TV" tvg-logo="https://i.imgur.com/cGNgvOD.png" group-title="智利·娱乐",Nada Es Imposible TV
+https://vdochile.com:3194/live/mvqutymylive.m3u8

@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Tal TV (1080p)" tvg-logo="https://i.imgur.com/KWMP0t1.png" group-title="尼日尔·综合",Tal TV (1080p)
+https://mediaserver1.castpin.com/hls/taltv/index.m3u8
+#EXTINF:-1 tvg-name="Tele Sahel (1080p)" tvg-logo="https://i.imgur.com/vboq428.png" group-title="尼日尔·综合",Tele Sahel (1080p)
+https://mediaserver1.castpin.com/hls/telesahel/index.m3u8
+#EXTINF:-1 tvg-name="Dounia TV" tvg-logo="https://i.imgur.com/ENBCDaQ.png" group-title="尼日尔·综合",Dounia TV
+https://live20.bozztv.com/dvrfl06/astv/astv-douniatv/index.m3u8
+#EXTINF:-1 tvg-name="Saraounia TV" tvg-logo="https://i.imgur.com/O8XIcpH.png" group-title="尼日尔·综合",Saraounia TV
+https://live20.bozztv.com/dvrfl06/astv/astv-saraouna/index.m3u8

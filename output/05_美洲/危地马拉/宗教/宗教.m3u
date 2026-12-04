@@ -1,0 +1,51 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Amigos TV Chiquimula (1080p)" tvg-logo="https://i.ibb.co/tLhcNTD/amigos-tv-chiquimula.png" group-title="危地马拉·宗教",Amigos TV Chiquimula (1080p)
+http://45.166.93.156:9999/play/a0j2/index.m3u8
+#EXTINF:-1 tvg-name="Canal 27 (1080p)" tvg-logo="https://i.imgur.com/eA4vt8A.png" group-title="危地马拉·宗教",Canal 27 (1080p)
+https://live.canal27.tv:3633/live/canal27live.m3u8
+#EXTINF:-1 tvg-name="Canal Iglesia Luz y Verdad (1080p)" tvg-logo="https://i.ibb.co/x3Vdz6h/Screenshot-20231202-125205.jpg" group-title="危地马拉·宗教",Canal Iglesia Luz y Verdad (1080p)
+https://stream.oursnetworktv.com/latin/IglesialuzyVerdad/playlist.m3u8
+#EXTINF:-1 tvg-name="Expresion TV (1080p)" tvg-logo="https://i.imgur.com/lFek4Pj.png" group-title="危地马拉·宗教",Expresion TV (1080p)
+https://ssh101.bozztv.com/ssh101/expresiongrany/playlist.m3u8
+#EXTINF:-1 tvg-name="Rhema TV (1080p)" tvg-logo="https://i.imgur.com/5o821rT.png" group-title="危地马拉·宗教",Rhema TV (1080p)
+http://45.166.93.156:9999/play/a0ff/index.m3u8
+#EXTINF:-1 tvg-name="Canal 30 TV Bethel (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/PP4U1JL.png" group-title="危地马拉·宗教",Canal 30 TV Bethel (720p) [Not 24/7]
+https://s.emisoras.tv:8081/canal30tvbethel/index.m3u8
+#EXTINF:-1 tvg-name="Canal Peniel (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Z7aKJCt.png" group-title="危地马拉·宗教",Canal Peniel (720p) [Not 24/7]
+https://cdn.streamhispanatv.net:3840/live/penielfamlive.m3u8
+#EXTINF:-1 tvg-name="Candelaria TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Mq1yoUQ.png" group-title="危地马拉·宗教",Candelaria TV (720p) [Not 24/7]
+https://cdn.streamhispanatv.net:3921/live/candetvlive.m3u8
+#EXTINF:-1 tvg-name="El-Roi TV (720p)" tvg-logo="https://i.imgur.com/h8S0eA4.png" group-title="危地马拉·宗教",El-Roi TV (720p)
+https://cdn.streamhispanatv.net:3648/live/elroitvlive.m3u8
+#EXTINF:-1 tvg-name="Franchs TV (720p)" tvg-logo="https://i.imgur.com/Rr9pKQh.png" group-title="危地马拉·宗教",Franchs TV (720p)
+https://stream.oursnetworktv.com/latin/franchstv/playlist.m3u8
+#EXTINF:-1 tvg-name="Jehova Nissi (720p)" tvg-logo="https://i.imgur.com/2BkL4wq.png" group-title="危地马拉·宗教",Jehova Nissi (720p)
+https://stream.oursnetworktv.com/latin/nissiGtmH/playlist.m3u8
+#EXTINF:-1 tvg-name="Jubilo TV (720p)" tvg-logo="https://i.ibb.co/R4QSfYd/Ba073d3280959c5ba7d25d40052a7349.png" group-title="危地马拉·宗教",Jubilo TV (720p)
+http://173.249.60.54/hls/jubilotv.m3u8
+#EXTINF:-1 tvg-name="MCN Television (720p)" tvg-logo="https://i.imgur.com/SNUaCCw.png" group-title="危地马拉·宗教",MCN Television (720p)
+https://eu1.servers10.com:8081/8338/index.m3u8
+#EXTINF:-1 tvg-name="Presencia Television (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/SVho6El.png" group-title="危地马拉·宗教",Presencia Television (720p) [Not 24/7]
+https://stream.oursnetworktv.com/latin/remaPresencia/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Maria (720p) [Not 24/7]" tvg-logo="https://i.ibb.co/qY7T9s9/cropped-TV-MARIA-LOGO-C.jpg" group-title="危地马拉·宗教",TV Maria (720p) [Not 24/7]
+https://streamtv.intervenhosting.net:3155/live/juandelacruz3live.m3u8
+#EXTINF:-1 tvg-name="Canal TV Radio Maya TGBA (480p)" tvg-logo="https://i.imgur.com/kORStT1.png" group-title="危地马拉·宗教",Canal TV Radio Maya TGBA (480p)
+https://s.emisoras.tv:8081/radiomaya/index.m3u8
+#EXTINF:-1 tvg-name="Conectados con Dios" tvg-logo="https://i.imgur.com/Drn8nql.png" group-title="危地马拉·宗教",Conectados con Dios
+https://cdn.oktvus.com/ConectadoConDios/tracks-v2a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="Cristo TV (480p)" tvg-logo="https://i.ibb.co/c2czW3M/Screenshot-20231201-180316.jpg" group-title="危地马拉·宗教",Cristo TV (480p)
+https://stream.oursnetworktv.com/latin/CristoTV/playlist.m3u8
+#EXTINF:-1 tvg-name="Espiritu Santo Y Fuego TV (480p)" tvg-logo="https://i.imgur.com/8mdSWO4.jpg" group-title="危地马拉·宗教",Espiritu Santo Y Fuego TV (480p)
+https://inliveserver.com:1936/8392/8392/playlist.m3u8
+#EXTINF:-1 tvg-name="Fe Viviente (480p)" tvg-logo="https://i.imgur.com/PkW3cKR.png" group-title="危地马拉·宗教",Fe Viviente (480p)
+https://stream.oursnetworktv.com/latin/feVivienteGtm/playlist.m3u8
+#EXTINF:-1 tvg-name="Iglesia Del Camino (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/vHfb3Z4.png" group-title="危地马拉·宗教",Iglesia Del Camino (480p) [Not 24/7]
+http://streamingcontrol.com:1935/ectv/ectv/playlist.m3u8
+#EXTINF:-1 tvg-name="Peniel K&Y (480p)" tvg-logo="https://i.imgur.com/YtPRKmS.png" group-title="危地马拉·宗教",Peniel K&Y (480p)
+https://s.emisoras.tv:8081/penielkids/index.m3u8
+#EXTINF:-1 tvg-name="Peniel Musical (480p)" tvg-logo="https://i.imgur.com/IFQbGEf.png" group-title="危地马拉·宗教",Peniel Musical (480p)
+https://s.emisoras.tv:8081/penielmusical/index.m3u8
+#EXTINF:-1 tvg-name="Peniel TV Biblia Abierta (480p)" tvg-logo="https://i.ibb.co/j3gGwYk/D64575438be2a3a54fdf64d4035ade48.png" group-title="危地马拉·宗教",Peniel TV Biblia Abierta (480p)
+https://s.emisoras.tv:8081/penielbibliaabierta/index.m3u8
+#EXTINF:-1 tvg-name="Plenitud TV (360p)" tvg-logo="https://i.imgur.com/BFJ7EGj.png" group-title="危地马拉·宗教",Plenitud TV (360p)
+https://stream.oursnetworktv.com/latin/PlenitudGtm/playlist.m3u8

@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Public 4K TV HD" tvg-logo="https://i.imgur.com/JxEzgDP.png" group-title="尼泊尔·综合",Public 4K TV HD
+http://103.180.240.141:8080/hls/main1/playlist.m3u8
+#EXTINF:-1 tvg-name="Capital TV HD (1080p)" tvg-logo="https://i.imgur.com/hb4bq1t.png" group-title="尼泊尔·综合",Capital TV HD (1080p)
+https://streaming.tvnepal.com:19360/capitaltv/capitaltv.m3u8
+#EXTINF:-1 tvg-name="Capital TV HD HD" tvg-logo="https://i.imgur.com/hb4bq1t.png" group-title="尼泊尔·综合",Capital TV HD HD
+https://streaming.tvnepal.com:19360/capitaltv/720p.m3u8
+#EXTINF:-1 tvg-name="Divya Darshan TV HD (1080p)" tvg-logo="https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png" group-title="尼泊尔·综合",Divya Darshan TV HD (1080p)
+https://live.divyadarshantv.com/hls/0/stream.m3u8
+#EXTINF:-1 tvg-name="Kantipur TV SD (1080p)" tvg-logo="https://i.imgur.com/HEVo2Gc.png" group-title="尼泊尔·综合",Kantipur TV SD (1080p)
+https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/playlist.m3u8
+#EXTINF:-1 tvg-name="Mithila Nepal TV (1080p)" tvg-logo="https://i.ibb.co/CWn3fH9/1689333550464.jpg" group-title="尼泊尔·综合",Mithila Nepal TV (1080p)
+http://150.107.205.212:1935/live/mithila/playlist.m3u8?DVR=
+#EXTINF:-1 tvg-name="Ray TV HD" tvg-logo="https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png" group-title="尼泊尔·综合",Ray TV HD
+https://streaming.tvnepal.com:19360/raynewsdaily/720p.m3u8
+#EXTINF:-1 tvg-name="Ray TV HD SD (576p)" tvg-logo="https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png" group-title="尼泊尔·综合",Ray TV HD SD (576p)
+https://streaming.tvnepal.com:19360/raynewsdaily/480p.m3u8
+#EXTINF:-1 tvg-name="Divya Darshan TV (720p)" tvg-logo="https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png" group-title="尼泊尔·综合",Divya Darshan TV (720p)
+http://live.divyadarshantv.com/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Indigenous Television (720p)" tvg-logo="https://i.ibb.co/2MByL1X/indigenous-television.png" group-title="尼泊尔·综合",Indigenous Television (720p)
+https://np.truestreamz.com/broadcaster/INDIGENOUSmob.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Kantipur Max [Geo-blocked]" tvg-logo="https://i.imgur.com/EZUyzhG.jpg" group-title="尼泊尔·综合",Kantipur Max [Geo-blocked]
+https://ktvhdsg.ekantipur.com:8443/ktvmax2025/match2/playlist.m3u8
+#EXTINF:-1 tvg-name="Kantipur TV" tvg-logo="https://i.imgur.com/HEVo2Gc.png" group-title="尼泊尔·综合",Kantipur TV
+https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8
+#EXTINF:-1 tvg-name="TV Today Janakpur" tvg-logo="https://i.imgur.com/5fZF69m.png" group-title="尼泊尔·综合",TV Today Janakpur
+https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8

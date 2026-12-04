@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Fortaleza TV (1080p)" tvg-logo="https://i.imgur.com/BJpop5n.png" group-title="智利·宗教",Fortaleza TV (1080p)
+https://multimedia.fortalezatv.cl/video/video.m3u8
+#EXTINF:-1 tvg-name="ISA TV (1080p)" tvg-logo="https://i.imgur.com/24qGdyn.jpeg" group-title="智利·宗教",ISA TV (1080p)
+https://scl.edge.grupoz.cl/isatv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Nuevo Tiempo TV (1080p)" tvg-logo="https://i.imgur.com/eCPzibM.png" group-title="智利·宗教",Nuevo Tiempo TV (1080p)
+http://190.181.61.93:8000/play/a00o/index.m3u8
+#EXTINF:-1 tvg-name="Televida (Chile) (1080p)" tvg-logo="https://i.imgur.com/bmNA8hq.png" group-title="智利·宗教",Televida (Chile) (1080p)
+https://tls-cl.cdnz.cl/televida/live/playlist.m3u8
+#EXTINF:-1 tvg-name="15.1 BPB (720p)" tvg-logo="https://i.imgur.com/hyxkJYV.png" group-title="智利·宗教",15.1 BPB (720p)
+https://v2.tustreaming.cl/enlacebpbtv/index.m3u8
+#EXTINF:-1 tvg-name="ADA TV (720p)" tvg-logo="https://cdn.m3u.cl/logo/1638_ADA_TV.png" group-title="智利·宗教",ADA TV (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal ISB (720p)" tvg-logo="https://i.imgur.com/cQ4ggTw.png" group-title="智利·宗教",Canal ISB (720p)
+https://unlimited1-us.dps.live/isb/isb.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Armonia TV (720p)" tvg-logo="https://i.imgur.com/puWBnP3.png" group-title="智利·宗教",Radio Armonia TV (720p)
+https://v2.tustreaming.cl/armoniamovil/index.m3u8
+#EXTINF:-1 tvg-name="Radio El Sembrador (720p)" tvg-logo="https://i.imgur.com/gBpMAc3.png" group-title="智利·宗教",Radio El Sembrador (720p)
+https://tv.arkeo.cl:1936/elsembrador/elsembrador/playlist.m3u8
+#EXTINF:-1 tvg-name="TNE (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/8QbvXva.png" group-title="智利·宗教",TNE (720p) [Not 24/7]
+https://v2.tustreaming.cl/tnetv/index.m3u8
+#EXTINF:-1 tvg-name="MTNA TV" tvg-logo="https://i.imgur.com/v7SA92F.png" group-title="智利·宗教",MTNA TV
+https://live.mtna.tv/hls/mtna/mtna.m3u8
+#EXTINF:-1 tvg-name="Vida Nueva TV" tvg-logo="https://i.imgur.com/lxv1lre.png" group-title="智利·宗教",Vida Nueva TV
+https://mc.servidor.stream:19360/8240/8240.m3u8

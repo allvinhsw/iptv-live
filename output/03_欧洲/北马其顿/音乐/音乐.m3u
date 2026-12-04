@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Folk TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/4b9aZ9P.png" group-title="北马其顿·音乐",Folk TV (1080p) [Not 24/7]
+https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8
+#EXTINF:-1 tvg-name="Jazz TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/CbQlSFX.png" group-title="北马其顿·音乐",Jazz TV (1080p) [Not 24/7]
+https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
+#EXTINF:-1 tvg-name="Love TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/B8iaejQ.png" group-title="北马其顿·音乐",Love TV (1080p) [Not 24/7]
+https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8
+#EXTINF:-1 tvg-name="Rock TV (North Macedonia) (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/Y9miDQo.png" group-title="北马其顿·音乐",Rock TV (North Macedonia) (1080p) [Not 24/7]
+https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8
+#EXTINF:-1 tvg-name="Star Plus Televizija (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/01yz22a.png" group-title="北马其顿·音乐",Star Plus Televizija (1080p) [Not 24/7]
+https://live.muzickatv.mk/live/StarMusic2.m3u8
+#EXTINF:-1 tvg-name="Sky Folk TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/ya5xpUL.png" group-title="北马其顿·音乐",Sky Folk TV (720p) [Not 24/7]
+https://eu.live.skyfolk.mk/live.m3u8
+#EXTINF:-1 tvg-name="TopEstrada TV (720p)" tvg-logo="https://i.imgur.com/0Dh1FJZ.png" group-title="北马其顿·音乐",TopEstrada TV (720p)
+http://live.topestrada.com/live/topestrada/playlist.m3u8

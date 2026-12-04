@@ -1,0 +1,22 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Music",TV Rodina (1080p)" group-title="保加利亚·音乐",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Music",TV Rodina (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://shift03.isp.bg/RodinaTV/index.m3u8
+#EXTINF:-1 tvg-name="Magic TV (Bulgaria) (720p)" tvg-logo="https://i.imgur.com/n7bcrrp.png" group-title="保加利亚·音乐",Magic TV (Bulgaria) (720p)
+https://bss1.neterra.tv/magictv/magictv.m3u8
+#EXTINF:-1 tvg-name="The Voice (720p)" tvg-logo="https://i.imgur.com/OoJSmoj.png" group-title="保加利亚·音乐",The Voice (720p)
+https://bss1.neterra.tv/thevoice/thevoice.m3u8
+#EXTINF:-1 tvg-name="City TV (Bulgaria) (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/mFL452f.png" group-title="保加利亚·音乐",City TV (Bulgaria) (576p) [Not 24/7]
+https://tv.city.bg/play/tshls/citytv/index.m3u8
+#EXTINF:-1 tvg-name="DSTV (Bulgaria) (614p) [Not 24/7]" tvg-logo="https://i.imgur.com/YMgzzkf.png" group-title="保加利亚·音乐",DSTV (Bulgaria) (614p) [Not 24/7]
+http://46.249.95.140:8081/hls/data.m3u8
+#EXTINF:-1 tvg-name="Tiankov Folk (576p)" tvg-logo="https://i.imgur.com/VKY4q64.png" group-title="保加利亚·音乐",Tiankov Folk (576p)
+https://streamer103.neterra.tv/tiankov-folk/live.m3u8
+#EXTINF:-1 tvg-name="Tiankov Orient Folk (576p)" tvg-logo="https://i.imgur.com/33LexyP.png" group-title="保加利亚·音乐",Tiankov Orient Folk (576p)
+https://streamer103.neterra.tv/tiankov-orient/live.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Music",BOX TV" tvg-logo="https://i.imgur.com/swFzesA.png" group-title="保加利亚·音乐",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Music",BOX TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://213.91.179.28:8000/play/a0an
+#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Music",Hit Mix Music" tvg-logo="https://i.imgur.com/Gbaxq6P.png" group-title="保加利亚·音乐",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Music",Hit Mix Music
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://213.91.179.28:8000/play/a0cl

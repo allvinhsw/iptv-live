@@ -1,0 +1,63 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="24 News HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/93/24_News_HD_Logo.png" group-title="巴基斯坦·新闻",24 News HD
+https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8
+#EXTINF:-1 tvg-name="92 News HD (720p)" tvg-logo="https://i.imgur.com/eqKrL9S.png" group-title="巴基斯坦·新闻",92 News HD (720p)
+http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
+#EXTINF:-1 tvg-name="ABN News (1080p)" tvg-logo="https://i.imgur.com/R7BThkR.jpeg" group-title="巴基斯坦·新闻",ABN News (1080p)
+http://115.42.65.142:9981/stream/channelid/966869781
+#EXTINF:-1 tvg-name="Lahore Rang (1080p)" tvg-logo="https://i.imgur.com/hglxHTa.png" group-title="巴基斯坦·新闻",Lahore Rang (1080p)
+http://103.250.28.74:8000/play/a01q/index.m3u8
+#EXTINF:-1 tvg-name="M News (1080p)" tvg-logo="https://mnews.pk/wp-content/uploads/2025/10/mnews-logo-news.png" group-title="巴基斯坦·新闻",M News (1080p)
+https://cdn.rabta.stream/M-News/index.m3u8
+#EXTINF:-1 tvg-name="Neo News (1080p)" tvg-logo="https://i.imgur.com/9mrbPRs.png" group-title="巴基斯坦·新闻",Neo News (1080p)
+http://103.250.28.74:8000/play/a01p/index.m3u8
+#EXTINF:-1 tvg-name="ON News HD (576p)" tvg-logo="https://i.imgur.com/h3IUrMI.png" group-title="巴基斯坦·新闻",ON News HD (576p)
+http://103.250.28.74:8000/play/a046/index.m3u8
+#EXTINF:-1 tvg-name="PTV News (1080p)" tvg-logo="https://i.imgur.com/Fpn8VU7.png" group-title="巴基斯坦·新闻",PTV News (1080p)
+http://103.250.28.74:8000/play/a017/index.m3u8
+#EXTINF:-1 tvg-name="Public News (1080p)" tvg-logo="https://i.imgur.com/q3ij8wO.png" group-title="巴基斯坦·新闻",Public News (1080p)
+http://103.250.28.74:8000/play/a04g/index.m3u8
+#EXTINF:-1 tvg-name="Sindh TV News (1080p)" tvg-logo="https://i.imgur.com/Ap9K1lj.png" group-title="巴基斯坦·新闻",Sindh TV News (1080p)
+http://103.250.28.74:8000/play/a00v/index.m3u8
+#EXTINF:-1 tvg-name="Such TV (1080p)" tvg-logo="https://i.imgur.com/yYMh3JJ.png" group-title="巴基斯坦·新闻",Such TV (1080p)
+https://video.primexsports.com/suchnews/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Suno News HD (1080p)" tvg-logo="https://i.imgur.com/FeSntVO.jpg" group-title="巴基斯坦·新闻",Suno News HD (1080p)
+http://103.250.28.74:8000/play/a02a/index.m3u8
+#EXTINF:-1 tvg-name="7 News (720p)" tvg-logo="https://i.imgur.com/PTl92P5.png" group-title="巴基斯坦·新闻",7 News (720p)
+https://sscsott.com/7news/live/index.m3u8
+#EXTINF:-1 tvg-name="Dunya News (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/1PbtW0y.png" group-title="巴基斯坦·新闻",Dunya News (720p) [Not 24/7]
+https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Lahore News (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/bQfQeEA.jpeg" group-title="巴基斯坦·新闻",Lahore News (720p) [Not 24/7]
+https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8
+#EXTINF:-1 tvg-name="News One (720p)" tvg-logo="https://i.imgur.com/ivrRYMk.png" group-title="巴基斯坦·新闻",News One (720p)
+https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8
+#EXTINF:-1 tvg-name="Sky News Urdu (720p)" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/sky-news-urdu-pk.png" group-title="巴基斯坦·新闻",Sky News Urdu (720p)
+https://lbgo.bozztv.com/ssh101/ssh101/skynews/playlist.m3u8
+#EXTINF:-1 tvg-name="365 News" tvg-logo="https://i.imgur.com/8I6PWof.png" group-title="巴基斯坦·新闻",365 News
+https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
+#EXTINF:-1 tvg-name="ARY News" tvg-logo="https://i.imgur.com/R4KtTbJ.jpg" group-title="巴基斯坦·新闻",ARY News
+https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8
+#EXTINF:-1 tvg-name="Aaj News (576p)" tvg-logo="https://i.imgur.com/VNGnHYz.png" group-title="巴基斯坦·新闻",Aaj News (576p)
+http://115.42.65.142:9981/stream/channelid/750987367
+#EXTINF:-1 tvg-name="Abb Takk (576p)" tvg-logo="https://i.imgur.com/D6IHRrP.png" group-title="巴基斯坦·新闻",Abb Takk (576p)
+http://115.42.65.142:9981/stream/channelid/852828604
+#EXTINF:-1 tvg-name="Aik News SD" tvg-logo="https://i.imgur.com/svPXoAP.png" group-title="巴基斯坦·新闻",Aik News SD
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/PNN-abr/live/vsat-84H/chunks.m3u8
+#EXTINF:-1 tvg-name="Capital TV" tvg-logo="https://i.imgur.com/UxAE5O4.png" group-title="巴基斯坦·新闻",Capital TV
+https://cdn4.mjunoon.tv:8087/streamtest/111M/chunks.m3u8
+#EXTINF:-1 tvg-name="City 41 (576p)" tvg-logo="https://i.imgur.com/U5BdY2g.png" group-title="巴基斯坦·新闻",City 41 (576p)
+http://163.61.227.29:8000/play/a02r/index.m3u8
+#EXTINF:-1 tvg-name="Hum News" tvg-logo="https://i.imgur.com/9OroocT.png" group-title="巴基斯坦·新闻",Hum News
+http://103.86.135.164:9981/stream/channelid/2024790699?profile=pass&ticket=CAC87CD3CF8747A13FB03B91C9BE860F93CD615C
+#EXTINF:-1 tvg-name="KTN News (360p)" tvg-logo="https://i.imgur.com/RtEzpPQ.png" group-title="巴基斯坦·新闻",KTN News (360p)
+https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8
+#EXTINF:-1 tvg-name="Kohenoor News (576p)" tvg-logo="https://i.imgur.com/cD3Ogdh.png" group-title="巴基斯坦·新闻",Kohenoor News (576p)
+http://103.250.28.74:8000/play/a00r/index.m3u8
+#EXTINF:-1 tvg-name="Mashriq TV (576p)" tvg-logo="https://i.imgur.com/8pMiqcp.png" group-title="巴基斯坦·新闻",Mashriq TV (576p)
+http://103.250.28.74:8000/play/a02s/index.m3u8
+#EXTINF:-1 tvg-name="Metro1 News (576p)" tvg-logo="https://i.imgur.com/qD9cj27.jpg" group-title="巴基斯坦·新闻",Metro1 News (576p)
+http://103.250.28.74:8000/play/a04u/index.m3u8
+#EXTINF:-1 tvg-name="Roze News (576p)" tvg-logo="https://i.imgur.com/TedWqfL.png" group-title="巴基斯坦·新闻",Roze News (576p)
+http://103.250.28.74:8000/play/a01k/index.m3u8
+#EXTINF:-1 tvg-name="VSH News (576p)" tvg-logo="https://i.imgur.com/pmPZoYC.png" group-title="巴基斯坦·新闻",VSH News (576p)
+http://103.250.28.74:8000/play/a00w/index.m3u8

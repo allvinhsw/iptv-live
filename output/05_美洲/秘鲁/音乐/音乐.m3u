@@ -1,0 +1,44 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Radio Onda Digital (1080p)" tvg-logo="https://i.imgur.com/Lid5RTv.png" group-title="秘鲁·音乐",Radio Onda Digital (1080p)
+https://live.ondadigitaltv.com/RADIOODTV/index.m3u8
+#EXTINF:-1 tvg-name="Radio San Borja TV (1080p)" tvg-logo="https://i.imgur.com/75dJBtH.png" group-title="秘鲁·音乐",Radio San Borja TV (1080p)
+https://stream.mediacorp.pe/srt/3/playlist.m3u8
+#EXTINF:-1 tvg-name="SanjuaneraTV (1080p)" tvg-logo="https://i.imgur.com/QB3tz0d.png" group-title="秘鲁·音乐",SanjuaneraTV (1080p)
+https://live.obslivestream.com/sanjuanera/index.m3u8
+#EXTINF:-1 tvg-name="Andina RTV (720p)" tvg-logo="https://i.imgur.com/KoQPpVh.jpeg" group-title="秘鲁·音乐",Andina RTV (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8
+#EXTINF:-1 tvg-name="Folklore TV (720p)" tvg-logo="https://i.imgur.com/QdOGJes.png" group-title="秘鲁·音乐",Folklore TV (720p)
+https://play.folkloretv.pe/StreamSD/index.m3u8
+#EXTINF:-1 tvg-name="Karibena (720p)" tvg-logo="https://i.imgur.com/cgHjg1e.png" group-title="秘鲁·音乐",Karibena (720p)
+http://187.102.210.46/KARIBENA/index.m3u8
+#EXTINF:-1 tvg-name="La Fabulosa TV (720p)" tvg-logo="https://i.imgur.com/GjME5H0.png" group-title="秘鲁·音乐",La Fabulosa TV (720p)
+https://eu1.servers10.com:8081/8004/index.m3u8
+#EXTINF:-1 tvg-name="Miel TV (720p)" tvg-logo="https://i.imgur.com/dPSFrCs.png" group-title="秘鲁·音乐",Miel TV (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/mieltvSRT/playlist.m3u8
+#EXTINF:-1 tvg-name="Prattel TV (720p)" tvg-logo="https://pratteltv.lat/wp-content/uploads/2026/05/cropped-V2.jpg" group-title="秘鲁·音乐",Prattel TV (720p)
+#EXTVLCOPT:http-referrer=https://www.pratteltv.lat
+https://183.bozztv.com/ssh101/ssh101/pratteltvperu/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Master (720p)" tvg-logo="https://i.imgur.com/AUoxyzP.png" group-title="秘鲁·音乐",Radio Master (720p)
+https://videoserver.tmcreativos.com:19360/radiomaster/radiomaster.m3u8
+#EXTINF:-1 tvg-name="Radio Rumba TV (720p)" tvg-logo="https://i.imgur.com/BYcxI03.png" group-title="秘鲁·音乐",Radio Rumba TV (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8
+#EXTINF:-1 tvg-name="RumbaMix TV (720p)" tvg-logo="https://i.imgur.com/rwA3HIp.png" group-title="秘鲁·音乐",RumbaMix TV (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Peruanisima (720p)" tvg-logo="https://i.imgur.com/m50qAVY.png" group-title="秘鲁·音乐",TV Peruanisima (720p)
+https://k20.usastreams.com:8081/tvperuanisima/index.m3u8
+#EXTINF:-1 tvg-name="TVUNO (720p)" tvg-logo="https://i.imgur.com/dht94P4.png" group-title="秘鲁·音乐",TVUNO (720p)
+https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8
+#EXTINF:-1 tvg-name="Turbo Mix Radio TV (720p)" tvg-logo="https://i.imgur.com/AsdBQa3.png" group-title="秘鲁·音乐",Turbo Mix Radio TV (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8
+#EXTINF:-1 tvg-name="Galactica TV" tvg-logo="https://i.imgur.com/byL1zCV.jpeg" group-title="秘鲁·音乐",Galactica TV
+https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8
+#EXTINF:-1 tvg-name="Metropolitana del Cuzco" tvg-logo="https://i.imgur.com/0B04qgM.png" group-title="秘鲁·音乐",Metropolitana del Cuzco
+https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8
+#EXTINF:-1 tvg-name="Millenium 109 FM" tvg-logo="https://i.imgur.com/sfNL6Bv.png" group-title="秘鲁·音乐",Millenium 109 FM
+https://videoserver.tmcreativos.com:19360/nqvnhujhrx/nqvnhujhrx.m3u8
+#EXTINF:-1 tvg-name="Radio Chalaca" tvg-logo="https://i.imgur.com/9A6DBG7.png" group-title="秘鲁·音乐",Radio Chalaca
+https://servilive.com:3414/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="Radio Tropical (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/TBPVOBI.png" group-title="秘鲁·音乐",Radio Tropical (480p) [Not 24/7]
+https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8
+#EXTINF:-1 tvg-name="Top Latino TV" tvg-logo="https://i.imgur.com/VRl8nPZ.png" group-title="秘鲁·音乐",Top Latino TV
+http://38.87.224.20:2220/play/a02b/index.m3u8

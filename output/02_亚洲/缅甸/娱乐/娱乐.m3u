@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="5 Plus (720p)" tvg-logo="https://i.imgur.com/4EHL2mH.png" group-title="缅甸·娱乐",5 Plus (720p)
+https://mmtvs.exliatycl.online/5plus/stream.m3u8
+#EXTINF:-1 tvg-name="Channel K (720p)" tvg-logo="https://i.imgur.com/6PqxuhF.png" group-title="缅甸·娱乐",Channel K (720p)
+https://mmtvs.exliatycl.online/channelk/stream.m3u8
+#EXTINF:-1 tvg-name="Fortune TV (720p)" tvg-logo="https://i.imgur.com/MM5evnD.png" group-title="缅甸·娱乐",Fortune TV (720p)
+http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
+#EXTINF:-1 tvg-name="M Entertainment Channel (720p)" tvg-logo="https://i.imgur.com/6PcdTZ2.png" group-title="缅甸·娱乐",M Entertainment Channel (720p)
+https://mmtvs.exliatycl.online/mchannel/stream.m3u8
+#EXTINF:-1 tvg-name="MWD Variety (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/wb3Ku8X.png" group-title="缅甸·娱乐",MWD Variety (720p) [Not 24/7]
+http://203.81.84.130/hls/mwd_variety/index.m3u8
+#EXTINF:-1 tvg-name="MRTV Entertainment" tvg-logo="https://i.imgur.com/c9q6oT0.png" group-title="缅甸·娱乐",MRTV Entertainment
+https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8

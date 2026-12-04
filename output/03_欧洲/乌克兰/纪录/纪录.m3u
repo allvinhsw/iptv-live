@@ -1,0 +1,14 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="ATR (1080p)" tvg-logo="https://i.imgur.com/lRJAXC7.png" group-title="乌克兰·纪录",ATR (1080p)
+http://stream.mcquack.net/244/index.m3u8
+#EXTINF:-1 tvg-name="National Geographic Wild (Ukraine) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="乌克兰·纪录",National Geographic Wild (Ukraine) (1080p)
+http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Kultura (1080p)" tvg-logo="https://i.imgur.com/hHMJV8e.png" group-title="乌克兰·纪录",Suspilne. Kultura (1080p)
+http://stream.mcquack.net/435/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Documentary;Education",Chemodan TV (1080p)" tvg-logo="https://i.imgur.com/1WjGN8u.png" group-title="乌克兰·纪录",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Documentary;Education",Chemodan TV (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://stream.mcquack.net/399/index.m3u8
+#EXTINF:-1 tvg-name="History2 Ukraine (360p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png" group-title="乌克兰·纪录",History2 Ukraine (360p)
+http://dtv.vol.net.ua/H2-HD/index.m3u8
+#EXTINF:-1 tvg-name="History Ukraine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/960px-History_%282021%29.svg.png" group-title="乌克兰·纪录",History Ukraine
+http://dtv.vol.net.ua/History_HD/index.m3u8
