@@ -1,0 +1,12 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="DumDum" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg" group-title="巴西·少儿",DumDum
+http://186.219.52.187/zoomoo/index.m3u8
+#EXTINF:-1 tvg-name="Gospel Cartoon (360p)" tvg-logo="https://i.imgur.com/yxjPno5.png" group-title="巴西·少儿",Gospel Cartoon (360p)
+https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon (Brazil)" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="巴西·少儿",Nickelodeon (Brazil)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
+#EXTINF:-1 tvg-name="NickOnline Bob Esponja [Not 24/7]" tvg-logo="https://x1colegal.com/nickonlinebobesponja.png" group-title="巴西·少儿",NickOnline Bob Esponja [Not 24/7]
+https://bob.x1colegal.com/hls/stream.m3u8
+#EXTINF:-1 tvg-name="NickOnline HD" tvg-logo="https://x1colegal.com/logo.png" group-title="巴西·少儿",NickOnline HD
+https://x1colegal.com/hls/stream.m3u8

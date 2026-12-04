@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Agape TV" tvg-logo="https://i.imgur.com/DsGmrnc.png" group-title="萨尔瓦多·宗教",Agape TV
+https://5fc584f3f19c9.streamlock.net/agape/smil:agape.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Josue TV" tvg-logo="https://i.imgur.com/LNWGe1D.jpg" group-title="萨尔瓦多·宗教",Josue TV
+https://videoserver.tmcreativos.com:19360/abbftuhxxs/abbftuhxxs.m3u8
+#EXTINF:-1 tvg-name="TV CRET" tvg-logo="https://i.imgur.com/ChonoKb.png" group-title="萨尔瓦多·宗教",TV CRET
+https://radiocret.net:8082/hls/tvcret.m3u8
+#EXTINF:-1 tvg-name="TV Getsemani" tvg-logo="https://i.imgur.com/C9SJCcE.jpg" group-title="萨尔瓦多·宗教",TV Getsemani
+https://serversv.com:8080/hls/tvgetsemani.m3u8
+#EXTINF:-1 tvg-name="TV Leon de Juda" tvg-logo="https://i.imgur.com/ZUCppwi.png" group-title="萨尔瓦多·宗教",TV Leon de Juda
+https://6110f70ea8d0e.streamlock.net/1838/1838/playlist.m3u8

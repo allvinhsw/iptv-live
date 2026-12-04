@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CJ OnStyle (540p)" tvg-logo="https://i.imgur.com/JiSfEBv.png" group-title="韩国·购物",CJ OnStyle (540p)
+https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8
+#EXTINF:-1 tvg-name="CJ OnStyle+ (540p)" tvg-logo="https://i.imgur.com/OYmOL20.png" group-title="韩国·购物",CJ OnStyle+ (540p)
+https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8
+#EXTINF:-1 tvg-name="Gongyoung Home Shopping" tvg-logo="https://i.imgur.com/YL3rpd7.png" group-title="韩国·购物",Gongyoung Home Shopping
+https://etv.publichs.com/live5.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="GS My Shop" tvg-logo="https://i.imgur.com/ETPQwui.png" group-title="韩国·购物",GS My Shop
+https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="GS Shop" tvg-logo="https://i.imgur.com/F7QDbEy.png" group-title="韩国·购物",GS Shop
+https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Home & Shopping" tvg-logo="https://i.imgur.com/IcexRXG.png" group-title="韩国·购物",Home & Shopping
+https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
+#EXTINF:-1 tvg-name="Hyundai Home Shopping + Shop" tvg-logo="https://i.imgur.com/DoNOuZE.png" group-title="韩国·购物",Hyundai Home Shopping + Shop
+https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Lotte Home Shopping" tvg-logo="https://i.imgur.com/dJeNehc.png" group-title="韩国·购物",Lotte Home Shopping
+https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8
+#EXTINF:-1 tvg-name="Lotte OneTV" tvg-logo="https://i.imgur.com/bXe7tYE.png" group-title="韩国·购物",Lotte OneTV
+https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
+#EXTINF:-1 tvg-name="Shinsegae TV Shopping" tvg-logo="https://i.imgur.com/Hq3yjqA.png" group-title="韩国·购物",Shinsegae TV Shopping
+https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8
+#EXTINF:-1 tvg-name="Shopping NT" tvg-logo="https://i.imgur.com/BgbJp5X.png" group-title="韩国·购物",Shopping NT
+https://live.shoppingntmall.com/live/10011.m3u8
+#EXTINF:-1 tvg-name="W Shopping" tvg-logo="https://i.imgur.com/hfXjVJd.png" group-title="韩国·购物",W Shopping
+https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8

@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Cartoon Network (Pakistan)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="巴基斯坦·少儿",Cartoon Network (Pakistan)
+https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
+#EXTINF:-1 tvg-name="Minimax (Pakistan) (360p)" tvg-logo="https://i.imgur.com/TJvf8vd.png" group-title="巴基斯坦·少儿",Minimax (Pakistan) (360p)
+https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8

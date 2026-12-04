@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Kinoteatr" tvg-logo="https://i.imgur.com/emH1BgC.png" group-title="乌兹别克斯坦·影视",Kinoteatr
+https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-name="Makon TV (576i)" tvg-logo="https://i.imgur.com/vCc0ED1.png" group-title="乌兹别克斯坦·影视",Makon TV (576i)
+https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="MY5" tvg-logo="https://i.imgur.com/bjlzu5k.png" group-title="乌兹别克斯坦·影视",MY5
+https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-name="Zo'r TV" tvg-logo="https://i.imgur.com/NuzyhVM.png" group-title="乌兹别克斯坦·影视",Zo'r TV
+https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8

@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="ILCE Canal 15 Summa Saberes" tvg-logo="https://i.imgur.com/r7czgOc.png" group-title="墨西哥·教育",ILCE Canal 15 Summa Saberes
+https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Jalisco TV" tvg-logo="https://i.imgur.com/N4meE8I.png" group-title="墨西哥·教育",Jalisco TV
+https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
+#EXTINF:-1 tvg-name="TV BUAP" tvg-logo="https://i.imgur.com/hHrIn0r.png" group-title="墨西哥·教育",TV BUAP
+https://tvenvivo.buap.mx/livestream/stream/index.m3u8
+#EXTINF:-1 tvg-name="TV UG [Not 24/7]" tvg-logo="https://i.imgur.com/pxkDpTU.jpeg" group-title="墨西哥·教育",TV UG [Not 24/7]
+https://5ca3e84a76d30.streamlock.net/universidadgto/videouniversidadgto/playlist.m3u8
+#EXTINF:-1 tvg-name="UAA TV" tvg-logo="https://i.imgur.com/brCSiGh.png" group-title="墨西哥·教育",UAA TV
+https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8
+#EXTINF:-1 tvg-name="XHUNES-TDT" tvg-logo="https://i.imgur.com/LbZkdca.png" group-title="墨西哥·教育",XHUNES-TDT
+https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8

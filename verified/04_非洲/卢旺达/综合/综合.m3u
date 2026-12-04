@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Isango TV [Not 24/7]" tvg-logo="https://i.imgur.com/EfsHaMQ.png" group-title="卢旺达",Isango TV [Not 24/7]
+http://80.241.215.175:1935/isangostar/isangostar/playlist.m3u8
+#EXTINF:-1 tvg-name="Isibo TV" tvg-logo="https://i.imgur.com/bXhEeTC.png" group-title="卢旺达",Isibo TV
+https://5c46fa289c89f.streamlock.net/pub2live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="Rwanda TV [Not 24/7]" tvg-logo="https://i.imgur.com/4nbGvxW.png" group-title="卢旺达",Rwanda TV [Not 24/7]
+http://197.243.19.131:1935/rtv25/rtv/chunklist.m3u8
+#EXTINF:-1 tvg-name="TV1 (Rwanda)" tvg-logo="https://i.imgur.com/nQNOHJx.png" group-title="卢旺达",TV1 (Rwanda)
+https://live.tv1.rw/index.m3u8
+#EXTINF:-1 tvg-name="TV10" tvg-logo="https://i.imgur.com/DeaWC1N.png" group-title="卢旺达",TV10
+https://5c46fa289c89f.streamlock.net/pub1live/mystream/playlist.m3u8

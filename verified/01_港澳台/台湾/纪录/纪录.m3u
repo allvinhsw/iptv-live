@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="DISCOVERY Asia" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/DISCOVERY%20Asia.png" group-title="中国台湾·纪录",DISCOVERY Asia
+http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8?tid=m42a2d91d6f2413622196&ct=17874&tsum=3653c4c61f0a0443dbb256dc465b4715
+#EXTINF:-1 tvg-name="DISCOVERY DMAX" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/1fad87b0-5171-4d96-9090-f5fe11b19d6a.jpg" group-title="中国台湾·纪录",DISCOVERY DMAX
+http://50.7.233.114:8278/ba86fcd935/playlist.m3u8?tid=m1b458a366fcb&ct=18335&tsum=6ee1498a5e37d8bd1e3f62954629ed4f
+#EXTINF:-1 tvg-name="DISCOVERY HD" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/DISCOVERY%20HD.png" group-title="中国台湾·纪录",DISCOVERY HD
+http://xsmt.ccwu.cc/xsmt/smt.php?id=2878
+#EXTINF:-1 tvg-name="DISCOVERY科學" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/DISCOVERY%E7%A7%91%E5%AD%B8.png" group-title="中国台湾·纪录",DISCOVERY科學
+http://50.7.233.114:8278//discoverysc_twn/playlist.m3u8?tid=mc6599c2e8abf17200438&ct=17877&tsum=04c82c404888445ec55711287ad6b21b
+#EXTINF:-1 tvg-name="易中天品三国" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/易中天品三国.png" group-title="中国台湾·纪录",易中天品三国
+https://yg.ygbox.de5.net/huya.php?id=11602032

@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Firstlight" tvg-logo="https://i.imgur.com/gtDROeT.png" group-title="新西兰",Firstlight
+https://uni01rtmp.tulix.tv/firstlight/firstlight.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="HGTV (New Zealand)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="新西兰",HGTV (New Zealand)
+https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
+#EXTINF:-1 tvg-name="Kordia TV" tvg-logo="https://i.imgur.com/BQ0qWzX.png" group-title="新西兰",Kordia TV
+https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
+#EXTINF:-1 tvg-name="Parliament TV (New Zealand)" tvg-logo="https://i.imgur.com/2aHW4q7.png" group-title="新西兰",Parliament TV (New Zealand)
+https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8

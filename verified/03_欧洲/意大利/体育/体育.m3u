@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="ACI Sport TV SD" tvg-logo="https://i.imgur.com/U8cHMOt.png" group-title="意大利·体育",ACI Sport TV SD
+https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
+#EXTINF:-1 tvg-name="Inter TV (Italy)" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-title="意大利·体育",Inter TV (Italy)
+https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
+#EXTINF:-1 tvg-name="Lazio Style Channel HD" tvg-logo="https://i.imgur.com/vDB8HFq.png" group-title="意大利·体育",Lazio Style Channel HD
+https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8
+#EXTINF:-1 tvg-name="MadeinBO TV" tvg-logo="https://i.imgur.com/47X44DD.png" group-title="意大利·体育",MadeinBO TV
+https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Milan TV" tvg-logo="https://i.imgur.com/gAMQfUw.png" group-title="意大利·体育",Milan TV
+http://team-tv.co:81/milan/index.m3u8
+#EXTINF:-1 tvg-name="Rai Sport Ⓖ" tvg-logo="https://i.imgur.com/xsGljsb.png" group-title="意大利·体育",Rai Sport Ⓖ
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=rainet/4.0.5
+#EXTINF:-1 tvg-name="Rete 8 Sport" tvg-logo="https://i.imgur.com/uUAjWlF.png" group-title="意大利·体育",Rete 8 Sport
+https://64b16f23efbee.streamlock.net/rete8sport/rete8sport/playlist.m3u8
+#EXTINF:-1 tvg-name="Sportitalia Solocalcio" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="意大利·体育",Sportitalia Solocalcio
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Sportitalia SOLOCALCIO Ⓖ" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="意大利·体育",Sportitalia SOLOCALCIO Ⓖ
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Tele Golfo RTG" tvg-logo="https://hostux.pics/images/2026/09/11/23_tele_golfo_rtg82613af55dc2f27c.png" group-title="意大利·体育",Tele Golfo RTG
+https://nrvideo1.newradio.it:1936/vmbjrayngd/vmbjrayngd/playlist.m3u8
+#EXTINF:-1 tvg-name="TR Sport" tvg-logo="https://i.imgur.com/ELXmaqg.png" group-title="意大利·体育",TR Sport
+https://livetr.teleromagna.it/mia/live/playlist.m3u8

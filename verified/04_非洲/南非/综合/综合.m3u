@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="BOKTV [Not 24/7]" tvg-logo="https://i.imgur.com/mcNjuuO.png" group-title="南非",BOKTV [Not 24/7]
+https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
+#EXTINF:-1 tvg-name="Faith Africa" tvg-logo="https://i.imgur.com/yAZE7aU.png" group-title="南非",Faith Africa
+https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithAfrica.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Homebase TV" tvg-logo="https://i.imgur.com/MaLNfJG.png" group-title="南非",Homebase TV
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_022/Stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Hope Channel Africa" tvg-logo="https://i.imgur.com/SFacyYO.png" group-title="南非",Hope Channel Africa
+https://jstre.am/live/jsl:i1onRBELcGV.m3u8
+#EXTINF:-1 tvg-name="NuView TV (360p)" tvg-logo="https://i.imgur.com/dYRJ7F0.png" group-title="南非",NuView TV (360p)
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_002/Stream/playlist.m3u8
+#EXTINF:-1 tvg-name="ROV TV" tvg-logo="https://i.imgur.com/sbeuEYY.png" group-title="南非",ROV TV
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_012/Stream/playlist.m3u8
+#EXTINF:-1 tvg-name="SABC Lehae [Geo-blocked]" tvg-logo="https://i.imgur.com/YhdnZHH.png" group-title="南非",SABC Lehae [Geo-blocked]
+https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8
+#EXTINF:-1 tvg-name="SABC News [Geo-blocked]" tvg-logo="https://i.imgur.com/liLta8j.png" group-title="南非",SABC News [Geo-blocked]
+https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
+#EXTINF:-1 tvg-name="WildEarth" tvg-logo="https://i.imgur.com/Vhv5gjN.png" group-title="南非",WildEarth
+https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8

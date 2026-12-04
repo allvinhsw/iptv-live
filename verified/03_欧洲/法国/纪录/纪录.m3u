@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Histoire TV" tvg-logo="https://i.imgur.com/hxuJXll.png" group-title="法国·纪录",Histoire TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Into Crime" tvg-logo="https://i.imgur.com/43at4M2.png" group-title="法国·纪录",Into Crime
+https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Persiana Docs" group-title="法国·纪录",Persiana Docs
+https://scihls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Persiana Travel" group-title="法国·纪录",Persiana Travel
+https://ptravelhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Science & Vie TV" tvg-logo="https://i.imgur.com/9ELsSMI.png" group-title="法国·纪录",Science & Vie TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8

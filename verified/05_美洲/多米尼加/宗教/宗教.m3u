@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Adoram TV [Not 24/7]" tvg-logo="https://i.imgur.com/uU01KHz.png" group-title="多米尼加·宗教",Adoram TV [Not 24/7]
+https://183.giatvcdn.com/giatv/giatv-adoram/adoram/playlist.m3u8
+#EXTINF:-1 tvg-name="Cielo TV" tvg-logo="https://i.imgur.com/2PNw6BA.png" group-title="多米尼加·宗教",Cielo TV
+https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8
+#EXTINF:-1 tvg-name="El Puerto TV" tvg-logo="https://i.imgur.com/FnshExB.jpg" group-title="多米尼加·宗教",El Puerto TV
+https://5bf8041cb3fed.streamlock.net/PuertoTV/PuertoTV/playlist.m3u8
+#EXTINF:-1 tvg-name="La Voz de Jesus HD [Not 24/7]" tvg-logo="https://gia.tv/streams/pstream/208429.png" group-title="多米尼加·宗教",La Voz de Jesus HD [Not 24/7]
+https://183.giatvcdn.com/giatvplayout7/giatv-208429/playlist.m3u8
+#EXTINF:-1 tvg-name="La Voz de Maria" tvg-logo="https://i.imgur.com/Zv8CxZX.png" group-title="多米尼加·宗教",La Voz de Maria
+https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8
+#EXTINF:-1 tvg-name="Mision ELTV" tvg-logo="https://i.imgur.com/hwC1stN.png" group-title="多米尼加·宗教",Mision ELTV
+https://rd.tvabierta.net/live/misioneltv.m3u8
+#EXTINF:-1 tvg-name="Televida (Dominican Republic) [Not 24/7]" tvg-logo="https://i.imgur.com/S8Zdn41.png" group-title="多米尼加·宗教",Televida (Dominican Republic) [Not 24/7]
+https://cnn.hostlagarto.com/televida/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Luz" tvg-logo="https://i.imgur.com/FZUQ2WP.png" group-title="多米尼加·宗教",TV Luz
+https://host.streamingnation.live/p/3780/live/tvluzlive.m3u8

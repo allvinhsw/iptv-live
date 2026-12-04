@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Sahara 24" tvg-logo="https://i.imgur.com/pnzWYwT.png" group-title="毛里塔尼亚",Sahara 24
+https://live.saharamedias.net:3317/live/shara24live.m3u8
+#EXTINF:-1 tvg-name="Sahara 24 صحراء" tvg-logo="https://i.imgur.com/nOkf1fU.png" group-title="毛里塔尼亚",Sahara 24 صحراء
+https://live.saharamedias.net:3317/live/shara24live.m3u8

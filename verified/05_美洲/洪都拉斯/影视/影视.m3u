@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Girasol TV (1080i)" tvg-logo="https://i.imgur.com/2t7A2yg.png" group-title="洪都拉斯·影视",Girasol TV (1080i)
+https://s.emisoras.tv:8081/girasoltv/index.m3u8
+#EXTINF:-1 tvg-name="Metro TV (Honduras)" tvg-logo="https://i.imgur.com/BqS8BHi.png" group-title="洪都拉斯·影视",Metro TV (Honduras)
+https://s.emisoras.tv:8081/metrotv/index.m3u8
+#EXTINF:-1 tvg-name="RSV Honduras" tvg-logo="https://i.imgur.com/yr7Ellh.jpg" group-title="洪都拉斯·影视",RSV Honduras
+https://stmv2.srvif.com/rsvhonduras/rsvhonduras/playlist.m3u8

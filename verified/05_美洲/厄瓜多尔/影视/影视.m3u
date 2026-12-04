@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Bacan Te Veo (360p)" tvg-logo="https://i.imgur.com/m1LK6rY.png" group-title="厄瓜多尔·影视",Bacan Te Veo (360p)
+https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8
+#EXTINF:-1 tvg-name="Gaviota TV [Not 24/7]" tvg-logo="https://i.imgur.com/1vlZA6O.png" group-title="厄瓜多尔·影视",Gaviota TV [Not 24/7]
+https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
+#EXTINF:-1 tvg-name="La Nueva Radio TV 97.7" tvg-logo="https://i.imgur.com/19FN4Lp.png" group-title="厄瓜多尔·影视",La Nueva Radio TV 97.7
+https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="LatacungaTV (360p)" tvg-logo="https://i.imgur.com/YjgYYH3.png" group-title="厄瓜多尔·影视",LatacungaTV (360p)
+https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8
+#EXTINF:-1 tvg-name="Magica Tv" tvg-logo="https://i.imgur.com/h4FQuIz.jpg" group-title="厄瓜多尔·影视",Magica Tv
+https://magicatv.4pu.com/hls/stream.m3u8
+#EXTINF:-1 tvg-name="MakroDigital Television" tvg-logo="https://makrodigitaltelevision.com/logo.jpg" group-title="厄瓜多尔·影视",MakroDigital Television
+http://205.235.6.29:8000/play/a0wp/index.m3u8

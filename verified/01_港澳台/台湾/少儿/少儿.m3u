@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CARTOONITO" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@144@1889_20230728074928.jpg" group-title="中国台湾·少儿",CARTOONITO
+https://hami.gxdx.org/hami/1889.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="CN卡通頻道" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@231@2002_20221221085824.png" group-title="中国台湾·少儿",CN卡通頻道
+http://50.7.233.114:8278/momo1_twn/playlist.m3u8?tid=md272f875bb6916787346&ct=17874&tsum=0c38bae20c6db7e76ad1418654c8ccd4
+#EXTINF:-1 tvg-name="CN卡通频道" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@231@2002_20221221085824.png" group-title="中国台湾·少儿",CN卡通频道
+https://hami.gxdx.org/hami/2002.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="Nick Jr." tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@156@1939_20240920115541.jpg" group-title="中国台湾·少儿",Nick Jr.
+https://hami.gxdx.org/hami/1939.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="尼克儿童频道" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@156@1851_20240920115519.jpg" group-title="中国台湾·少儿",尼克儿童频道
+https://hami.gxdx.org/hami/1851.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="靖天卡通" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/5bad28d6-0227-49f3-8030-2e0d679652b3.jpg" group-title="中国台湾·少儿",靖天卡通
+http://50.7.233.114:8278/jingtiancartoon_twn/playlist.m3u8

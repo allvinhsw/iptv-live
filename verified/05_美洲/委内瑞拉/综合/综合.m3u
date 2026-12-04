@@ -1,0 +1,104 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="123TV" tvg-logo="https://i.imgur.com/xXGeZms.png" group-title="委内瑞拉·综合",123TV
+http://200.59.191.177:8000/play/a0lb/index.m3u8
+#EXTINF:-1 tvg-name="Aguacate TV" tvg-logo="https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg" group-title="委内瑞拉·综合",Aguacate TV
+https://stream.aguacatetv.com:3949/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="Anzoategui TV (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/SLqrEOz.png" group-title="委内瑞拉·综合",Anzoategui TV (360p) [Not 24/7]
+https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8
+#EXTINF:-1 tvg-name="AS3 Sport TV" tvg-logo="https://intervenhosting.net/imagenes/as3sporttv.jpg" group-title="委内瑞拉·综合",AS3 Sport TV
+https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="Canal 21 Tachira (360p)" tvg-logo="https://i.imgur.com/7Tb7CF4.jpg" group-title="委内瑞拉·综合",Canal 21 Tachira (360p)
+https://stmv2.voxtvhd.com.br/canal21/canal21/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal Diplomatico" tvg-logo="https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png" group-title="委内瑞拉·综合",Canal Diplomatico
+https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8
+#EXTINF:-1 tvg-name="Canal I" tvg-logo="https://i.imgur.com/vKfOavW.png" group-title="委内瑞拉·综合",Canal I
+https://streaming.canal-i.com/canal-i/live/master.m3u8
+#EXTINF:-1 tvg-name="Catatumbo TV (406p)" tvg-logo="https://i.imgur.com/LBI2la0.png" group-title="委内瑞拉·综合",Catatumbo TV (406p)
+https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8
+#EXTINF:-1 tvg-name="Colombeia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/38/Logo_Colombeia.png" group-title="委内瑞拉·综合",Colombeia
+http://200.59.191.177:8000/play/a0la/index.m3u8
+#EXTINF:-1 tvg-name="Conexion TV" tvg-logo="https://intervenhosting.net/roku/conexiontv/conexiontv1.png" group-title="委内瑞拉·综合",Conexion TV
+https://stream.conexion.com.ve:3468/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="eSports Max TV" tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="委内瑞拉·综合",eSports Max TV
+https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="Globovision" tvg-logo="https://i.imgur.com/v6nRdxQ.png" group-title="委内瑞拉·综合",Globovision
+https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
+#EXTINF:-1 tvg-name="Globovisión" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/47/Globovisi%C3%B3n_logo_2013.png" group-title="委内瑞拉·综合",Globovisión
+http://181.78.8.199:8000/play/a09k/index.m3u8
+#EXTINF:-1 tvg-name="Grande TV" tvg-logo="https://i.imgur.com/jxCirrP.png" group-title="委内瑞拉·综合",Grande TV
+https://vs20.live.opencaster.com/grande41_0b593479/index.m3u8
+#EXTINF:-1 tvg-name="inter TV" tvg-logo="https://intervenhosting.net/imagenes/itv.jpg" group-title="委内瑞拉·综合",inter TV
+https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="Isla TV" tvg-logo="https://i.imgur.com/l11Ixhi.jpeg" group-title="委内瑞拉·综合",Isla TV
+https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8
+#EXTINF:-1 tvg-name="IVC" tvg-logo="https://i.imgur.com/HyXYR2o.png" group-title="委内瑞拉·综合",IVC
+http://200.59.191.177:8000/play/a00j/index.m3u8
+#EXTINF:-1 tvg-name="Latina TV" tvg-logo="https://intervenhosting.net/imagenes/latinatv.jpg" group-title="委内瑞拉·综合",Latina TV
+https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
+#EXTINF:-1 tvg-name="MAX Anime" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="委内瑞拉·综合",MAX Anime
+https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Onza TV" tvg-logo="https://i.imgur.com/usrP6T2.png" group-title="委内瑞拉·综合",Onza TV
+https://streaming.hostpannel.lat/hls/video_156/index.m3u8
+#EXTINF:-1 tvg-name="Plous TV" tvg-logo="https://i.imgur.com/OSet4en.png" group-title="委内瑞拉·综合",Plous TV
+https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
+#EXTINF:-1 tvg-name="Portuguesa Television [Not 24/7]" tvg-logo="https://i.imgur.com/jHUSfGz.png" group-title="委内瑞拉·综合",Portuguesa Television [Not 24/7]
+https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8
+#EXTINF:-1 tvg-name="PromarTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/Promar_Television.png" group-title="委内瑞拉·综合",PromarTV
+https://vcp.myplaytv.com/promar/promar/playlist.m3u8
+#EXTINF:-1 tvg-name="Siembra TV (Venezuela) [Not 24/7]" tvg-logo="https://i.imgur.com/zRX91Xr.png" group-title="委内瑞拉·综合",Siembra TV (Venezuela) [Not 24/7]
+https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8
+#EXTINF:-1 tvg-name="Somos TV [Not 24/7]" tvg-logo="https://i.imgur.com/jOroeJZ.png" group-title="委内瑞拉·综合",Somos TV [Not 24/7]
+https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
+#EXTINF:-1 tvg-name="Sun Channel" tvg-logo="https://i.imgur.com/B26qL3e.png" group-title="委内瑞拉·综合",Sun Channel
+http://168.196.127.137:6001/play/a06p/index.m3u8
+#EXTINF:-1 tvg-name="TAM TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png" group-title="委内瑞拉·综合",TAM TV
+https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8
+#EXTINF:-1 tvg-name="TeleAragua" tvg-logo="https://i.imgur.com/jPzcb2S.png" group-title="委内瑞拉·综合",TeleAragua
+http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
+#EXTINF:-1 tvg-name="Telecentro (Venezuela) [Not 24/7]" tvg-logo="https://i.imgur.com/QtRNfaj.png" group-title="委内瑞拉·综合",Telecentro (Venezuela) [Not 24/7]
+https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
+#EXTINF:-1 tvg-name="Teleguarico (1280p)" tvg-logo="https://i.imgur.com/omZQfq0.jpeg" group-title="委内瑞拉·综合",Teleguarico (1280p)
+#EXTVLCOPT:http-referrer=https://teleguarico.com/
+https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8
+#EXTINF:-1 tvg-name="Telesur" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="委内瑞拉·综合",Telesur
+http://181.78.211.244:8005/play/a0cc/index.m3u8
+#EXTINF:-1 tvg-name="Telesur" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="委内瑞拉·综合",Telesur
+https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+#EXTINF:-1 tvg-name="Telesur English" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="委内瑞拉·综合",Telesur English
+https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
+#EXTINF:-1 tvg-name="Telesur English" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="委内瑞拉·综合",Telesur English
+https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
+#EXTINF:-1 tvg-name="Televen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/Televen_logo.PNG" group-title="委内瑞拉·综合",Televen
+http://181.78.8.199:8000/play/a09j/index.m3u8
+#EXTINF:-1 tvg-name="Televen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/1920px-Televen_%282024%29.svg.png" group-title="委内瑞拉·综合",Televen
+http://38.134.250.110:8000/play/a02i/index.m3u8
+#EXTINF:-1 tvg-name="Televisora de Oriente (406p)" tvg-logo="https://i.imgur.com/wFC6Xxq.png" group-title="委内瑞拉·综合",Televisora de Oriente (406p)
+https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
+#EXTINF:-1 tvg-name="TRT (Venezuela) (410p) [Not 24/7]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG" group-title="委内瑞拉·综合",TRT (Venezuela) (410p) [Not 24/7]
+https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
+#EXTINF:-1 tvg-name="Tu TV" tvg-logo="https://i.imgur.com/OBEmXQF.png" group-title="委内瑞拉·综合",Tu TV
+https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8
+#EXTINF:-1 tvg-name="TV FANB" tvg-logo="https://i.imgur.com/yaEyv29.png" group-title="委内瑞拉·综合",TV FANB
+http://200.59.191.177:8000/play/a0le/index.m3u8
+#EXTINF:-1 tvg-name="TV Oasis Monay (1080i)" tvg-logo="https://i.imgur.com/hwd7osJ.jpeg" group-title="委内瑞拉·综合",TV Oasis Monay (1080i)
+https://live.teve.pro/live/tvoasis/index.m3u8
+#EXTINF:-1 tvg-name="TVes" tvg-logo="https://i.imgur.com/QX5DVUB.png" group-title="委内瑞拉·综合",TVes
+http://45.226.205.96:48000/play/a0dn/index.m3u8
+#EXTINF:-1 tvg-name="TVM para ti" tvg-logo="https://intervenhosting.net/imagenes/tvmparati.jpg" group-title="委内瑞拉·综合",TVM para ti
+https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8
+#EXTINF:-1 tvg-name="UniTV" tvg-logo="https://i.imgur.com/KLGeznX.png" group-title="委内瑞拉·综合",UniTV
+https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8
+#EXTINF:-1 tvg-name="Vale TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/98/Logo_de_VALE_TV.png" group-title="委内瑞拉·综合",Vale TV
+https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8
+#EXTINF:-1 tvg-name="Venevision" tvg-logo="https://i.imgur.com/gm1m8hW.png" group-title="委内瑞拉·综合",Venevision
+http://181.78.8.199:8000/play/a0if/index.m3u8
+#EXTINF:-1 tvg-name="Venevision Internacional" tvg-logo="https://i.imgur.com/vtGED07.jpg" group-title="委内瑞拉·综合",Venevision Internacional
+https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
+#EXTINF:-1 tvg-name="Venezolana de Television" tvg-logo="https://i.imgur.com/FeRTDqz.png" group-title="委内瑞拉·综合",Venezolana de Television
+http://200.59.191.177:8000/play/a0l5/index.m3u8
+#EXTINF:-1 tvg-name="Vepaco TV" tvg-logo="https://i.imgur.com/0bqJksL.png" group-title="委内瑞拉·综合",Vepaco TV
+https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
+#EXTINF:-1 tvg-name="Vive" tvg-logo="https://i.imgur.com/VEYhkDq.png" group-title="委内瑞拉·综合",Vive
+http://200.59.191.177:8000/play/a0l6/index.m3u8
+#EXTINF:-1 tvg-name="Wata Vision" tvg-logo="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg" group-title="委内瑞拉·综合",Wata Vision
+https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8

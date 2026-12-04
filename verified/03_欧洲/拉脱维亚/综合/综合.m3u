@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="LTV7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/LTV7_Logo_2021.svg/960px-LTV7_Logo_2021.svg.png" group-title="拉脱维亚",LTV7
+http://lsm.eu.cdns-redge.media/livehls/o2/lsm-live/live/ltv7_pasaule/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio SWH TV" tvg-logo="https://i.imgur.com/cFrNsXn.png" group-title="拉脱维亚",Radio SWH TV
+https://00ff00.latnet.media/edge/swh_tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="ReTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/ReTV_Zals.svg/500px-ReTV_Zals.svg.png" group-title="拉脱维亚",ReTV
+https://retv2132.bstrm.net/slive/_definst_/retv_retv_channel_5k7_42787_default_891_hls.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="ReTV" tvg-logo="https://i.imgur.com/Z3cre5Xm.png" group-title="拉脱维亚",ReTV
+https://retv2132.cloudycdn.services/slive/_definst_/retv_retv_channel_5k7_42787_default_891_hls.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Vidusdaugavas Televizija" tvg-logo="https://i.imgur.com/L5U3PQR.png" group-title="拉脱维亚",Vidusdaugavas Televizija
+https://straume.vdtv.lv/vdtv2/index.m3u8
+#EXTINF:-1 tvg-name="Vidusdaugavas Televīzija" tvg-logo="https://i.imgur.com/L5U3PQR.png" group-title="拉脱维亚",Vidusdaugavas Televīzija
+https://straume.vdtv.lv/vdtv2/index.m3u8

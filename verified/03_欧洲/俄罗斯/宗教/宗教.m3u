@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="3ABN Russia" tvg-logo="https://i.imgur.com/4fhBbam.png" group-title="俄罗斯·宗教",3ABN Russia
+https://hls.tv.3angels.ru/stream.m3u8
+#EXTINF:-1 tvg-name="City Eden TV [Not 24/7]" tvg-logo="https://i.imgur.com/X9kACKi.png" group-title="俄罗斯·宗教",City Eden TV [Not 24/7]
+https://cityeden.catcast.tv/content/34246/index.m3u8
+#EXTINF:-1 tvg-name="Hope Channel Russia" tvg-logo="https://i.imgur.com/ah6VnFJ.png" group-title="俄罗斯·宗教",Hope Channel Russia
+https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:-1 tvg-name="Huzur TV [Not 24/7]" tvg-logo="https://i.imgur.com/Abg1fct.png" group-title="俄罗斯·宗教",Huzur TV [Not 24/7]
+https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
+#EXTINF:-1 tvg-name="Soyuz" tvg-logo="https://i.imgur.com/w3OewHc.png" group-title="俄罗斯·宗教",Soyuz
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 tvg-name="Spas" tvg-logo="https://i.imgur.com/yY39nMg.png" group-title="俄罗斯·宗教",Spas
+http://31.148.5.241/kanal_12/index.m3u8

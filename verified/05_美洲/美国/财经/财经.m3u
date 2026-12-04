@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="30A Investment Pitch" tvg-logo="https://i.imgur.com/CKCtZo7.png" group-title="美国·财经",30A Investment Pitch
+https://30a-tv.com/feeds/xodglobal/30atv.m3u8
+#EXTINF:-1 tvg-name="Ameritrade [Not 24/7]" tvg-logo="https://images-na.ssl-images-amazon.com/images/I/71CZKwin9mL.png" group-title="美国·财经",Ameritrade [Not 24/7]
+https://tdameritrade-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Bloomberg TV" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="美国·财经",Bloomberg TV
+http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
+#EXTINF:-1 tvg-name="Business Rockstars" tvg-logo="https://i.imgur.com/vfAMWLJ.png" group-title="美国·财经",Business Rockstars
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2220
+#EXTINF:-1 tvg-name="EntrepreneurTV" tvg-logo="https://i.imgur.com/isRfHYZ.png" group-title="美国·财经",EntrepreneurTV
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2506
+#EXTINF:-1 tvg-name="FINTECH.TV" tvg-logo="https://i.imgur.com/r4gzSAM.png" group-title="美国·财经",FINTECH.TV
+https://ftv247iovescdn1.fintech.tv/hls/main.m3u8
+#EXTINF:-1 tvg-name="Fox Business Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Fox_Business.svg/960px-Fox_Business.svg.png" group-title="美国·财经",Fox Business Network
+https://tvsen6.aynaott.com/foxbusiness/index.m3u8
+#EXTINF:-1 tvg-name="Schwab Network" tvg-logo="https://i.imgur.com/zmQnKV6.png" group-title="美国·财经",Schwab Network
+https://content.uplynk.com/channel/f9aafa1f132e40af9b9e7238bc18d128.m3u8
+#EXTINF:-1 tvg-name="Yahoo! Finance" tvg-logo="https://i.imgur.com/43oHsHL.png" group-title="美国·财经",Yahoo! Finance
+https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8

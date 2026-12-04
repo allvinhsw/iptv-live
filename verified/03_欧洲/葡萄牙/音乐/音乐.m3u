@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Kuriakos Music" tvg-logo="https://i.imgur.com/Zl40NYi.jpg" group-title="葡萄牙·音乐",Kuriakos Music
+http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="ON FM" tvg-logo="https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png" group-title="葡萄牙·音乐",ON FM
+https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Sines [Geo-blocked]" tvg-logo="https://i.imgur.com/Oe6F1nL.png" group-title="葡萄牙·音乐",Radio Sines [Geo-blocked]
+https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="RFPtv (360p)" tvg-logo="https://i.imgur.com/I60nQuR.png" group-title="葡萄牙·音乐",RFPtv (360p)
+https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8

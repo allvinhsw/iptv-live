@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Impacto Television (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/bkpCGP6.png" group-title="秘鲁·影视",Impacto Television (360p) [Not 24/7]
+https://cloudvideo.servers10.com:8081/impactotv/index.m3u8
+#EXTINF:-1 tvg-name="La Tele" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/LaTele_Per%C3%BA_2018_Logo.png/960px-LaTele_Per%C3%BA_2018_Logo.png" group-title="秘鲁·影视",La Tele
+http://190.93.224.42/LA-TELE/index.m3u8
+#EXTINF:-1 tvg-name="Latina Clasicos" tvg-logo="https://i.imgur.com/q0dAWyj.png" group-title="秘鲁·影视",Latina Clasicos
+http://45.171.108.253:8888/LATINA/index.m3u8

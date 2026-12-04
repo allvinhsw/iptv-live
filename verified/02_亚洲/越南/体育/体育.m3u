@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Dong Nai TV 2" tvg-logo="https://i.imgur.com/tNKPSkO.png" group-title="越南·体育",Dong Nai TV 2
+https://freem3u.xyz/api/live/play.m3u8?vid=255
+#EXTINF:-1 tvg-name="HTV Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/3/3f/HTV_THETHAO_2014.png" group-title="越南·体育",HTV Sports
+https://dethich.pw/htvthethao/index.m3u8

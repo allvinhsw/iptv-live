@@ -1,0 +1,42 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="5Dias TV" tvg-logo="https://i.imgur.com/AX25tmv.png" group-title="巴拉圭·综合",5Dias TV
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8
+#EXTINF:-1 tvg-name="America Paraguay" tvg-logo="https://i.imgur.com/0COKxet.png" group-title="巴拉圭·综合",America Paraguay
+https://america-live.argosworkspace.com/america/index.m3u8
+#EXTINF:-1 tvg-name="Bruno Masi TV" tvg-logo="https://i.ibb.co/QFmyjZN/unnamed-1.png" group-title="巴拉圭·综合",Bruno Masi TV
+https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8
+#EXTINF:-1 tvg-name="CAD TV" tvg-logo="https://i.imgur.com/lafmmRa.jpeg" group-title="巴拉圭·综合",CAD TV
+https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8
+#EXTINF:-1 tvg-name="Canal 8 Vision TV" tvg-logo="https://i.imgur.com/mKju6hk.png" group-title="巴拉圭·综合",Canal 8 Vision TV
+#EXTVLCOPT:http-referrer=https://www.visioncomunicaciones.com.py/
+https://tigocloudgen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal Guapa" tvg-logo="https://canalguapa.tv/guapa-isologo.png" group-title="巴拉圭·综合",Canal Guapa
+https://guapa-live.argosworkspace.com/guapa/index.m3u8
+#EXTINF:-1 tvg-name="Canal Pro" tvg-logo="https://i.imgur.com/h7qelDq.png" group-title="巴拉圭·综合",Canal Pro
+#EXTVLCOPT:http-referrer=https://www.canalpro.com.py/en-vivo
+https://www.desde-paraguay.com/pro.m3u8
+#EXTINF:-1 tvg-name="Caritas TV" tvg-logo="https://i.ibb.co/rwkpQx6/unnamed-2.png" group-title="巴拉圭·综合",Caritas TV
+https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8
+#EXTINF:-1 tvg-name="Gen" tvg-logo="https://i.imgur.com/vEMnZF4.png" group-title="巴拉圭·综合",Gen
+#EXTVLCOPT:http-referrer=https%3A//gentv.desdepylabs.com/External/gentv
+https://tv.mitvparaguay.com/hls?origin=https%3A//www.gen.com.py&referer=https%3A//gentv.desdepylabs.com/External/gentv&type=hls&url=https%3A%2F%2Fcopacogen.desdeparaguay.net%2Fgentv%2Fgentv_py_baja%2Fchunklist_w2016222336.m3u8%3Fk%3D6de8e821fe4afa30bafdeab37d3d09300b830f37e1c3a1499ce23c9220df2ba8%26exp%3D1794402945
+#EXTINF:-1 tvg-name="Nandejara Ne'e TV" tvg-logo="https://i.imgur.com/VFxuBdL.jpg" group-title="巴拉圭·综合",Nandejara Ne'e TV
+https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8?admin=tvaccion
+#EXTINF:-1 tvg-name="Paravision" tvg-logo="https://i.imgur.com/yd9Dw2G.png" group-title="巴拉圭·综合",Paravision
+http://45.170.130.224:8000/play/a032/index.m3u8?hls
+#EXTINF:-1 tvg-name="RCC TV [Not 24/7]" tvg-logo="https://i.imgur.com/sd9iOIh.png" group-title="巴拉圭·综合",RCC TV [Not 24/7]
+https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion
+#EXTINF:-1 tvg-name="Republica TV" tvg-logo="https://i.ibb.co/qYRw4JP/Captura.png" group-title="巴拉圭·综合",Republica TV
+https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8
+#EXTINF:-1 tvg-name="Senado TV" tvg-logo="https://i.imgur.com/LzgODUS.png" group-title="巴拉圭·综合",Senado TV
+https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1
+#EXTINF:-1 tvg-name="SUR TV Itapua" tvg-logo="https://i.imgur.com/ltJQvZd.png" group-title="巴拉圭·综合",SUR TV Itapua
+http://45.170.130.224:8000/play/a036/index.m3u8?hls
+#EXTINF:-1 tvg-name="Telefuturo (Paraguay)" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="巴拉圭·综合",Telefuturo (Paraguay)
+http://158.172.217.18:8000/play/a0ns/index.m3u8
+#EXTINF:-1 tvg-name="Trece (Paraguay)" tvg-logo="https://i.imgur.com/cgIv5QK.png" group-title="巴拉圭·综合",Trece (Paraguay)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
+#EXTINF:-1 tvg-name="TV Camara (Paraguay)" tvg-logo="https://i.imgur.com/8Jl0h8F.jpeg" group-title="巴拉圭·综合",TV Camara (Paraguay)
+http://45.170.130.224:8000/play/a03x/index.m3u8?hls
+#EXTINF:-1 tvg-name="Union TV" tvg-logo="https://i.imgur.com/No9YzNC.png" group-title="巴拉圭·综合",Union TV
+https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8

@@ -1,0 +1,54 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="ABN" tvg-logo="https://www.abn.co.kr/resources/images/logo.png" group-title="韩国·综合",ABN
+https://vod2.abn.co.kr/IPHONE/abn.m3u8
+#EXTINF:-1 tvg-name="CJB TV" tvg-logo="https://i.imgur.com/MvxdZhX.png" group-title="韩国·综合",CJB TV
+http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+#EXTINF:-1 tvg-name="Gugak TV" tvg-logo="https://i.imgur.com/Ey7Htm8.png" group-title="韩国·综合",Gugak TV
+https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="HLAJ-DTV (352p) [Not 24/7]" tvg-logo="https://i.imgur.com/JM4rxGU.png" group-title="韩国·综合",HLAJ-DTV (352p) [Not 24/7]
+https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
+#EXTINF:-1 tvg-name="HLAM-DTV [Not 24/7]" tvg-logo="https://i.imgur.com/5oraHc0.png" group-title="韩国·综合",HLAM-DTV [Not 24/7]
+http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
+#EXTINF:-1 tvg-name="HLAN-DTV [Not 24/7]" tvg-logo="https://i.imgur.com/lthyx2P.png" group-title="韩国·综合",HLAN-DTV [Not 24/7]
+https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="HLAO-DTV [Not 24/7]" tvg-logo="https://i.imgur.com/uR0gScb.png" group-title="韩国·综合",HLAO-DTV [Not 24/7]
+http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="HLAT-DTV [Not 24/7]" tvg-logo="https://i.imgur.com/3VSuYsn.png" group-title="韩国·综合",HLAT-DTV [Not 24/7]
+https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
+#EXTINF:-1 tvg-name="HLAW-DTV (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/nqRWpUu.png" group-title="韩国·综合",HLAW-DTV (360p) [Not 24/7]
+http://andong.webcasting.co.kr/live/mbc/playlist.m3u8
+#EXTINF:-1 tvg-name="HLCQ-DTV [Not 24/7]" tvg-logo="https://i.imgur.com/HCbvAiM.png" group-title="韩国·综合",HLCQ-DTV [Not 24/7]
+https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="HLCT-DTV [Not 24/7]" tvg-logo="https://i.imgur.com/LlYQR8m.png" group-title="韩国·综合",HLCT-DTV [Not 24/7]
+https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
+#EXTINF:-1 tvg-name="HLDQ-DTV (406p) [Not 24/7]" tvg-logo="https://i.imgur.com/byss0Ld.png" group-title="韩国·综合",HLDQ-DTV (406p) [Not 24/7]
+http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="HLDR-DTV (540p) [Not 24/7]" tvg-logo="https://i.imgur.com/zVunmpQ.png" group-title="韩国·综合",HLDR-DTV (540p) [Not 24/7]
+http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+#EXTINF:-1 tvg-name="KBS World" tvg-logo="https://i.imgur.com/7DqgELX.png" group-title="韩国·综合",KBS World
+#EXTVLCOPT:http-referrer=https://cinerama.uz/
+https://stream8.cinerama.uz/1448/playlist.m3u8
+#EXTINF:-1 tvg-name="KCTV [Not 24/7]" tvg-logo="https://i.imgur.com/IHkZpaI.png" group-title="韩国·综合",KCTV [Not 24/7]
+http://119.77.96.184:1935/chn05/chn05/playlist.m3u8
+#EXTINF:-1 tvg-name="NBS" tvg-logo="https://i.imgur.com/pOSroOE.png" group-title="韩国·综合",NBS
+https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8
+#EXTINF:-1 tvg-name="NHTV" tvg-logo="https://i.imgur.com/DfECkgB.png" group-title="韩国·综合",NHTV
+http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8
+#EXTINF:-1 tvg-name="OBS TV" tvg-logo="https://i.imgur.com/oWB3ApR.png" group-title="韩国·综合",OBS TV
+https://allanf181.github.io/adaptive-streams/streams/kr/OBSGyeonginTV.m3u8
+#EXTINF:-1 tvg-name="OUN" tvg-logo="https://i.imgur.com/7s6JtcU.png" group-title="韩国·综合",OUN
+https://live.knou.ac.kr/knou1/live1/playlist.m3u8
+#EXTINF:-1 tvg-name="SBS TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/SBS_Korea_Logo_%28Word_Only%29.svg/500px-SBS_Korea_Logo_%28Word_Only%29.svg.png" group-title="韩国·综合",SBS TV
+https://allanf181.github.io/adaptive-streams/streams/kr/SBSTV.m3u8
+#EXTINF:-1 tvg-name="TBS TV" tvg-logo="https://i.imgur.com/iOnWS6V.png" group-title="韩国·综合",TBS TV
+https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Chosun" tvg-logo="https://i.imgur.com/62EwaCG.png" group-title="韩国·综合",TV Chosun
+#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv
+http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Chosun 2" tvg-logo="https://i.imgur.com/Ev5JoBJ.png" group-title="韩国·综合",TV Chosun 2
+#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on2.cstv
+http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
+#EXTINF:-1 tvg-name="tvN" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@144@1884_20201021112150.png" group-title="韩国·综合",tvN
+https://hami.gxdx.org/hami/1884.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="韩国EBS少儿" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%9F%A9%E5%9B%BDEBS%E5%B0%91%E5%84%BF.png" group-title="韩国·综合",韩国EBS少儿
+http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8

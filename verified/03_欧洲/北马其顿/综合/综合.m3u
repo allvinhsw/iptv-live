@@ -1,0 +1,47 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Cool TV" tvg-logo="https://i.imgur.com/2tFrjUz.png" group-title="北马其顿·综合",Cool TV
+https://stream.nasatv.com.mk/cooltv/hls/cooltv_live.m3u8
+#EXTINF:-1 tvg-name="Folk Club TV" tvg-logo="https://i.imgur.com/vkGFSl8.png" group-title="北马其顿·综合",Folk Club TV
+http://tv1.intv.mk:1935/live2/folkklub/index.m3u8
+#EXTINF:-1 tvg-name="Folk TV" tvg-logo="https://i.imgur.com/4b9aZ9P.png" group-title="北马其顿·综合",Folk TV
+https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8
+#EXTINF:-1 tvg-name="INTV" tvg-logo="https://i.imgur.com/K7BSjqY.png" group-title="北马其顿·综合",INTV
+http://tv1.intv.mk:1935/live/intv/index.m3u8
+#EXTINF:-1 tvg-name="Jazz TV" tvg-logo="https://i.imgur.com/4U6Ju5G.png" group-title="北马其顿·综合",Jazz TV
+https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
+#EXTINF:-1 tvg-name="Kanal 5 Ⓖ" tvg-logo="https://i.imgur.com/Qw7N3S2.png" group-title="北马其顿·综合",Kanal 5 Ⓖ
+https://teve.mk/tvstanici/2/playlist.m3u8
+#EXTINF:-1 tvg-name="Kanal 8" tvg-logo="https://i.imgur.com/Jpbqb3N.png" group-title="北马其顿·综合",Kanal 8
+https://tv.kanal8.mk/live/kanal8.m3u8
+#EXTINF:-1 tvg-name="Love TV" tvg-logo="https://i.imgur.com/B8iaejQ.png" group-title="北马其顿·综合",Love TV
+https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8
+#EXTINF:-1 tvg-name="M-Net HD" tvg-logo="https://i.imgur.com/HDYqWuR.png" group-title="北马其顿·综合",M-Net HD
+http://ares.mnet.mk/hls/mnet.m3u8
+#EXTINF:-1 tvg-name="M-Net Kids" tvg-logo="https://i.imgur.com/SbKkpuH.png" group-title="北马其顿·综合",M-Net Kids
+http://ares.mnet.mk/hls/mnet-kids.m3u8
+#EXTINF:-1 tvg-name="M»Net" tvg-logo="https://i.imgur.com/JWHcGMX.png" group-title="北马其顿·综合",M»Net
+http://ares.mnet.mk/hls/mnet.m3u8
+#EXTINF:-1 tvg-name="M»Net Info" tvg-logo="https://i.imgur.com/O26HEyC.png" group-title="北马其顿·综合",M»Net Info
+http://ares.mnet.mk/hls/mnet-info.m3u8
+#EXTINF:-1 tvg-name="Nasa TV [Not 24/7]" tvg-logo="https://i.imgur.com/9rB4VZy.png" group-title="北马其顿·综合",Nasa TV [Not 24/7]
+https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
+#EXTINF:-1 tvg-name="Rock TV" tvg-logo="https://i.imgur.com/Y9miDQo.png" group-title="北马其顿·综合",Rock TV
+https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8
+#EXTINF:-1 tvg-name="Sitel Ⓖ" tvg-logo="https://i.imgur.com/pdobwKt.png" group-title="北马其顿·综合",Sitel Ⓖ
+https://teve.mk/tvstanici/s1/playlist.m3u8
+#EXTINF:-1 tvg-name="Sky Folk" tvg-logo="https://i.imgur.com/xRw4Hmu.png" group-title="北马其顿·综合",Sky Folk
+https://skyfolk.mk/live.m3u8
+#EXTINF:-1 tvg-name="Sky Folk TV [Not 24/7]" tvg-logo="https://i.imgur.com/ya5xpUL.png" group-title="北马其顿·综合",Sky Folk TV [Not 24/7]
+https://eu.live.skyfolk.mk/live.m3u8
+#EXTINF:-1 tvg-name="TopEstrada TV" tvg-logo="https://i.imgur.com/0Dh1FJZ.png" group-title="北马其顿·综合",TopEstrada TV
+http://live.topestrada.com/live/topestrada/playlist.m3u8
+#EXTINF:-1 tvg-name="TV 21 Ⓖ" tvg-logo="https://i.imgur.com/IC1f4h3.png" group-title="北马其顿·综合",TV 21 Ⓖ
+https://t2.tvmak.com/tv/TV21MK.m3u8?QScgsh2FfM
+#EXTINF:-1 tvg-name="Вистел" tvg-logo="https://i.imgur.com/MbM0E6L.png" group-title="北马其顿·综合",Вистел
+https://live.vtv.mk/live/vtv/chunks.m3u8
+#EXTINF:-1 tvg-name="Наша ТВ" tvg-logo="https://i.imgur.com/EOLrXvB.png" group-title="北马其顿·综合",Наша ТВ
+https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
+#EXTINF:-1 tvg-name="Орбис" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/Orbis-logo.png" group-title="北马其顿·综合",Орбис
+http://tvorbis.hugo.mk:1935/live/orbis/index.m3u8
+#EXTINF:-1 tvg-name="Хуго 2" tvg-logo="https://i.imgur.com/yb3xjOZ.png" group-title="北马其顿·综合",Хуго 2
+http://fta.hugo.mk:1935/live/tvhugo/stream/2.m3u8

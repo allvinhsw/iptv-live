@@ -1,0 +1,35 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="ABNsat" tvg-logo="https://i.imgur.com/WhPlJzh.jpeg" group-title="伊拉克·宗教",ABNsat
+https://mediaserver.abnvideos.com/streams/abnsat.m3u8
+#EXTINF:-1 tvg-name="Al-Aimma TV" tvg-logo="https://alaimma.tv/alaimma-logo.png" group-title="伊拉克·宗教",Al-Aimma TV
+https://alaimma.tv/live/index.m3u8
+#EXTINF:-1 tvg-name="Al-Jawadain TV [Not 24/7]" tvg-logo="https://i.imgur.com/Eo3UYCK.png" group-title="伊拉克·宗教",Al-Jawadain TV [Not 24/7]
+https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8
+#EXTINF:-1 tvg-name="Alquran" tvg-logo="https://i.imgur.com/lqVwrAF.png" group-title="伊拉克·宗教",Alquran
+https://ktvlive.online/stream/hls/ch1.m3u8
+#EXTINF:-1 tvg-name="Amozhgary TV" tvg-logo="https://i.imgur.com/sseqFsO.png" group-title="伊拉克·宗教",Amozhgary TV
+https://app-live.org/live/3268334b/index.m3u8
+#EXTINF:-1 tvg-name="BeitolAbbas TV Channel" tvg-logo="https://i.imgur.com/s8PfUQy.png" group-title="伊拉克·宗教",BeitolAbbas TV Channel
+https://live.beitolabbas.tv/live/beitolabbastv.m3u8
+#EXTINF:-1 tvg-name="FarmodaTV" tvg-logo="https://i.imgur.com/x4KCQlH.png" group-title="伊拉克·宗教",FarmodaTV
+https://avr.host247.net/live/FarmodaTV/playlist.m3u8
+#EXTINF:-1 tvg-name="Imam Hussein TV 1" tvg-logo="https://i.imgur.com/pDdUvz7.png" group-title="伊拉克·宗教",Imam Hussein TV 1
+http://fa.imamhossaintv.com/live/ih1.m3u8
+#EXTINF:-1 tvg-name="Imam Hussein TV 2" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="伊拉克·宗教",Imam Hussein TV 2
+http://ar.imamhossaintv.com/live/ih2.m3u8
+#EXTINF:-1 tvg-name="Imam Hussein TV 3" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="伊拉克·宗教",Imam Hussein TV 3
+http://en.imamhossaintv.com/live/ih3.m3u8
+#EXTINF:-1 tvg-name="Imam Hussein TV 4" tvg-logo="https://i.imgur.com/0UYcylY.png" group-title="伊拉克·宗教",Imam Hussein TV 4
+http://ur.imamhossaintv.com/live/ih4.m3u8
+#EXTINF:-1 tvg-name="Imam Hussein TV 5" tvg-logo="https://i.imgur.com/Oq2Ve7C.png" group-title="伊拉克·宗教",Imam Hussein TV 5
+http://live.al-zahratv.com/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Imam Hussein TV 6" tvg-logo="https://i.imgur.com/lqhU0PY.png" group-title="伊拉克·宗教",Imam Hussein TV 6
+http://live.imamhossaintv.com/live/ih6.m3u8
+#EXTINF:-1 tvg-name="MahdawiounTV [Geo-blocked]" tvg-logo="https://mahdawioun.tv/wp-content/uploads/2024/03/New-Logo-Color.png" group-title="伊拉克·宗教",MahdawiounTV [Geo-blocked]
+https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8
+#EXTINF:-1 tvg-name="Marjaeyat TV Arabic" tvg-logo="https://i.imgur.com/LsYYkUI.png" group-title="伊拉克·宗教",Marjaeyat TV Arabic
+https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8
+#EXTINF:-1 tvg-name="Marjaeyat TV English" tvg-logo="https://i.imgur.com/Dvf61Jp.png" group-title="伊拉克·宗教",Marjaeyat TV English
+https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8
+#EXTINF:-1 tvg-name="Marjaeyat TV Persian (240p) [Not 24/7]" tvg-logo="https://i.imgur.com/fCj05f0.png" group-title="伊拉克·宗教",Marjaeyat TV Persian (240p) [Not 24/7]
+https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8

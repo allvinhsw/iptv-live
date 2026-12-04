@@ -1,0 +1,20 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Canal 3 Impresionante" tvg-logo="https://i.imgur.com/mdfiWG9.png" group-title="萨尔瓦多·综合",Canal 3 Impresionante
+https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
+#EXTINF:-1 tvg-name="Canal 11 TuTV (349p)" tvg-logo="https://i.imgur.com/itqQEux.png" group-title="萨尔瓦多·综合",Canal 11 TuTV (349p)
+https://stream.giostreaming.app/canal11/canal11.m3u8
+#EXTINF:-1 tvg-name="Megavision Canal 19" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b8/Canal_19%27s_logo_%28Second_Era%29_in_2002.png" group-title="萨尔瓦多·综合",Megavision Canal 19
+http://45.167.1.138:8000/play/a02b
+#EXTINF:-1 tvg-name="Megavision Canal 21" tvg-logo="https://i.imgur.com/HbdYU9k.png" group-title="萨尔瓦多·综合",Megavision Canal 21
+https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-name="RTV Canal 57" tvg-logo="https://i.imgur.com/tnOGWqL.png" group-title="萨尔瓦多·综合",RTV Canal 57
+https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
+#EXTINF:-1 tvg-name="SolTV (El Salvador)" tvg-logo="https://i.imgur.com/jaBxxpt.png" group-title="萨尔瓦多·综合",SolTV (El Salvador)
+https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8
+#EXTINF:-1 tvg-name="TL+" tvg-logo="https://tlmas.elektamedia.com/assets/imgs/logo.png" group-title="萨尔瓦多·综合",TL+
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="TL+ Santa Ana [Not 24/7]" tvg-logo="https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png" group-title="萨尔瓦多·综合",TL+ Santa Ana [Not 24/7]
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8
+#EXTINF:-1 tvg-name="TVC Network [Not 24/7]" tvg-logo="https://i.imgur.com/S1xiWB3.png" group-title="萨尔瓦多·综合",TVC Network [Not 24/7]
+#EXTVLCOPT:http-referrer=https://player.castr.com/live_d0b3cf70e24111ed8ed2951b4c7d1b75
+https://stream.castr.com/643880749cf895435bf8eadf/live_d0b3cf70e24111ed8ed2951b4c7d1b75/index.m3u8

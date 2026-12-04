@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="BTA TV" tvg-logo="https://i.imgur.com/vygOosC.png" group-title="委内瑞拉·音乐",BTA TV
+https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
+#EXTINF:-1 tvg-name="KandelaTV" tvg-logo="https://i.imgur.com/cCFxyIp.jpg" group-title="委内瑞拉·音乐",KandelaTV
+https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8
+#EXTINF:-1 tvg-name="ShowVen TV" tvg-logo="https://i.imgur.com/AJIN8Dc.png" group-title="委内瑞拉·音乐",ShowVen TV
+https://cdnbarinas.tvzamora.com/showven/index.m3u8

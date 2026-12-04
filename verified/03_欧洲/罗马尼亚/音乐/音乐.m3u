@@ -1,0 +1,65 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Atomic Academy TV" tvg-logo="https://i.imgur.com/ZbrDIbZ.png" group-title="罗马尼亚·音乐",Atomic Academy TV
+https://atomic.streamnet.ro/academia.m3u8
+#EXTINF:-1 tvg-name="Atomic TV (360p)" tvg-logo="https://i.imgur.com/O4uI0Uy.png" group-title="罗马尼亚·音乐",Atomic TV (360p)
+https://atomic.streamnet.ro/atomictv.m3u8
+#EXTINF:-1 tvg-name="Balcan Music TV (1080i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d4/Balcan_Music_TV.svg/revision/latest?cb=20220815201215" group-title="罗马尼亚·音乐",Balcan Music TV (1080i)
+https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/balkmus/usergenko4x0g.m3u8
+#EXTINF:-1 tvg-name="Boom TV" tvg-logo="https://live.radioboom.ro/live-tv/poster.jpg" group-title="罗马尼亚·音乐",Boom TV
+#EXTVLCOPT:http-referrer=https://tvboom.ro/
+https://tvboom.ro/live-tv/live.m3u8
+#EXTINF:-1 tvg-name="EMI TV (576i)" tvg-logo="https://i.imgur.com/B5zssCz.png" group-title="罗马尼亚·音乐",EMI TV (576i)
+https://hls01ns.antenaplay.ro/hls/emi-tv-sd/index.m3u8
+#EXTINF:-1 tvg-name="Favorit TV2 (1080i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a4/Favorit_TV_2_2026.png/revision/latest/scale-to-width-down/1000?cb=20260611201305" group-title="罗马尼亚·音乐",Favorit TV2 (1080i)
+http://91.235.165.117:8002/play/a00o/index.m3u8
+#EXTINF:-1 tvg-name="H!t Music Channel (Romania) (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/88/H%21T_Music_Channel_%282013%29.svg/revision/latest?cb=20210206133912" group-title="罗马尼亚·音乐",H!t Music Channel (Romania) (576i)
+http://91.235.165.117:8001/play/a01e/index.m3u8
+#EXTINF:-1 tvg-name="Impact TV 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwL2-8r1l1NDdmA6jkZYvHxPFrsIA7a8m-XdSpwC6Z&s=10" group-title="罗马尼亚·音乐",Impact TV 2
+https://online.tvimpact.live/hls/impact_tv2.m3u8
+#EXTINF:-1 tvg-name="Impact TV (Romania)" tvg-logo="https://tvimpact.ro/impact-logo.png" group-title="罗马尼亚·音乐",Impact TV (Romania)
+#EXTVLCOPT:http-referrer=https://tvimpact.ro/
+https://live.tvimpact.ro:8088/hevc/index.m3u8
+#EXTINF:-1 tvg-name="Impact TV Dance" tvg-logo="https://ritsatv.ru/files/poster/medium/900491.webp" group-title="罗马尼亚·音乐",Impact TV Dance
+https://online.tvimpact.live/hls/dancetv.m3u8
+#EXTINF:-1 tvg-name="Impact TV Manele" tvg-logo="https://i.imgur.com/4JdnUAd.png" group-title="罗马尼亚·音乐",Impact TV Manele
+https://online.tvimpact.live/hls/impact_tv.m3u8
+#EXTINF:-1 tvg-name="Kiss TV" tvg-logo="https://i.imgur.com/NKfVymH.png" group-title="罗马尼亚·音乐",Kiss TV
+https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
+#EXTINF:-1 tvg-name="Magic TV (Romania)" tvg-logo="https://i.imgur.com/9izrr4d.png" group-title="罗马尼亚·音乐",Magic TV (Romania)
+https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
+#EXTINF:-1 tvg-name="Mooz Dance HD" tvg-logo="https://i.imgur.com/aX70RD2.png" group-title="罗马尼亚·音乐",Mooz Dance HD
+http://91.235.165.117:8001/play/a07s/index.m3u8
+#EXTINF:-1 tvg-name="Mooz Hits" tvg-logo="https://i.imgur.com/GwATd3Y.png" group-title="罗马尼亚·音乐",Mooz Hits
+http://91.235.165.117:8001/play/a06g/index.m3u8
+#EXTINF:-1 tvg-name="Mooz Ro!" tvg-logo="https://i.imgur.com/Ft24x5T.png" group-title="罗马尼亚·音乐",Mooz Ro!
+http://91.235.165.117:8001/play/a06f/index.m3u8
+#EXTINF:-1 tvg-name="Music Channel SD (576i)" tvg-logo="https://i.imgur.com/nadVCxM.png" group-title="罗马尼亚·音乐",Music Channel SD (576i)
+http://91.235.165.117:8001/play/a01u/index.m3u8
+#EXTINF:-1 tvg-name="Orizont TV (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8b/Orizont_TV.svg/revision/latest/scale-to-width-down/1000?cb=20241219232954" group-title="罗马尼亚·音乐",Orizont TV (576i)
+https://hls01ns.antenaplay.ro/hls/orizont-tv-sd/index.m3u8
+#EXTINF:-1 tvg-name="Party Mix HD" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lCn4ThcMw7giX9jeLHURb1oqoNIYN3YlObhwLkrsSNfg=w226-c-h226-k-c0x00ffffff-no-l90-rj" group-title="罗马尼亚·音乐",Party Mix HD
+https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8
+#EXTINF:-1 tvg-name="Radio Fx Net" tvg-logo="https://radiofxnet.ro/wp-content/uploads/2021/03/cropped-cropped-cropped-cropped-Radio_FX_Net_logo-1-1.png" group-title="罗马尼亚·音乐",Radio Fx Net
+https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Romania 3Net" tvg-logo="https://www.radio3net.ro/img/logos/logo_3.png" group-title="罗马尼亚·音乐",Radio Romania 3Net
+https://media.3netmedia.ro/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Radio ZU" tvg-logo="https://radiozu.ro/img/logo-zu.png" group-title="罗马尼亚·音乐",Radio ZU
+https://stream1.antenaplay.ro/zurtv/zurtv/chunklist.m3u8
+#EXTINF:-1 tvg-name="Rock TV (Romania)" tvg-logo="https://i.imgur.com/VB88A5V.png" group-title="罗马尼亚·音乐",Rock TV (Romania)
+https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8
+#EXTINF:-1 tvg-name="Romantic FM (576i)" tvg-logo="https://assets.antenaplay.ro/2023/08/16/u0AuO3YCe1bdz3xSHgeK.png" group-title="罗马尼亚·音乐",Romantic FM (576i)
+https://stream1.antenaplay.ro/zurtv/rfmprem/chunklist.m3u8
+#EXTINF:-1 tvg-name="Smart Radio" tvg-logo="https://www.smartradio.ro/wp-content/themes/smart-radio/img/Logo_SmartRadio.png" group-title="罗马尼亚·音乐",Smart Radio
+https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8
+#EXTINF:-1 tvg-name="Super TV (Romania)" tvg-logo="https://i.imgur.com/pzxUE0O.png" group-title="罗马尼亚·音乐",Super TV (Romania)
+http://iptv.supertv.ro:8000/play/a001/index.m3u8
+#EXTINF:-1 tvg-name="Tele7music (576i)" tvg-logo="https://i.imgur.com/11b5W8u.png" group-title="罗马尼亚·音乐",Tele7music (576i)
+https://live.tele7music.ro/hls/stream/index.m3u8
+#EXTINF:-1 tvg-name="Tequila Music TV" tvg-logo="https://tequilamusic.net/imagini/tv-logo.png" group-title="罗马尼亚·音乐",Tequila Music TV
+https://stream.tequilamusic.net/hls/tequila_tv.m3u8
+#EXTINF:-1 tvg-name="Traditional TV" tvg-logo="https://i.ibb.co/G5bNH48/Traditional-TV-HD.png" group-title="罗马尼亚·音乐",Traditional TV
+http://83.103.149.75:8085/udp/239.30.0.9:4000
+#EXTINF:-1 tvg-name="TV AS (Romania)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/06/TV_AS.png/revision/latest/scale-to-width-down/1000?cb=20241117150631" group-title="罗马尼亚·音乐",TV AS (Romania)
+https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
+#EXTINF:-1 tvg-name="TVR Folclor (1440p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png" group-title="罗马尼亚·音乐",TVR Folclor (1440p)
+https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8

@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CRTV (Chile)" tvg-logo="https://i2.paste.pics/bf68b159547597c39574aec9dd7c626a.png" group-title="智利·体育",CRTV (Chile)
+https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8
+#EXTINF:-1 tvg-name="TNT Sports Premium ArgentinaHD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="智利·体育",TNT Sports Premium ArgentinaHD
+http://181.78.79.131:8000/play/a0q9
+#EXTINF:-1 tvg-name="Turf Movil" tvg-logo="https://i.imgur.com/TwIe4lK.png" group-title="智利·体育",Turf Movil
+https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=

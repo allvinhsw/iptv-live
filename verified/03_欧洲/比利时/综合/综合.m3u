@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="ACTV (Belgium) (504p)" tvg-logo="https://files.catbox.moe/8v2y8m.png" group-title="比利时·综合",ACTV (Belgium) (504p)
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8
+#EXTINF:-1 tvg-name="BAM-TV" tvg-logo="https://i.imgur.com/9UmR6cs.png" group-title="比利时·综合",BAM-TV
+https://bamlive.tv/hls/bamtv.m3u8
+#EXTINF:-1 tvg-name="Bouke (504p)" tvg-logo="https://i.imgur.com/STLavel.png" group-title="比利时·综合",Bouke (504p)
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/e1ccc6aa/index.m3u8
+#EXTINF:-1 tvg-name="BX1" tvg-logo="https://i.imgur.com/YjKqWru.png" group-title="比利时·综合",BX1
+https://59959724487e3.streamlock.net/stream/live/playlist.m3u8
+#EXTINF:-1 tvg-name="BX1" tvg-logo="https://i.imgur.com/0OkSa6c.png" group-title="比利时·综合",BX1
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8
+#EXTINF:-1 tvg-name="Canal Z" tvg-logo="https://i.imgur.com/qtiGLzZ.png" group-title="比利时·综合",Canal Z
+https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8
+#EXTINF:-1 tvg-name="EbS" tvg-logo="https://i.imgur.com/DIIRPNN.png" group-title="比利时·综合",EbS
+https://streams.prd.commavservices.eu/live/ebs/index.m3u8
+#EXTINF:-1 tvg-name="EbS+" tvg-logo="https://i.imgur.com/7V012zQ.png" group-title="比利时·综合",EbS+
+https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
+#EXTINF:-1 tvg-name="JapanimTV" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png" group-title="比利时·综合",JapanimTV
+https://foxkidstv.be:3369/stream/play.m3u8
+#EXTINF:-1 tvg-name="Kanaal Z" tvg-logo="https://i.imgur.com/YzgYJxM.png" group-title="比利时·综合",Kanaal Z
+https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8
+#EXTINF:-1 tvg-name="La Une" tvg-logo="https://i.imgur.com/jMwZp7z.png" group-title="比利时·综合",La Une
+http://41.205.93.154/LA-UNE/index.m3u8
+#EXTINF:-1 tvg-name="Matele [Not 24/7]" tvg-logo="https://i.imgur.com/rw72POr.png" group-title="比利时·综合",Matele [Not 24/7]
+https://live.matele.be/hls/live.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon Flanders" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="比利时·综合",Nickelodeon Flanders
+http://93.92.17.139:9981/stream/channelid/788918401?profile=pass
+#EXTINF:-1 tvg-name="Notele [Not 24/7]" tvg-logo="https://i.imgur.com/fGS55nR.png" group-title="比利时·综合",Notele [Not 24/7]
+https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Sterk TV" tvg-logo="https://i.imgur.com/bIheNAI.png" group-title="比利时·综合",Sterk TV
+https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
+#EXTINF:-1 tvg-name="Telesambre (504p)" tvg-logo="https://i.imgur.com/TuIAkA3.png" group-title="比利时·综合",Telesambre (504p)
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8
+#EXTINF:-1 tvg-name="Tipik" tvg-logo="https://i.imgur.com/LKLjnrp.png" group-title="比利时·综合",Tipik
+http://41.205.93.154/TIPIK/index.m3u8
+#EXTINF:-1 tvg-name="WTV" tvg-logo="https://i.imgur.com/wvKe8mi.png" group-title="比利时·综合",WTV
+https://wtvlive.b-cdn.net/playlist.m3u8

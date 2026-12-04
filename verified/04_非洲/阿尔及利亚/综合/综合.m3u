@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="AL24 News" tvg-logo="https://i.imgur.com/vyVEXYL.png" group-title="阿尔及利亚",AL24 News
+https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
+#EXTINF:-1 tvg-name="TV2 (Algeria)" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="阿尔及利亚",TV2 (Algeria)
+http://185.9.2.18/chid_347/index.m3u8

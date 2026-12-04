@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Espoir TV" tvg-logo="https://i.imgur.com/sBsAHqb.jpeg" group-title="刚果（金）",Espoir TV
+https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8
+#EXTINF:-1 tvg-name="EVI TV" tvg-logo="https://i.imgur.com/fBc9JSM.png" group-title="刚果（金）",EVI TV
+https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8
+#EXTINF:-1 tvg-name="Lollywood HD TV" tvg-logo="https://i.imgur.com/fQhrsdr.png" group-title="刚果（金）",Lollywood HD TV
+https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8
+#EXTINF:-1 tvg-name="RL PRO TV" tvg-logo="https://i.imgur.com/PIBtCEN.jpeg" group-title="刚果（金）",RL PRO TV
+https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8

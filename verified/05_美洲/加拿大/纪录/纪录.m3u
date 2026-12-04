@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Love Pets" tvg-logo="https://lovepetstv.com/wp-content/uploads/2022/12/LovePets_Logo_SecondaryColor.png" group-title="加拿大·纪录",Love Pets
+https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8
+#EXTINF:-1 tvg-name="NatureTime" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="加拿大·纪录",NatureTime
+https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="NatureTime AU" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="加拿大·纪录",NatureTime AU
+https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-name="NatureTime ES" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="加拿大·纪录",NatureTime ES
+https://shls-live-ak.akamaized.net/out/v1/b06a89a463764d3688cda337d40dc5bf/index.m3u8
+#EXTINF:-1 tvg-name="NatureTime France" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="加拿大·纪录",NatureTime France
+https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="NatureTime LATAM (684p)" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="加拿大·纪录",NatureTime LATAM (684p)
+https://jmp2.uk/plu-681ba2729624e6275efe0044.m3u8

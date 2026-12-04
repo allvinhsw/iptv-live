@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Dunya Naw TV" tvg-logo="https://i.ibb.co/nQkLgyn/dunya-naw-tv.png" group-title="阿富汗",Dunya Naw TV
+https://dunyanhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Eslah TV" tvg-logo="https://i.imgur.com/To7VnsA.png" group-title="阿富汗",Eslah TV
+https://eslahtvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Kayhan TV" tvg-logo="https://i.imgur.com/2MDjU7x.png" group-title="阿富汗",Kayhan TV
+https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8
+#EXTINF:-1 tvg-name="RTA" tvg-logo="https://i.imgur.com/pJU2KPh.png" group-title="阿富汗",RTA
+https://rta-tv.akamaized.net/live/SD/RTA-1/RTA/RTA-1.m3u8
+#EXTINF:-1 tvg-name="RTA Education" tvg-logo="https://rta.af/artmedia/2022/12/rta-logo-final-300x185.png" group-title="阿富汗",RTA Education
+https://rta-tv.akamaized.net/live/SD/RTA-4/RTA/RTA-4.m3u8
+#EXTINF:-1 tvg-name="Shams TV (Afghanistan)" tvg-logo="https://i.imgur.com/Lsy31iZ.jpeg" group-title="阿富汗",Shams TV (Afghanistan)
+https://fflive-darya-educationtv.b-cdn.net/master.m3u8
+#EXTINF:-1 tvg-name="Tamadon TV" tvg-logo="https://i.imgur.com/edGyj5H.png" group-title="阿富汗",Tamadon TV
+https://hls.tamadon.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="TOLOnews" tvg-logo="https://i.imgur.com/oxaHaTq.png" group-title="阿富汗",TOLOnews
+https://tgn.bozztv.com/eshgtv-dvrfl05/gin-tolonews/index.m3u8

@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Badakhshon" tvg-logo="https://i.imgur.com/iK6AmkZ.png" group-title="塔吉克斯坦",Badakhshon
+http://185.121.1.163:8083/Badakhshon/index.m3u8
+#EXTINF:-1 tvg-name="Dushanbe HD" tvg-logo="https://i.imgur.com/WWPIziG.png" group-title="塔吉克斯坦",Dushanbe HD
+http://185.121.1.163:8083/DushanbeHD/index.m3u8
+#EXTINF:-1 tvg-name="Futbol" tvg-logo="https://i.imgur.com/RngmCDn.png" group-title="塔吉克斯坦",Futbol
+http://185.121.1.163:8083/FootballHD/index.m3u8

@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Max Sport 1" tvg-logo="https://i.imgur.com/0ohnpql.png" group-title="保加利亚·体育",Max Sport 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36x
+http://213.91.179.28:8000/play/a0as
+#EXTINF:-1 tvg-name="Max Sport 2" tvg-logo="https://i.imgur.com/33m1wPN.png" group-title="保加利亚·体育",Max Sport 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://213.91.179.28:8000/play/a0at
+#EXTINF:-1 tvg-name="Max Sport 3" tvg-logo="https://i.imgur.com/eGiGgZ2.png" group-title="保加利亚·体育",Max Sport 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://213.91.179.28:8000/play/a0ar
+#EXTINF:-1 tvg-name="Max Sport 4" tvg-logo="https://i.imgur.com/7IxXX6f.png" group-title="保加利亚·体育",Max Sport 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://213.91.179.28:8000/play/a05n

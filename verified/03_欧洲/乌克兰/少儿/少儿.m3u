@@ -1,0 +1,4 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Lale" tvg-logo="https://i.imgur.com/CNhqVHd.png" group-title="乌克兰·少儿",Lale
+#EXTVLCOPT:http-user-agent=curl/8.16.0
+https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8

@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="El Watania 1 (1080i)" tvg-logo="https://i.imgur.com/gNr2V14.png" group-title="突尼斯",El Watania 1 (1080i)
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
+#EXTINF:-1 tvg-name="El Watania 2" tvg-logo="https://i.imgur.com/kgkrD3V.png" group-title="突尼斯",El Watania 2
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
+#EXTINF:-1 tvg-name="Elyssa TV" tvg-logo="https://tv.elyssatv.com/logo.png" group-title="突尼斯",Elyssa TV
+https://tv.elyssatv.com/live/master.m3u8
+#EXTINF:-1 tvg-name="Mosaique FM" tvg-logo="https://i.imgur.com/GDUykah.png" group-title="突尼斯",Mosaique FM
+https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR

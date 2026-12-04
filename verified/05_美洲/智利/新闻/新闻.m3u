@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="ADN TV" tvg-logo="https://i.imgur.com/AVfTwNw.png" group-title="智利·新闻",ADN TV
+https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Atacama Noticias [Not 24/7]" tvg-logo="https://i.imgur.com/Avx4Ecf.png" group-title="智利·新闻",Atacama Noticias [Not 24/7]
+https://v2.tustreaming.cl/atacamanoticias/index.m3u8
+#EXTINF:-1 tvg-name="Contivision" tvg-logo="https://i.imgur.com/Lz2OlKf.png" group-title="智利·新闻",Contivision
+https://unlimited6-cl.dps.live/cm/cm.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="El Centro TV" tvg-logo="https://i.imgur.com/2KqGHvA.png" group-title="智利·新闻",El Centro TV
+https://v1.tustreaming.cl/diarioelcentrotv/index.m3u8
+#EXTINF:-1 tvg-name="El Pinguino TV" tvg-logo="https://i.imgur.com/ikEs9b8.png" group-title="智利·新闻",El Pinguino TV
+https://redirector.dps.live/hls/pinguinotv/playlist.m3u8
+#EXTINF:-1 tvg-name="Meganoticias Ahora" tvg-logo="https://i.imgur.com/JCVEqTc.png" group-title="智利·新闻",Meganoticias Ahora
+http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8
+#EXTINF:-1 tvg-name="NCTV" tvg-logo="https://i.imgur.com/oo5vDBv.png" group-title="智利·新闻",NCTV
+https://pantera1-100gb-cl-movistar.dps.live/nctv/nctv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Puranoticia TV" tvg-logo="https://i.imgur.com/NklUi6Y.png" group-title="智利·新闻",Puranoticia TV
+https://pnt.janusmedia.tv/hls/pnt.m3u8
+#EXTINF:-1 tvg-name="Turno" tvg-logo="https://i.imgur.com/XuSeHBt.png" group-title="智利·新闻",Turno
+https://redirector.dps.live/hls/turno/playlist.m3u8

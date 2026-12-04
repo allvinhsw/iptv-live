@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Al-Sahat TV" tvg-logo="https://i.imgur.com/UVndAta.png" group-title="也门",Al-Sahat TV
+https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
+#EXTINF:-1 tvg-name="Yemen Today TV" tvg-logo="https://i.imgur.com/8TzcJu5.png" group-title="也门",Yemen Today TV
+https://video.yementdy.tv/hls/yementoday.m3u8

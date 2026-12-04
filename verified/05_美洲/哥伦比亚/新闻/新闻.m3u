@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Cablenoticias" tvg-logo="https://i.imgur.com/FfhOGR9.png" group-title="哥伦比亚·新闻",Cablenoticias
+http://181.78.211.244:8005/play/a09u/index.m3u8
+#EXTINF:-1 tvg-name="Momento24" tvg-logo="https://i.imgur.com/kLy6w9e.jpeg" group-title="哥伦比亚·新闻",Momento24
+https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
+#EXTINF:-1 tvg-name="Noticias RCN" tvg-logo="https://i.imgur.com/FMX4QCM.png" group-title="哥伦比亚·新闻",Noticias RCN
+https://jmp2.uk/plu-67d9b0ebc290c9499046e88f.m3u8
+#EXTINF:-1 tvg-name="Noticiero 90 Minutos" tvg-logo="https://i.imgur.com/ThaRRCN.png" group-title="哥伦比亚·新闻",Noticiero 90 Minutos
+https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8
+#EXTINF:-1 tvg-name="NTN24" tvg-logo="https://i.imgur.com/UoKmSAP.png" group-title="哥伦比亚·新闻",NTN24
+https://stream1.bitred.cl/ntn24/index.m3u8
+#EXTINF:-1 tvg-name="Red+" tvg-logo="https://i.imgur.com/kuqkTMC.png" group-title="哥伦比亚·新闻",Red+
+https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8

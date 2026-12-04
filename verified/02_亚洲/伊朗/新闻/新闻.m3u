@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="IRINN 2" tvg-logo="https://i.imgur.com/8tzsC9h.png" group-title="伊朗·新闻",IRINN 2
+https://ncdn.telewebion.ir/irinn2/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Mihan TV" tvg-logo="https://i.imgur.com/XEMsM7w.png" group-title="伊朗·新闻",Mihan TV
+https://iptv.mihantv.com/mihantv/playlist.m3u8

@@ -1,0 +1,35 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Alpha Digital" tvg-logo="https://i.imgur.com/sLt242H.png" group-title="乌干达",Alpha Digital
+https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Ark TV [Not 24/7]" tvg-logo="https://i.imgur.com/yCHNZXD.png" group-title="乌干达",Ark TV [Not 24/7]
+https://stream.hydeinnovations.com/arktv-international/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="BBS TV (Uganda)" tvg-logo="https://i.imgur.com/Hub1AXv.png" group-title="乌干达",BBS TV (Uganda)
+https://bbstv.ug/hls/ch01/index.m3u8
+#EXTINF:-1 tvg-name="BTV (Uganda)" tvg-logo="https://i.imgur.com/rcHZ1al.png" group-title="乌干达",BTV (Uganda)
+https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Bukedde TV 1" tvg-logo="https://i.imgur.com/HFq5QlJ.png" group-title="乌干达",Bukedde TV 1
+https://stream.hydeinnovations.com/bukedde1flussonic/index.m3u8
+#EXTINF:-1 tvg-name="Bukedde TV 2 [Not 24/7]" tvg-logo="https://i.imgur.com/ukwPZeY.png" group-title="乌干达",Bukedde TV 2 [Not 24/7]
+https://stream.hydeinnovations.com/bukedde2flussonic/index.m3u8
+#EXTINF:-1 tvg-name="Doxa TV" tvg-logo="https://i.imgur.com/Lo3PJPA.png" group-title="乌干达",Doxa TV
+https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream_hd720.m3u8
+#EXTINF:-1 tvg-name="Dream TV" tvg-logo="https://i.imgur.com/XRUDhqQ.png" group-title="乌干达",Dream TV
+https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Glorious Times TV" tvg-logo="https://i.imgur.com/F3sH2Zt.jpeg" group-title="乌干达",Glorious Times TV
+https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8
+#EXTINF:-1 tvg-name="KBS TV [Geo-blocked]" tvg-logo="https://i.imgur.com/yOBbuCg.png" group-title="乌干达",KBS TV [Geo-blocked]
+https://kbstv.co.ug/live/abr/master.m3u8
+#EXTINF:-1 tvg-name="KRC TV" tvg-logo="https://i.imgur.com/8c9Uqks.jpeg" group-title="乌干达",KRC TV
+https://channels.ad-ug.com/live/ch03/index.m3u8
+#EXTINF:-1 tvg-name="KTV (Uganda)" tvg-logo="https://i.imgur.com/IA8Srft.jpg" group-title="乌干达",KTV (Uganda)
+https://stream.kingdommediaug.com/ktv/video.m3u8
+#EXTINF:-1 tvg-name="Spark TV (Uganda)" tvg-logo="https://i.imgur.com/c4pthr9.png" group-title="乌干达",Spark TV (Uganda)
+https://ams-2629.antmedia.cloud/LiveApp/streams/spark2026_adaptive.m3u8
+#EXTINF:-1 tvg-name="Tayari West TV" tvg-logo="https://i.imgur.com/tbnOtUZ.jpeg" group-title="乌干达",Tayari West TV
+https://stream.hydeinnovations.com/tarari-west/index.m3u8
+#EXTINF:-1 tvg-name="Tooro TV" tvg-logo="https://i.imgur.com/2bwPHgZ.png" group-title="乌干达",Tooro TV
+https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8
+#EXTINF:-1 tvg-name="TV West" tvg-logo="https://i.imgur.com/EiJzkIz.png" group-title="乌干达",TV West
+https://stream.hydeinnovations.com/tvwest-flussonic/index.m3u8
+#EXTINF:-1 tvg-name="Wan Luo TV" tvg-logo="https://i.imgur.com/4PUUp3E.png" group-title="乌干达",Wan Luo TV
+https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8

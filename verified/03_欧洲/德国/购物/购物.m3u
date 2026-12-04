@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Handystar (404p) [Not 24/7]" tvg-logo="https://i.imgur.com/oMIygVf.png" group-title="德国·购物",Handystar (404p) [Not 24/7]
+https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/index.m3u8
+#EXTINF:-1 tvg-name="HSE" tvg-logo="https://i.imgur.com/IecRNCk.png" group-title="德国·购物",HSE
+https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8
+#EXTINF:-1 tvg-name="HSE Extra" tvg-logo="https://i.imgur.com/nvMpbip.png" group-title="德国·购物",HSE Extra
+https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8
+#EXTINF:-1 tvg-name="HSE Trend" tvg-logo="https://i.imgur.com/qwh2urX.png" group-title="德国·购物",HSE Trend
+https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8
+#EXTINF:-1 tvg-name="Juwelo (Germany)" tvg-logo="https://i.imgur.com/vmX8Qin.png" group-title="德国·购物",Juwelo (Germany)
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3u8
+#EXTINF:-1 tvg-name="KaufBei TV" tvg-logo="https://i.imgur.com/CVJWiM0.png" group-title="德国·购物",KaufBei TV
+https://elephant.t62a.com/hls/8103/index.m3u8
+#EXTINF:-1 tvg-name="QVC (Germany)" tvg-logo="https://i.imgur.com/EybRtsI.png" group-title="德国·购物",QVC (Germany)
+https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8
+#EXTINF:-1 tvg-name="QVC Style (Germany) (540p)" tvg-logo="https://i.imgur.com/DwdkHGj.png" group-title="德国·购物",QVC Style (Germany) (540p)
+https://qvcde-live.akamaized.net/hls/live/2097104/qby/master.m3u8
+#EXTINF:-1 tvg-name="QVC Zwei (540p)" tvg-logo="https://i.imgur.com/f94kPed.png" group-title="德国·购物",QVC Zwei (540p)
+https://qvcde-live.akamaized.net/hls/live/2097104/qps/master.m3u8

@@ -1,0 +1,109 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="AccessVision Channel 17" tvg-logo="https://i.imgur.com/vi4TCdb.png" group-title="美国·政务",AccessVision Channel 17
+https://livestream.telvue.com/accvision2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="ACTV (United States)" tvg-logo="https://i.imgur.com/Z6lB0Ww.png" group-title="美国·政务",ACTV (United States)
+https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8
+#EXTINF:-1 tvg-name="ATXN1" tvg-logo="https://i.imgur.com/tSMtDlz.png" group-title="美国·政务",ATXN1
+https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/index.m3u8
+#EXTINF:-1 tvg-name="ATXN2" tvg-logo="https://i.imgur.com/tSMtDlz.png" group-title="美国·政务",ATXN2
+https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/index.m3u8
+#EXTINF:-1 tvg-name="BATV Government Channel" tvg-logo="https://i.imgur.com/4MdSstx.png" group-title="美国·政务",BATV Government Channel
+https://livestream.telvue.com/billerica3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Brevard Government Access TV" tvg-logo="https://i.imgur.com/eUTDIQ2.png" group-title="美国·政务",Brevard Government Access TV
+https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/brevardfl/G2111_002/playlist.m3u8
+#EXTINF:-1 tvg-name="Channel 10 (United States)" tvg-logo="https://spcity.org/ImageRepository/Document?documentID=4246" group-title="美国·政务",Channel 10 (United States)
+https://cdn3.wowza.com/5/cFh0V0QwUVc4SDl2/santa-paula/G0930_002/playlist.m3u8
+#EXTINF:-1 tvg-name="Channel 18 GAC" tvg-logo="https://i.imgur.com/au07aLr.png" group-title="美国·政务",Channel 18 GAC
+https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-13/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-name="City of Fort Pierce" tvg-logo="https://i.imgur.com/2ChoSsi.png" group-title="美国·政务",City of Fort Pierce
+https://edge-f.swagit.com/live/fortpiercefl/live-1-a/playlist.m3u8
+#EXTINF:-1 tvg-name="City of Pompano Beach" tvg-logo="https://i.imgur.com/Bv9OGrH.png" group-title="美国·政务",City of Pompano Beach
+https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/pompano/G0765_005/playlist.m3u8
+#EXTINF:-1 tvg-name="City TV Channel 3/41 (360p)" tvg-logo="https://i.imgur.com/L0vaDea.png" group-title="美国·政务",City TV Channel 3/41 (360p)
+https://edge-f.swagit.com/live/chinohillsca/live-1-a/playlist.m3u8
+#EXTINF:-1 tvg-name="CityTV 20 Santa Monica (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/NY4fOLy.png" group-title="美国·政务",CityTV 20 Santa Monica (360p) [Not 24/7]
+https://cdn3.wowza.com/5/bGZUOHp2TnhudnM2/santamonica/G0039_002/playlist.m3u8
+#EXTINF:-1 tvg-name="CityTV San Diego (360p)" tvg-logo="https://i.imgur.com/OfNV6I7.png" group-title="美国·政务",CityTV San Diego (360p)
+https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/sandiego/G1826_005/playlist.m3u8
+#EXTINF:-1 tvg-name="CMAP Channel 17" tvg-logo="https://i.imgur.com/wlYUEYc.png" group-title="美国·政务",CMAP Channel 17
+https://livestream.telvue.com/cmap1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="COStv" tvg-logo="https://i.imgur.com/IVqjCRE.png" group-title="美国·政务",COStv
+https://irctv.cablecast.tv/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-name="Cruz TV" tvg-logo="https://i.imgur.com/qOO2SaH.png" group-title="美国·政务",Cruz TV
+https://reflect-communitytv.cablecast.tv/live-4/live/stream-2/live.m3u8
+#EXTINF:-1 tvg-name="Denver 8 TV" tvg-logo="https://i.imgur.com/wMIy5jb.png" group-title="美国·政务",Denver 8 TV
+https://cdn3.wowza.com/5/bGZUOHp2TnhudnM2/denver/G0080_002/playlist.m3u8
+#EXTINF:-1 tvg-name="DerryTV 17" tvg-logo="https://i.imgur.com/MRR6UL3.png" group-title="美国·政务",DerryTV 17
+https://livestream.telvue.com/derrynh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Detroit Channel 10" tvg-logo="https://i.imgur.com/zAdcg9m.png" group-title="美国·政务",Detroit Channel 10
+https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/live.m3u8
+#EXTINF:-1 tvg-name="Fernandina Beach Channel [Not 24/7]" tvg-logo="https://i.imgur.com/9UfyekJ.png" group-title="美国·政务",Fernandina Beach Channel [Not 24/7]
+https://edge-f.swagit.com/live/fernandinabeachfl/live-1-a/playlist.m3u8
+#EXTINF:-1 tvg-name="Glendale 11 AZ (360p)" tvg-logo="https://i.imgur.com/jehiyV7.png" group-title="美国·政务",Glendale 11 AZ (360p)
+https://edge-f.swagit.com/live/glendaleaz/live-1-a-1/playlist.m3u8
+#EXTINF:-1 tvg-name="Government TV 16" tvg-logo="https://i.imgur.com/iv9Vfcb.png" group-title="美国·政务",Government TV 16
+https://livestream.telvue.com/nashuanh3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Greensboro TV" group-title="美国·政务",Greensboro TV
+https://lin12.isilive.ca/live/greensboro/GTN/index.m3u8
+#EXTINF:-1 tvg-name="Hillsborough TV (360p)" tvg-logo="https://i.imgur.com/fUne7FX.png" group-title="美国·政务",Hillsborough TV (360p)
+https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/hillsboroughcounty/G2155_002/playlist.m3u8
+#EXTINF:-1 tvg-name="HTV 1 Houston Television" tvg-logo="https://i.imgur.com/zvj1boM.jpg" group-title="美国·政务",HTV 1 Houston Television
+https://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-a/playlist.m3u8
+#EXTINF:-1 tvg-name="HTV 2 Houston Television" tvg-logo="https://i.imgur.com/zvj1boM.jpg" group-title="美国·政务",HTV 2 Houston Television
+https://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-b/playlist.m3u8
+#EXTINF:-1 tvg-name="Kern County TV" tvg-logo="https://i.imgur.com/AJcuBCF.png" group-title="美国·政务",Kern County TV
+https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/kern/G0169_003/playlist.m3u8
+#EXTINF:-1 tvg-name="Lake Havasu City 4 (360p)" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lQ_vy6By43AoSdSQbFUzQePU0NWWIM-uzsAqnbbQXAql4=s512" group-title="美国·政务",Lake Havasu City 4 (360p)
+https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/lakehavasucity/G0643_003/playlist.m3u8
+#EXTINF:-1 tvg-name="Leominster TV Government" tvg-logo="https://i.imgur.com/aHkRDQw.png" group-title="美国·政务",Leominster TV Government
+https://livestream.telvue.com/leominster3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Lex TV" tvg-logo="https://i.imgur.com/a36SPo6.png" group-title="美国·政务",Lex TV
+https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/lfucg/G0264_005/playlist.m3u8
+#EXTINF:-1 tvg-name="LGTV" tvg-logo="https://i.imgur.com/d5w2pT4.png" group-title="美国·政务",LGTV
+https://livestream.telvue.com/lexmedia3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/lexmedia3/stream1/playlist.m3u8
+#EXTINF:-1 tvg-name="Martin County TV" tvg-logo="https://i.imgur.com/7VzlbLp.png" group-title="美国·政务",Martin County TV
+https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/martin/G0074_002/playlist.m3u8
+#EXTINF:-1 tvg-name="MBTV" tvg-logo="https://i.imgur.com/LyqFr9E.png" group-title="美国·政务",MBTV
+https://edge-f.swagit.com/live/miamibeachfl/live-1-a/playlist.m3u8
+#EXTINF:-1 tvg-name="Midpen Media Center Channel 29" tvg-logo="https://i.imgur.com/RPJiolQ.png" group-title="美国·政务",Midpen Media Center Channel 29
+https://5c2974786200d.streamlock.net/live-chan29/ngrp:ch29_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Monroe County TV" tvg-logo="https://i.imgur.com/YJfzdSu.png" group-title="美国·政务",Monroe County TV
+https://castus-vod-dev.s3.amazonaws.com/vod_clients/monroe/live/ch1/video.m3u8
+#EXTINF:-1 tvg-name="Natick Government Channel" tvg-logo="https://i.imgur.com/eA2WSXa.png" group-title="美国·政务",Natick Government Channel
+https://livestream.telvue.com/natickpegasus3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="NMBTV" tvg-logo="https://i.imgur.com/HTNoNnh.png" group-title="美国·政务",NMBTV
+https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/citynmb/G2044_002/playlist.m3u8
+#EXTINF:-1 tvg-name="Olelo 49" tvg-logo="https://i.imgur.com/4C5Xp8M.png" group-title="美国·政务",Olelo 49
+https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_009/playlist.m3u8
+#EXTINF:-1 tvg-name="Olelo 54" tvg-logo="https://i.imgur.com/8BG31QL.png" group-title="美国·政务",Olelo 54
+https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_012/playlist.m3u8
+#EXTINF:-1 tvg-name="Orange Government Access TV" tvg-logo="https://i.imgur.com/hyPTfxA.png" group-title="美国·政务",Orange Government Access TV
+https://livestream.telvue.com/ogat1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Pasco TV" tvg-logo="https://i.imgur.com/CM91sME.png" group-title="美国·政务",Pasco TV
+https://cpcdn.azureedge.net/PASCOCOFLLIVE1/PASCOCOFLLIVE1/playlist.m3u8
+#EXTINF:-1 tvg-name="PCTV 26" tvg-logo="https://i.imgur.com/3tMAQU7.png" group-title="美国·政务",PCTV 26
+https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/pinole/G0032_004/playlist.m3u8
+#EXTINF:-1 tvg-name="PHLgovTV" tvg-logo="https://i.imgur.com/BmNc3hu.png" group-title="美国·政务",PHLgovTV
+https://livestream.telvue.com/ctyphiladelphia1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="PHXTV" tvg-logo="https://i.imgur.com/RkTKR6x.png" group-title="美国·政务",PHXTV
+https://cdn3.wowza.com/5/bGZUOHp2TnhudnM2/phoenix/G1498_006/playlist.m3u8
+#EXTINF:-1 tvg-name="PSL TV (360p)" tvg-logo="https://i.imgur.com/kzdRmTN.png" group-title="美国·政务",PSL TV (360p)
+https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/psl/G0262_003/playlist.m3u8
+#EXTINF:-1 tvg-name="SFGovTV" tvg-logo="https://i.imgur.com/uYXuwmV.png" group-title="美国·政务",SFGovTV
+https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_048/playlist.m3u8
+#EXTINF:-1 tvg-name="SMCTV Channel 23" tvg-logo="https://i.imgur.com/J2SKPoY.png" group-title="美国·政务",SMCTV Channel 23
+https://livestream.telvue.com/santamariactv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="SPTV (360p)" tvg-logo="https://i.imgur.com/fl8I3cg.png" group-title="美国·政务",SPTV (360p)
+https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/stpete/G0187_003/playlist.m3u8
+#EXTINF:-1 tvg-name="TV4 (United States) (360p)" tvg-logo="https://i.imgur.com/CRvQ6sF.png" group-title="美国·政务",TV4 (United States) (360p)
+https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/bullheadcity/G0860_002/playlist.m3u8
+#EXTINF:-1 tvg-name="TVSA Government Channel" tvg-logo="https://i.imgur.com/3Om5TUc.png" group-title="美国·政务",TVSA Government Channel
+https://edge-f.swagit.com/live/sanantoniotx/live-1-a/playlist.m3u8
+#EXTINF:-1 tvg-name="YouDotGov" tvg-logo="https://i.imgur.com/4Mc7baR.png" group-title="美国·政务",YouDotGov
+https://reflect-communitytv.cablecast.tv/live-3/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-name="Yuma77" tvg-logo="https://i.imgur.com/KBriwwj.png" group-title="美国·政务",Yuma77
+https://securestream10.champds.com/LIVE/YumaCoAZLIVE/YumaCoAZLIVE.m3u8
+#EXTINF:-1 tvg-name="Yuma Channel 72" tvg-logo="https://i.imgur.com/QsFBCWv.png" group-title="美国·政务",Yuma Channel 72
+https://livestream.telvue.com/yumaaz1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Yuma Channel 73" tvg-logo="https://i.imgur.com/QsFBCWv.png" group-title="美国·政务",Yuma Channel 73
+https://livestream.telvue.com/yumaaz2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8

@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Afrik Info TV" tvg-logo="https://i.imgur.com/hz2LOD8.jpeg" group-title="几内亚",Afrik Info TV
+https://kali.vdopanel.com:3119/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="Cavi TV" tvg-logo="https://i.imgur.com/kwXzUwd.png" group-title="几内亚",Cavi TV
+https://broadlio.com/hls/tv/cavi-tv.m3u8
+#EXTINF:-1 tvg-name="Espace TV" tvg-logo="https://i.imgur.com/R5tbzFI.png" group-title="几内亚",Espace TV
+https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8
+#EXTINF:-1 tvg-name="GMD TV" tvg-logo="https://i.imgur.com/RpBi6GM.png" group-title="几内亚",GMD TV
+https://srv1964792.hstgr.cloud/tv/index.m3u8
+#EXTINF:-1 tvg-name="Kaback TV" tvg-logo="https://i.imgur.com/oIe98p4.png" group-title="几内亚",Kaback TV
+https://broadlio.com/hls/tv/kaback-tv.m3u8
+#EXTINF:-1 tvg-name="Kalac TV" tvg-logo="https://i.imgur.com/FgKJiHZ.png" group-title="几内亚",Kalac TV
+https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8

@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Amarin TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/ff/Amarin_TV_2015.svg/revision/latest/scale-to-width-down/512" group-title="泰国·影视",Amarin TV
+https://live-us1.thaimomo.com/live-as/chamarin-3/playlist.m3u8
+#EXTINF:-1 tvg-name="Good Idea TV [Not 24/7]" tvg-logo="https://i.imgur.com/ETgVyTy.png" group-title="泰国·影视",Good Idea TV [Not 24/7]
+http://stream1.ai-net.net:1935/gtv1/_definst_/smil:gtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="MONO 29" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/Mono_29_Logo.png" group-title="泰国·影视",MONO 29
+https://live-us1.thaimomo.com/live-as/chmono29-2/playlist.m3u8
+#EXTINF:-1 tvg-name="World Entertainment TV 42" tvg-logo="https://i.imgur.com/03bcq49.png" group-title="泰国·影视",World Entertainment TV 42
+http://3bb.engatetv.com:25461/hstn/line/147

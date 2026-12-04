@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="ATV+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/ATV%2B_logo_2020.png" group-title="秘鲁·新闻",ATV+
+http://45.171.108.253:8888/ATV/index.m3u8
+#EXTINF:-1 tvg-name="Canal N" tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="秘鲁·新闻",Canal N
+http://190.108.91.206:9050/play/a0bd/index.m3u8
+#EXTINF:-1 tvg-name="Exitosa TV" tvg-logo="https://i.imgur.com/pu0BSB7.png" group-title="秘鲁·新闻",Exitosa TV
+http://190.93.224.42/EXITOSA/index.m3u8
+#EXTINF:-1 tvg-name="PBO" tvg-logo="https://i.imgur.com/vBpxX4S.png" group-title="秘鲁·新闻",PBO
+http://190.93.224.42/PBO/index.m3u8
+#EXTINF:-1 tvg-name="Qosqo Times" tvg-logo="https://i.imgur.com/oWJauwQ.png" group-title="秘鲁·新闻",Qosqo Times
+https://live-evg5.tv360.bitel.com.pe/bitel/qosqo/playlist.m3u8
+#EXTINF:-1 tvg-name="RPP TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/36/RPP_logo.png" group-title="秘鲁·新闻",RPP TV
+http://190.93.224.42/RPP/index.m3u8
+#EXTINF:-1 tvg-name="RSelvaTV" tvg-logo="https://i.imgur.com/DAK5ZnD.png" group-title="秘鲁·新闻",RSelvaTV
+https://live-evg11.tv360.bitel.com.pe/bitel/selvaticaSRT/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Peru Noticias" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png" group-title="秘鲁·新闻",TV Peru Noticias
+http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
+#EXTINF:-1 tvg-name="VNP" tvg-logo="https://i.imgur.com/TOnknEW.png" group-title="秘鲁·新闻",VNP
+https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8

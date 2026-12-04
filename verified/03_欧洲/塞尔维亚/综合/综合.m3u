@@ -1,0 +1,43 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Belle Amie" tvg-logo="https://i.imgur.com/tOlN5Rz.png" group-title="塞尔维亚·综合",Belle Amie
+http://93.86.254.37:52935/live/web/playlist.m3u8
+#EXTINF:-1 tvg-name="IDJ TV" tvg-logo="https://i.imgur.com/btvyrzr.png" group-title="塞尔维亚·综合",IDJ TV
+https://best-str.umn.cdn.united.cloud/stream?channel=idjhd&p=In$trum300na765ta&player=m3u8&sp=idjtv&stream=hp1400&u=idjtv
+#EXTINF:-1 tvg-name="IDJ TV" tvg-logo="https://i.imgur.com/btvyrzr.png" group-title="塞尔维亚·综合",IDJ TV
+https://best-str.umn.cdn.united.cloud/stream?stream=hp1400&sp=idjtv&u=idjtv&p=In$trum300na765ta&channel=idjhd&player=m3u8
+#EXTINF:-1 tvg-name="Kitchen TV" tvg-logo="https://i.imgur.com/WcGKc4C.png" group-title="塞尔维亚·综合",Kitchen TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://213.91.179.28:8000/play/a03n
+#EXTINF:-1 tvg-name="Kurir TV" tvg-logo="https://i.imgur.com/HBPnUD5.png" group-title="塞尔维亚·综合",Kurir TV
+https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
+#EXTINF:-1 tvg-name="Nova (Serbia)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2c/Nova_RS_2023.svg/revision/latest" group-title="塞尔维亚·综合",Nova (Serbia)
+https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&player=m3u8&sp=novas&stream=hp7000&u=novas
+#EXTINF:-1 tvg-name="Novosadska TV" tvg-logo="https://i.imgur.com/s0SCAeV.png" group-title="塞尔维亚·综合",Novosadska TV
+https://live.novosadska.tv/hls/mystream.m3u8
+#EXTINF:-1 tvg-name="RTS 1" tvg-logo="https://i.imgur.com/S1pKHSR.png" group-title="塞尔维亚·综合",RTS 1
+https://webtvstream.bhtelecom.ba/rts1.m3u8
+#EXTINF:-1 tvg-name="RTS 2" tvg-logo="https://i.imgur.com/jltAf5h.png" group-title="塞尔维亚·综合",RTS 2
+https://webtvstream.bhtelecom.ba/rts2.m3u8
+#EXTINF:-1 tvg-name="RTS Svet" tvg-logo="https://i.imgur.com/LjunOdy.png" group-title="塞尔维亚·综合",RTS Svet
+https://webtvstream.bhtelecom.ba/rts_svet.m3u8
+#EXTINF:-1 tvg-name="RTV 1" tvg-logo="https://i.imgur.com/CG44YT3.png" group-title="塞尔维亚·综合",RTV 1
+http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
+#EXTINF:-1 tvg-name="RTV 2" tvg-logo="https://i.imgur.com/skpr66t.png" group-title="塞尔维亚·综合",RTV 2
+http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
+#EXTINF:-1 tvg-name="RTV Novi Pazar" tvg-logo="https://i.imgur.com/NpyRVyC.png" group-title="塞尔维亚·综合",RTV Novi Pazar
+https://tv.rtvnp.rs/stream.m3u8
+#EXTINF:-1 tvg-name="Sandzak TV" tvg-logo="https://i.imgur.com/lm9Fgsp.png" group-title="塞尔维亚·综合",Sandzak TV
+https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8
+#EXTINF:-1 tvg-name="Sci Fi (Serbia)" tvg-logo="https://i.imgur.com/FPumwfg.png" group-title="塞尔维亚·综合",Sci Fi (Serbia)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+https://webtvstream.bhtelecom.ba/sci-fi.m3u8
+#EXTINF:-1 tvg-name="Super TV Smederevo (360p)" tvg-logo="https://i.imgur.com/IPe4ZdL.png" group-title="塞尔维亚·综合",Super TV Smederevo (360p)
+https://183.giatvcdn.com/ssh101/ssh101/televizijasuper/playlist.m3u8
+#EXTINF:-1 tvg-name="TV AS (Serbia)" tvg-logo="https://i.imgur.com/LIUtEgD.png" group-title="塞尔维亚·综合",TV AS (Serbia)
+https://stream.toobimedia.org/public/assabac.m3u8
+#EXTINF:-1 tvg-name="TV Jefimija" tvg-logo="https://i.imgur.com/0psj3fj.png" group-title="塞尔维亚·综合",TV Jefimija
+https://live.jefimija.eu/hls/stream.m3u8
+#EXTINF:-1 tvg-name="TV Panon (648p)" tvg-logo="https://i.imgur.com/9ZKA4Gx.png" group-title="塞尔维亚·综合",TV Panon (648p)
+https://stream2.nmih.hu:4102/live.m3u8
+#EXTINF:-1 tvg-name="TV Pi Kanal [Not 24/7]" tvg-logo="https://i.imgur.com/8ugnFa3.png" group-title="塞尔维亚·综合",TV Pi Kanal [Not 24/7]
+https://stream.pikanal.rs/pikanal/pgm.m3u8

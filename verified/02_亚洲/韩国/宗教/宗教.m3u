@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="BBS TV (South Korea)" tvg-logo="https://i.imgur.com/01UmXRe.png" group-title="韩国·宗教",BBS TV (South Korea)
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="BTN TV (South Korea)" tvg-logo="https://i.imgur.com/sOoS7RQ.png" group-title="韩国·宗教",BTN TV (South Korea)
+https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
+#EXTINF:-1 tvg-name="FGTV (South Korea)" tvg-logo="https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png" group-title="韩国·宗教",FGTV (South Korea)
+https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="GCN" tvg-logo="https://i.imgur.com/yzwtMOC.png" group-title="韩国·宗教",GCN
+http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="RUTC TV" tvg-logo="https://i.ibb.co/yPDhKBp/rutc-logo.jpg" group-title="韩国·宗教",RUTC TV
+http://d26sxnc75smwvh.cloudfront.net/livehttporigin/rutclive_720p2.stream/playlist.m3u8

@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Claro Sports" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="墨西哥·体育",Claro Sports
+http://45.171.64.30:6060/play/a00w/index.m3u8
+#EXTINF:-1 tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="墨西哥·体育",FOX
+http://186.33.57.100:8000/play/a1t9/index.m3u8
+#EXTINF:-1 tvg-name="FOX Central" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="墨西哥·体育",FOX Central
+http://181.78.106.127:5000/play/a009/index.m3u8
+#EXTINF:-1 tvg-name="FOX Central ElSalvador" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="墨西哥·体育",FOX Central ElSalvador
+http://186.33.57.100:8000/play/a2po/index.m3u8
+#EXTINF:-1 tvg-name="FOX Central Guatemala" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="墨西哥·体育",FOX Central Guatemala
+http://186.33.57.100:8000/play/a2on/index.m3u8
+#EXTINF:-1 tvg-name="FOX Central Nicaragua" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="墨西哥·体育",FOX Central Nicaragua
+http://186.33.57.100:8000/play/a2r5/index.m3u8
+#EXTINF:-1 tvg-name="ITV Deportes" tvg-logo="https://iili.io/J1kV1Bn.png" group-title="墨西哥·体育",ITV Deportes
+https://thm-it-roku.otteravision.com/thm/it/it.m3u8
