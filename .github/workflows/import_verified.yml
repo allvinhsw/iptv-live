@@ -1,0 +1,34 @@
+name: import-verified
+
+on:
+  push:
+    paths:
+      - .github/workflows/import_verified.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download verified snapshot
+        run: |
+          curl -fL "https://aka.doubaocdn.com/s/NQoBEzHnew" -o /tmp/verified.zip
+          rm -rf verified
+          mkdir -p verified
+          unzip -q /tmp/verified.zip -d verified
+          ls verified | head
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A verified
+          if git diff --staged --quiet; then
+            echo "no change"
+          else
+            git commit -m "import verified snapshot $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
