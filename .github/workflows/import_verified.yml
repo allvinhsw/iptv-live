@@ -16,11 +16,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download rebuilt overlay
         run: |
-          curl -fkL "https://aka.doubaocdn.com/s/HtoFTVxUNC" -o /tmp/overlay.zip
+          curl -fkL "https://aka.doubaocdn.com/s/uap3BQ9TIQ" -o /tmp/overlay.zip
           rm -rf /tmp/overlay && mkdir -p /tmp/overlay
           unzip -q /tmp/overlay.zip -d /tmp/overlay
           cp -rv /tmp/overlay/verified/. verified/
-          grep -c '#EXTINF' verified/全量.m3u
+          grep -c '#EXTINF' verified/全量.m3u verified/全量_合并分组.m3u
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
@@ -29,6 +29,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "no change"
           else
-            git commit -m "reprobe CN: cctv/weishi/local groups $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git commit -m "merge local groups variant $(date -u '+%Y-%m-%d %H:%M UTC')"
             git push
           fi
