@@ -1,0 +1,67 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="上饶新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/上饶新闻综合.png" group-title="中国·新闻",上饶新闻综合
+https://hls.quklive.com/live/play-sh-21.quklive.com/1758679893354090.m3u8?auth_key=2074041197-de7f47f4c71546efbd32c81488e7b369-0-e12da583e94c06189c5d3123f72d8270
+#EXTINF:-1 tvg-name="上饶经济旅游" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/上饶经济旅游.png" group-title="中国·财经",上饶经济旅游
+https://hls.quklive.com/live/play-sh-21.quklive.com/1758679936307088.m3u8?auth_key=2074041375-f7420661d0514d3ca7f389cb109e9562-0-beb32b269e29632e1e8d831f168de50a
+#EXTINF:-1 tvg-name="南昌新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南昌新闻综合.png" group-title="中国·新闻",南昌新闻综合
+http://121.199.48.54/live1/jxnctv.m3u8?id=jxnctv1&usign=ylrAEd0VjmOW3BhAenKV4A
+#EXTINF:-1 tvg-name="南昌新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南昌新闻综合.png" group-title="中国·新闻",南昌新闻综合
+http://121.199.48.54/live1/jxnctv.m3u8?id=jxnctv1&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="南昌新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南昌新闻综合.png" group-title="中国·新闻",南昌新闻综合
+http://121.199.48.54/live1/jxnctv.m3u8?fmt=flv&id=jxnctv1&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="南昌新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南昌新闻综合.png" group-title="中国·新闻",南昌新闻综合
+http://121.199.48.54/live1/jxnctv.m3u8?fmt=flv&id=jxnctv1&usign=ylrAEd0VjmOW3BhAenKV4A
+#EXTINF:-1 tvg-name="南昌新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南昌新闻综合.png" group-title="中国·新闻",南昌新闻综合
+http://121.199.48.54/live1/jxnctv1.m3u8?id=jxnctv1&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="新余新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新余新闻综合.png" group-title="中国·新闻",新余新闻综合
+http://175.178.86.156:8001/hls/w_MGyzT4AuoD4I3TRAoQxjGRQwg74r0M/playlist.m3u8
+#EXTINF:-1 tvg-name="江西公共农业" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" group-title="中国·政务",江西公共农业
+http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv5&usign=ylrAEd0VjmOW3BhAenKV4A
+#EXTINF:-1 tvg-name="江西公共农业" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" group-title="中国·政务",江西公共农业
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv5&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="江西公共农业" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" group-title="中国·政务",江西公共农业
+http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv5&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="江西公共农业" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" group-title="中国·政务",江西公共农业
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv5&usign=ylrAEd0VjmOW3BhAenKV4A
+#EXTINF:-1 tvg-name="江西公共农业" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" group-title="中国·政务",江西公共农业
+http://38.75.136.137:82/live2/jxtv.m3u8?id=jxtv5&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png" group-title="中国·卫视",江西卫视
+http://60.187.246.34:85/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png" group-title="中国·卫视",江西卫视
+http://116.237.170.51:7788/783847495
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png" group-title="中国·卫视",江西卫视
+https://iptv.catvod.com/catvod.php?id=jxws
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",江西卫视
+https://mursor.ottiptv.cc/mcp/jiangxi.m3u8?userid=625559087&sign=47f5568a59b00d0ffdc0637df01a46ca85b8260241388837c510f7a71658eac23c52079fe96b5463130a49c6f76f1d5ca142815c117db92fbd2efc37dbdea445a036db4b632854914f034f6b11f9&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西少儿家庭.png" group-title="中国·少儿",江西少儿家庭
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv6&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西少儿家庭.png" group-title="中国·少儿",江西少儿家庭
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv6&usign=ylrAEd0VjmOW3BhAenKV4A
+#EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西少儿家庭.png" group-title="中国·少儿",江西少儿家庭
+http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv6&usign=ylrAEd0VjmOW3BhAenKV4A
+#EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西少儿家庭.png" group-title="中国·少儿",江西少儿家庭
+http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv6&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西少儿家庭.png" group-title="中国·少儿",江西少儿家庭
+http://38.75.136.137:82/live2/jxtv.m3u8?id=jxtv6&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="江西移动电视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西移动电视.png" group-title="中国·综合",江西移动电视
+http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv8&usign=ylrAEd0VjmOW3BhAenKV4A
+#EXTINF:-1 tvg-name="江西移动电视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西移动电视.png" group-title="中国·综合",江西移动电视
+http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv8&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="江西移动电视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西移动电视.png" group-title="中国·综合",江西移动电视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv8&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="江西移动电视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西移动电视.png" group-title="中国·综合",江西移动电视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv8&usign=ylrAEd0VjmOW3BhAenKV4A
+#EXTINF:-1 tvg-name="江西移动电视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西移动电视.png" group-title="中国·综合",江西移动电视
+http://38.75.136.137:82/live2/jxtv.m3u8?id=jxtv8&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西经济生活.png" group-title="中国·财经",江西经济生活
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv3&usign=ylrAEd0VjmOW3BhAenKV4A
+#EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西经济生活.png" group-title="中国·财经",江西经济生活
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv3&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西经济生活.png" group-title="中国·财经",江西经济生活
+http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv3&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西经济生活.png" group-title="中国·财经",江西经济生活
+http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv3&usign=ylrAEd0VjmOW3BhAenKV4A
+#EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西经济生活.png" group-title="中国·财经",江西经济生活
+http://38.75.136.137:82/live2/jxtv.m3u8?id=jxtv3&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="赣州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/赣州新闻综合.png" group-title="中国·新闻",赣州新闻综合
+https://p8.vzan.com/slowlive/951727839795873617/live.m3u8?zbid=983533065&tpid=1396076621

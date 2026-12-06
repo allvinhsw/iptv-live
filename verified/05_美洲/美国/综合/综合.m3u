@@ -672,3 +672,11 @@ http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
 #EXTINF:-1 tvg-name="Yu-Gi-Oh! en espanol" tvg-logo="https://i.imgur.com/VH8RiHg.png" group-title="美国·综合",Yu-Gi-Oh! en espanol
 https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-name="4K 旅行台" group-title="美国·综合",4K 旅行台
+https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8
+#EXTINF:-1 tvg-name="壁炉氛围 4K" group-title="美国·综合",壁炉氛围 4K
+https://pb-rhq7yj8tne4rm.akamaized.net/Fireplace_4K_SONO20.m3u8
+#EXTINF:-1 tvg-name="海洋氛围 4K" group-title="美国·综合",海洋氛围 4K
+https://pb-vt93jy06rfty1.akamaized.net/SONOS45.m3u8
+#EXTINF:-1 tvg-name="壁炉氛围 4K" group-title="美国·综合",壁炉氛围 4K
+https://d21izs34d0y5tl.cloudfront.net/Fireplace_4K_SONO20.m3u8
