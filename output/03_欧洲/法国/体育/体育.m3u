@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Canal+ Sport (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/EOXnU15.png" group-title="法国·体育",Canal+ Sport (1080p) [Geo-blocked]
-http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8
 #EXTINF:-1 tvg-name="Equidia (1080p)" tvg-logo="https://i.imgur.com/QPpbRcZ.png" group-title="法国·体育",Equidia (1080p)
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
 #EXTINF:-1 tvg-name="Eurosport 1 (1080p)" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="法国·体育",Eurosport 1 (1080p)

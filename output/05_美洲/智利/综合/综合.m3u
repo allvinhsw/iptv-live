@@ -33,6 +33,8 @@ https://origin.skarnetchile.com:8081/iquiquetv-hd/index.m3u8
 https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8
 #EXTINF:-1 tvg-name="La Metro TV (1080p)" tvg-logo="https://i.imgur.com/0aoI5Zd.jpeg" group-title="智利·综合",La Metro TV (1080p)
 https://jireh-8-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="La Red (1080p)" tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="智利·综合",La Red (1080p)
+http://186.33.57.100:8000/play/a2sz/index.m3u8
 #EXTINF:-1 tvg-name="Maray TV (1080p)" tvg-logo="https://i.imgur.com/YinMA8c.png" group-title="智利·综合",Maray TV (1080p)
 https://5eaccbab48461.streamlock.net:1936/8242/ngrp:8242_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Mas Radio TV (1080p)" tvg-logo="https://cdn.m3u.cl/logo/1495_Mas_Radio_TV.png" group-title="智利·综合",Mas Radio TV (1080p)
@@ -150,8 +152,6 @@ https://video.juntostvchile.cl:8879/hls/web-jntv.m3u8
 https://v2.tustreaming.cl/lcomarcatv/index.m3u8
 #EXTINF:-1 tvg-name="La Popular TV (720p)" tvg-logo="https://i.imgur.com/AWdgMCC.png" group-title="智利·综合",La Popular TV (720p)
 https://tv.arkeo.cl:1936/enlacetv1/enlacetv1/playlist.m3u8
-#EXTINF:-1 tvg-name="La Red (720p)" tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="智利·综合",La Red (720p)
-https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8
 #EXTINF:-1 tvg-name="Lila TV Pencahue (720p)" tvg-logo="https://i.imgur.com/widaSu3.png" group-title="智利·综合",Lila TV Pencahue (720p)
 https://tv.arkeo.cl:1936/radiolila/radiolila/playlist.m3u8
 #EXTINF:-1 tvg-name="Marga Marga TV (720p)" tvg-logo="https://i.imgur.com/4cg51eE.png" group-title="智利·综合",Marga Marga TV (720p)

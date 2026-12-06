@@ -205,5 +205,11 @@ https://zecetv.ilink.ro:8088/hls/live.m3u8
 https://live77cdn2.antenaplay.ro/live2_fast/ch3/stream.m3u8
 #EXTINF:-1 tvg-name="iUmor (576p)" tvg-logo="https://assets.antenaplay.ro/2026/05/07/pB32HtJzC1i0xlH75Rb0.png" group-title="罗马尼亚·综合",iUmor (576p)
 https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36" group-title="Outdoor",Digi Animal World" tvg-logo="https://i.imgur.com/LUvGjAz.png" group-title="罗马尼亚·综合",like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36" group-title="Outdoor",Digi Animal World
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36
+https://dokagents.site/live/digianimalw/mono.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36" group-title="Undefined",Digi Life" tvg-logo="https://i.imgur.com/YhKpUkd.png" group-title="罗马尼亚·综合",like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36" group-title="Undefined",Digi Life
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36
+https://dokagents.site/live/digilife/mono.m3u8
 #EXTINF:-1 tvg-name="mditv (576i) [Not 24/7]" tvg-logo="https://mditv.ro/wp-content/uploads/2025/02/LOGO_MDITV-3.png" group-title="罗马尼亚·综合",mditv (576i) [Not 24/7]
 http://91.235.165.117:8001/play/a01p/index.m3u8

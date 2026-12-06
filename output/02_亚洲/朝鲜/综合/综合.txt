@@ -1,5 +1,8 @@
 朝鲜·综合,#genre#
 Korean Central Television (1080p) [Not 24/7],https://stream.intchoson.com/kctv/index.m3u8
+Mansudae Television (1080i) [Not 24/7],https://live.koryocdn.org/mansudae/index.m3u8
+Ryongnamsan Television (1080i) [Not 24/7],https://live.koryocdn.org/ryongnamsan/index.m3u8
+Sports Television (1080p) [Not 24/7],https://live.koryocdn.org/sports/index.m3u8
 KCTV,https://kctv.koryofront.org/stream/index.m3u8
 Ryongnamsan TV,https://kctv.koryofront.org/stream/ryongnamsan/index.m3u8
 Sat/Sun 18:00-22:00 KST)" tvg-logo="https://i.imgur.com/HvFpGeH.png" tvg-id="SportsTelevision.kp" tvg-chno="4" tvg-country="KP" group-title="North Korea",Sports Television (not 24/7, Sat/Sun 18:00-22:00 KST),https://live.koryocdn.org/sports/index.m3u8

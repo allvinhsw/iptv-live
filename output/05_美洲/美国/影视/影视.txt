@@ -1,5 +1,4 @@
 美国·影视,#genre#
-AMC (United States) (1080p) [Geo-blocked],http://41.205.93.154/AMC/index.m3u8
 AMC Latin America (1080p),http://15.204.246.24:8080/AMCHD/index.m3u8
 AMC Thrillers (1080p),https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
 AVI Rewind (1080p),http://45.70.201.81:8000/play/a010/index.m3u8
@@ -34,6 +33,7 @@ OuterSphere (1080p),https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
 Paramount Network (United States) (1080p),http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 Pure Flix TV (1080p) [Geo-blocked],https://amg01884-gac-amg01884c1-vizio-us-5495.playouts.now.amagi.tv/playlist.m3u8
 Scares by Shudder (1080p),https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-origin/out/v1/live.m3u8
+Sony Movies Latin America (1080p),https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 Star Channel Latin America (1080p),http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 Universal Cinema (1080p),http://45.167.1.138:8000/play/a06m
 Warner Channel (1080p),https://cdnbarinas.tvzamora.com/warner/index.m3u8
@@ -73,7 +73,6 @@ Runtime (720p),https://jmp2.uk/plu-6086d3f420fc8500075f8dbf.m3u8
 Runtime Espanol (720p),https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
 SYFY (720p),http://23.237.104.106:8080/USA_SYFY/index.m3u8
 Sony Movies (United States) (720p),https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
-Sony Movies Latin America (720p),http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 Star Action (720p),http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 TCM (720p) [Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 TCM West (720p) [Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8

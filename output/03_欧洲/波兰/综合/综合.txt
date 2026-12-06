@@ -24,7 +24,7 @@ NewTV (1080p),https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8
 Nowa TV (1080p),http://92.114.85.87:8001/play/a013/index.m3u8
 PanerexTV (1080p),https://owncast.rudd-adhara.ts.net/hls/stream.m3u8
 Polsat 2 (1080p),http://57.128.210.196:8080/208/index.m3u8
-Polsat (1080p) [Geo-blocked],https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd
+Polsat (1080p),http://46.149.222.219:18002/polsathd
 Polsat Games HD (1080p),http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10209.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ=
 Polsat Music (1080p),http://92.114.85.87:8001/play/a00z/index.m3u8
 Polsat News 2 (1080p) [Geo-blocked],https://cdn-s-lb2.pluscdn.pl/lv/1533809/392/dash/3de17d4a/live.mpd
@@ -50,6 +50,7 @@ Stars TV (1080p),http://92.114.85.87:8001/play/a00o/index.m3u8
 Super Express TV (1080p),https://prx-y5cf8.mediatool.tv/playout/sepl-abr67/index.m3u8
 TBN Polska (1080p),https://prx-y5cf8.mediatool.tv/playout/tbn-abr67/index.m3u8
 TOP Barca (1080p),https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
+TV4 (Poland) (1080p),http://46.149.222.219:18002/tv4hd
 TV4 (Poland) (1080p) [Geo-blocked],https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd
 TV6 (Poland) (1080p),http://57.128.210.196:8080/160/index.m3u8
 TV Puls (1080p),https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8

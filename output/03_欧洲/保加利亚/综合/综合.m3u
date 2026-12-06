@@ -45,6 +45,8 @@ https://hc1.hopetv.bg/live/hopetv_all.smil/playlist.m3u8
 https://old.rn-tv.com/k0/stream.m3u8
 #EXTINF:-1 tvg-name="Light Channel (Bulgaria) (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/S3Fbf8T.png" group-title="保加利亚·综合",Light Channel (Bulgaria) (480p) [Not 24/7]
 https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8
+#EXTINF:-1 tvg-name="Max One" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/74/Logo_of_MAXOne.png" group-title="保加利亚·综合",Max One
+http://92.247.25.42:11175/
 #EXTINF:-1 tvg-name="RMTV (288p)" tvg-logo="https://rmtv.bg/img/logo.png" group-title="保加利亚·综合",RMTV (288p)
 https://transcoder1.bitcare.eu/streaming/rimextv/rmtv.m3u8
 #EXTINF:-1 tvg-name="TV1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/64/Tv1-new.png" group-title="保加利亚·综合",TV1

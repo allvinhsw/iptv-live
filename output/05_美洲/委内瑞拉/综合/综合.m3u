@@ -6,6 +6,8 @@ https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8
 #EXTINF:-1 tvg-name="Conexion TV (1080p)" tvg-logo="https://intervenhosting.net/roku/conexiontv/conexiontv1.png" group-title="委内瑞拉·综合",Conexion TV (1080p)
 https://stream.conexion.com.ve:3468/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="IVC Panregional (1080p)" tvg-logo="https://i.imgur.com/HyXYR2o.png" group-title="委内瑞拉·综合",IVC Panregional (1080p)
+http://186.33.57.100:8000/play/a25t/index.m3u8
 #EXTINF:-1 tvg-name="Latina TV (1080p)" tvg-logo="https://i0.wp.com/latinamedios.com/wp-content/uploads/2023/03/LOGO-LATINA-TV-H-500.png?w=500&ssl=1" group-title="委内瑞拉·综合",Latina TV (1080p)
 https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
 #EXTINF:-1 tvg-name="MAX Anime (1080p)" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="委内瑞拉·综合",MAX Anime (1080p)

@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="LaPuraCrema Television (1080p)" tvg-logo="https://i.imgur.com/EJf1eRt.png" group-title="委内瑞拉·音乐",LaPuraCrema Television (1080p)
+https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
 #EXTINF:-1 tvg-name="BTA TV (720p)" tvg-logo="https://i.imgur.com/vygOosC.png" group-title="委内瑞拉·音乐",BTA TV (720p)
 https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
 #EXTINF:-1 tvg-name="ShowVen TV (720p)" tvg-logo="https://i.imgur.com/AJIN8Dc.png" group-title="委内瑞拉·音乐",ShowVen TV (720p)
@@ -7,7 +9,5 @@ https://cdnbarinas.tvzamora.com/showven/index.m3u8
 https://vcp.myplaytv.com/italianissimo/italianissimo/playlist.m3u8
 #EXTINF:-1 tvg-name="KandelaTV (480p)" tvg-logo="https://i.imgur.com/cCFxyIp.jpg" group-title="委内瑞拉·音乐",KandelaTV (480p)
 https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8
-#EXTINF:-1 tvg-name="LaPuraCrema Television" tvg-logo="https://i.imgur.com/EJf1eRt.png" group-title="委内瑞拉·音乐",LaPuraCrema Television
-https://streamlov.alsolnet.com/lapuracrema/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Oxigeno TV (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/n3PweBQ.png" group-title="委内瑞拉·音乐",Oxigeno TV (360p) [Not 24/7]
 https://vcp.myplaytv.com/oxigenotv/oxigenotv/playlist.m3u8
