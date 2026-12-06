@@ -1,69 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png" group-title="中国·卫视",山西卫视
-http://58.56.162.102:4466/newlive/live/hls/32/live.m3u8
-#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png" group-title="中国·卫视",山西卫视
-http://121.199.48.54/live1/sxtv.m3u8?id=sxws&usign=ylrAEd0VjmOW3BhAenKV4A@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png" group-title="中国·卫视",山西卫视
-http://121.199.48.54/live1/tidenew.m3u8?id=sxws&usign=ylrAEd0VjmOW3BhAenKV4A@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/山西卫视.png" group-title="中国·卫视",山西卫视
-http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8
-#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png" group-title="中国·卫视",山西卫视
-http://120.76.248.139/live/bfgd/4200000109.m3u8
-#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png" group-title="中国·卫视",山西卫视
-https://iptv.catvod.com/catvod.php?id=sxiws
-#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",山西卫视
-https://mursor.ottiptv.cc/mcp/shanxi.m3u8?userid=625559087&sign=b3e1e2a37904b5110afe95905ea8f57c3b4243f5bf066c72e6ddc1bdf27ba67dfaccd677812d4d65f8d4276dbee349f744d66c04edeae1ad85ba3ed6788bfc5f1560b2a7683fc3234429e4fa98&auth_token=b53cabde7cf057c80eee65d5c77f0978
-#EXTINF:-1 tvg-name="山西影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西影视.png" group-title="中国·影视",山西影视
+#EXTINF:-1 tvg-name="山西影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西影视.png" group-title="中国·山西",山西影视
 http://113.26.251.182:8009/hls/21/index.m3u8
-#EXTINF:-1 tvg-name="山西影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西影视.png" group-title="中国·影视",山西影视
-http://121.199.48.54/live1/sxtv.m3u8?id=sxys&usign=ylrAEd0VjmOW3BhAenKV4A@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西影视.png" group-title="中国·影视",山西影视
-http://121.199.48.54/live1/tidenew.m3u8?id=sxys&usign=RQiVVfkIk8PBCWkMxuOnmg@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西影视.png" group-title="中国·影视",山西影视
-http://121.199.48.54/live1/tidenew.m3u8?id=sxys&usign=ylrAEd0VjmOW3BhAenKV4A@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西影视.png" group-title="中国·影视",山西影视
-http://121.199.48.54/live1/sxtv.m3u8?id=sxys&usign=RQiVVfkIk8PBCWkMxuOnmg@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西影视.png" group-title="中国·影视",山西影视
-http://38.75.136.137:82/live2/sxy.m3u8?id=sxys&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="山西影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西影视.png" group-title="中国·影视",山西影视
-http://38.75.136.137:82/live2/sxy.m3u8?id=sxys&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西文体生活.png" group-title="中国·生活",山西文体生活
+#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西文体生活.png" group-title="中国·山西",山西文体生活
 http://113.26.251.182:8009/hls/23/index.m3u8
-#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西文体生活.png" group-title="中国·生活",山西文体生活
-http://121.199.48.54/live1/sxtv.m3u8?id=sxgg&usign=ylrAEd0VjmOW3BhAenKV4A@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西文体生活.png" group-title="中国·生活",山西文体生活
-http://121.199.48.54/live1/sxtv.m3u8?id=sxgg&usign=RQiVVfkIk8PBCWkMxuOnmg@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西文体生活.png" group-title="中国·生活",山西文体生活
-http://121.199.48.54/live1/tidenew.m3u8?id=sxgg&usign=ylrAEd0VjmOW3BhAenKV4A@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西文体生活.png" group-title="中国·生活",山西文体生活
-http://121.199.48.54/live1/tidenew.m3u8?id=sxgg&usign=RQiVVfkIk8PBCWkMxuOnmg@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西社会与法治.png" group-title="中国·综合",山西社会与法治
-http://121.199.48.54/live1/sxtv.m3u8?id=sxkj&usign=ylrAEd0VjmOW3BhAenKV4A@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西社会与法治.png" group-title="中国·综合",山西社会与法治
+#EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西社会与法治.png" group-title="中国·山西",山西社会与法治
 http://113.26.251.182:8009/hls/22/index.m3u8
-#EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西社会与法治.png" group-title="中国·综合",山西社会与法治
-http://121.199.48.54/live1/tidenew.m3u8?id=sxkj&usign=ylrAEd0VjmOW3BhAenKV4A@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西社会与法治.png" group-title="中国·综合",山西社会与法治
-http://121.199.48.54/live1/tidenew.m3u8?id=sxkj&usign=RQiVVfkIk8PBCWkMxuOnmg@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西社会与法治.png" group-title="中国·综合",山西社会与法治
-http://121.199.48.54/live1/sxtv.m3u8?id=sxkj&usign=RQiVVfkIk8PBCWkMxuOnmg@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西社会与法治.png" group-title="中国·综合",山西社会与法治
-http://38.75.136.137:82/live2/sxy.m3u8?id=sxkj&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="山西经济与科教" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西经济与科教.png" group-title="中国·财经",山西经济与科教
-http://121.199.48.54/live1/tidenew.m3u8?id=sxjj&usign=RQiVVfkIk8PBCWkMxuOnmg@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西经济与科教" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西经济与科教.png" group-title="中国·财经",山西经济与科教
-http://121.199.48.54/live1/tidenew.m3u8?id=sxjj&usign=ylrAEd0VjmOW3BhAenKV4A@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西经济与科教" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西经济与科教.png" group-title="中国·财经",山西经济与科教
-http://121.199.48.54/live1/sxtv.m3u8?id=sxjj&usign=ylrAEd0VjmOW3BhAenKV4A@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西经济与科教" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西经济与科教.png" group-title="中国·财经",山西经济与科教
-http://121.199.48.54/live1/sxtv.m3u8?id=sxjj&usign=RQiVVfkIk8PBCWkMxuOnmg@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西经济与科教" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西经济与科教.png" group-title="中国·财经",山西经济与科教
-http://38.75.136.137:82/live2/sxy.m3u8?id=sxjj&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="运城新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/运城新闻综合.png" group-title="中国·新闻",运城新闻综合
-http://121.199.48.54/live1/sxtv.m3u8?id=sxyctv1&usign=RQiVVfkIk8PBCWkMxuOnmg@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="运城新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/运城新闻综合.png" group-title="中国·新闻",运城新闻综合
-http://121.199.48.54/live1/sxtv.m3u8?id=sxyctv1&usign=ylrAEd0VjmOW3BhAenKV4A@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="长治新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/长治新闻综合.png" group-title="中国·新闻",长治新闻综合
-http://121.199.48.54/live1/sxtv.m3u8?id=sxcztv1&usign=ylrAEd0VjmOW3BhAenKV4A@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="长治新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/长治新闻综合.png" group-title="中国·新闻",长治新闻综合
-http://121.199.48.54/live1/sxtv.m3u8?id=sxcztv1&usign=RQiVVfkIk8PBCWkMxuOnmg@@User-Agent=Mozilla/5.0@@

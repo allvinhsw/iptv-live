@@ -1,73 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="周口新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/周口新闻综合.png" group-title="中国·新闻",周口新闻综合
-http://121.199.48.54/live1/hatv.m3u8?id=hazktv1&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="周口新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/周口新闻综合.png" group-title="中国·新闻",周口新闻综合
-http://121.199.48.54/live1/hatv.m3u8?id=hazktv1&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="开封新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/开封新闻综合.png" group-title="中国·新闻",开封新闻综合
-http://121.199.48.54/live1/hatv.m3u8?id=hakftv1&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="开封新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/开封新闻综合.png" group-title="中国·新闻",开封新闻综合
-http://121.199.48.54/live1/hatv.m3u8?id=hakftv1&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="中国·卫视",河南卫视
-http://27.129.145.110:4433/hls/33/index.m3u8
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="中国·卫视",河南卫视
-http://58.57.40.22:9901/tsfile/live/1048_1.m3u8
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="中国·卫视",河南卫视
-http://61.136.172.236:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="中国·卫视",河南卫视
-http://61.136.172.236:9901/tsfile/live/0139_1.m3u8
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="中国·卫视",河南卫视
-http://124.90.45.52:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="中国·卫视",河南卫视
-http://183.11.239.36:808/hls/51/index.m3u8
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="中国·卫视",河南卫视
-http://120.237.39.10:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="中国·卫视",河南卫视
-http://116.237.170.51:7788/790187291
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/河南卫视.png" group-title="中国·卫视",河南卫视
-http://satellitepull.cnr.cn/live/wxhnws/playlist.m3u8
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="中国·卫视",河南卫视
-http://104.152.209.49:8181/720p/haws.m3u8
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="中国·卫视",河南卫视
-https://iptv.catvod.com/catvod.php?id=hnws
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",河南卫视
-https://mursor.ottiptv.cc/mcp/henan.m3u8?userid=625559087&sign=b97f736cac18cac7c21d31aa21919c57e0cf011e248129a0b82135c6402b7447d0ffbc6cc029eb650e9a5f8112bd41d6dab60d386bf199d31b737df01d3c6d3896f98218655317d1b1066574&auth_token=b53cabde7cf057c80eee65d5c77f0978
-#EXTINF:-1 tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="中国·综合",河南民生
-http://39.165.39.49:85/tsfile/live/1109_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="中国·综合",河南民生
-http://222.89.19.132:808/hls/18/index.m3u8
-#EXTINF:-1 tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="中国·综合",河南民生
-http://121.199.48.54/live1/hatv.m3u8?id=hatv3&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="中国·综合",河南民生
-http://121.199.48.54/live1/hatv.m3u8?id=hatv3&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="中国·综合",河南民生
+#EXTINF:-1 tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="中国·河南",河南民生
 http://123.207.224.130:123/henan/henan.php?id=hnms
-#EXTINF:-1 tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="中国·综合",河南都市
-http://39.165.39.49:85/tsfile/live/1106_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="中国·综合",河南都市
-http://121.199.48.54/live1/hatv.m3u8?id=hatv2&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="中国·综合",河南都市
-http://222.89.19.132:808/hls/17/index.m3u8
-#EXTINF:-1 tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="中国·综合",河南都市
-http://121.199.48.54/live1/hatv.m3u8?id=hatv2&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="中国·综合",河南都市
-http://zzssw01.55555.io:9901/tsfile/live/1002_1.m3u8
-#EXTINF:-1 tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="中国·综合",河南都市
+#EXTINF:-1 tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="中国·河南",河南民生
+http://222.89.19.132:808/hls/18/index.m3u8
+#EXTINF:-1 tvg-name="河南民生" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南民生.png" group-title="中国·河南",河南民生
+http://39.165.39.49:85/tsfile/live/1109_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="中国·河南",河南都市
 http://123.207.224.130:123/henan/henan.php?id=hnds
-#EXTINF:-1 tvg-name="洛阳综合频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/洛阳综合频道.png" group-title="中国·综合",洛阳综合频道
-http://121.199.48.54/live1/hatv.m3u8?id=halytv1&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="洛阳综合频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/洛阳综合频道.png" group-title="中国·综合",洛阳综合频道
-http://121.199.48.54/live1/hatv.m3u8?id=halytv1&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="济源电视一套" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/济源电视一套.png" group-title="中国·综合",济源电视一套
-http://121.199.48.54/live1/hatv.m3u8?id=hajytv1&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="济源电视一套" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/济源电视一套.png" group-title="中国·综合",济源电视一套
-http://121.199.48.54/live1/hatv.m3u8?id=hajytv1&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="濮阳公共频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/濮阳公共频道.png" group-title="中国·政务",濮阳公共频道
-http://121.199.48.54/live1/ady.m3u8?id=hapytv2&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="焦作综合频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/焦作综合频道.png" group-title="中国·综合",焦作综合频道
-http://121.199.48.54/live1/hatv.m3u8?id=hajztv1&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="焦作综合频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/焦作综合频道.png" group-title="中国·综合",焦作综合频道
-http://121.199.48.54/live1/hatv.m3u8?id=hajztv1&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="鹤壁综合频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/鹤壁综合频道.png" group-title="中国·综合",鹤壁综合频道
-http://121.199.48.54/live1/hatv.m3u8?id=hahbtv1&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="鹤壁综合频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/鹤壁综合频道.png" group-title="中国·综合",鹤壁综合频道
-http://121.199.48.54/live1/hatv.m3u8?id=hahbtv1&usign=RQiVVfkIk8PBCWkMxuOnmg
+#EXTINF:-1 tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="中国·河南",河南都市
+http://222.89.19.132:808/hls/17/index.m3u8
+#EXTINF:-1 tvg-name="河南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南都市.png" group-title="中国·河南",河南都市
+http://39.165.39.49:85/tsfile/live/1106_1.m3u8?key=txiptv&playlive=0&authid=0

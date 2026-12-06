@@ -1,27 +1,2 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png" group-title="中国·卫视",宁夏卫视
-http://222.71.55.147:85/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png" group-title="中国·卫视",宁夏卫视
-http://222.71.55.147:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png" group-title="中国·卫视",宁夏卫视
-http://116.237.170.51:7788/738910535
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://live.fanmingming.com/tv/宁夏卫视.png" group-title="中国·卫视",宁夏卫视
-https://hls.ningxiahuangheyun.com/live/nxws1M.m3u8
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png" group-title="中国·卫视",宁夏卫视
-http://204.12.221.218:8181/3m1080p/nxws.m3u8
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png" group-title="中国·卫视",宁夏卫视
-https://iptv.catvod.com/catvod.php?id=nxws
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",宁夏卫视
-https://mursor.ottiptv.cc/mcp/ningxia.m3u8?userid=625559087&sign=4da0156707e3dc5a5fa1f641d1c32367c3f09003f1d1cfb401d7345355536c085e9976392d2757d3021b6ee23efadf0d791de167c7eadbc3c66d1a13b094515adddf03ed5a306d0666b78ffbe37d&auth_token=b53cabde7cf057c80eee65d5c77f0978
-#EXTINF:-1 tvg-name="银川公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/银川公共.png" group-title="中国·政务",银川公共
-http://121.199.48.54/live1/qklive.m3u8?id=nxycgg&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="银川公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/银川公共.png" group-title="中国·政务",银川公共
-http://121.199.48.54/live1/qklive.m3u8?id=nxycgg&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="银川文体" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/银川文体.png" group-title="中国·综合",银川文体
-http://121.199.48.54/live1/qklive.m3u8?id=nxycwt&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="银川文体" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/银川文体.png" group-title="中国·综合",银川文体
-http://121.199.48.54/live1/qklive.m3u8?id=nxycwt&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="银川生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/银川生活.png" group-title="中国·生活",银川生活
-http://121.199.48.54/live1/qklive.m3u8?id=nxycsh&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="银川生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/银川生活.png" group-title="中国·生活",银川生活
-http://121.199.48.54/live1/qklive.m3u8?id=nxycsh&usign=ylrAEd0VjmOW3BhAenKV4A
+# 暂无实测可用本地线路，卫视请见 中国·卫视

@@ -1,33 +1,3 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="天津" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津.png" group-title="中国·综合",天津
+#EXTINF:-1 tvg-name="天津" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津.png" group-title="中国·天津",天津
 https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8
-#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津卫视.png" group-title="中国·卫视",天津卫视
-http://38.75.136.137:98/gslb/dsdqca/tjwshd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津卫视.png" group-title="中国·卫视",天津卫视
-https://iptv.catvod.com/catvod.php?id=tjws
-#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",天津卫视
-https://mursor.ottiptv.cc/mcp/tianjing.m3u8?userid=625559087&sign=e85c611a9c7f52f5d6e99df0f9a4f99da51b92d2c2a20488c8965dddc9a4986e367d8511e3423ff2e98ef38394ba5e3e11d2195618ac8d4a2df7223db4f8398e464690fc61c94630ac5739ee5edbbb&auth_token=b53cabde7cf057c80eee65d5c77f0978
-#EXTINF:-1 tvg-name="天津文艺" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津文艺.png" group-title="中国·综合",天津文艺
-http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv2&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="天津文艺" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津文艺.png" group-title="中国·综合",天津文艺
-http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv2&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="天津文艺" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津文艺.png" group-title="中国·综合",天津文艺
-http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv2&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="天津文艺" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津文艺.png" group-title="中国·综合",天津文艺
-http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv2&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" group-title="中国·新闻",天津新闻
-http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv1&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" group-title="中国·新闻",天津新闻
-http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv1&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" group-title="中国·新闻",天津新闻
-http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv1&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" group-title="中国·新闻",天津新闻
-http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv1&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="天津都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" group-title="中国·综合",天津都市
-http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv4&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="天津都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" group-title="中国·综合",天津都市
-http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv4&usign=ylrAEd0VjmOW3BhAenKV4A
-#EXTINF:-1 tvg-name="天津都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" group-title="中国·综合",天津都市
-http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv4&usign=RQiVVfkIk8PBCWkMxuOnmg
-#EXTINF:-1 tvg-name="天津都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" group-title="中国·综合",天津都市
-http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv4&usign=RQiVVfkIk8PBCWkMxuOnmg
