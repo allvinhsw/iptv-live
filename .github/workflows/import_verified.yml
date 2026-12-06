@@ -14,12 +14,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download verified snapshot
+      - name: Download 4K overlay
         run: |
-          curl -fL "https://aka.doubaocdn.com/s/NQoBEzHnew" -o /tmp/verified.zip
-          rm -rf verified
-          mkdir -p verified
-          unzip -q /tmp/verified.zip -d verified
+          curl -fL "https://aka.doubaocdn.com/s/mQxLp1RVYV" -o /tmp/overlay.zip
+          rm -rf /tmp/overlay && mkdir -p /tmp/overlay
+          unzip -q /tmp/overlay.zip -d /tmp/overlay
+          cp -rv /tmp/overlay/. verified/
           ls verified | head
       - name: Commit
         run: |
@@ -29,6 +29,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "no change"
           else
-            git commit -m "import verified snapshot $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git commit -m "merge 4K lines + province lists $(date -u '+%Y-%m-%d %H:%M UTC')"
             git push
           fi
