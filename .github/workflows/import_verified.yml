@@ -19,7 +19,7 @@ jobs:
           curl -fkL "https://aka.doubaocdn.com/s/hHapho2HVJ" -o /tmp/overlay.zip
           rm -rf /tmp/overlay && mkdir -p /tmp/overlay
           unzip -q /tmp/overlay.zip -d /tmp/overlay
-          cp -rv /tmp/overlay/. verified/
+          cp -rv /tmp/overlay/verified/. verified/
           grep -c '#EXTINF' verified/全量.m3u
       - name: Commit
         run: |
