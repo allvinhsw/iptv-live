@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download rebuilt overlay
         run: |
-          curl -fkL "https://aka.doubaocdn.com/s/jrWlwpHZec" -o /tmp/overlay.zip
+          curl -fkL "https://aka.doubaocdn.com/s/qKyIbOY7Gk" -o /tmp/overlay.zip
           rm -rf /tmp/overlay && mkdir -p /tmp/overlay
           unzip -q /tmp/overlay.zip -d /tmp/overlay
           cp -rv /tmp/overlay/verified/. verified/
@@ -29,6 +29,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "no change"
           else
-            git commit -m "speed-first ordering $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git commit -m "strict 16:9 full-frame first $(date -u '+%Y-%m-%d %H:%M UTC')"
             git push
           fi
