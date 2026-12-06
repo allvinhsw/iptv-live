@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download rebuilt overlay
         run: |
-          curl -fL "https://aka.doubaocdn.com/s/hHapho2HVJ" -o /tmp/overlay.zip
+          curl -fkL "https://aka.doubaocdn.com/s/hHapho2HVJ" -o /tmp/overlay.zip
           rm -rf /tmp/overlay && mkdir -p /tmp/overlay
           unzip -q /tmp/overlay.zip -d /tmp/overlay
           cp -rv /tmp/overlay/. verified/
