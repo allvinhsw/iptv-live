@@ -14,9 +14,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download 4K overlay
+      - name: Download rebuilt overlay
         run: |
-          curl -fL "https://aka.doubaocdn.com/s/mQxLp1RVYV" -o /tmp/overlay.zip
+          curl -fL "https://aka.doubaocdn.com/s/K4jIMPALWw" -o /tmp/overlay.zip
           rm -rf /tmp/overlay && mkdir -p /tmp/overlay
           unzip -q /tmp/overlay.zip -d /tmp/overlay
           cp -rv /tmp/overlay/. verified/
@@ -29,6 +29,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "no change"
           else
-            git commit -m "merge 4K lines + province lists $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git commit -m "reprobe CN: full CCTV + province groups $(date -u '+%Y-%m-%d %H:%M UTC')"
             git push
           fi
