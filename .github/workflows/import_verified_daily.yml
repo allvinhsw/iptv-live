@@ -1,0 +1,34 @@
+name: import-verified-daily
+
+on:
+  push:
+    paths:
+      - .github/workflows/import_verified_daily.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download rebuilt overlay
+        run: |
+          curl -fkL "https://aka.doubaocdn.com/s/xJJ1yg7Ds0" -o /tmp/overlay.zip
+          rm -rf /tmp/overlay && mkdir -p /tmp/overlay
+          unzip -q /tmp/overlay.zip -d /tmp/overlay
+          cp -rv /tmp/overlay/verified/. verified/
+          grep -c '#EXTINF' verified/全量.m3u
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A verified
+          if git diff --staged --quiet; then
+            echo "no change"
+          else
+            git commit -m "daily reprobe CN+world 2026-12-07"
+            git push
+          fi
