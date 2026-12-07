@@ -5191,6 +5191,10 @@ https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 http://183.11.239.36:808/hls/73/index.m3u8
 #EXTINF:-1 tvg-name="央视文化精品" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%A4%AE%E8%A7%86%E6%96%87%E5%8C%96%E7%B2%BE%E5%93%81.png" group-title="其他频道/综合",央视文化精品
 http://183.11.239.36:808/hls/97/index.m3u8
+#EXTINF:-1 tvg-name="咪咕体育2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%92%AA%E5%92%95%E4%BD%93%E8%82%B22.png" group-title="其他频道/咪咕体育",咪咕体育2
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221230373/index.m3u8
+#EXTINF:-1 tvg-name="咪咕体育4K" tvg-logo="" group-title="其他频道/咪咕体育",咪咕体育4K
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221230352/index.m3u8
 #EXTINF:-1 tvg-name="CNNj" tvg-logo="" group-title="日本/新闻",CNNj
 http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
 #EXTINF:-1 tvg-name="NHK WORLD JAPAN" tvg-logo="" group-title="日本/新闻",NHK WORLD JAPAN

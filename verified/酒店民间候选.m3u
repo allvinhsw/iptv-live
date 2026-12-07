@@ -1,0 +1,447 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="BRTV北京卫视" group-title="卫视频道",BRTV北京卫视
+http://go.bkpcp.top/mg/bjws
+#EXTINF:-1 tvg-name="BRTV北京卫视" group-title="卫视频道",BRTV北京卫视
+http://ivi.bupt.edu.cn/hls/btv1.m3u8
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视频道",CCTV-1
+http://183.162.205.235:4022/rtp/238.1.78.166:7200
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视频道",CCTV-1
+http://36.7.150.152:4022/rtp/238.1.78.166:7200
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视频道",CCTV-10
+http://183.162.205.235:4022/rtp/238.1.78.241:7800
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视频道",CCTV-10
+http://36.7.150.152:4022/rtp/238.1.78.241:7800
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视频道",CCTV-11
+http://183.162.205.235:4022/rtp/238.1.78.206:7502
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视频道",CCTV-11
+http://36.7.150.152:4022/rtp/238.1.78.206:7502
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视频道",CCTV-12
+http://183.162.205.235:4022/rtp/238.1.78.242:7808
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视频道",CCTV-12
+http://36.7.150.152:4022/rtp/238.1.78.242:7808
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视频道",CCTV-13
+http://183.162.205.235:4022/rtp/238.1.79.35:4392
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视频道",CCTV-13
+http://36.7.150.152:4022/rtp/238.1.79.35:4392
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视频道",CCTV-14
+http://183.162.205.235:4022/rtp/238.1.78.243:7816
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视频道",CCTV-14
+http://36.7.150.152:4022/rtp/238.1.78.243:7816
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视频道",CCTV-15
+http://183.162.205.235:4022/rtp/238.1.78.222:7648
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视频道",CCTV-15
+http://36.7.150.152:4022/rtp/238.1.78.222:7648
+#EXTINF:-1 tvg-name="CCTV-16" group-title="央视频道",CCTV-16
+http://183.162.205.235:4022/rtp/238.1.78.138:6976
+#EXTINF:-1 tvg-name="CCTV-16" group-title="央视频道",CCTV-16
+http://36.7.150.152:4022/rtp/238.1.78.138:6976
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视频道",CCTV-17
+http://183.162.205.235:4022/rtp/238.1.78.178:7296
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视频道",CCTV-17
+http://36.7.150.152:4022/rtp/238.1.78.178:7296
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视频道",CCTV-2
+http://183.162.205.235:4022/rtp/238.1.78.235:7752
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视频道",CCTV-2
+http://36.7.150.152:4022/rtp/238.1.78.235:7752
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视频道",CCTV-3
+http://183.162.205.235:4022/rtp/238.1.78.170:7232
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视频道",CCTV-3
+http://36.7.150.152:4022/rtp/238.1.78.170:7232
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视频道",CCTV-4
+http://183.162.205.235:4022/rtp/238.1.78.236:7760
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视频道",CCTV-4
+http://36.7.150.152:4022/rtp/238.1.78.236:7760
+#EXTINF:-1 tvg-name="CCTV-4K" group-title="央视频道",CCTV-4K
+http://183.162.205.235:4022/rtp/238.1.79.23:4296
+#EXTINF:-1 tvg-name="CCTV-4K" group-title="央视频道",CCTV-4K
+http://36.7.150.152:4022/rtp/238.1.79.23:4296
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视频道",CCTV-5
+http://183.162.205.235:4022/rtp/238.1.78.171:7240
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视频道",CCTV-5
+http://36.7.150.152:4022/rtp/238.1.78.171:7240
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视频道",CCTV-5+
+http://183.162.205.235:4022/rtp/238.1.78.237:7768
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视频道",CCTV-5+
+http://36.7.150.152:4022/rtp/238.1.78.237:7768
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视频道",CCTV-6
+http://183.162.205.235:4022/rtp/238.1.78.172:7248
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视频道",CCTV-6
+http://36.7.150.152:4022/rtp/238.1.78.172:7248
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视频道",CCTV-7
+http://183.162.205.235:4022/rtp/238.1.78.239:7784
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视频道",CCTV-7
+http://36.7.150.152:4022/rtp/238.1.78.239:7784
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视频道",CCTV-8
+http://183.162.205.235:4022/rtp/238.1.78.173:7256
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视频道",CCTV-8
+http://36.7.150.152:4022/rtp/238.1.78.173:7256
+#EXTINF:-1 tvg-name="CCTV-8K" group-title="央视频道",CCTV-8K
+http://107.150.60.122/live/cctv8k.m3u8
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视频道",CCTV-9
+http://183.162.205.235:4022/rtp/238.1.78.240:7792
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视频道",CCTV-9
+http://36.7.150.152:4022/rtp/238.1.78.240:7792
+#EXTINF:-1 tvg-name="CCTV1" group-title="央视频道",CCTV1
+http://112.123.243.37:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV1" group-title="央视频道",CCTV1
+http://112.27.5.218:9901/tsfile/live/faacts/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV10" group-title="央视频道",CCTV10
+http://112.123.243.37:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV10" group-title="央视频道",CCTV10
+http://112.27.5.218:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV11" group-title="央视频道",CCTV11
+http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV11" group-title="央视频道",CCTV11
+http://112.27.5.218:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV112" group-title="央视频道",CCTV112
+http://218.13.14.6:60050/tsfile/live/1011_1.m3u8
+#EXTINF:-1 tvg-name="CCTV12" group-title="央视频道",CCTV12
+http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV12" group-title="央视频道",CCTV12
+http://112.27.5.218:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV13" group-title="央视频道",CCTV13
+http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV13" group-title="央视频道",CCTV13
+http://112.27.5.218:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV132" group-title="央视频道",CCTV132
+http://218.13.14.6:60050/tsfile/live/1013_1.m3u8
+#EXTINF:-1 tvg-name="CCTV14" group-title="央视频道",CCTV14
+http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV14" group-title="央视频道",CCTV14
+http://112.27.5.218:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV142" group-title="央视频道",CCTV142
+http://218.13.14.6:60050/tsfile/live/1014_1.m3u8
+#EXTINF:-1 tvg-name="CCTV15" group-title="央视频道",CCTV15
+http://112.123.243.37:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV15" group-title="央视频道",CCTV15
+http://112.27.5.218:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV152" group-title="央视频道",CCTV152
+http://218.13.14.6:60050/tsfile/live/1015_1.m3u8
+#EXTINF:-1 tvg-name="CCTV16" group-title="央视频道",CCTV16
+http://1.83.156.17:8888/rtp/239.111.205.133:5140
+#EXTINF:-1 tvg-name="CCTV16" group-title="央视频道",CCTV16
+http://1.83.156.17:8888/rtp/239.111.205.134:5140
+#EXTINF:-1 tvg-name="CCTV17" group-title="央视频道",CCTV17
+http://112.27.5.218:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV17" group-title="央视频道",CCTV17
+http://1.83.156.17:8888/rtp/239.112.205.211:5140#http://1.83.156.17:8888/rtp/239.109.205.88:8640
+#EXTINF:-1 tvg-name="CCTV2" group-title="央视频道",CCTV2
+http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV2" group-title="央视频道",CCTV2
+http://112.27.5.218:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV3" group-title="央视频道",CCTV3
+http://112.123.243.37:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV3" group-title="央视频道",CCTV3
+http://112.27.5.218:9901/tsfile/live/faacts/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV32" group-title="央视频道",CCTV32
+http://218.13.14.6:60050/tsfile/live/1003_1.m3u8
+#EXTINF:-1 tvg-name="CCTV4" group-title="央视频道",CCTV4
+http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV4" group-title="央视频道",CCTV4
+http://112.27.5.218:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV4K" group-title="央视频道",CCTV4K
+http://1.83.156.17:8888/rtp/239.111.205.40:5140#http://1.83.156.17:8888/rtp/239.109.205.192:9608#http://1.83.156.17:8888/rtp/239.111.205.38:5140
+#EXTINF:-1 tvg-name="CCTV4K" group-title="央视频道",CCTV4K
+http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="CCTV5" group-title="央视频道",CCTV5
+http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV5" group-title="央视频道",CCTV5
+http://112.27.5.218:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV5+" group-title="央视频道",CCTV5+
+http://112.123.243.37:50085/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV5+" group-title="央视频道",CCTV5+
+http://112.27.5.218:9901/tsfile/live/faacts/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV52" group-title="央视频道",CCTV52
+http://218.13.14.6:60050/tsfile/live/1005_1.m3u8
+#EXTINF:-1 tvg-name="CCTV6" group-title="央视频道",CCTV6
+http://112.123.243.37:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV6" group-title="央视频道",CCTV6
+http://112.27.5.218:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV62" group-title="央视频道",CCTV62
+http://218.13.14.6:60050/tsfile/live/1006_1.m3u8
+#EXTINF:-1 tvg-name="CCTV7" group-title="央视频道",CCTV7
+http://112.123.243.37:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV7" group-title="央视频道",CCTV7
+http://112.27.5.218:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV8" group-title="央视频道",CCTV8
+http://112.123.243.37:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV8" group-title="央视频道",CCTV8
+http://112.27.5.218:9901/tsfile/live/faacts/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV82" group-title="央视频道",CCTV82
+http://218.13.14.6:60050/tsfile/live/1008_1.m3u8
+#EXTINF:-1 tvg-name="CCTV8K" group-title="央视频道",CCTV8K
+http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="CCTV8K" group-title="央视频道",CCTV8K
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
+#EXTINF:-1 tvg-name="CCTV9" group-title="央视频道",CCTV9
+http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV9" group-title="央视频道",CCTV9
+http://112.27.5.218:9901/tsfile/live/faacts/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CHN|东方卫视" group-title="卫视频道",CHN|东方卫视
+http://mag.trexlive.me:80/4cafe94867/48a12d348c/156415
+#EXTINF:-1 tvg-name="CHN|大湾区卫视" group-title="卫视频道",CHN|大湾区卫视
+http://mag.trexlive.me:80/4cafe94867/48a12d348c/156411
+#EXTINF:-1 tvg-name="CHN|海峡卫视" group-title="卫视频道",CHN|海峡卫视
+http://mag.trexlive.me:80/4cafe94867/48a12d348c/156424
+#EXTINF:-1 tvg-name="TWN|东森卫视" group-title="卫视频道",TWN|东森卫视
+http://mag.trexlive.me:80/4cafe94867/48a12d348c/156394
+#EXTINF:-1 tvg-name="三沙卫视" group-title="卫视频道",三沙卫视
+http://183.162.205.235:4022/rtp/238.1.78.27:6144
+#EXTINF:-1 tvg-name="三沙卫视" group-title="卫视频道",三沙卫视
+http://36.7.150.152:4022/rtp/238.1.78.27:6144
+#EXTINF:-1 tvg-name="东南卫视" group-title="卫视频道",东南卫视
+http://183.162.205.235:4022/rtp/238.1.78.22:6104
+#EXTINF:-1 tvg-name="东南卫视" group-title="卫视频道",东南卫视
+http://36.7.150.152:4022/rtp/238.1.78.22:6104
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视频道",东方卫视
+http://183.162.205.235:4022/rtp/238.1.79.39:4428
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视频道",东方卫视
+http://183.162.205.235:4022/rtp/238.1.78.163:7176
+#EXTINF:-1 tvg-name="东森亚洲卫视" group-title="卫视频道",东森亚洲卫视
+https://p2hs.vzan.com/slowlive/821481626725612419/live.m3u8
+#EXTINF:-1 tvg-name="东森亚洲卫视" group-title="卫视频道",东森亚洲卫视
+https://pull-hsbj.vzan.com/v/slowlive_821481626725612419.flv
+#EXTINF:-1 tvg-name="东森卫视" group-title="卫视频道",东森卫视
+http://ysift55.xyz/live/Papis0605/4ZVG7R5/269926.ts
+#EXTINF:-1 tvg-name="东森卫视" group-title="卫视频道",东森卫视
+http://185.243.7.13:80/play/live.php?mac=00:1A:79:45:5E:9A&stream=156394&extension=ts&play_token=UEKTIim7lP
+#EXTINF:-1 tvg-name="中国农林卫视" group-title="卫视频道",中国农林卫视
+http://mg.cttv.vip/956904896
+#EXTINF:-1 tvg-name="中国农林卫视" group-title="卫视频道",中国农林卫视
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/zgnlws/50/20250804/index.m3u8?msisdn=20261207120247f5a204ad28444e939e380708448ccdc7&mdspid=&spid=600572&netType=0&sid=5910022186&pid=2028597139&timestamp=20261207120247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956904896&ParentNodeID=-99&assertID=5910022186&client_ip=171.8.79.254&SecurityKey=20261207120247&promotionId=&mvid=5900006709&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=392b1df634188b1eed93beec129f3299
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视频道",云南卫视
+http://183.162.205.235:4022/rtp/238.1.78.89:6584
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视频道",云南卫视
+http://36.7.150.152:4022/rtp/238.1.78.89:6584
+#EXTINF:-1 tvg-name="亚太第一卫视" group-title="卫视频道",亚太第一卫视
+http://play2.one-tv.com/live/onetv.m3u8
+#EXTINF:-1 tvg-name="亚洲卫视" group-title="卫视频道",亚洲卫视
+https://fenghuang.tv12.xyz/173.m3u8
+#EXTINF:-1 tvg-name="亚洲卫视" group-title="卫视频道",亚洲卫视
+https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
+#EXTINF:-1 tvg-name="人间卫视" group-title="卫视频道",人间卫视
+http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
+#EXTINF:-1 tvg-name="人间卫视" group-title="卫视频道",人间卫视
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
+#EXTINF:-1 tvg-name="兵团卫视" group-title="卫视频道",兵团卫视
+http://183.162.205.235:4022/rtp/238.1.78.104:6704
+#EXTINF:-1 tvg-name="兵团卫视" group-title="卫视频道",兵团卫视
+http://36.7.150.152:4022/rtp/238.1.78.104:6704
+#EXTINF:-1 tvg-name="内蒙卫视" group-title="卫视频道",内蒙卫视
+http://218.87.237.105:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="内蒙卫视" group-title="卫视频道",内蒙卫视
+http://219.146.95.58:59902/tsfile/live/0109_1.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视频道",内蒙古卫视
+http://183.162.205.235:4022/rtp/238.1.78.153:7096
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视频道",内蒙古卫视
+http://183.162.205.235:4022/rtp/238.1.78.103:6696
+#EXTINF:-1 tvg-name="农林卫视" group-title="卫视频道",农林卫视
+http://112.27.5.218:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="农林卫视" group-title="卫视频道",农林卫视
+http://1.83.156.17:8888/rtp/239.110.205.88:7924#http://1.83.156.17:8888/rtp/239.112.205.26:5140
+#EXTINF:-1 tvg-name="凤凰卫视" group-title="卫视频道",凤凰卫视
+http://cc.123.rr.kg/163189/fhzw
+#EXTINF:-1 tvg-name="凤凰卫视" group-title="卫视频道",凤凰卫视
+http://cc.123.rr.kg/163189/fhzx
+#EXTINF:-1 tvg-name="北京卫视" group-title="卫视频道",北京卫视
+http://183.162.205.235:4022/rtp/238.1.79.24:4304
+#EXTINF:-1 tvg-name="北京卫视" group-title="卫视频道",北京卫视
+http://183.162.205.235:4022/rtp/238.1.78.162:7168
+#EXTINF:-1 tvg-name="华藏卫视" group-title="卫视频道",华藏卫视
+https://sg1.amtb.de/liveedge/_definst_/smil:livetv.smil/chunklist_w1071093527_b828000.m3u8
+#EXTINF:-1 tvg-name="南方卫视" group-title="卫视频道",南方卫视
+http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="南方卫视" group-title="卫视频道",南方卫视
+http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="卫视" group-title="卫视频道",卫视
+http://185.243.7.13:80/play/live.php?mac=00:1A:79:45:5E:9A&stream=941624&extension=ts&play_token=xmfFOBilCP
+#EXTINF:-1 tvg-name="卫视" group-title="卫视频道",卫视
+http://185.243.7.13:80/play/live.php?mac=00:1A:79:45:5E:9A&stream=941625&extension=ts&play_token=UX6nxpu1TT
+#EXTINF:-1 tvg-name="厦门卫视" group-title="卫视频道",厦门卫视
+http://183.162.205.235:4022/rtp/238.1.78.246:7840
+#EXTINF:-1 tvg-name="厦门卫视" group-title="卫视频道",厦门卫视
+http://36.7.150.152:4022/rtp/238.1.78.246:7840
+#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视频道",吉林卫视
+http://183.162.205.235:4022/rtp/238.1.79.48:4496
+#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视频道",吉林卫视
+http://36.7.150.152:4022/rtp/238.1.79.48:4496
+#EXTINF:-1 tvg-name="四川卫视" group-title="卫视频道",四川卫视
+http://183.162.205.235:4022/rtp/238.1.79.51:4520
+#EXTINF:-1 tvg-name="四川卫视" group-title="卫视频道",四川卫视
+http://183.162.205.235:4022/rtp/238.1.78.30:6168
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视频道",大湾区卫视
+http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视频道",大湾区卫视
+http://38.75.136.137:98/gslb/dsdqpub/gdgj.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="天下卫视" group-title="卫视频道",天下卫视
+http://line.senpay23.com:80/4cafe94867/48a12d348c/156399
+#EXTINF:-1 tvg-name="天下卫视" group-title="卫视频道",天下卫视
+http://line.senpay23.com:80/4cafe94867/48a12d348c/156400
+#EXTINF:-1 tvg-name="天津卫视" group-title="卫视频道",天津卫视
+http://183.162.205.235:4022/rtp/238.1.78.20:6088
+#EXTINF:-1 tvg-name="天津卫视" group-title="卫视频道",天津卫视
+http://36.7.150.152:4022/rtp/238.1.78.20:6088
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视频道",宁夏卫视
+http://183.162.205.235:4022/rtp/238.1.78.109:6744
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视频道",宁夏卫视
+http://36.7.150.152:4022/rtp/238.1.78.109:6744
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
+http://183.162.205.235:4022/rtp/238.1.78.150:7072#http://183.162.205.235:4022/rtp/238.1.79.27:4328
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
+http://36.7.150.152:4022/rtp/238.1.78.150:7072#http://36.7.150.152:4022/rtp/238.1.79.27:4328
+#EXTINF:-1 tvg-name="少儿卫视" group-title="卫视频道",少儿卫视
+http://163.177.122.71:9901/tsfile/live/1038_1.m3u8
+#EXTINF:-1 tvg-name="少儿卫视" group-title="卫视频道",少儿卫视
+http://163.177.122.122:9901/tsfile/live/1038_1.m3u8
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视频道",山东卫视
+http://183.162.205.235:4022/rtp/238.1.79.29:4344
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视频道",山东卫视
+http://183.162.205.235:4022/rtp/238.1.78.169:7224
+#EXTINF:-1 tvg-name="山东教育卫视" group-title="卫视频道",山东教育卫视
+http://124.165.188.116:7788/609154353
+#EXTINF:-1 tvg-name="山东教育卫视" group-title="卫视频道",山东教育卫视
+http://121.29.157.53:7788/609154353
+#EXTINF:-1 tvg-name="山西卫视" group-title="卫视频道",山西卫视
+http://183.162.205.235:4022/rtp/238.1.78.95:6632
+#EXTINF:-1 tvg-name="山西卫视" group-title="卫视频道",山西卫视
+http://36.7.150.152:4022/rtp/238.1.78.95:6632
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视频道",广东卫视
+http://183.162.205.235:4022/rtp/238.1.79.25:4312
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视频道",广东卫视
+http://183.162.205.235:4022/rtp/238.1.78.161:7160
+#EXTINF:-1 tvg-name="广东大湾区卫视" group-title="卫视频道",广东大湾区卫视
+http://173.208.234.146/live/nfws.m3u8
+#EXTINF:-1 tvg-name="广东大湾区卫视" group-title="卫视频道",广东大湾区卫视
+http://tv.8610000.cn:555/gdtv/gdtv.php?id=51
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视频道",广西卫视
+http://183.162.205.235:4022/rtp/238.1.78.70:6432
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视频道",广西卫视
+http://36.7.150.152:4022/rtp/238.1.78.70:6432
+#EXTINF:-1 tvg-name="康巴卫视" group-title="卫视频道",康巴卫视
+http://110.185.237.164:8888/hls/30/index.m3u8
+#EXTINF:-1 tvg-name="康巴卫视" group-title="卫视频道",康巴卫视
+http://223.110.245.139/PLTV/4/224/3221227008/index.m3u8
+#EXTINF:-1 tvg-name="延边卫视" group-title="卫视频道",延边卫视
+http://120.76.248.139/live/bfgd/4200000117.m3u8
+#EXTINF:-1 tvg-name="延边卫视" group-title="卫视频道",延边卫视
+https://srs.iyb983.cn:443/video/CYS/index.m3u8
+#EXTINF:-1 tvg-name="教育卫视" group-title="卫视频道",教育卫视
+http://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视频道",新疆卫视
+http://183.162.205.235:4022/rtp/238.1.78.110:6752
+#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视频道",新疆卫视
+http://36.7.150.152:4022/rtp/238.1.78.110:6752
+#EXTINF:-1 tvg-name="旅游卫视" group-title="卫视频道",旅游卫视
+http://112.123.243.37:50085/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="旅游卫视" group-title="卫视频道",旅游卫视
+http://111.8.242.102:9999/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="星空卫视" group-title="卫视频道",星空卫视
+http://iot-mqqt.111yao.cn:8080/live/diyp_xingkong.m3u8
+#EXTINF:-1 tvg-name="星空卫视" group-title="卫视频道",星空卫视
+http://218.202.220.2:5000/nn_live.ts?id=STARTV
+#EXTINF:-1 tvg-name="汉天卫视" group-title="卫视频道",汉天卫视
+http://38.64.72.148/hls/modn/list/4025/playlist.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视频道",江苏卫视
+http://183.162.205.235:4022/rtp/238.1.78.37:4088
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视频道",江苏卫视
+http://183.162.205.235:4022/rtp/238.1.78.165:7192
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视频道",江西卫视
+http://183.162.205.235:4022/rtp/238.1.78.26:6136
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视频道",江西卫视
+http://36.7.150.152:4022/rtp/238.1.78.26:6136
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视频道",河北卫视
+http://183.162.205.235:4022/rtp/238.1.78.245:7832
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视频道",河北卫视
+http://36.7.150.152:4022/rtp/238.1.78.245:7832
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视频道",河南卫视
+http://183.162.205.235:4022/rtp/238.1.79.65:4632
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视频道",河南卫视
+http://36.7.150.152:4022/rtp/238.1.79.65:4632
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
+http://183.162.205.235:4022/rtp/238.1.79.28:4336
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
+http://183.162.205.235:4022/rtp/238.1.78.164:7184
+#EXTINF:-1 tvg-name="海南卫视" group-title="卫视频道",海南卫视
+http://183.162.205.235:4022/rtp/238.1.79.49:4504
+#EXTINF:-1 tvg-name="海南卫视" group-title="卫视频道",海南卫视
+http://36.7.150.152:4022/rtp/238.1.79.49:4504
+#EXTINF:-1 tvg-name="海峡卫视" group-title="卫视频道",海峡卫视
+https://7612-5516-affc-d88b.kylintv.tv/live/fjstv_iphone.m3u8
+#EXTINF:-1 tvg-name="海峡卫视" group-title="卫视频道",海峡卫视
+http://38.64.72.148/hls/modn/list/4009/playlist.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视频道",深圳卫视
+http://183.162.205.235:4022/rtp/238.1.79.26:4320
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视频道",深圳卫视
+http://183.162.205.235:4022/rtp/238.1.78.156:7120
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
+http://183.162.205.235:4022/rtp/238.1.78.168:7216
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
+http://36.7.150.152:4022/rtp/238.1.78.168:7216
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
+http://183.162.205.235:4022/rtp/238.1.79.38:4416
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
+http://183.162.205.235:4022/rtp/238.1.78.160:7152
+#EXTINF:-1 tvg-name="澳亚卫视" group-title="卫视频道",澳亚卫视
+https://stream1.freetv.fun/ao-ya-wei-shi-1.ctv
+#EXTINF:-1 tvg-name="澳门卫视" group-title="卫视频道",澳门卫视
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=as
+#EXTINF:-1 tvg-name="珠江卫视" group-title="卫视频道",珠江卫视
+http://iptv.4666888.xyz/iptv2A.php?id=19
+#EXTINF:-1 tvg-name="珠江卫视" group-title="卫视频道",珠江卫视
+http://home.wwang.pw:35455/itv/2000000003000000033.m3u8?cdn=hnbblive
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
+http://183.162.205.235:4022/rtp/238.1.79.36:4400
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
+http://36.7.150.152:4022/rtp/238.1.79.36:4400
+#EXTINF:-1 tvg-name="综合卫视" group-title="卫视频道",综合卫视
+http://163.177.122.71:9901/tsfile/live/1086_1.m3u8
+#EXTINF:-1 tvg-name="综合卫视" group-title="卫视频道",综合卫视
+http://163.177.122.122:9901/tsfile/live/1086_1.m3u8
+#EXTINF:-1 tvg-name="美国城市卫视" group-title="卫视频道",美国城市卫视
+http://38.64.72.148/hls/modn/list/4028/playlist.m3u8
+#EXTINF:-1 tvg-name="美国城市卫视" group-title="卫视频道",美国城市卫视
+http://line.senpay23.com:80/4cafe94867/48a12d348c/156401
+#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视频道",西藏卫视
+http://183.162.205.235:4022/rtp/238.1.78.101:6680
+#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视频道",西藏卫视
+http://36.7.150.152:4022/rtp/238.1.78.101:6680
+#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视频道",贵州卫视
+http://183.162.205.235:4022/rtp/238.1.78.244:7824
+#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视频道",贵州卫视
+http://36.7.150.152:4022/rtp/238.1.78.244:7824
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
+http://183.162.205.235:4022/rtp/238.1.78.21:6096
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
+http://36.7.150.152:4022/rtp/238.1.78.21:6096
+#EXTINF:-1 tvg-name="辽林卫视" group-title="卫视频道",辽林卫视
+http://14.204.53.128:9901/tsfile/live/1004_1.m3u8
+#EXTINF:-1 tvg-name="辽林卫视" group-title="卫视频道",辽林卫视
+http://220.164.192.48:50085/tsfile/live/0132_1.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
+http://183.162.205.235:4022/rtp/238.1.78.31:6176
+#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
+http://36.7.150.152:4022/rtp/238.1.78.31:6176
+#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视频道",陕西卫视
+http://183.162.205.235:4022/rtp/238.1.78.88:6576
+#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视频道",陕西卫视
+http://36.7.150.152:4022/rtp/238.1.78.88:6576
+#EXTINF:-1 tvg-name="青海卫视" group-title="卫视频道",青海卫视
+http://183.162.205.235:4022/rtp/238.1.78.102:6688
+#EXTINF:-1 tvg-name="青海卫视" group-title="卫视频道",青海卫视
+http://36.7.150.152:4022/rtp/238.1.78.102:6688
+#EXTINF:-1 tvg-name="香港卫视" group-title="卫视频道",香港卫视
+http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8#https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2.m3u8#http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8#http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8#http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8?wsSession=e5b4ef626c5980be2fbdf2e7-158332927312639#http://zhibo.hkstv.tv:80/livestream/mutfysrq.flv#http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8?wsSession=8ee59707fee3ef96c922e680-167055218938751&wsIPSercert=d24f6d7c9d3646d9533d492d5209384b&wsMonitor=0#http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8#http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+#EXTINF:-1 tvg-name="香港卫视" group-title="卫视频道",香港卫视
+http://cctvtxyh5c.liveplay.myqcloud.com/cstv/xianggangweishi_2/index.m3u8
+#EXTINF:-1 tvg-name="黑龙卫视" group-title="卫视频道",黑龙卫视
+http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8
+#EXTINF:-1 tvg-name="黑龙卫视" group-title="卫视频道",黑龙卫视
+http://223.110.245.139/PLTV/4/224/3221227492/index.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
+http://183.162.205.235:4022/rtp/238.1.78.159:7144
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
+http://36.7.150.152:4022/rtp/238.1.78.159:7144
+#EXTINF:-1 tvg-name="龙江卫视" group-title="卫视频道",龙江卫视
+http://60.174.40.117:85/tsfile/live/1032_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="龙江卫视" group-title="卫视频道",龙江卫视
+http://221.226.4.10:85/tsfile/live/1019_1.m3u8?key=txiptv
