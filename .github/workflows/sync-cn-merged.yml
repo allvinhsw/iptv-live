@@ -17,11 +17,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: 下载大陆合并源（含台标与EPG，写入独立目录 cn-merged/）
+      - name: 下载大陆合并源（只保留实测可播频道，含台标与EPG）
         run: |
           mkdir -p cn-merged
           curl -fsSL --retry 3 --max-time 180 \
-            "https://aka.doubaocdn.com/s/TmHxUVYoTY" -o cn-merged/cn-merged.m3u
+            "https://aka.doubaocdn.com/s/8Vw76btOpS" -o cn-merged/cn-merged.m3u
           grep -c '#EXTINF' cn-merged/cn-merged.m3u
           head -1 cn-merged/cn-merged.m3u
 
