@@ -5,6 +5,10 @@
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/%E5%85%A8%E9%87%8F.m3u"
     },
     {
+      "name": "cn-merged",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/cn-merged.m3u"
+    },
+    {
       "name": "verified",
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/verified/%E5%85%A8%E9%87%8F.m3u"
     },
