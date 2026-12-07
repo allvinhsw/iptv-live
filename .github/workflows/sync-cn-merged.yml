@@ -21,7 +21,7 @@ jobs:
         run: |
           mkdir -p cn-merged
           curl -fsSL --retry 3 --max-time 180 \
-            "https://aka.doubaocdn.com/s/vQrdHr1Mhp" -o cn-merged/cn-merged.m3u
+            "https://aka.doubaocdn.com/s/eWY7yaUN2v" -o cn-merged/cn-merged.m3u
           grep -c '#EXTINF' cn-merged/cn-merged.m3u
           grep -c 'tvg-logo' cn-merged/cn-merged.m3u
           head -1 cn-merged/cn-merged.m3u
@@ -40,6 +40,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "no change"
           else
-            git commit -m "sync cn-merged $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git commit -m "sync cn-merged $(date -u '+%Y-%m-%d %H:%M UTC)'"
             git push
           fi
