@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Jubbaland TV (1080p)" tvg-logo="https://i.imgur.com/SEgEYjV.png" group-title="索马里·综合",Jubbaland TV (1080p)
+https://cdn.mediavisionuk.com:9000/jubbaldntv/index.m3u8
 #EXTINF:-1 tvg-name="Puntland TV (720p)" tvg-logo="https://i.imgur.com/C8EvQUo.png" group-title="索马里·综合",Puntland TV (720p)
 http://cdn.mediavisionuae.com:1935/live/putlandtv2.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="SBC TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/VLhgTIA.png" group-title="索马里·综合",SBC TV (720p) [Not 24/7]

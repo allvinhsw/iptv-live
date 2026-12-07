@@ -97,8 +97,12 @@ https://ares.disfrutaenlared.com:1936/activatv/activatv/playlist.m3u8
 http://45.5.118.152:8000/play/a08z/index.m3u8
 #EXTINF:-1 tvg-name="Cinerama Television (720p)" tvg-logo="https://play-lh.googleusercontent.com/RJ49IeJve4VPALBXqrqJGeAYOEoLQIZZ4zWwtJhofisng6ZYwGemZ-VXCx9ZQ-u7fw" group-title="玻利维亚·综合",Cinerama Television (720p)
 https://live.cineramatvbo.com/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Conectatel TV (720p)" tvg-logo="https://i.imgur.com/eLf026p.jpeg" group-title="玻利维亚·综合",Conectatel TV (720p)
+https://edge.enhdtv.com/conectatel/index.m3u8
 #EXTINF:-1 tvg-name="Coral TV (720p)" tvg-logo="https://i.ibb.co/xDrc5MD/CORALTv.png" group-title="玻利维亚·综合",Coral TV (720p)
 https://tv.mediacp.eu:8081/coraltv/index.m3u8
+#EXTINF:-1 tvg-name="DT Play (720p)" tvg-logo="https://i.imgur.com/2nVIjho.png" group-title="玻利维亚·综合",DT Play (720p)
+https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 #EXTINF:-1 tvg-name="FAP TV (720p)" tvg-logo="https://i.imgur.com/jZ7g58e.png" group-title="玻利维亚·综合",FAP TV (720p)
 https://edge.enhdtv.com/faptv/index.m3u8
 #EXTINF:-1 tvg-name="FTV (Bolivia) (720p)" tvg-logo="https://i.imgur.com/YOr1Oac.png" group-title="玻利维亚·综合",FTV (Bolivia) (720p)
@@ -109,6 +113,8 @@ https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m
 https://mist01.homestream.fun/hls/interactivotv2/index.m3u8
 #EXTINF:-1 tvg-name="La Exitosa TV Riberalta (720p)" tvg-logo="https://i.imgur.com/LnF0zWB.png" group-title="玻利维亚·综合",La Exitosa TV Riberalta (720p)
 https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8
+#EXTINF:-1 tvg-name="MegaTV Yacuiba (720p)" tvg-logo="https://i.imgur.com/wAw2XJJ.png" group-title="玻利维亚·综合",MegaTV Yacuiba (720p)
+https://edge.enhdtv.com/8220/index.m3u8
 #EXTINF:-1 tvg-name="PTV (Bolivia) (720p)" tvg-logo="https://i.imgur.com/vPvR7dX.png" group-title="玻利维亚·综合",PTV (Bolivia) (720p)
 https://giatv.bozztv.com/giatv/giatv-PTVonLINE/PTVonLINE/playlist.m3u8
 #EXTINF:-1 tvg-name="Plus TLT (720p)" tvg-logo="https://plustlt.tv/wp-content/uploads/2026/07/cropped-PLUSTLT_LOGO-2.png" group-title="玻利维亚·综合",Plus TLT (720p)

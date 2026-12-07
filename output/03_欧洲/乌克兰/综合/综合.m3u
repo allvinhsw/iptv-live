@@ -27,6 +27,8 @@ http://dtv.vol.net.ua/OnePlanet/index.m3u8
 https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 #EXTINF:-1 tvg-name="Rybalka (1080p)" tvg-logo="https://i.imgur.com/NafW0xT.png" group-title="乌克兰·综合",Rybalka (1080p)
 https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Vinnytsia (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/g84PWbj.png" group-title="乌克兰·综合",Suspilne. Vinnytsia (1080p) [Geo-blocked]
+https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8
 #EXTINF:-1 tvg-name="Televsesvit (1080p)" tvg-logo="https://i.imgur.com/ygexoKO.png" group-title="乌克兰·综合",Televsesvit (1080p)
 https://televsesvit.cdn-04.cosmonova.net.ua/hls/televsesvit_ua_hi/index.m3u8
 #EXTINF:-1 tvg-name="Z (1080p)" tvg-logo="https://i.imgur.com/E5aV5aa.png" group-title="乌克兰·综合",Z (1080p)
@@ -55,9 +57,6 @@ http://stream.mcquack.net/404/index.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",6 sotok (1080p)" tvg-logo="https://i.imgur.com/icSN0GI.png" group-title="乌克兰·综合",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",6 sotok (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/405/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",Suspilne. Krym (1080p)" tvg-logo="https://i.imgur.com/m7znCes.png" group-title="乌克兰·综合",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",Suspilne. Krym (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/436/index.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",Svit+ (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Svit%2B_%28HD_Logo%29.png/250px-Svit%2B_%28HD_Logo%29.png" group-title="乌克兰·综合",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",Svit+ (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/358/index.m3u8
@@ -205,8 +204,50 @@ http://85.238.112.40:8810/hls_sec/online/list-renome.m3u8
 http://stream.mcquack.net/435/index.m3u8
 #EXTINF:-1 tvg-name="Suspilne Sport" tvg-logo="https://i.imgur.com/16IhU0M.png" group-title="乌克兰·综合",Suspilne Sport
 http://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
-#EXTINF:-1 tvg-name="Suspilne. Kyiv (360p)" tvg-logo="https://i.imgur.com/MeR1dJw.png" group-title="乌克兰·综合",Suspilne. Kyiv (360p)
-https://live-nstu.cdn-03.cosmonova.net.ua/mobile-app/main/nstu-kyiv/master.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Cherkasy [Geo-blocked]" tvg-logo="https://i.imgur.com/VghLoDS.png" group-title="乌克兰·综合",Suspilne. Cherkasy [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Chernihiv [Geo-blocked]" tvg-logo="https://i.imgur.com/WBChVXj.png" group-title="乌克兰·综合",Suspilne. Chernihiv [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Chernivtsi [Geo-blocked]" tvg-logo="https://i.imgur.com/mzYRGp2.png" group-title="乌克兰·综合",Suspilne. Chernivtsi [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Dnipro [Geo-blocked]" tvg-logo="https://i.imgur.com/nMHd9FK.png" group-title="乌克兰·综合",Suspilne. Dnipro [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Ivano-Frankivsk [Geo-blocked]" tvg-logo="https://i.imgur.com/ApKFK5p.png" group-title="乌克兰·综合",Suspilne. Ivano-Frankivsk [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Kharkiv [Geo-blocked]" tvg-logo="https://i.imgur.com/D00PIKE.png" group-title="乌克兰·综合",Suspilne. Kharkiv [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Kherson [Geo-blocked]" tvg-logo="https://i.imgur.com/HUyl87C.png" group-title="乌克兰·综合",Suspilne. Kherson [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/uakherson-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Khmelnytskyi [Geo-blocked]" tvg-logo="https://i.imgur.com/uoTcTbU.png" group-title="乌克兰·综合",Suspilne. Khmelnytskyi [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Kropyvnytskyi [Geo-blocked]" tvg-logo="https://i.imgur.com/zzYJr87.png" group-title="乌克兰·综合",Suspilne. Kropyvnytskyi [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Krym [Geo-blocked]" tvg-logo="https://i.imgur.com/m7znCes.png" group-title="乌克兰·综合",Suspilne. Krym [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/uakrim/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Kyiv [Geo-blocked]" tvg-logo="https://i.imgur.com/MeR1dJw.png" group-title="乌克兰·综合",Suspilne. Kyiv [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspkyiv/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Lutsk [Geo-blocked]" tvg-logo="https://i.imgur.com/QIin5nZ.png" group-title="乌克兰·综合",Suspilne. Lutsk [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspluc-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Lviv [Geo-blocked]" tvg-logo="https://i.imgur.com/1fBopUs.png" group-title="乌克兰·综合",Suspilne. Lviv [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/susplviv/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Mykolaiv [Geo-blocked]" tvg-logo="https://i.imgur.com/bdOmdT4.png" group-title="乌克兰·综合",Suspilne. Mykolaiv [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/uam-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Odesa [Geo-blocked]" tvg-logo="https://i.imgur.com/giTdUK9.png" group-title="乌克兰·综合",Suspilne. Odesa [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/uaod-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Poltava [Geo-blocked]" tvg-logo="https://i.imgur.com/xT5TsKN.png" group-title="乌克兰·综合",Suspilne. Poltava [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/susppoltava-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Rivne [Geo-blocked]" tvg-logo="https://i.imgur.com/GlwZw2S.png" group-title="乌克兰·综合",Suspilne. Rivne [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/susprivne-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Sumy [Geo-blocked]" tvg-logo="https://i.imgur.com/U5GQiUz.png" group-title="乌克兰·综合",Suspilne. Sumy [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspsumi-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Ternopil [Geo-blocked]" tvg-logo="https://i.imgur.com/rxXyCY7.png" group-title="乌克兰·综合",Suspilne. Ternopil [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspternopil-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Uzhhorod [Geo-blocked]" tvg-logo="https://i.imgur.com/5zYTBJ1.png" group-title="乌克兰·综合",Suspilne. Uzhhorod [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Zaporizhzhya [Geo-blocked]" tvg-logo="https://i.imgur.com/SZWteS9.png" group-title="乌克兰·综合",Suspilne. Zaporizhzhya [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Suspilne. Zhytomyr [Geo-blocked]" tvg-logo="https://i.imgur.com/lCv1Xaq.png" group-title="乌克兰·综合",Suspilne. Zhytomyr [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8
 #EXTINF:-1 tvg-name="TET Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/TET_logo.svg/500px-TET_logo.svg.png" group-title="乌克兰·综合",TET Ⓢ
 http://stream.mcquack.net/338/index.m3u8
 #EXTINF:-1 tvg-name="TRK Aleks (576p)" tvg-logo="https://i.imgur.com/1uW5ex8.png" group-title="乌克兰·综合",TRK Aleks (576p)
@@ -252,6 +293,9 @@ http://775065.live.tvstitch.com/playlist.m3u8?master=311&source=aHR0cHM6Ly9obHMt
 #EXTINF:-1 tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Auto",Avtoradio Ukraine" tvg-logo="https://i.imgur.com/4m6ZnU3.png" group-title="乌克兰·综合",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Auto",Avtoradio Ukraine
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47//playlist.php?id=avtoradio_fm
+#EXTINF:-1 tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="General",Suspilne. Donbas" tvg-logo="https://i.imgur.com/GPXrpJC.png" group-title="乌克兰·综合",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="General",Suspilne. Donbas
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47/playlist.php?id=suspilne-donbas
 #EXTINF:-1 tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",PravdaTUT Lviv" tvg-logo="https://i.imgur.com/IloW37o.png" group-title="乌克兰·综合",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",PravdaTUT Lviv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47//playlist.php?id=pravda_lviv

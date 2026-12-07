@@ -13,6 +13,7 @@ NTN (Ukraine) (1080p),http://stream.mcquack.net/326/index.m3u8
 One Planet (1080p),http://dtv.vol.net.ua/OnePlanet/index.m3u8
 Pershyi (1080p),https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 Rybalka (1080p),https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
+Suspilne. Vinnytsia (1080p) [Geo-blocked],https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8
 Televsesvit (1080p),https://televsesvit.cdn-04.cosmonova.net.ua/hls/televsesvit_ua_hi/index.m3u8
 Z (1080p),https://stream.ztv.zp.ua/hls/live.m3u8
 like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="General",1+1 Ukraina (1080p),http://stream.mcquack.net/219/index.m3u8
@@ -23,7 +24,6 @@ like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Salt TV (Ukr
 like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TET (1080p),http://stream.mcquack.net/338/index.m3u8
 like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Auto",Pershyi avtomobilnyi (1080p),http://stream.mcquack.net/404/index.m3u8
 like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",6 sotok (1080p),http://stream.mcquack.net/405/index.m3u8
-like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",Suspilne. Krym (1080p),http://stream.mcquack.net/436/index.m3u8
 like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",Svit+ (1080p),http://stream.mcquack.net/358/index.m3u8
 like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Legislative",Pershyi Zahidnyi (1080p),http://stream.mcquack.net/246/index.m3u8
 like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Outdoor",Trofei (1080p),http://stream.mcquack.net/357/index.m3u8
@@ -89,7 +89,28 @@ RAZ 3 International,https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 Renome TV (576p),http://85.238.112.40:8810/hls_sec/online/list-renome.m3u8
 Suspilne Kultura,http://stream.mcquack.net/435/index.m3u8
 Suspilne Sport,http://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
-Suspilne. Kyiv (360p),https://live-nstu.cdn-03.cosmonova.net.ua/mobile-app/main/nstu-kyiv/master.m3u8
+Suspilne. Cherkasy [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8
+Suspilne. Chernihiv [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8
+Suspilne. Chernivtsi [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8
+Suspilne. Dnipro [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8
+Suspilne. Ivano-Frankivsk [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8
+Suspilne. Kharkiv [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8
+Suspilne. Kherson [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/uakherson-abr/playlist.m3u8
+Suspilne. Khmelnytskyi [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8
+Suspilne. Kropyvnytskyi [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8
+Suspilne. Krym [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/uakrim/playlist.m3u8
+Suspilne. Kyiv [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/suspkyiv/playlist.m3u8
+Suspilne. Lutsk [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/suspluc-abr/playlist.m3u8
+Suspilne. Lviv [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/susplviv/playlist.m3u8
+Suspilne. Mykolaiv [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/uam-abr/playlist.m3u8
+Suspilne. Odesa [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/uaod-abr/playlist.m3u8
+Suspilne. Poltava [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/susppoltava-abr/playlist.m3u8
+Suspilne. Rivne [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/susprivne-abr/playlist.m3u8
+Suspilne. Sumy [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/suspsumi-abr/playlist.m3u8
+Suspilne. Ternopil [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/suspternopil-abr/playlist.m3u8
+Suspilne. Uzhhorod [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8
+Suspilne. Zaporizhzhya [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8
+Suspilne. Zhytomyr [Geo-blocked],https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8
 TET Ⓢ,http://stream.mcquack.net/338/index.m3u8
 TRK Aleks (576p),http://46.46.112.223/live/livestream1.m3u8
 TV7+,https://tv7plus.com/hls/tv7_site.m3u8
@@ -108,6 +129,7 @@ like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Science",Nauka (Ukraine
 like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",Terra (576p),http://stream.mcquack.net/402/index.m3u8
 like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="General",Konkurent Ukraine,http://775065.live.tvstitch.com/playlist.m3u8?master=311&source=aHR0cHM6Ly9obHMtY2RuMi5keXZ5YXBwLmNvbS9rb25rdXJlbnQtdWtyYWluYS90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg/dG9rZW49ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmphR0Z1Ym1Wc1gybGtJam96TVRFc0ltTm9ZVzV1Wld4ZmJtRnRaU0k2SWx4MU1EUXhZVngxTURRelpWeDFNRFF6WkZ4MU1EUXpZVngxTURRME0xeDFNRFEwTUZ4MU1EUXpOVngxTURRelpGeDFNRFEwTWlCY2RUQTBNak5jZFRBME0yRmNkVEEwTkRCY2RUQTBNekJjZFRBME5UZGNkVEEwTTJSY2RUQTBNekFpTENKcGNDSTZJakUzT0M0eE16WXVOREl1TWpJd0lpd2lZMjkxYm5SeWVTSTZJbFZyY21GcGJtVWlMQ0oxYzJWeVgybGtJam8zTkRBM0xDSjFjMlZ5WDNCb2IyNWxJam9pS3pNNE1Ea3pNRGsyTnpReU15SXNJblZ6WlhKZmNtOXNaWE1pT2xzaVkyeHBaVzUwSWwwc0luQnliMlpwYkdWZmFXUWlPalkwTnpFc0luTmxjM05wYjI1ZmFXUWlPaUprTURBNU5tSm1PQzB5TTJVMUxUUmxaVFl0WW1Vek5TMW1PREE0TXpsbFpqbGtPRFFpTENKbGJuWnBjbTl1YldWdWRDSTZJbkJ5YjJSMVkzUnBiMjRpTENKd2JHRjBabTl5YlNJNklrUmxjMnQwYjNBaUxDSjFjMlZ5WDJGblpXNTBJam9pVFc5NmFXeHNZVnd2TlM0d0lDaFhhVzVrYjNkeklFNVVJREV3TGpBN0lGZHBialkwT3lCNE5qUXBJRUZ3Y0d4bFYyVmlTMmwwWEM4MU16Y3VNellnS0V0SVZFMU1MQ0JzYVd0bElFZGxZMnR2S1NCRGFISnZiV1ZjTHpFMU1pNHdMakF1TUNCVFlXWmhjbWxjTHpVek55NHpOaUlzSW1WNGNDSTZNVGM0T0RNek5qTXdOSDAuOGgzdDlhSkFPUjh0djhvX0NZWjlDbHVuaTVvZ2NiRVFVcC1SbThlcUMwNA==
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Auto",Avtoradio Ukraine,http://138.201.201.47//playlist.php?id=avtoradio_fm
+like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="General",Suspilne. Donbas,http://138.201.201.47/playlist.php?id=suspilne-donbas
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",PravdaTUT Lviv,http://138.201.201.47//playlist.php?id=pravda_lviv
 Армія ТБ,https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8
 ГІТ,https://stream.uagit.tv/gittv.m3u8

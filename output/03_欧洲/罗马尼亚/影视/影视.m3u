@@ -26,3 +26,6 @@ http://91.235.165.117:8001/play/a08h/index.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36" group-title="Movies",CineMaraton" tvg-logo="https://i.imgur.com/BY8UZa0.png" group-title="罗马尼亚·影视",like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36" group-title="Movies",CineMaraton
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36
 https://dokagents.site/live/cinemaraton/mono.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Movies",Pro Cinema (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521" group-title="罗马尼亚·影视",like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Movies",Pro Cinema (576i)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://dokagents.site/live/procinema/mono.m3u8
