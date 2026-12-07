@@ -21,7 +21,7 @@ jobs:
         run: |
           mkdir -p cn-merged
           curl -fsSL --retry 3 --max-time 180 \
-            "https://aka.doubaocdn.com/s/7wrdQLO2K7" -o cn-merged/cn-merged.m3u
+            "https://aka.doubaocdn.com/s/JMeix3A67T" -o cn-merged/cn-merged.m3u
           grep -c '#EXTINF' cn-merged/cn-merged.m3u
 
       - name: 清掉 verified/ 里的旧副本，与影视仓产物彻底解耦
