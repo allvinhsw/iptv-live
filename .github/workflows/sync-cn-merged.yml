@@ -20,8 +20,8 @@ jobs:
       - name: 下载大陆合并源（写入独立目录 cn-merged/）
         run: |
           mkdir -p cn-merged
-          curl -fsSL --retry 3 --max-time 120 \
-            "https://aka.doubaocdn.com/s/niWJgKEcag" -o cn-merged/cn-merged.m3u
+          curl -fsSL --retry 3 --max-time 180 \
+            "https://aka.doubaocdn.com/s/7wrdQLO2K7" -o cn-merged/cn-merged.m3u
           grep -c '#EXTINF' cn-merged/cn-merged.m3u
 
       - name: 清掉 verified/ 里的旧副本，与影视仓产物彻底解耦
