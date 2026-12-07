@@ -5217,6 +5217,8 @@ http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jldspd/50/20261014/index.m3u
 http://121.199.48.54/live1/jsbv2b.m3u8?id=jlds&usign=wHmksju9hIEDgIVD22NMEQ
 #EXTINF:-1 tvg-name="长春双阳综合" tvg-logo="https://aka.doubaocdn.com/s/o3F0O32EE8" group-title="地方频道-吉林",长春双阳综合
 https://stream1.freetv.fun/a432d72c4736270bad647499420a3fbffef515044f96f2be844c2266b49fe7b5.m3u8
+#EXTINF:-1 tvg-name="长春双阳综合" tvg-logo="https://aka.doubaocdn.com/s/o3F0O32EE8" group-title="地方频道-吉林",长春双阳综合
+http://stream11.jlntv.cn/shuangyang/sd/live.m3u8
 #EXTINF:-1 tvg-id="586639" tvg-name="长春综合" tvg-logo="https://epg.pw/media/images/channel/2022/08/12/large/20220812220117628376_52.jpg" group-title="地方频道-吉林",长春综合
 http://stream2.jlntv.cn/jlcc/sd/live.m3u8
 #EXTINF:-1 tvg-id="586639" tvg-name="长春综合" tvg-logo="https://epg.pw/media/images/channel/2022/08/12/large/20220812220117628376_52.jpg" group-title="地方频道-吉林",长春综合
@@ -5251,6 +5253,8 @@ http://stream8.jlntv.cn/dhtv/playlist.m3u8
 http://stream2.jlntv.cn/sytv/sd/live.m3u8
 #EXTINF:-1 tvg-name="松原新闻综合" tvg-logo="https://aka.doubaocdn.com/s/90rxVuvsq9" group-title="地方频道-吉林",松原新闻综合
 https://stream2.jlntv.cn/sytv/sd/live.m3u8
+#EXTINF:-1 tvg-name="松原新闻综合" tvg-logo="https://aka.doubaocdn.com/s/90rxVuvsq9" group-title="地方频道-吉林",松原新闻综合
+http://stream8.jlntv.cn/sytv2/sd/live.m3u8
 #EXTINF:-1 tvg-name="柳河" tvg-logo="https://tb.zbds.top/logo/柳河.png" group-title="地方频道-吉林",柳河
 http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-name="柳河综合" tvg-logo="https://tb.zbds.top/logo/柳河综合.png" group-title="地方频道-吉林",柳河综合
@@ -5299,6 +5303,8 @@ http://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 #EXTINF:-1 tvg-name="白山公共" tvg-logo="https://cdn.jsdelivr.net/gh/vircloud/TVLogo@main/%E7%99%BD%E5%B1%B1%E5%85%AC%E5%85%B1.png" group-title="地方频道-吉林",白山公共
 http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild
+#EXTINF:-1 tvg-name="白山公共" tvg-logo="https://cdn.jsdelivr.net/gh/vircloud/TVLogo@main/%E7%99%BD%E5%B1%B1%E5%85%AC%E5%85%B1.png" group-title="地方频道-吉林",白山公共
+http://stream8.jlntv.cn/baishan2/sd/live.m3u8
 #EXTINF:-1 tvg-name="白山新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%99%BD%E5%B1%B1%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="地方频道-吉林",白山新闻综合
 http://stream2.jlntv.cn/baishan1/sd/live.m3u8
 #EXTINF:-1 tvg-name="白山新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%99%BD%E5%B1%B1%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="地方频道-吉林",白山新闻综合
@@ -13627,6 +13633,8 @@ http://hgwfkx5eb6j8bf3pd0c.exp.bcelive.com/lss-hipjx2r38fk0zcb4/live.m3u8
 http://hblc.chinashadt.com:1935/live/stream:lcxw.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="临城生活频道" tvg-logo="https://aka.doubaocdn.com/s/o5LatCcE9v" group-title="其它频道",临城生活频道
 http://hblc.chinashadt.com:1935/live/stream:lcsh.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="临江综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%B4%E6%B1%9F%E7%BB%BC%E5%90%88.png" group-title="其它频道",临江综合
+http://stream8.jlntv.cn/linjiang/sd/live.m3u8
 #EXTINF:-1 tvg-name="临漳公共频道" tvg-logo="https://aka.doubaocdn.com/s/eKUSLlgP9a" group-title="其它频道",临漳公共频道
 http://hblz.chinashadt.com:1538/live/di3.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="临漳百姓频道" tvg-logo="https://aka.doubaocdn.com/s/VZ3VAxnTbg" group-title="其它频道",临漳百姓频道
@@ -15009,11 +15017,11 @@ http://36476.hlsplay.aodianyun.com/guangdianyun_36476/tv_channel_384.m3u8
 http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
 #EXTINF:-1 tvg-name="青年频道" tvg-logo="https://aka.doubaocdn.com/s/diOv2YFGlG" group-title="其它频道",青年频道
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226509/index.m3u8
-#EXTINF:-1 tvg-id="370234" tvg-name="靖洋戏剧台" tvg-logo="https://tb.zbds.top/logo/%E9%9D%96%E6%B4%8B%E6%88%8F%E5%89%A7%E5%8F%B0.png" group-title="其它频道",靖洋戏剧台
+#EXTINF:-1 tvg-id="370234" tvg-name="靖洋戏剧台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E9%9D%96%E6%B4%8B%E6%88%8F%E5%89%A7%E5%8F%B0.png" group-title="其它频道",靖洋戏剧台
 http://4gtv.cnlive.club/channel/48117ce7/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="370234" tvg-name="靖洋戏剧台" tvg-logo="https://tb.zbds.top/logo/%E9%9D%96%E6%B4%8B%E6%88%8F%E5%89%A7%E5%8F%B0.png" group-title="其它频道",靖洋戏剧台
+#EXTINF:-1 tvg-id="370234" tvg-name="靖洋戏剧台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E9%9D%96%E6%B4%8B%E6%88%8F%E5%89%A7%E5%8F%B0.png" group-title="其它频道",靖洋戏剧台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476285.m3u8
-#EXTINF:-1 tvg-id="370234" tvg-name="靖洋戏剧台" tvg-logo="https://tb.zbds.top/logo/%E9%9D%96%E6%B4%8B%E6%88%8F%E5%89%A7%E5%8F%B0.png" group-title="其它频道",靖洋戏剧台
+#EXTINF:-1 tvg-id="370234" tvg-name="靖洋戏剧台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E9%9D%96%E6%B4%8B%E6%88%8F%E5%89%A7%E5%8F%B0.png" group-title="其它频道",靖洋戏剧台
 https://hami.gxdx.org/hami/2096.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="韓國娛樂台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E9%9F%93%E5%9C%8B%E5%A8%9B%E6%A8%82%E5%8F%B0.png" group-title="其它频道",韓國娛樂台
 https://cc.qquu.bid/nas2-hotel/stream/live1024.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
