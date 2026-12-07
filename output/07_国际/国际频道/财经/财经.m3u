@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="上海点掌财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/上海点掌财经.png" group-title="国际频道·财经",上海点掌财经
 https://volcanopull.aniu.tv/live/aniu2/index.m3u8
+#EXTINF:-1 tvg-name="上海点掌财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/上海点掌财经.png" group-title="国际频道·财经",上海点掌财经
+http://volcanopull.aniu.tv/live/aniu2/index.m3u8
 #EXTINF:-1 tvg-name="上海第一财经" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/上海第一财经.png" group-title="国际频道·财经",上海第一财经
 https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="东方财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方财经.png" group-title="国际频道·财经",东方财经
@@ -14,13 +16,13 @@ http://121.199.48.54/live1/jsbv2b.m3u8?id=dfcj&usign=iAC6PpvqWaMuHJ-udIHnjw
 #EXTINF:-1 tvg-name="东方财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方财经.png" group-title="国际频道·财经",东方财经
 http://115.29.208.41:29995/180000001002/32024042209595643000133896920951/1.m3u8
 #EXTINF:-1 tvg-name="东方财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方财经.png" group-title="国际频道·财经",东方财经
-http://121.199.48.54/live1/jsbv2b.m3u8?id=dfcj&usign=aN9l8ZcDvS5vZ_FmDIxoAA
+http://121.199.48.54/live1/jsbv2b.m3u8?id=dfcj&usign=wHmksju9hIEDgIVD22NMEQ
 #EXTINF:-1 tvg-name="东方财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方财经.png" group-title="国际频道·财经",东方财经
-http://121.199.48.54/live1/jsbv1.m3u8?id=dfcj&usign=aN9l8ZcDvS5vZ_FmDIxoAA
+http://121.199.48.54/live1/jsbv1.m3u8?id=dfcj&usign=wHmksju9hIEDgIVD22NMEQ
 #EXTINF:-1 tvg-name="东方财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方财经.png" group-title="国际频道·财经",东方财经
-http://121.199.48.54/live1/yicai.m3u8?id=dfcja&usign=aN9l8ZcDvS5vZ_FmDIxoAA
+http://121.199.48.54/live1/yicai.m3u8?id=dfcja&usign=wHmksju9hIEDgIVD22NMEQ
 #EXTINF:-1 tvg-name="东方财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方财经.png" group-title="国际频道·财经",东方财经
-http://121.199.48.54/live1/yicai.m3u8?id=dfcj&usign=aN9l8ZcDvS5vZ_FmDIxoAA
+http://121.199.48.54/live1/yicai.m3u8?id=dfcj&usign=wHmksju9hIEDgIVD22NMEQ
 #EXTINF:-1 tvg-name="东方财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方财经.png" group-title="国际频道·财经",东方财经
 http://zteres.sn.chinamobile.com:6060/000000001000/5000000007000010003/1.m3u8?channel-id=bestzb&Contentid=5000000007000010003&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="东方财经" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" group-title="国际频道·财经",东方财经
@@ -40,11 +42,25 @@ http://121.199.48.54/live1/jsbv1.m3u8?id=btv5&usign=iAC6PpvqWaMuHJ-udIHnjw
 #EXTINF:-1 tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="国际频道·财经",北京财经
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv5_1/index.m3u8?adapt=0&BR=audio
 #EXTINF:-1 tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="国际频道·财经",北京财经
-http://38.75.136.137:82/live2/btv.m3u8?id=btv5&usign=aN9l8ZcDvS5vZ_FmDIxoAA
+http://173.208.212.130:8181/1080p/btv5.m3u8
 #EXTINF:-1 tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="国际频道·财经",北京财经
-http://121.199.48.54/live1/jsbv2b.m3u8?id=btv5&usign=aN9l8ZcDvS5vZ_FmDIxoAA
+http://173.208.212.130:8181/720p/btv5.m3u8
 #EXTINF:-1 tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="国际频道·财经",北京财经
-http://121.199.48.54/live1/jsbv1.m3u8?id=btv5&usign=aN9l8ZcDvS5vZ_FmDIxoAA
+http://198.204.228.26/live/btv5.m3u8
+#EXTINF:-1 tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="国际频道·财经",北京财经
+http://204.12.221.218:8181/3m1080p/btv5.m3u8
+#EXTINF:-1 tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="国际频道·财经",北京财经
+http://38.75.136.137:98/gslb/dsdqbv/btv5.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="国际频道·财经",北京财经
+http://38.75.136.137:98/gslb/dsdqpub/btv5.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="国际频道·财经",北京财经
+http://sagrad.org:8181/3m1080p/btv5.m3u8
+#EXTINF:-1 tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="国际频道·财经",北京财经
+http://38.75.136.137:82/live2/btv.m3u8?id=btv5&usign=wHmksju9hIEDgIVD22NMEQ
+#EXTINF:-1 tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="国际频道·财经",北京财经
+http://121.199.48.54/live1/jsbv2b.m3u8?id=btv5&usign=wHmksju9hIEDgIVD22NMEQ
+#EXTINF:-1 tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="国际频道·财经",北京财经
+http://121.199.48.54/live1/jsbv1.m3u8?id=btv5&usign=wHmksju9hIEDgIVD22NMEQ
 #EXTINF:-1 tvg-name="北京财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京财经.png" group-title="国际频道·财经",北京财经
 http://8.138.7.223/tv/bj.php?id=0005
 #EXTINF:-1 tvg-name="北京财经" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/北京财经.png" group-title="国际频道·财经",北京财经
