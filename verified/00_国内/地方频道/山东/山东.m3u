@@ -55,6 +55,14 @@ http://120.198.95.220:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&down=1
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226507/index.m3u8
 #EXTINF:-1 tvg-name="山东卫视" tvg-logo="" group-title="地方频道/山东",山东卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226456/index.m3u8
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="" group-title="地方频道/山东",山东卫视
+http://183.162.205.235:4022/rtp/238.1.78.169:7224
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="" group-title="地方频道/山东",山东卫视
+http://36.7.150.152:4022/rtp/238.1.78.169:7224
+#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="" group-title="地方频道/山东",山东卫视4K
+http://183.162.205.235:4022/rtp/238.1.79.29:4344
+#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="" group-title="地方频道/山东",山东卫视4K
+http://36.7.150.152:4022/rtp/238.1.79.29:4344
 #EXTINF:-1 tvg-name="山东少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东少儿.png" group-title="地方频道/山东",山东少儿
 http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/山东教育.png" group-title="地方频道/山东",山东教育

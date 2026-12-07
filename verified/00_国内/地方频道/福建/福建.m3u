@@ -77,6 +77,10 @@ https://iptv.catvod.com/catvod.php?id=dnws
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225620/index.m3u8
 #EXTINF:-1 tvg-name="东南卫视" tvg-logo="" group-title="地方频道/福建",东南卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226341/index.m3u8
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="" group-title="地方频道/福建",东南卫视
+http://183.162.205.235:4022/rtp/238.1.78.22:6104
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="" group-title="地方频道/福建",东南卫视
+http://36.7.150.152:4022/rtp/238.1.78.22:6104
 #EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海峡卫视.png" group-title="地方频道/福建",海峡卫视
 https://168.sryze.cc/163189/hxws
 #EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海峡卫视.png" group-title="地方频道/福建",海峡卫视

@@ -41,3 +41,7 @@ http://218.13.170.98:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225625/index.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="" group-title="地方频道/陕西",陕西卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226457/index.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="" group-title="地方频道/陕西",陕西卫视
+http://183.162.205.235:4022/rtp/238.1.78.88:6576
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="" group-title="地方频道/陕西",陕西卫视
+http://36.7.150.152:4022/rtp/238.1.78.88:6576

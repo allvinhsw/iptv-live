@@ -73,6 +73,14 @@ https://iptv.catvod.com/catvod.php?id=gdws
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226248/index.m3u8
 #EXTINF:-1 tvg-name="广东卫视" tvg-logo="" group-title="地方频道/广东",广东卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226374/index.m3u8
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="" group-title="地方频道/广东",广东卫视
+http://183.162.205.235:4022/rtp/238.1.78.161:7160
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="" group-title="地方频道/广东",广东卫视
+http://36.7.150.152:4022/rtp/238.1.78.161:7160
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="" group-title="地方频道/广东",广东卫视4K
+http://183.162.205.235:4022/rtp/238.1.79.25:4312
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="" group-title="地方频道/广东",广东卫视4K
+http://36.7.150.152:4022/rtp/238.1.79.25:4312
 #EXTINF:-1 tvg-name="广东新闻" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/广东新闻.png" group-title="地方频道/广东",广东新闻
 http://120.198.95.220:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="广东新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东新闻.png" group-title="地方频道/广东",广东新闻

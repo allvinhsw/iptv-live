@@ -61,3 +61,7 @@ http://124.90.45.52:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226459/index.m3u8
 #EXTINF:-1 tvg-name="天津卫视" tvg-logo="" group-title="地方频道/天津",天津卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225740/index.m3u8
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="" group-title="地方频道/天津",天津卫视
+http://183.162.205.235:4022/rtp/238.1.78.20:6088
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="" group-title="地方频道/天津",天津卫视
+http://36.7.150.152:4022/rtp/238.1.78.20:6088

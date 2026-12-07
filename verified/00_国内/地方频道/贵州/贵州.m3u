@@ -39,5 +39,9 @@ https://iptv.catvod.com/catvod.php?id=gzws
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" tvg-logo="" group-title="地方频道/贵州",贵州卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225626/index.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="" group-title="地方频道/贵州",贵州卫视
+http://183.162.205.235:4022/rtp/238.1.78.244:7824
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="" group-title="地方频道/贵州",贵州卫视
+http://36.7.150.152:4022/rtp/238.1.78.244:7824
 #EXTINF:-1 tvg-name="安顺新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安顺新闻.png" group-title="地方频道/贵州",安顺新闻
 https://ls.qingting.fm/live/5022203/64k.m3u8

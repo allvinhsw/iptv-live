@@ -51,6 +51,10 @@ http://110.72.84.47:808/hls/41/index.m3u8
 http://120.198.95.220:9901/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="江西卫视" tvg-logo="" group-title="地方频道/江西",江西卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226344/index.m3u8
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="" group-title="地方频道/江西",江西卫视
+http://183.162.205.235:4022/rtp/238.1.78.26:6136
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="" group-title="地方频道/江西",江西卫视
+http://36.7.150.152:4022/rtp/238.1.78.26:6136
 #EXTINF:-1 tvg-name="上饶新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/上饶新闻综合.png" group-title="地方频道/江西",上饶新闻综合
 https://hls.quklive.com/live/play-sh-21.quklive.com/1758679893354090.m3u8?auth_key=2074041197-de7f47f4c71546efbd32c81488e7b369-0-e12da583e94c06189c5d3123f72d8270
 #EXTINF:-1 tvg-name="上饶经济旅游" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/上饶经济旅游.png" group-title="地方频道/江西",上饶经济旅游

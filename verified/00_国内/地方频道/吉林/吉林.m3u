@@ -53,6 +53,10 @@ http://101.66.198.68:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" tvg-logo="" group-title="地方频道/吉林",吉林卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226386/index.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="" group-title="地方频道/吉林",吉林卫视
+http://183.162.205.235:4022/rtp/238.1.79.48:4496
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="" group-title="地方频道/吉林",吉林卫视
+http://36.7.150.152:4022/rtp/238.1.79.48:4496
 #EXTINF:-1 tvg-name="吉林市新闻综合" tvg-logo="" group-title="地方频道/吉林",吉林市新闻综合
 https://stream2.jlntv.cn/jilin1/sd/live.m3u8
 #EXTINF:-1 tvg-name="吉林市新闻综合" tvg-logo="" group-title="地方频道/吉林",吉林市新闻综合

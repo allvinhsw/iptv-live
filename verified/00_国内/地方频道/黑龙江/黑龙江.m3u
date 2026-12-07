@@ -67,6 +67,10 @@ http://60.13.52.236:65500/newlive/live/hls/25/live.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226467/index.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="" group-title="地方频道/黑龙江",黑龙江卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="" group-title="地方频道/黑龙江",黑龙江卫视
+http://183.162.205.235:4022/rtp/238.1.78.159:7144
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="" group-title="地方频道/黑龙江",黑龙江卫视
+http://36.7.150.152:4022/rtp/238.1.78.159:7144
 #EXTINF:-1 tvg-name="黑龙江少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江少儿.png" group-title="地方频道/黑龙江",黑龙江少儿
 https://ls.qingting.fm/live/4972/64k.m3u8
 #EXTINF:-1 tvg-name="黑龙江少儿" tvg-logo="" group-title="地方频道/黑龙江",黑龙江少儿

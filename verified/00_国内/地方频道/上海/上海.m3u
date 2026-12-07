@@ -55,10 +55,18 @@ http://58.56.162.102:4466/newlive/live/hls/29/live.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225735/index.m3u8
 #EXTINF:-1 tvg-name="东方卫视" tvg-logo="" group-title="地方频道/上海",东方卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226345/index.m3u8
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="" group-title="地方频道/上海",东方卫视
+http://183.162.205.235:4022/rtp/238.1.78.163:7176
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="" group-title="地方频道/上海",东方卫视
+http://36.7.150.152:4022/rtp/238.1.78.163:7176
 #EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="" group-title="地方频道/上海",东方卫视4K
 https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/东方卫视4K.png" group-title="地方频道/上海",东方卫视4K
 http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="" group-title="地方频道/上海",东方卫视4K
+http://183.162.205.235:4022/rtp/238.1.79.39:4428
+#EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="" group-title="地方频道/上海",东方卫视4K
+http://36.7.150.152:4022/rtp/238.1.79.39:4428
 #EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/哈哈炫动.png" group-title="地方频道/上海",哈哈炫动
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XUANDONG/G_XUANDONG.m3u8
 #EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/哈哈炫动.png" group-title="地方频道/上海",哈哈炫动

@@ -45,8 +45,16 @@ http://173.208.212.130:8181/720p/jsws.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226310/index.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="" group-title="地方频道/江苏",江苏卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225613/index.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="" group-title="地方频道/江苏",江苏卫视
+http://183.162.205.235:4022/rtp/238.1.78.165:7192
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="" group-title="地方频道/江苏",江苏卫视
+http://36.7.150.152:4022/rtp/238.1.78.165:7192
 #EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/江苏卫视4K.png" group-title="地方频道/江苏",江苏卫视4K
 http://8.138.7.223/tv/jsws4k.php
+#EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="" group-title="地方频道/江苏",江苏卫视4K
+http://183.162.205.235:4022/rtp/238.1.78.37:4088
+#EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="" group-title="地方频道/江苏",江苏卫视4K
+http://36.7.150.152:4022/rtp/238.1.78.37:4088
 #EXTINF:-1 tvg-name="江苏金陵之声" tvg-logo="" group-title="地方频道/江苏",江苏金陵之声
 http://lzlive.vojs.cn/Hd2hIgM/92/live.m3u8
 #EXTINF:-1 tvg-name="南京十八" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南京十八.png" group-title="地方频道/江苏",南京十八
