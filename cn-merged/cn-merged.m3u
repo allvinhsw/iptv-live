@@ -6095,15 +6095,15 @@ http://shuyang-tv-hls.cm.jstv.com/shuyang-tv/shuyangzh.m3u8
 http://live1.habctv.com/ggpdsl/sd/live.m3u8?zjiangsd#http://live1.habctv.com/ggpdsl/sd/live.m3u8
 #EXTINF:-1 tvg-name="泗阳综合" tvg-logo="https://tb.zbds.top/logo/泗阳综合.png" group-title="地方频道-江苏",泗阳综合
 http://3739115337.cloudvdn.com/a.m3u8?domain=siyang-tv-hls.cm.jstv.com&player=nwEAAKHdjSKP_58X&secondToken=secondToken%3A5FUijZmDyNMxtCDdne0YzSAwjuw&streamid=siyang-tv%3Asiyang-tv%2Fsiyangzh&v3=1
-#EXTINF:-1 tvg-name="泗阳综合频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B3%97%E9%98%B3%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" group-title="地方频道-江苏",泗阳综合频道
+#EXTINF:-1 tvg-name="泗阳综合频道" tvg-logo="https://aka.doubaocdn.com/s/Bkfwe6naHB" group-title="地方频道-江苏",泗阳综合频道
 http://38.75.136.137:82/live2/jsqx1.m3u8?id=jssqsy1&usign=iAC6PpvqWaMuHJ-udIHnjw
-#EXTINF:-1 tvg-name="泗阳综合频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B3%97%E9%98%B3%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" group-title="地方频道-江苏",泗阳综合频道
+#EXTINF:-1 tvg-name="泗阳综合频道" tvg-logo="https://aka.doubaocdn.com/s/Bkfwe6naHB" group-title="地方频道-江苏",泗阳综合频道
 http://38.75.136.137:82/live2/jsqx1.m3u8?id=jssqsy1&usign=wHmksju9hIEDgIVD22NMEQ
-#EXTINF:-1 tvg-name="泗阳综合频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B3%97%E9%98%B3%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" group-title="地方频道-江苏",泗阳综合频道
+#EXTINF:-1 tvg-name="泗阳综合频道" tvg-logo="https://aka.doubaocdn.com/s/Bkfwe6naHB" group-title="地方频道-江苏",泗阳综合频道
 http://38.75.136.137:82/live2/jsqx.m3u8?id=jssqsy1&usign=wHmksju9hIEDgIVD22NMEQ
-#EXTINF:-1 tvg-name="泗阳综合频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B3%97%E9%98%B3%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" group-title="地方频道-江苏",泗阳综合频道
+#EXTINF:-1 tvg-name="泗阳综合频道" tvg-logo="https://aka.doubaocdn.com/s/Bkfwe6naHB" group-title="地方频道-江苏",泗阳综合频道
 http://121.199.48.54/live1/jstv1.m3u8?id=jssqsy1&usign=iAC6PpvqWaMuHJ-udIHnjw@@Referer=https://live.jstv.com/@@
-#EXTINF:-1 tvg-name="泗阳综合频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B3%97%E9%98%B3%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" group-title="地方频道-江苏",泗阳综合频道
+#EXTINF:-1 tvg-name="泗阳综合频道" tvg-logo="https://aka.doubaocdn.com/s/Bkfwe6naHB" group-title="地方频道-江苏",泗阳综合频道
 http://121.199.48.54/live1/jstv1.m3u8?id=jssqsy1&usign=wHmksju9hIEDgIVD22NMEQ@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="泗阳资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/泗阳资讯.png" group-title="地方频道-江苏",泗阳资讯
 http://43.251.226.89:8080/play/530.m3u8
@@ -14075,6 +14075,8 @@ http://hbpx.chinashadt.com:2036/live/px1.stream/playlist.m3u8
 https://jwcdnqx.hebyun.com.cn/zb/pqys/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="平泉综合" tvg-logo="https://tb.zbds.top/logo/平泉综合.png" group-title="其它频道",平泉综合
 https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="平泉综合" tvg-logo="https://tb.zbds.top/logo/平泉综合.png" group-title="其它频道",平泉综合
+http://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="平遥新闻综合" tvg-logo="https://aka.doubaocdn.com/s/1yGBhoNCky" group-title="其它频道",平遥新闻综合
 https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8
 #EXTINF:-1 tvg-name="广元综合" tvg-logo="https://tb.zbds.top/logo/广元综合.png" group-title="其它频道",广元综合
@@ -14157,6 +14159,8 @@ https://goodiptv.club/douyu/9351043
 http://sxws.chinashadt.com:1938/live/tv10.stream_360p/playlist.m3u8
 #EXTINF:-1 tvg-name="斗鱼电影2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%96%97%E9%B1%BC%E7%94%B5%E5%BD%B12.png" group-title="其它频道",斗鱼电影2
 http://tx2play1.douyucdn.cn/live/20415rnWbjg6Ex1K.xs
+#EXTINF:-1 tvg-name="新乐综合" tvg-logo="https://aka.doubaocdn.com/s/QUYfNxyLkY" group-title="其它频道",新乐综合
+http://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="新闻咨询" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Shanxi1.png" group-title="其它频道",新闻咨询
 http://112.46.105.20:8009/hls/18/index.m3u8
 #EXTINF:-1 tvg-name="新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/上海新闻综合.png" group-title="其它频道",新闻综合
@@ -14227,6 +14231,8 @@ http://channel.wcrmt.cn/nmip-media/channellive/channel105268/playlist.m3u8
 https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="昌黎综合" tvg-logo="https://tb.zbds.top/logo/昌黎综合.png" group-title="其它频道",昌黎综合
 https://jwcdnqx.hebyun.com.cn/zb/clzhpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="昌黎综合" tvg-logo="https://tb.zbds.top/logo/昌黎综合.png" group-title="其它频道",昌黎综合
+http://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="星光影视" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/星光综合台.png" group-title="其它频道",星光影视
 http://ali.hlspull.yximgs.com/live/zxcvbnm9852.flv
 #EXTINF:-1 tvg-name="星君说电影" tvg-logo="https://tb.zbds.top/logo/星君说电影.png" group-title="其它频道",星君说电影
@@ -14911,6 +14917,8 @@ http://app.qatv.cn:1936/live/stream:kl3pd.stream_720p/playlist.m3u8
 http://app.qatv.cn:1936/live/stream:xwzh.stream_720p/playlist.m3u8
 #EXTINF:-1 tvg-name="迁安生活影视" tvg-logo="https://aka.doubaocdn.com/s/RbS2wIRWoZ" group-title="其它频道",迁安生活影视
 http://app.qatv.cn:1937/live/stream:shfw.stream_720p/playlist.m3u8
+#EXTINF:-1 tvg-name="迁西综合" tvg-logo="https://aka.doubaocdn.com/s/c9LVnGMEXM" group-title="其它频道",迁西综合
+http://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="逐梦电影" tvg-logo="https://tb.zbds.top/logo/逐梦电影.png" group-title="其它频道",逐梦电影
 https://goodiptv.club/douyu/4058285
 #EXTINF:-1 tvg-name="逗米说电影" tvg-logo="https://tb.zbds.top/logo/逗米说电影.png" group-title="其它频道",逗米说电影
