@@ -1,5 +1,5 @@
 name: import-verified-daily
-# retrigger 2026-12-07T10:00Z
+# retrigger 2026-12-07T10:15Z
 
 on:
   push:
@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download rebuilt overlay
         run: |
-          curl -fkL "https://aka.doubaocdn.com/s/7RtNeWLdLY" -o /tmp/overlay.zip
+          curl -fkL "https://aka.doubaocdn.com/s/EARXqswerW" -o /tmp/overlay.zip
           rm -rf /tmp/overlay && mkdir -p /tmp/overlay
           unzip -q /tmp/overlay.zip -d /tmp/overlay
           cp -rv /tmp/overlay/verified/. verified/
