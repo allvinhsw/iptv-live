@@ -17,12 +17,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: 下载大陆合并源（实测可播优先，港澳台/央视/卫视全保留，含台标与EPG）
+      - name: 下载大陆合并源（实测可播优先，台标齐全，含EPG）
         run: |
           mkdir -p cn-merged
           curl -fsSL --retry 3 --max-time 180 \
-            "https://aka.doubaocdn.com/s/HNQQwbcGpU" -o cn-merged/cn-merged.m3u
+            "https://aka.doubaocdn.com/s/3xU5d61c9d" -o cn-merged/cn-merged.m3u
           grep -c '#EXTINF' cn-merged/cn-merged.m3u
+          grep -c 'tvg-logo' cn-merged/cn-merged.m3u
           head -1 cn-merged/cn-merged.m3u
 
       - name: 清掉 verified/ 里的旧副本，与影视仓产物彻底解耦
