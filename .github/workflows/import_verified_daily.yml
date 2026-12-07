@@ -30,5 +30,6 @@ jobs:
             echo "no change"
           else
             git commit -m "daily reprobe CN+world 2026-12-07"
-            git push
+            git pull --rebase origin main || true
+            git push || (sleep 5; git pull --rebase origin main; git push)
           fi
