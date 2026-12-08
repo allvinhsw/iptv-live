@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - .github/workflows/merge-extras.yml
+      - tools/merge_line.py
   schedule:
     - cron: "40 19 * * *"
   workflow_dispatch:
@@ -27,6 +28,12 @@ jobs:
             head -1 /tmp/x.m3u
             python3 tools/merge_gap.py /tmp/x.m3u
           done
+
+      - name: 虎牙轮播补 zimtv 线路
+        run: |
+          curl -fsSL --retry 3 -A "Mozilla/5.0" "https://aka.doubaocdn.com/s/hcq3p5268V" -o /tmp/huya2.m3u
+          head -1 /tmp/huya2.m3u
+          python3 tools/merge_line.py verified/all_logo.m3u /tmp/huya2.m3u
 
       - name: 国际桶细分归位
         run: |
