@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# 按台名重配台标：字典优先（官网/维基图），其次按台名向 fanmingming 官方库取，取不到就清空（不再用别台截图）
+# 按台名重配台标：字典优先（官网/维基图），字典没有时可选择向官方台标库取；都没有就清空（不再用别台截图）
 import sys, re, json, os, urllib.parse, urllib.request, ssl
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from canon import canon
@@ -7,6 +7,7 @@ from canon import canon
 PATH = sys.argv[1] if len(sys.argv) > 1 else 'verified/all_logo.m3u'
 DICT = sys.argv[2] if len(sys.argv) > 2 else '/tmp/logo_dict.json'
 dic = json.load(open(DICT, encoding='utf-8')) if os.path.exists(DICT) else {}
+USE_SERVICE = os.environ.get('FIXLOGO_SERVICE', '0') == '1'
 ctx = ssl.create_default_context(); ctx.check_hostname=False; ctx.verify_mode=ssl.CERT_NONE
 GOOD = ('upload.wikimedia', 'i.imgur.com', 'cdn.jsdelivr.net', 'fanmingming')
 BASE = 'https://ghfast.top/https://raw.githubusercontent.com/fanmingming/live/main/tv/%s.png'
@@ -15,12 +16,13 @@ def variants(n):
     v = [n]
     a = re.sub(r'(高清|超清|标清|HD|FHD|4K|8K)', '', n, flags=re.I).strip()
     if a and a != n: v.append(a)
-    for s in ('频道', '綜合台', '综合台', '台'):
+    for s in ('頻道', '频道', '綜合台', '综合台', '台'):
         if n.endswith(s) and len(n) > len(s): v.append(n[:-len(s)])
     return list(dict.fromkeys(v))
 
 cache = {}
 def from_service(n):
+    if not USE_SERVICE: return None
     if n in cache: return cache[n]
     r = None
     for v in variants(n):
