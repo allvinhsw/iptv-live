@@ -365,7 +365,6 @@ http://107.150.60.122/live/cctv12hd.m3u8
 http://107.150.60.122/live//cctv12hd.m3u8
 https://stream1.freetv.fun/6f4520a649957c1068efd36c848b994de2752266a929a4f9a50dba84b9baf9b7.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-13新闻
-http://107.150.60.122/live/cctv13hd.m3u8
 http://222.223.41.27:8888/hls/13/index.m3u8
 http://116.237.170.51:7788/608807423
 http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
@@ -376,6 +375,7 @@ http://58.56.162.102:4466/newlive/live/hls/14/live.m3u8
 http://221.13.234.105:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 http://219.147.245.238:25480/newlive/live/hls/14/live.m3u8
 http://173.208.212.130:8181/1080p/cctv13.m3u8
+http://107.150.60.122/live/cctv13hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-14少儿
 http://222.223.41.27:8888/hls/14/index.m3u8
 http://120.76.248.139/live/bfgd/4200000132.m3u8
