@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download plus playlist
         run: |
-          curl -fkL "https://aka.doubaocdn.com/s/WdGCG24UIp" -o /tmp/plus.zip
+          curl -fkL "https://aka.doubaocdn.com/s/LG7NcpTRh5" -o /tmp/plus.zip
           rm -rf /tmp/plus && mkdir -p /tmp/plus
           unzip -q /tmp/plus.zip -d /tmp/plus
           mkdir -p plus
