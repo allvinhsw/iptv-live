@@ -17,11 +17,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download rebuilt overlay
         run: |
-          curl -fkL "https://aka.doubaocdn.com/s/R4AOICYQxU" -o /tmp/overlay.zip
+          curl -fkL "https://aka.doubaocdn.com/s/UVFzlvCfIE" -o /tmp/overlay.zip
           rm -rf /tmp/overlay && mkdir -p /tmp/overlay
           unzip -q /tmp/overlay.zip -d /tmp/overlay
           cp -rv /tmp/overlay/verified/. verified/
           grep -c '#EXTINF' verified/all_logo.m3u
+          grep -c '#EXTINF' verified/all_plus.m3u
       - name: 缺口探活台并入
         run: |
           curl -sL --retry 3 "https://aka.doubaocdn.com/s/klRKkUBx53" -o /tmp/gap.m3u
@@ -45,7 +46,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "no change"
           else
-            git commit -m "daily reprobe + gap-merge + org-merge + intl-split 2026-12-08"
+            git commit -m "daily reprobe + gap-merge + org-merge + intl-split + plus 2026-12-08"
             git pull --rebase origin main || true
             git push || (sleep 5; git pull --rebase origin main; git push)
           fi
