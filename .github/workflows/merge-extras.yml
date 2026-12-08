@@ -19,6 +19,33 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: 误标线路清理（台名与内容不符）
+        run: |
+          python3 - <<'EOF'
+          import re
+          f = 'verified/all_logo.m3u'
+          rules = [
+              ('TVBS', 'd2e1asnsl7br7b'),      # TVBS亚洲 挂的其实是 CNA 线路
+          ]
+          lines = open(f, encoding='utf-8').read().split('\n')
+          out, i, dropped = [], 0, 0
+          while i < len(lines):
+              l = lines[i]
+              if l.startswith('#EXTINF'):
+                  j = i + 1
+                  urls = []
+                  while j < len(lines) and lines[j].strip() and not lines[j].startswith('#'):
+                      urls.append(lines[j]); j += 1
+                  nm = l.rsplit(',', 1)[-1]
+                  bad = any(k in nm and any(p in u for u in urls) for k, p in rules)
+                  if bad:
+                      dropped += 1; i = j; continue
+                  out.append(l); i += 1; continue
+              out.append(l); i += 1
+          open(f, 'w', encoding='utf-8').write('\n'.join(out))
+          print('误标线路清掉 %d 条，剩 %d 条' % (dropped, sum(1 for x in out if x.startswith('#EXTINF'))))
+          EOF
+
       - name: 补充源并入（缺口/iptv-org/虎牙轮播）
         run: |
           set -e
@@ -47,7 +74,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A verified
           if git diff --staged --quiet; then echo "no change"; exit 0; fi
-          git commit -m "merge-extras: 补充源并入 $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git commit -m "merge-extras: 补充源并入+误标线路清理 $(date -u '+%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3 4 5; do
             if git push origin HEAD:main; then echo pushed; exit 0; fi
             git pull --rebase --autostash origin main || true
