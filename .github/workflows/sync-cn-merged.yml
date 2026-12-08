@@ -25,7 +25,7 @@ jobs:
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" \
             -H "Referer: https://www.doubao.com/" \
             --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 \
-            "https://aka.doubaocdn.com/s/axOPXhlola" -o cn-merged/cn-merged.m3u
+            "https://aka.doubaocdn.com/s/dzRgTwVkJy" -o cn-merged/cn-merged.m3u
           test -s cn-merged/cn-merged.m3u
           N=$(grep -c '#EXTINF' cn-merged/cn-merged.m3u)
           echo "EXTINF=$N"
