@@ -1,0 +1,49 @@
+name: merge-extras
+
+on:
+  push:
+    paths:
+      - .github/workflows/merge-extras.yml
+  schedule:
+    - cron: "40 19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 补充源并入（缺口/iptv-org/虎牙轮播）
+        run: |
+          set -e
+          for u in "https://aka.doubaocdn.com/s/klRKkUBx53" "https://aka.doubaocdn.com/s/IWPdcTRfFh" "https://aka.doubaocdn.com/s/4U2IdFjW8r"; do
+            echo "== $u"
+            curl -fsSL --retry 3 -A "Mozilla/5.0" "$u" -o /tmp/x.m3u
+            head -1 /tmp/x.m3u
+            python3 tools/merge_gap.py /tmp/x.m3u
+          done
+
+      - name: 国际桶细分归位
+        run: |
+          curl -fsSL --retry 3 -A "Mozilla/5.0" "https://aka.doubaocdn.com/s/HqgrCyDaI6" -o /tmp/split_intl.py
+          python3 /tmp/split_intl.py verified/all_logo.m3u
+          python3 /tmp/split_intl.py verified/all_logo.m3u 其它频道
+
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A verified
+          if git diff --staged --quiet; then echo "no change"; exit 0; fi
+          git commit -m "merge-extras: 补充源并入 $(date -u '+%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3 4 5; do
+            if git push origin HEAD:main; then echo pushed; exit 0; fi
+            git pull --rebase --autostash origin main || true
+            sleep 5
+          done
+          exit 1
