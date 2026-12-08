@@ -2661,14 +2661,6 @@ http://39.134.115.163:8080/PLTV/88888910/224/3221225729/index.m3u8
 http://39.134.115.163:8080/PLTV/88888910/224/3221225727/index.m3u8
 #EXTINF:-1 tvg-name="黑龙卫视 (1080p)" tvg-logo="" group-title="卫视频道",黑龙卫视 (1080p)
 http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8
-#EXTINF:-1 tvg-name="group-title="卫视",海南卫视" tvg-logo="" group-title="卫视频道",group-title="卫视",海南卫视
-http://107.150.60.122/live/hainwshd.m3u8
-#EXTINF:-1 tvg-name="group-title="卫视",新疆卫视" tvg-logo="" group-title="卫视频道",group-title="卫视",新疆卫视
-http://107.150.60.122/live/xjwshd.m3u8
-#EXTINF:-1 tvg-name="group-title="卫视",山东教育" tvg-logo="" group-title="卫视频道",group-title="卫视",山东教育
-http://107.150.60.122/live/sdjy.m3u8
-#EXTINF:-1 tvg-name="tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/云南卫视.png" group-title="卫视频道",云南卫视" tvg-logo="" group-title="卫视频道",tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/云南卫视.png" group-title="卫视频道",云南卫视
-http://nn.7x9d.cn/xzc2.php?ua=TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgNi4xOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTA2LjAuMC4wIFNhZmFyaS81MzcuMzY=&hls=aHR0cDovL3d3dy5kc2suY2MvcGhwL3N4Z2QucGhwP2lkPXlud3M=
 #EXTINF:-1 tvg-name="珠江卫视" tvg-logo="" group-title="卫视频道",珠江卫视
 http://qjrhc.jydjd.top:2911/udp/224.1.100.24:11111
 #EXTINF:-1 tvg-name="澳门卫视" tvg-logo="" group-title="卫视频道",澳门卫视
@@ -3465,8 +3457,6 @@ http://39.134.115.163:8080/PLTV/88888910/224/3221225675/index.m3u8
 http://ivi.bupt.edu.cn/hls/btv5.m3u8
 #EXTINF:-1 tvg-name="北京青年 [Not 24/7]" tvg-logo="" group-title="北京",北京青年 [Not 24/7]
 http://ivi.bupt.edu.cn/hls/btv8.m3u8
-#EXTINF:-1 tvg-name="group-title="教育",卡酷少儿" tvg-logo="" group-title="北京",group-title="教育",卡酷少儿
-http://107.150.60.122/live/kksrhd.m3u8
 #EXTINF:-1 tvg-name="北京纪实科教8K" tvg-logo="" group-title="北京",北京纪实科教8K
 http://101.35.240.114:88/brtv8k.php
 #EXTINF:-1 tvg-name="BRTV卡酷少儿" tvg-logo="" group-title="北京",BRTV卡酷少儿
@@ -5379,8 +5369,6 @@ http://www.pxitv.com:8099/hls-live/livepkgr/_definst_/pxitvevent/pxtv3stream.m3u
 http://www.pxitv.com:8099/hls-live/livepkgr/_definst_/pxitvevent/pxtv2stream.m3u8
 #EXTINF:-1 tvg-name="萍乡新闻综合 (576p) [Not 24/7]" tvg-logo="" group-title="江西",萍乡新闻综合 (576p) [Not 24/7]
 http://www.pxitv.com:8099/hls-live/livepkgr/_definst_/pxitvevent/pxtv1stream.m3u8
-#EXTINF:-1 tvg-name="group-title="地方",江西都市" tvg-logo="" group-title="江西",group-title="地方",江西都市
-http://107.150.60.122/live/jxds.m3u8
 #EXTINF:-1 tvg-name="赣州新闻" tvg-logo="" group-title="江西",赣州新闻
 https://pili-live-hls-sjxgz2024.sobeylive.com/jxgz2024/396_q_live172526329228525.m3u8
 #EXTINF:-1 tvg-name="赣州公共" tvg-logo="" group-title="江西",赣州公共
@@ -5543,7 +5531,7 @@ https://gcalic.v.myalicdn.com/gc/qdls02_1/index.m3u8
 https://gcalic.v.myalicdn.com/gc/qdls03_1/index.m3u8
 #EXTINF:-1 tvg-name="山东影视 (406p)" tvg-logo="" group-title="山东",山东影视 (406p)
 http://livealone302.iqilu.com/iqilu/yspd.m3u8
-#EXTINF:-1 tvg-name="group-title="超高",山东超高" tvg-logo="" group-title="山东",group-title="超高",山东超高
+#EXTINF:-1 tvg-name="山东超高" tvg-logo="" group-title="山东",山东超高
 http://107.150.60.122/live/sd_4k.m3u8
 #EXTINF:-1 tvg-name="临沂公共频道" tvg-logo="" group-title="山东",临沂公共频道
 http://live.ilinyi.net/channels/tvie/linyigonggong/m3u8:500k/live
