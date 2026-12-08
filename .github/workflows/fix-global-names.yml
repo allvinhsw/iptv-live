@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - .github/workflows/fix-global-names.yml
+      - tools/fix_names.py
   workflow_dispatch:
 
 permissions:
