@@ -18,13 +18,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: 下载影视仓全量（清脏源+官方台标，频道名全保留）
+      - name: 下载影视仓全量（已纠正错标线路、清测试卡，频道名全保留）
         run: |
           mkdir -p verified
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" \
             -H "Referer: https://www.doubao.com/" \
             --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 \
-            "https://aka.doubaocdn.com/s/fNqKmxK2IX" -o verified/all_logo.m3u
+            "https://aka.doubaocdn.com/s/ohFObFRs3S" -o verified/all_logo.m3u
           test -s verified/all_logo.m3u
           N=$(grep -c '#EXTINF' verified/all_logo.m3u)
           echo "EXTINF=$N"
