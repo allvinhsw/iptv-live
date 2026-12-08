@@ -31,6 +31,8 @@ http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
 https://mursor.ottiptv.cc/mcp/shanxi.m3u8?userid=625559087&sign=b3e1e2a37904b5110afe95905ea8f57c3b4243f5bf066c72e6ddc1bdf27ba67dfaccd677812d4d65f8d4276dbee349f744d66c04edeae1ad85ba3ed6788bfc5f1560b2a7683fc3234429e4fa98&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png" group-title="山西",山西卫视
 https://iptv.catvod.com/catvod.php?id=sxiws
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="" group-title="山西",山西卫视
+http://60.220.167.47:9003/hls/16/index.m3u8
 #EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/山西卫视.png" group-title="山西",山西卫视
 http://121.19.134.220:808/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山西卫视" tvg-logo="" group-title="山西",山西卫视

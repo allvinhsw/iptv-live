@@ -28,6 +28,8 @@ http://121.19.134.70:808/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新疆卫视.png" group-title="新疆",新疆卫视
 https://iptv.catvod.com/catvod.php?id=xjws
 #EXTINF:-1 tvg-name="新疆卫视" tvg-logo="" group-title="新疆",新疆卫视
+http://113.195.172.192:1808/hls/206/index.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="" group-title="新疆",新疆卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225635/index.m3u8
 #EXTINF:-1 tvg-name="新疆卫视" tvg-logo="" group-title="新疆",新疆卫视
 http://183.162.205.235:4022/rtp/238.1.78.110:6752

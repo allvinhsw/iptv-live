@@ -44,6 +44,10 @@ http://121.19.134.220:808/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北卫视.png" group-title="湖北",湖北卫视
 https://iptv.catvod.com/catvod.php?id=hubws
 #EXTINF:-1 tvg-name="湖北卫视" tvg-logo="" group-title="湖北",湖北卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476198.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="" group-title="湖北",湖北卫视
+http://222.223.41.27:8888/hls/41/index.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="" group-title="湖北",湖北卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225627/index.m3u8
 #EXTINF:-1 tvg-name="湖北卫视" tvg-logo="" group-title="湖北",湖北卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8

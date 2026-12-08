@@ -50,6 +50,12 @@ http://221.7.175.127:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林卫视.png" group-title="吉林",吉林卫视
 https://iptv.catvod.com/catvod.php?id=jlws
 #EXTINF:-1 tvg-name="吉林卫视" tvg-logo="" group-title="吉林",吉林卫视
+http://222.223.41.27:8888/hls/47/index.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="" group-title="吉林",吉林卫视
+http://219.147.245.238:25480/newlive/live/hls/97/live.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="" group-title="吉林",吉林卫视
+http://113.195.172.192:1808/hls/195/index.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="" group-title="吉林",吉林卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" tvg-logo="" group-title="吉林",吉林卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226386/index.m3u8

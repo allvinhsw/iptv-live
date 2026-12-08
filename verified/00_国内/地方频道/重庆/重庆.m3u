@@ -40,6 +40,14 @@ http://121.19.134.70:808/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆卫视.png" group-title="重庆",重庆卫视
 https://iptv.catvod.com/catvod.php?id=cqws
 #EXTINF:-1 tvg-name="重庆卫视" tvg-logo="" group-title="重庆",重庆卫视
+http://satellitepull.cnr.cn/live/wxcqws/playlist.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="" group-title="重庆",重庆卫视
+http://60.220.167.47:9003/hls/35/index.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="" group-title="重庆",重庆卫视
+http://222.223.41.27:8888/hls/43/index.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="" group-title="重庆",重庆卫视
+http://113.195.172.192:1808/hls/198/index.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="" group-title="重庆",重庆卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225618/index.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" tvg-logo="" group-title="重庆",重庆卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8
@@ -51,6 +59,12 @@ http://36.7.150.152:4022/rtp/238.1.78.31:6176
 https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 #EXTINF:-1 tvg-name="重庆新闻" tvg-logo="" group-title="重庆",重庆新闻
 http://stream3.xiancity.cn/5/sd/live.m3u8
+#EXTINF:-1 tvg-name="重庆新闻" tvg-logo="" group-title="重庆",重庆新闻
+http://198.204.228.26/live/cqxw.m3u8
+#EXTINF:-1 tvg-name="重庆新闻" tvg-logo="" group-title="重庆",重庆新闻
+http://173.208.212.130:8181/720p/cqxw.m3u8
+#EXTINF:-1 tvg-name="重庆新闻" tvg-logo="" group-title="重庆",重庆新闻
+http://38.75.136.137:98/gslb/dsdqbv/cqxw.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="重庆汽摩" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆汽摩.png" group-title="重庆",重庆汽摩
 http://222.179.155.21:1935/ch1.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-name="重庆汽摩" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆汽摩.png" group-title="重庆",重庆汽摩

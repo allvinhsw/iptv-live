@@ -39,8 +39,12 @@ http://36.136.38.87:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 http://121.19.134.70:808/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="辽宁",辽宁卫视
 https://mursor.ottiptv.cc/mcp/liaoning.m3u8?userid=625559087&sign=6d373e767c758d76a7a7943ccff75b00a159402c33dc403c80616fa6ebf2bc374fea0acaff777b743a061f84da232d37836154e075ddf2d96292fad5cadd289e54a2b7336317eb5da23cd9e7b13092&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="" group-title="辽宁",辽宁卫视
+http://222.169.85.8:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁卫视.png" group-title="辽宁",辽宁卫视
 https://iptv.catvod.com/catvod.php?id=lnws
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="" group-title="辽宁",辽宁卫视
+http://113.195.172.192:1808/hls/194/index.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="" group-title="辽宁",辽宁卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225619/index.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="" group-title="辽宁",辽宁卫视

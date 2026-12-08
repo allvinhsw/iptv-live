@@ -44,6 +44,12 @@ http://61.136.172.236:9901/tsfile/live/0138_1.m3u8
 #EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png" group-title="江西",江西卫视
 https://iptv.catvod.com/catvod.php?id=jxws
 #EXTINF:-1 tvg-name="江西卫视" tvg-logo="" group-title="江西",江西卫视
+http://60.220.167.47:9003/hls/29/index.m3u8
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="" group-title="江西",江西卫视
+http://222.223.41.27:8888/hls/38/index.m3u8
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="" group-title="江西",江西卫视
+http://113.195.172.192:1808/hls/140/index.m3u8
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="" group-title="江西",江西卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226344/index.m3u8
 #EXTINF:-1 tvg-name="江西卫视" tvg-logo="" group-title="江西",江西卫视
 http://183.162.205.235:4022/rtp/238.1.78.26:6136
