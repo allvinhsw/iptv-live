@@ -5991,16 +5991,10 @@ https://live-hls-web-ajm.getaj.net/AJM/index.m3u8
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1 tvg-id="457350" tvg-name="CNBC Asia" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CNBC%20Asia.png" group-title="国外频道",CNBC Asia
 https://freem3u.xyz/api/live/play.m3u8?vid=9855
-#EXTINF:-1 tvg-name="NASA TV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/NASA.png" group-title="国外频道",NASA TV
-https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8
 #EXTINF:-1 tvg-name="Sky News Arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="国外频道",Sky News Arabia
 https://stream.skynewsarabia.com/hls/sna.m3u8
 #EXTINF:-1 tvg-name="Sky News Arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="国外频道",Sky News Arabia
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
-#EXTINF:-1 tvg-name="Sky News Arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="国外频道",Sky News Arabia
-https://stream.skynewsarabia.com/ott/ott.m3u8
-#EXTINF:-1 tvg-name="Sky News Arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="国外频道",Sky News Arabia
-https://stream.skynewsarabia.com/vertical/vertical.m3u8
 #EXTINF:-1 tvg-id="586610" tvg-name="安徽公共" tvg-logo="http://www.tvyan.com/uploads/dianshi/ahgg.jpg" group-title="安徽",安徽公共
 http://149.129.100.78/anhui.php?id=50
 #EXTINF:-1 tvg-id="586595" tvg-name="安徽农业科教" tvg-logo="http://www.tvyan.com/uploads/dianshi/ahkj.jpg" group-title="安徽",安徽农业科教
@@ -12963,7 +12957,7 @@ http://dslive.grtn.cn/zhzh/playlist.m3u8
 http://live.pybtv.cn/channel1/sd/live.m3u8
 #EXTINF:-1 tvg-name="番禺综合" tvg-logo="https://tb.zbds.top/logo/番禺综合.png" group-title="广东",番禺综合
 http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv
-#EXTINF:-1 tvg-name="茂名公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%8C%82%E5%90%8D%E5%85%AC%E5%85%B1.png" group-title="广东",茂名公共
+#EXTINF:-1 tvg-name="茂名公共" tvg-logo="https://tb.zbds.top/logo/%E8%8C%82%E5%90%8D%E5%85%AC%E5%85%B1.png" group-title="广东",茂名公共
 http://183.2.230.133:800/hls-live/livepkgr/_definst_/mmgg/mmgg.m3u8
 #EXTINF:-1 tvg-id="586590" tvg-name="茂名综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%8C%82%E5%90%8D%E7%BB%BC%E5%90%88.png" group-title="广东",茂名综合
 http://dslive.grtn.cn/mmzh/playlist.m3u8
