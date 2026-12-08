@@ -1843,6 +1843,8 @@ http://t.061899.xyz/tl/tl.php?id=xzws
 http://101.35.240.114:88/live.php?id=%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86
 #EXTINF:-1 group-title="卫视频道",西藏卫视藏语
 https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
+https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
+https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 #EXTINF:-1 group-title="卫视频道",陕西农林卫视
 https://stream1.freetv.fun/3560edca61a3e10ce94bf15bb670a1e422c82696550d5c16de4c7ebab0de304f.ctv
 https://live.chinacert.cftest5.cn/cnmg/live/956904896
@@ -22432,24 +22434,24 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226510/index.m3u8
 http://%E6%88%91%E4%B8%8D%E6%98%AF.%E8%82%A5%E7%8C%AB.live/TV/tvzb.txt
 #EXTINF:-1 group-title="待分组",范明明•电台2
 https://github.moeyy.xyz/https://raw.githubusercontent.com/fanmingming/live/main/radio/m3u/fm.m3u
-#EXTINF:-1 group-title="待分组",茶友频道
-https://github.moeyy.xyz/https://raw.githubusercontent.com/fanmingming/live/main/radio/m3u/index.m3u
 #EXTINF:-1 group-title="待分组",西山电视台
+https://github.moeyy.xyz/https://raw.githubusercontent.com/fanmingming/live/main/radio/m3u/index.m3u
+#EXTINF:-1 group-title="待分组",议会台 4K
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002305/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 http://drive.mxmy.net:8888/udp/239.3.1.165:8001
-#EXTINF:-1 group-title="待分组",议会台 4K
+#EXTINF:-1 group-title="待分组",足球频道
 http://218.26.97.12:5021/live_hls/1/c01.m3u8
-#EXTINF:-1 group-title="待分组",长影频道
-http://live-cmvideo.cmread.com:80/migu/lunbo/eufootball/57/20230310/01.m3u8?msisdn=&mtv_session=&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=da834f97e3c8832f6fd8f2be9ba16464
 #EXTINF:-1 group-title="待分组",青年频道
-http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8
+http://live-cmvideo.cmread.com:80/migu/lunbo/eufootball/57/20230310/01.m3u8?msisdn=&mtv_session=&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=da834f97e3c8832f6fd8f2be9ba16464
 #EXTINF:-1 group-title="待分组",音乐台长
-http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226509/index.m3u8
+http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8
 #EXTINF:-1 group-title="待分组",麦哲伦频道
-https://goodiptv.club/douyu/9629943
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226509/index.m3u8
 #EXTINF:-1 group-title="待分组",黄河电视台
-https://hami.gxdx.org/hami/2093.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+https://goodiptv.club/douyu/9629943
 #EXTINF:-1 group-title="待分组",龙上频道
+https://hami.gxdx.org/hami/2093.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 group-title="安徽",安徽公共
 http://38.75.136.137:82/live2/sxy.m3u8?id=sxhh&usign=iAC6PpvqWaMuHJ-udIHnjw
 http://38.75.136.137:82/live2/sxy.m3u8?id=sxhh&usign=wHmksju9hIEDgIVD22NMEQ
 http://121.199.48.54/live1/sxtv.m3u8?id=sxhh&usign=iAC6PpvqWaMuHJ-udIHnjw@@User-Agent=Mozilla/5.0@@
@@ -22459,10 +22461,8 @@ http://121.199.48.54/live1/sxtv.m3u8?id=sxhh&usign=wHmksju9hIEDgIVD22NMEQ@@User-
 http://liveflash.sxrtv.com/live/huanghe.m3u8?sub_m3u8=true&edge_slice=true
 http://149.129.100.78/tv.php?id=sxhh
 http://sxxx.chinashadt.com:2037/live/5.stream/playlist.m3u8
-#EXTINF:-1 group-title="安徽",安徽公共
-http://live.cjyun.org/video/s10008-ls2018s/index.m3u8
 #EXTINF:-1 group-title="安徽",安徽农业科教
-http://149.129.100.78/anhui.php?id=51
+http://live.cjyun.org/video/s10008-ls2018s/index.m3u8
 #EXTINF:-1 group-title="安徽",安徽合肥公共
 http://api2.52tb.xyz/info?id=588&token=20230405tndmhg
 #EXTINF:-1 group-title="安徽",安徽合肥新闻
@@ -28023,9 +28023,6 @@ http://store.ovp.wsrtv.com.cn:9091/mgtv/hls/playlist.m3u8
 #EXTINF:-1 group-title="云南",麻栗坡电视台
 http://tvdrs.wsrtv.com.cn:8100/channellive/mlptv.flv?zyund
 http://store.ovp.wsrtv.com.cn:9091/mlptv/hls/playlist.m3u8
-#EXTINF:-1 group-title="西藏",西藏卫视藏语
-https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
-https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 #EXTINF:-1 group-title="陕西",陕西体育休闲
 http://117.146.74.202:1234/956909356
 http://47.103.64.145:8014/956909356
