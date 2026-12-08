@@ -5539,21 +5539,21 @@ https://cdn.pishow.tv/ott/live/455/master.m3u8
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-name="NHK World Premium" tvg-logo="" group-title="日本/新闻",NHK World Premium
 https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
-#EXTINF:-1 tvg-name="NHK新闻资讯台" tvg-logo="" group-title="日本/新闻",NHK新闻资讯台
+#EXTINF:-1 tvg-name="NHK WORLD JAPAN" tvg-logo="" group-title="日本/新闻",NHK WORLD JAPAN
 https://hami.gxdx.org/hami/1974.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="Weathernews" tvg-logo="" group-title="日本/新闻",Weathernews
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
-#EXTINF:-1 tvg-name="日テレNEWS" tvg-logo="" group-title="日本/新闻",日テレNEWS
+#EXTINF:-1 tvg-name="日テレNEWS24" tvg-logo="" group-title="日本/新闻",日テレNEWS24
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-name="日本FNN" tvg-logo="" group-title="日本/新闻",日本FNN
+#EXTINF:-1 tvg-name="FNN" tvg-logo="" group-title="日本/新闻",FNN
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-name="日本MBS新闻" tvg-logo="" group-title="日本/新闻",日本MBS新闻
+#EXTINF:-1 tvg-name="MBS NEWS" tvg-logo="" group-title="日本/新闻",MBS NEWS
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-name="日本NHK WorldJapan" tvg-logo="" group-title="日本/新闻",日本NHK WorldJapan
+#EXTINF:-1 tvg-name="NHK WORLD JAPAN" tvg-logo="" group-title="日本/新闻",NHK WORLD JAPAN
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
-#EXTINF:-1 tvg-name="日本Weathernews" tvg-logo="" group-title="日本/新闻",日本Weathernews
+#EXTINF:-1 tvg-name="Weathernews" tvg-logo="" group-title="日本/新闻",Weathernews
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
-#EXTINF:-1 tvg-name="日本日视NEWS" tvg-logo="" group-title="日本/新闻",日本日视NEWS
+#EXTINF:-1 tvg-name="日テレNEWS24" tvg-logo="" group-title="日本/新闻",日テレNEWS24
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="日本/综合",Cartoon Network
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
@@ -5587,7 +5587,7 @@ https://stream3.shopch.jp/HLS/master.m3u8
 https://stream3.shopch.jp/HLS/master.m3u8
 #EXTINF:-1 tvg-name="日本映画専门チャンネル" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/日本映画専门チャンネル.png" group-title="日本/综合",日本映画専门チャンネル
 https://epg.pw/stream/4ac6d730dcafe4489bb717443135c990423085e6ebdc8253d61fa8dab568bc32.m3u8
-#EXTINF:-1 tvg-name="緯來日本" tvg-logo="" group-title="日本/综合",緯來日本
+#EXTINF:-1 tvg-name="緯來日本台" tvg-logo="" group-title="日本/综合",緯來日本台
 http://50.7.233.114:8278/videolandjapan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=6ad55b92dd6a7921cac540ff08f82a82
 #EXTINF:-1 tvg-name="Arirang" tvg-logo="" group-title="韩国/新闻",Arirang
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
@@ -5603,9 +5603,9 @@ http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklis
 http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="KTV" tvg-logo="" group-title="韩国/新闻",KTV
 https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="泰国ASTVNews1" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/泰国ASTVNews1.png" group-title="韩国/新闻",泰国ASTVNews1
+#EXTINF:-1 tvg-name="ASTV News 1" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/泰国ASTVNews1.png" group-title="韩国/新闻",ASTV News 1
 http://news1.live14.com/stream/news1_hi.m3u8
-#EXTINF:-1 tvg-name="韩国Arirang TV" tvg-logo="" group-title="韩国/新闻",韩国Arirang TV
+#EXTINF:-1 tvg-name="Arirang TV" tvg-logo="" group-title="韩国/新闻",Arirang TV
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
 #EXTINF:-1 tvg-name="ABN" tvg-logo="" group-title="韩国/综合",ABN
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
@@ -5643,7 +5643,7 @@ http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
 http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
 #EXTINF:-1 tvg-name="tvN" tvg-logo="" group-title="韩国/综合",tvN
 https://hami.gxdx.org/hami/1884.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-#EXTINF:-1 tvg-name="韩国EBS少儿" tvg-logo="" group-title="韩国/综合",韩国EBS少儿
+#EXTINF:-1 tvg-name="EBS Kids" tvg-logo="" group-title="韩国/综合",EBS Kids
 http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
 #EXTINF:-1 tvg-name="BBS TV" tvg-logo="" group-title="韩国/宗教",BBS TV
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
@@ -5685,13 +5685,13 @@ https://freem3u.xyz/api/live/play.m3u8?vid=215
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 #EXTINF:-1 tvg-name="CNA Originals" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/500px-CNA_new_logo.svg.png" group-title="新加坡/综合",CNA Originals
 https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="新加坡" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新加坡.png" group-title="新加坡/综合",新加坡
+#EXTINF:-1 tvg-name="CNA" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新加坡.png" group-title="新加坡/综合",CNA
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
-#EXTINF:-1 tvg-name="新加坡CNA" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/cna-sg.png" group-title="新加坡/综合",新加坡CNA
+#EXTINF:-1 tvg-name="CNA" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/cna-sg.png" group-title="新加坡/综合",CNA
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
-#EXTINF:-1 tvg-name="新加坡CNA" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/cna-sg.png" group-title="新加坡/综合",新加坡CNA
+#EXTINF:-1 tvg-name="CNA" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/cna-sg.png" group-title="新加坡/综合",CNA
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-#EXTINF:-1 tvg-name="新加坡国际" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新加坡国际.png" group-title="新加坡/综合",新加坡国际
+#EXTINF:-1 tvg-name="CNA" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新加坡国际.png" group-title="新加坡/综合",CNA
 http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 #EXTINF:-1 tvg-name="KCM India" tvg-logo="" group-title="新加坡/影视",KCM India
 https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
@@ -7729,7 +7729,7 @@ http://168.228.44.241:9997/play/a073/index.m3u8
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
 #EXTINF:-1 tvg-name="CNN Originals" tvg-logo="" group-title="美国/新闻",CNN Originals
 https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
-#EXTINF:-1 tvg-name="CNN国际新闻台" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnn-us.png" group-title="美国/新闻",CNN国际新闻台
+#EXTINF:-1 tvg-name="CNN International" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnn-us.png" group-title="美国/新闻",CNN International
 https://hami.gxdx.org/hami/2003.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="CNN头条新闻台" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnn-us.png" group-title="美国/新闻",CNN头条新闻台
 https://hami.gxdx.org/hami/2004.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
@@ -8283,7 +8283,7 @@ https://tgn.bozztv.com/vbstvcdn/vbstv/ngrp:vbstv_all/playlist.m3u8
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
 #EXTINF:-1 tvg-name="Vision Latina Network" tvg-logo="" group-title="美国/综合",Vision Latina Network
 https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/c1804a4c-ccbf-46e5-87c3-0f8d4a94d9e3/master.m3u8
-#EXTINF:-1 tvg-name="VOA美国之音" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/VOA美国之音.png" group-title="美国/综合",VOA美国之音
+#EXTINF:-1 tvg-name="VOA" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/VOA美国之音.png" group-title="美国/综合",VOA
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 #EXTINF:-1 tvg-name="WATCDT 57.1" tvg-logo="" group-title="美国/综合",WATCDT 57.1
 https://tgn2.bozztv.com/watc57/watc57-1/watc57-1/index.m3u8
