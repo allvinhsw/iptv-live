@@ -5,6 +5,8 @@ on:
     paths:
       - .github/workflows/merge-extras.yml
       - tools/merge_line.py
+      - tools/fix_logo.py
+      - tools/drop_bad.py
   schedule:
     - cron: "40 19 * * *"
   workflow_dispatch:
@@ -15,25 +17,35 @@ permissions:
 jobs:
   merge:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 依赖
+        run: pip install zhconv pypinyin
+
+      - name: 脏源清理 + 台标重配（按台名，官方库优先）
+        run: |
+          python3 tools/drop_bad.py verified/all_logo.m3u
+          curl -fsSL --retry 3 -A "Mozilla/5.0" "https://aka.doubaocdn.com/s/Pita8P2DE8" -o /tmp/logo_dict.json
+          FIXLOGO_SERVICE=1 python3 tools/fix_logo.py verified/all_logo.m3u /tmp/logo_dict.json
 
       - name: 误标线路清理（台名与内容不符）
         run: |
           python3 - <<'EOF'
           import re
           f = 'verified/all_logo.m3u'
-          rules = [
-              ('TVBS', 'd2e1asnsl7br7b'),      # TVBS亚洲 挂的其实是 CNA 线路
-          ]
+          rules = [('TVBS', 'd2e1asnsl7br7b')]
           lines = open(f, encoding='utf-8').read().split('\n')
           out, i, dropped = [], 0, 0
           while i < len(lines):
               l = lines[i]
               if l.startswith('#EXTINF'):
-                  j = i + 1
-                  urls = []
+                  j = i + 1; urls = []
                   while j < len(lines) and lines[j].strip() and not lines[j].startswith('#'):
                       urls.append(lines[j]); j += 1
                   nm = l.rsplit(',', 1)[-1]
@@ -74,7 +86,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A verified
           if git diff --staged --quiet; then echo "no change"; exit 0; fi
-          git commit -m "merge-extras: 补充源并入+误标线路清理 $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git commit -m "merge-extras: 台标重配+脏源清理+补充源并入 $(date -u '+%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3 4 5; do
             if git push origin HEAD:main; then echo pushed; exit 0; fi
             git pull --rebase --autostash origin main || true
