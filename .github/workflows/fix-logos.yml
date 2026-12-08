@@ -3,6 +3,7 @@ name: fix-logos
 on:
   push:
     paths:
+      - .github/workflows/fix-logos.yml
       - tools/logo_gate.py
       - tools/drop_bad.py
   schedule:
