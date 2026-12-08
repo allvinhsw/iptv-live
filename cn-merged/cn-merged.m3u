@@ -5368,7 +5368,7 @@ http://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/index_2052_av-b.m3u8
 #EXTINF:-1 tvg-name="RTHK TV 31" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B8%AF%E5%8F%B0%E7%94%B5%E8%A7%8631.png" group-title="香港",RTHK TV 31
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-name="RTHK TV 32" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B8%AF%E5%8F%B0%E7%94%B5%E8%A7%8632.png" group-title="香港",RTHK TV 32
-https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
+https://rthktv31-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
 #EXTINF:-1 tvg-name="RTHK TV 33" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B8%AF%E5%8F%B0%E7%94%B5%E8%A7%8633.png" group-title="香港",RTHK TV 33
 https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
 #EXTINF:-1 tvg-name="RTHK TV 34" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B8%AF%E5%8F%B0%E7%94%B5%E8%A7%8634.png" group-title="香港",RTHK TV 34
@@ -12963,7 +12963,7 @@ http://dslive.grtn.cn/zhzh/playlist.m3u8
 http://live.pybtv.cn/channel1/sd/live.m3u8
 #EXTINF:-1 tvg-name="番禺综合" tvg-logo="https://tb.zbds.top/logo/番禺综合.png" group-title="广东",番禺综合
 http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv
-#EXTINF:-1 tvg-name="茂名公共" tvg-logo="https://tb.zbds.top/logo/%E8%8C%82%E5%90%8D%E5%85%AC%E5%85%B1.png" group-title="广东",茂名公共
+#EXTINF:-1 tvg-name="茂名公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%8C%82%E5%90%8D%E5%85%AC%E5%85%B1.png" group-title="广东",茂名公共
 http://183.2.230.133:800/hls-live/livepkgr/_definst_/mmgg/mmgg.m3u8
 #EXTINF:-1 tvg-id="586590" tvg-name="茂名综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%8C%82%E5%90%8D%E7%BB%BC%E5%90%88.png" group-title="广东",茂名综合
 http://dslive.grtn.cn/mmzh/playlist.m3u8
