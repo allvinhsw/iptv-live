@@ -1,4 +1,67 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="央视网页源",CCTV-1综合（网页源）
+https://tv.cctv.com/live/cctv1/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="央视网页源",CCTV-2财经（网页源）
+https://tv.cctv.com/live/cctv2/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.png" group-title="央视网页源",CCTV-3综艺（网页源）
+https://tv.cctv.com/live/cctv3/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.png" group-title="央视网页源",CCTV-4中文国际（网页源）
+https://tv.cctv.com/live/cctv4/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5.png" group-title="央视网页源",CCTV-5体育（网页源）
+https://tv.cctv.com/live/cctv5/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5%2B.png" group-title="央视网页源",CCTV-5+体育赛事（网页源）
+https://tv.cctv.com/live/cctv5plus/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" group-title="央视网页源",CCTV-6电影（网页源）
+https://tv.cctv.com/live/cctv6/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="央视网页源",CCTV-7国防军事（网页源）
+https://tv.cctv.com/live/cctv7/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8.png" group-title="央视网页源",CCTV-8电视剧（网页源）
+https://tv.cctv.com/live/cctv8/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" group-title="央视网页源",CCTV-9纪录（网页源）
+https://tv.cctv.com/live/cctvjilu/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV10.png" group-title="央视网页源",CCTV-10科教（网页源）
+https://tv.cctv.com/live/cctv10/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.png" group-title="央视网页源",CCTV-11戏曲（网页源）
+https://tv.cctv.com/live/cctv11/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" group-title="央视网页源",CCTV-12社会与法（网页源）
+https://tv.cctv.com/live/cctv12/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.png" group-title="央视网页源",CCTV-13新闻（网页源）
+https://tv.cctv.com/live/cctv13/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" group-title="央视网页源",CCTV-14少儿（网页源）
+https://tv.cctv.com/live/cctvchild/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" group-title="央视网页源",CCTV-15音乐（网页源）
+https://tv.cctv.com/live/cctv15/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png" group-title="央视网页源",CCTV-16奥林匹克（网页源）
+https://tv.cctv.com/live/cctv16/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" group-title="央视网页源",CCTV-17农业农村（网页源）
+https://tv.cctv.com/live/cctv17/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="央视网页源",CCTV-4美洲频道（网页源）
+https://tv.cctv.com/live/cctvamerica/
+
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="央视网页源",CCTV-4欧洲频道（网页源）
+https://tv.cctv.com/live/cctveurope/
+
+#EXTINF:-1 group-title="央视网页源",央视新闻（网页端）
+https://tv.cctv.com/live/m/
+
 #EXTINF:-1 tvg-id="545932" tvg-name="CCTV-1综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="央视频道",CCTV-1综合
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 http://222.223.41.27:8888/hls/1/index.m3u8
