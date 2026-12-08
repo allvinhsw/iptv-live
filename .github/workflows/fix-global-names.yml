@@ -7,6 +7,7 @@ on:
       - tools/fix_names.py
       - tools/merge_extra.py
       - tools/repair_intl.py
+      - tools/merge_gap.py
       - global/intl-extra.m3u
   workflow_dispatch:
 
@@ -28,6 +29,12 @@ jobs:
 
       - name: 修正并入误伤
         run: python3 tools/repair_intl.py
+
+      - name: 缺口探活台并入
+        run: |
+          curl -sL --retry 3 "https://aka.doubaocdn.com/s/klRKkUBx53" -o /tmp/gap.m3u
+          head -1 /tmp/gap.m3u
+          python3 tools/merge_gap.py /tmp/gap.m3u
 
       - name: commit
         run: |
