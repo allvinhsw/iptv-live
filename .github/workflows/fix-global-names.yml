@@ -6,6 +6,7 @@ on:
       - .github/workflows/fix-global-names.yml
       - tools/fix_names.py
       - tools/merge_extra.py
+      - tools/repair_intl.py
       - global/intl-extra.m3u
   workflow_dispatch:
 
@@ -15,6 +16,7 @@ permissions:
 jobs:
   fix:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -24,6 +26,9 @@ jobs:
       - name: 新增台并入主清单
         run: python3 tools/merge_extra.py
 
+      - name: 修正并入误伤
+        run: python3 tools/repair_intl.py
+
       - name: commit
         run: |
           git config user.name "github-actions[bot]"
@@ -31,7 +36,7 @@ jobs:
           git add -A output verified || true
           if git diff --staged --quiet; then echo "no change"; exit 0; fi
           git commit -m "fix: 台名/归位 + 新增台并入 $(date -u '+%Y-%m-%d %H:%M UTC')"
-          for i in 1 2 3; do
+          for i in 1 2 3 4 5; do
             if git push origin HEAD:main; then echo pushed; exit 0; fi
             git pull --rebase --autostash origin main || true
             sleep 5
