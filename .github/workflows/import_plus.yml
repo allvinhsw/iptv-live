@@ -1,5 +1,5 @@
 name: import-plus
-# 数量优先版（含未探通的备用线路），独立目录 plus/，不影响 verified/ 订阅
+# 数量版 + 主优先合并版，独立目录 plus/，不影响 verified/ 订阅
 
 on:
   push:
@@ -15,14 +15,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download plus playlist
+      - name: Download plus playlists
         run: |
-          curl -fkL "https://aka.doubaocdn.com/s/LG7NcpTRh5" -o /tmp/plus.zip
+          curl -fkL "https://aka.doubaocdn.com/s/QBNVfqnVLY" -o /tmp/plus.zip
           rm -rf /tmp/plus && mkdir -p /tmp/plus
           unzip -q /tmp/plus.zip -d /tmp/plus
           mkdir -p plus
           cp -rv /tmp/plus/plus/. plus/
           grep -c '#EXTINF' plus/all_plus.m3u
+          grep -c '#EXTINF' plus/all_primary.m3u
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
@@ -31,7 +32,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "no change"
           else
-            git commit -m "plus: 数量优先版 2026-12-08"
+            git commit -m "plus: 数量版 + 主优先版 2026-12-08"
             git pull --rebase origin main || true
             git push || (sleep 5; git pull --rebase origin main; git push)
           fi
