@@ -1,0 +1,37 @@
+name: import-plus
+# 数量优先版（含未探通的备用线路），独立目录 plus/，不影响 verified/ 订阅
+
+on:
+  push:
+    paths:
+      - .github/workflows/import_plus.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download plus playlist
+        run: |
+          curl -fkL "https://aka.doubaocdn.com/s/ygcquoknHT" -o /tmp/plus.zip
+          rm -rf /tmp/plus && mkdir -p /tmp/plus
+          unzip -q /tmp/plus.zip -d /tmp/plus
+          mkdir -p plus
+          cp -rv /tmp/plus/plus/. plus/
+          grep -c '#EXTINF' plus/all_plus.m3u
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A plus
+          if git diff --staged --quiet; then
+            echo "no change"
+          else
+            git commit -m "plus: 数量优先版 2026-12-08"
+            git pull --rebase origin main || true
+            git push || (sleep 5; git pull --rebase origin main; git push)
+          fi
