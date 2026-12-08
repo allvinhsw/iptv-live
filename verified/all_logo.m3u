@@ -2697,8 +2697,6 @@ https://hrtv.118138.xyz/hr/VFZCUw.m3u8
 #EXTINF:-1 tvg-name="TVBS" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS.png" group-title="台湾",TVBS
 http://50.7.38.210:8072/tvbs/playlist.m3u8
 #EXTINF:-1 tvg-name="TVBS亚洲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS%E4%BA%9A%E6%B4%B2.png" group-title="台湾",TVBS亚洲
-http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
-#EXTINF:-1 tvg-name="TVBS亚洲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS%E4%BA%9A%E6%B4%B2.png" group-title="台湾",TVBS亚洲
 http://50.7.38.210:8072/Tvbasia/playlist.m3u8
 #EXTINF:-1 tvg-name="TVBS亚洲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS%E4%BA%9A%E6%B4%B2.png" group-title="台湾",TVBS亚洲
 http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
@@ -26017,188 +26015,282 @@ http://tv.zimtv.cn/tv/player/api/huya.php?id=11352876
 https://lbds.us.ci/31316013
 #EXTINF:-1 tvg-name="晚晚放映馆" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%99%9A%E6%99%9A%E6%94%BE%E6%98%A0%E9%A6%86.png" group-title="影视轮播",晚晚放映馆
 http://tv.zimtv.cn/tv/player/api/huya.php?id=31316013
+#EXTINF:-1 tvg-name="晚晚放映馆" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%99%9A%E6%99%9A%E6%94%BE%E6%98%A0%E9%A6%86.png" group-title="影视轮播",晚晚放映馆
+http://tv.zimtv.cn/tv/player/api/huya.php?id=31316013
 #EXTINF:-1 tvg-name="花花影院" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%8A%B1%E8%8A%B1%E5%BD%B1%E9%99%A2.png" group-title="影视轮播",花花影院
 https://lbds.us.ci/29863394
+#EXTINF:-1 tvg-name="花花影院" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%8A%B1%E8%8A%B1%E5%BD%B1%E9%99%A2.png" group-title="影视轮播",花花影院
+http://tv.zimtv.cn/tv/player/api/huya.php?id=29863394
 #EXTINF:-1 tvg-name="花花影院" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%8A%B1%E8%8A%B1%E5%BD%B1%E9%99%A2.png" group-title="影视轮播",花花影院
 http://tv.zimtv.cn/tv/player/api/huya.php?id=29863394
 #EXTINF:-1 tvg-name="止戈电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%AD%A2%E6%88%88%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",止戈电影
 https://lbds.us.ci/19863777
 #EXTINF:-1 tvg-name="止戈电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%AD%A2%E6%88%88%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",止戈电影
 http://tv.zimtv.cn/tv/player/api/huya.php?id=19863777
+#EXTINF:-1 tvg-name="止戈电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%AD%A2%E6%88%88%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",止戈电影
+http://tv.zimtv.cn/tv/player/api/huya.php?id=19863777
 #EXTINF:-1 tvg-name="小虎爱看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%B0%8F%E8%99%8E%E7%88%B1%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",小虎爱看剧
 https://lbds.us.ci/31196942
+#EXTINF:-1 tvg-name="小虎爱看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%B0%8F%E8%99%8E%E7%88%B1%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",小虎爱看剧
+http://tv.zimtv.cn/tv/player/api/huya.php?id=31196942
 #EXTINF:-1 tvg-name="小虎爱看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%B0%8F%E8%99%8E%E7%88%B1%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",小虎爱看剧
 http://tv.zimtv.cn/tv/player/api/huya.php?id=31196942
 #EXTINF:-1 tvg-name="几寒电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%87%A0%E5%AF%92%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",几寒电影
 https://lbds.us.ci/30296971
 #EXTINF:-1 tvg-name="几寒电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%87%A0%E5%AF%92%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",几寒电影
 http://tv.zimtv.cn/tv/player/api/huya.php?id=30296971
+#EXTINF:-1 tvg-name="几寒电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%87%A0%E5%AF%92%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",几寒电影
+http://tv.zimtv.cn/tv/player/api/huya.php?id=30296971
 #EXTINF:-1 tvg-name="小丑讲电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%B0%8F%E4%B8%91%E8%AE%B2%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",小丑讲电影
 https://lbds.us.ci/16857432
+#EXTINF:-1 tvg-name="小丑讲电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%B0%8F%E4%B8%91%E8%AE%B2%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",小丑讲电影
+http://tv.zimtv.cn/tv/player/api/huya.php?id=16857432
 #EXTINF:-1 tvg-name="小丑讲电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%B0%8F%E4%B8%91%E8%AE%B2%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",小丑讲电影
 http://tv.zimtv.cn/tv/player/api/huya.php?id=16857432
 #EXTINF:-1 tvg-name="泱泱看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B3%B1%E6%B3%B1%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",泱泱看剧
 https://lbds.us.ci/30373462
 #EXTINF:-1 tvg-name="泱泱看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B3%B1%E6%B3%B1%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",泱泱看剧
 http://tv.zimtv.cn/tv/player/api/huya.php?id=30373462
+#EXTINF:-1 tvg-name="泱泱看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B3%B1%E6%B3%B1%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",泱泱看剧
+http://tv.zimtv.cn/tv/player/api/huya.php?id=30373462
 #EXTINF:-1 tvg-name="喜剧电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%96%9C%E5%89%A7%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",喜剧电影放映厅
 https://lbds.us.ci/11602031
+#EXTINF:-1 tvg-name="喜剧电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%96%9C%E5%89%A7%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",喜剧电影放映厅
+http://tv.zimtv.cn/tv/player/api/huya.php?id=11602031
 #EXTINF:-1 tvg-name="喜剧电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%96%9C%E5%89%A7%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",喜剧电影放映厅
 http://tv.zimtv.cn/tv/player/api/huya.php?id=11602031
 #EXTINF:-1 tvg-name="电视剧痴迷者" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E8%A7%86%E5%89%A7%E7%97%B4%E8%BF%B7%E8%80%85.png" group-title="影视轮播",电视剧痴迷者
 https://lbds.us.ci/29465856
 #EXTINF:-1 tvg-name="电视剧痴迷者" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E8%A7%86%E5%89%A7%E7%97%B4%E8%BF%B7%E8%80%85.png" group-title="影视轮播",电视剧痴迷者
 http://tv.zimtv.cn/tv/player/api/huya.php?id=29465856
+#EXTINF:-1 tvg-name="电视剧痴迷者" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E8%A7%86%E5%89%A7%E7%97%B4%E8%BF%B7%E8%80%85.png" group-title="影视轮播",电视剧痴迷者
+http://tv.zimtv.cn/tv/player/api/huya.php?id=29465856
 #EXTINF:-1 tvg-name="楚门聊电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%A5%9A%E9%97%A8%E8%81%8A%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",楚门聊电影
 https://lbds.us.ci/16507906
+#EXTINF:-1 tvg-name="楚门聊电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%A5%9A%E9%97%A8%E8%81%8A%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",楚门聊电影
+http://tv.zimtv.cn/tv/player/api/huya.php?id=16507906
 #EXTINF:-1 tvg-name="楚门聊电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%A5%9A%E9%97%A8%E8%81%8A%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",楚门聊电影
 http://tv.zimtv.cn/tv/player/api/huya.php?id=16507906
 #EXTINF:-1 tvg-name="武侠电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%AD%A6%E4%BE%A0%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",武侠电影放映厅
 https://lbds.us.ci/29982611
 #EXTINF:-1 tvg-name="武侠电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%AD%A6%E4%BE%A0%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",武侠电影放映厅
 http://tv.zimtv.cn/tv/player/api/huya.php?id=29982611
+#EXTINF:-1 tvg-name="武侠电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%AD%A6%E4%BE%A0%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",武侠电影放映厅
+http://tv.zimtv.cn/tv/player/api/huya.php?id=29982611
 #EXTINF:-1 tvg-name="轮播 金庸经典剧 24小时" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E9%87%91%E5%BA%B8%E7%BB%8F%E5%85%B8%E5%89%A7%2024%E5%B0%8F%E6%97%B6.png" group-title="影视轮播",轮播 金庸经典剧 24小时
 https://lbds.us.ci/11602082
+#EXTINF:-1 tvg-name="轮播 金庸经典剧 24小时" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E9%87%91%E5%BA%B8%E7%BB%8F%E5%85%B8%E5%89%A7%2024%E5%B0%8F%E6%97%B6.png" group-title="影视轮播",轮播 金庸经典剧 24小时
+http://tv.zimtv.cn/tv/player/api/huya.php?id=11602082
 #EXTINF:-1 tvg-name="轮播 金庸经典剧 24小时" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E9%87%91%E5%BA%B8%E7%BB%8F%E5%85%B8%E5%89%A7%2024%E5%B0%8F%E6%97%B6.png" group-title="影视轮播",轮播 金庸经典剧 24小时
 http://tv.zimtv.cn/tv/player/api/huya.php?id=11602082
 #EXTINF:-1 tvg-name="战争电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%88%98%E4%BA%89%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",战争电影放映厅
 https://lbds.us.ci/21059618
 #EXTINF:-1 tvg-name="战争电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%88%98%E4%BA%89%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",战争电影放映厅
 http://tv.zimtv.cn/tv/player/api/huya.php?id=21059618
+#EXTINF:-1 tvg-name="战争电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%88%98%E4%BA%89%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",战争电影放映厅
+http://tv.zimtv.cn/tv/player/api/huya.php?id=21059618
 #EXTINF:-1 tvg-name="粤语电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%B2%A4%E8%AF%AD%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",粤语电影放映厅
 https://lbds.us.ci/21059572
+#EXTINF:-1 tvg-name="粤语电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%B2%A4%E8%AF%AD%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",粤语电影放映厅
+http://tv.zimtv.cn/tv/player/api/huya.php?id=21059572
 #EXTINF:-1 tvg-name="粤语电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%B2%A4%E8%AF%AD%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",粤语电影放映厅
 http://tv.zimtv.cn/tv/player/api/huya.php?id=21059572
 #EXTINF:-1 tvg-name="电视剧好看" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E8%A7%86%E5%89%A7%E5%A5%BD%E7%9C%8B.png" group-title="影视轮播",电视剧好看
 https://lbds.us.ci/29465860
 #EXTINF:-1 tvg-name="电视剧好看" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E8%A7%86%E5%89%A7%E5%A5%BD%E7%9C%8B.png" group-title="影视轮播",电视剧好看
 http://tv.zimtv.cn/tv/player/api/huya.php?id=29465860
+#EXTINF:-1 tvg-name="电视剧好看" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E8%A7%86%E5%89%A7%E5%A5%BD%E7%9C%8B.png" group-title="影视轮播",电视剧好看
+http://tv.zimtv.cn/tv/player/api/huya.php?id=29465860
 #EXTINF:-1 tvg-name="电影最TOP2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E5%BD%B1%E6%9C%80TOP2.png" group-title="影视轮播",电影最TOP2
 https://lbds.us.ci/29982676
+#EXTINF:-1 tvg-name="电影最TOP2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E5%BD%B1%E6%9C%80TOP2.png" group-title="影视轮播",电影最TOP2
+http://tv.zimtv.cn/tv/player/api/huya.php?id=29982676
 #EXTINF:-1 tvg-name="电影最TOP2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E5%BD%B1%E6%9C%80TOP2.png" group-title="影视轮播",电影最TOP2
 http://tv.zimtv.cn/tv/player/api/huya.php?id=29982676
 #EXTINF:-1 tvg-name="奇幻电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%A5%87%E5%B9%BB%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",奇幻电影放映厅
 https://lbds.us.ci/26355847
 #EXTINF:-1 tvg-name="奇幻电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%A5%87%E5%B9%BB%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",奇幻电影放映厅
 http://tv.zimtv.cn/tv/player/api/huya.php?id=26355847
+#EXTINF:-1 tvg-name="奇幻电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%A5%87%E5%B9%BB%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",奇幻电影放映厅
+http://tv.zimtv.cn/tv/player/api/huya.php?id=26355847
 #EXTINF:-1 tvg-name="轮播 经典港剧再现 刑侦" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E7%BB%8F%E5%85%B8%E6%B8%AF%E5%89%A7%E5%86%8D%E7%8E%B0%20%E5%88%91%E4%BE%A6.png" group-title="影视轮播",轮播 经典港剧再现 刑侦
 https://lbds.us.ci/23358441
+#EXTINF:-1 tvg-name="轮播 经典港剧再现 刑侦" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E7%BB%8F%E5%85%B8%E6%B8%AF%E5%89%A7%E5%86%8D%E7%8E%B0%20%E5%88%91%E4%BE%A6.png" group-title="影视轮播",轮播 经典港剧再现 刑侦
+http://tv.zimtv.cn/tv/player/api/huya.php?id=23358441
 #EXTINF:-1 tvg-name="轮播 经典港剧再现 刑侦" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E7%BB%8F%E5%85%B8%E6%B8%AF%E5%89%A7%E5%86%8D%E7%8E%B0%20%E5%88%91%E4%BE%A6.png" group-title="影视轮播",轮播 经典港剧再现 刑侦
 http://tv.zimtv.cn/tv/player/api/huya.php?id=23358441
 #EXTINF:-1 tvg-name="亮哥讲电影2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%BA%AE%E5%93%A5%E8%AE%B2%E7%94%B5%E5%BD%B12.png" group-title="影视轮播",亮哥讲电影2
 https://lbds.us.ci/21059622
 #EXTINF:-1 tvg-name="亮哥讲电影2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%BA%AE%E5%93%A5%E8%AE%B2%E7%94%B5%E5%BD%B12.png" group-title="影视轮播",亮哥讲电影2
 http://tv.zimtv.cn/tv/player/api/huya.php?id=21059622
+#EXTINF:-1 tvg-name="亮哥讲电影2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%BA%AE%E5%93%A5%E8%AE%B2%E7%94%B5%E5%BD%B12.png" group-title="影视轮播",亮哥讲电影2
+http://tv.zimtv.cn/tv/player/api/huya.php?id=21059622
 #EXTINF:-1 tvg-name="轮播 回到开端 进入循环" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E5%9B%9E%E5%88%B0%E5%BC%80%E7%AB%AF%20%E8%BF%9B%E5%85%A5%E5%BE%AA%E7%8E%AF.png" group-title="影视轮播",轮播 回到开端 进入循环
 https://lbds.us.ci/11342397
+#EXTINF:-1 tvg-name="轮播 回到开端 进入循环" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E5%9B%9E%E5%88%B0%E5%BC%80%E7%AB%AF%20%E8%BF%9B%E5%85%A5%E5%BE%AA%E7%8E%AF.png" group-title="影视轮播",轮播 回到开端 进入循环
+http://tv.zimtv.cn/tv/player/api/huya.php?id=11342397
 #EXTINF:-1 tvg-name="轮播 回到开端 进入循环" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E5%9B%9E%E5%88%B0%E5%BC%80%E7%AB%AF%20%E8%BF%9B%E5%85%A5%E5%BE%AA%E7%8E%AF.png" group-title="影视轮播",轮播 回到开端 进入循环
 http://tv.zimtv.cn/tv/player/api/huya.php?id=11342397
 #EXTINF:-1 tvg-name="动画电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8A%A8%E7%94%BB%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",动画电影放映厅
 https://lbds.us.ci/11352878
 #EXTINF:-1 tvg-name="动画电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8A%A8%E7%94%BB%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",动画电影放映厅
 http://tv.zimtv.cn/tv/player/api/huya.php?id=11352878
+#EXTINF:-1 tvg-name="动画电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8A%A8%E7%94%BB%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",动画电影放映厅
+http://tv.zimtv.cn/tv/player/api/huya.php?id=11352878
 #EXTINF:-1 tvg-name="爱情电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%88%B1%E6%83%85%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",爱情电影放映厅
 https://lbds.us.ci/29982639
+#EXTINF:-1 tvg-name="爱情电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%88%B1%E6%83%85%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",爱情电影放映厅
+http://tv.zimtv.cn/tv/player/api/huya.php?id=29982639
 #EXTINF:-1 tvg-name="爱情电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%88%B1%E6%83%85%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",爱情电影放映厅
 http://tv.zimtv.cn/tv/player/api/huya.php?id=29982639
 #EXTINF:-1 tvg-name="小萌主在看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%B0%8F%E8%90%8C%E4%B8%BB%E5%9C%A8%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",小萌主在看剧
 https://lbds.us.ci/30287258
 #EXTINF:-1 tvg-name="小萌主在看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%B0%8F%E8%90%8C%E4%B8%BB%E5%9C%A8%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",小萌主在看剧
 http://tv.zimtv.cn/tv/player/api/huya.php?id=30287258
+#EXTINF:-1 tvg-name="小萌主在看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%B0%8F%E8%90%8C%E4%B8%BB%E5%9C%A8%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",小萌主在看剧
+http://tv.zimtv.cn/tv/player/api/huya.php?id=30287258
 #EXTINF:-1 tvg-name="大聪明和魏乐乐影院" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%A4%A7%E8%81%AA%E6%98%8E%E5%92%8C%E9%AD%8F%E4%B9%90%E4%B9%90%E5%BD%B1%E9%99%A2.png" group-title="影视轮播",大聪明和魏乐乐影院
 https://lbds.us.ci/23304691
+#EXTINF:-1 tvg-name="大聪明和魏乐乐影院" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%A4%A7%E8%81%AA%E6%98%8E%E5%92%8C%E9%AD%8F%E4%B9%90%E4%B9%90%E5%BD%B1%E9%99%A2.png" group-title="影视轮播",大聪明和魏乐乐影院
+http://tv.zimtv.cn/tv/player/api/huya.php?id=23304691
 #EXTINF:-1 tvg-name="大聪明和魏乐乐影院" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%A4%A7%E8%81%AA%E6%98%8E%E5%92%8C%E9%AD%8F%E4%B9%90%E4%B9%90%E5%BD%B1%E9%99%A2.png" group-title="影视轮播",大聪明和魏乐乐影院
 http://tv.zimtv.cn/tv/player/api/huya.php?id=23304691
 #EXTINF:-1 tvg-name="电视剧扣人心弦" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E8%A7%86%E5%89%A7%E6%89%A3%E4%BA%BA%E5%BF%83%E5%BC%A6.png" group-title="影视轮播",电视剧扣人心弦
 https://lbds.us.ci/29465855
 #EXTINF:-1 tvg-name="电视剧扣人心弦" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E8%A7%86%E5%89%A7%E6%89%A3%E4%BA%BA%E5%BF%83%E5%BC%A6.png" group-title="影视轮播",电视剧扣人心弦
 http://tv.zimtv.cn/tv/player/api/huya.php?id=29465855
+#EXTINF:-1 tvg-name="电视剧扣人心弦" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E8%A7%86%E5%89%A7%E6%89%A3%E4%BA%BA%E5%BF%83%E5%BC%A6.png" group-title="影视轮播",电视剧扣人心弦
+http://tv.zimtv.cn/tv/player/api/huya.php?id=29465855
 #EXTINF:-1 tvg-name="蓬蓬带你看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%93%AC%E8%93%AC%E5%B8%A6%E4%BD%A0%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",蓬蓬带你看剧
 https://lbds.us.ci/30309986
+#EXTINF:-1 tvg-name="蓬蓬带你看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%93%AC%E8%93%AC%E5%B8%A6%E4%BD%A0%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",蓬蓬带你看剧
+http://tv.zimtv.cn/tv/player/api/huya.php?id=30309986
 #EXTINF:-1 tvg-name="蓬蓬带你看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%93%AC%E8%93%AC%E5%B8%A6%E4%BD%A0%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",蓬蓬带你看剧
 http://tv.zimtv.cn/tv/player/api/huya.php?id=30309986
 #EXTINF:-1 tvg-name="冒险电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%86%92%E9%99%A9%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",冒险电影放映厅
 https://lbds.us.ci/21059566
 #EXTINF:-1 tvg-name="冒险电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%86%92%E9%99%A9%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",冒险电影放映厅
 http://tv.zimtv.cn/tv/player/api/huya.php?id=21059566
+#EXTINF:-1 tvg-name="冒险电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%86%92%E9%99%A9%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",冒险电影放映厅
+http://tv.zimtv.cn/tv/player/api/huya.php?id=21059566
 #EXTINF:-1 tvg-name="惊悚电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%83%8A%E6%82%9A%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",惊悚电影放映厅
 https://lbds.us.ci/26355795
+#EXTINF:-1 tvg-name="惊悚电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%83%8A%E6%82%9A%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",惊悚电影放映厅
+http://tv.zimtv.cn/tv/player/api/huya.php?id=26355795
 #EXTINF:-1 tvg-name="惊悚电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%83%8A%E6%82%9A%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",惊悚电影放映厅
 http://tv.zimtv.cn/tv/player/api/huya.php?id=26355795
 #EXTINF:-1 tvg-name="轮播 爷青回 铠甲勇士名场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E7%88%B7%E9%9D%92%E5%9B%9E%20%E9%93%A0%E7%94%B2%E5%8B%87%E5%A3%AB%E5%90%8D%E5%9C%BA.png" group-title="影视轮播",轮播 爷青回 铠甲勇士名场
 https://lbds.us.ci/20432235
 #EXTINF:-1 tvg-name="轮播 爷青回 铠甲勇士名场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E7%88%B7%E9%9D%92%E5%9B%9E%20%E9%93%A0%E7%94%B2%E5%8B%87%E5%A3%AB%E5%90%8D%E5%9C%BA.png" group-title="影视轮播",轮播 爷青回 铠甲勇士名场
 http://tv.zimtv.cn/tv/player/api/huya.php?id=20432235
+#EXTINF:-1 tvg-name="轮播 爷青回 铠甲勇士名场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E7%88%B7%E9%9D%92%E5%9B%9E%20%E9%93%A0%E7%94%B2%E5%8B%87%E5%A3%AB%E5%90%8D%E5%9C%BA.png" group-title="影视轮播",轮播 爷青回 铠甲勇士名场
+http://tv.zimtv.cn/tv/player/api/huya.php?id=20432235
 #EXTINF:-1 tvg-name="轮播 今晚别去木屋 鬼玩人" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E4%BB%8A%E6%99%9A%E5%88%AB%E5%8E%BB%E6%9C%A8%E5%B1%8B%20%E9%AC%BC%E7%8E%A9%E4%BA%BA.png" group-title="影视轮播",轮播 今晚别去木屋 鬼玩人
 https://lbds.us.ci/23728674
+#EXTINF:-1 tvg-name="轮播 今晚别去木屋 鬼玩人" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E4%BB%8A%E6%99%9A%E5%88%AB%E5%8E%BB%E6%9C%A8%E5%B1%8B%20%E9%AC%BC%E7%8E%A9%E4%BA%BA.png" group-title="影视轮播",轮播 今晚别去木屋 鬼玩人
+http://tv.zimtv.cn/tv/player/api/huya.php?id=23728674
 #EXTINF:-1 tvg-name="轮播 今晚别去木屋 鬼玩人" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E4%BB%8A%E6%99%9A%E5%88%AB%E5%8E%BB%E6%9C%A8%E5%B1%8B%20%E9%AC%BC%E7%8E%A9%E4%BA%BA.png" group-title="影视轮播",轮播 今晚别去木屋 鬼玩人
 http://tv.zimtv.cn/tv/player/api/huya.php?id=23728674
 #EXTINF:-1 tvg-name="轮播 丧尸围城 活死人系列" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E4%B8%A7%E5%B0%B8%E5%9B%B4%E5%9F%8E%20%E6%B4%BB%E6%AD%BB%E4%BA%BA%E7%B3%BB%E5%88%97.png" group-title="影视轮播",轮播 丧尸围城 活死人系列
 https://lbds.us.ci/30080183
 #EXTINF:-1 tvg-name="轮播 丧尸围城 活死人系列" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E4%B8%A7%E5%B0%B8%E5%9B%B4%E5%9F%8E%20%E6%B4%BB%E6%AD%BB%E4%BA%BA%E7%B3%BB%E5%88%97.png" group-title="影视轮播",轮播 丧尸围城 活死人系列
 http://tv.zimtv.cn/tv/player/api/huya.php?id=30080183
+#EXTINF:-1 tvg-name="轮播 丧尸围城 活死人系列" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E4%B8%A7%E5%B0%B8%E5%9B%B4%E5%9F%8E%20%E6%B4%BB%E6%AD%BB%E4%BA%BA%E7%B3%BB%E5%88%97.png" group-title="影视轮播",轮播 丧尸围城 活死人系列
+http://tv.zimtv.cn/tv/player/api/huya.php?id=30080183
 #EXTINF:-1 tvg-name="悬疑电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%82%AC%E7%96%91%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",悬疑电影放映厅
 https://lbds.us.ci/29982641
+#EXTINF:-1 tvg-name="悬疑电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%82%AC%E7%96%91%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",悬疑电影放映厅
+http://tv.zimtv.cn/tv/player/api/huya.php?id=29982641
 #EXTINF:-1 tvg-name="悬疑电影放映厅" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%82%AC%E7%96%91%E7%94%B5%E5%BD%B1%E6%94%BE%E6%98%A0%E5%8E%85.png" group-title="影视轮播",悬疑电影放映厅
 http://tv.zimtv.cn/tv/player/api/huya.php?id=29982641
 #EXTINF:-1 tvg-name="扁豆看电影2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%89%81%E8%B1%86%E7%9C%8B%E7%94%B5%E5%BD%B12.png" group-title="影视轮播",扁豆看电影2
 https://lbds.us.ci/21059623
 #EXTINF:-1 tvg-name="扁豆看电影2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%89%81%E8%B1%86%E7%9C%8B%E7%94%B5%E5%BD%B12.png" group-title="影视轮播",扁豆看电影2
 http://tv.zimtv.cn/tv/player/api/huya.php?id=21059623
+#EXTINF:-1 tvg-name="扁豆看电影2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%89%81%E8%B1%86%E7%9C%8B%E7%94%B5%E5%BD%B12.png" group-title="影视轮播",扁豆看电影2
+http://tv.zimtv.cn/tv/player/api/huya.php?id=21059623
 #EXTINF:-1 tvg-name="鲨手不太冷的影迷" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E9%B2%A8%E6%89%8B%E4%B8%8D%E5%A4%AA%E5%86%B7%E7%9A%84%E5%BD%B1%E8%BF%B7.png" group-title="影视轮播",鲨手不太冷的影迷
 https://lbds.us.ci/21059586
+#EXTINF:-1 tvg-name="鲨手不太冷的影迷" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E9%B2%A8%E6%89%8B%E4%B8%8D%E5%A4%AA%E5%86%B7%E7%9A%84%E5%BD%B1%E8%BF%B7.png" group-title="影视轮播",鲨手不太冷的影迷
+http://tv.zimtv.cn/tv/player/api/huya.php?id=21059586
 #EXTINF:-1 tvg-name="鲨手不太冷的影迷" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E9%B2%A8%E6%89%8B%E4%B8%8D%E5%A4%AA%E5%86%B7%E7%9A%84%E5%BD%B1%E8%BF%B7.png" group-title="影视轮播",鲨手不太冷的影迷
 http://tv.zimtv.cn/tv/player/api/huya.php?id=21059586
 #EXTINF:-1 tvg-name="爆裂电影2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%88%86%E8%A3%82%E7%94%B5%E5%BD%B12.png" group-title="影视轮播",爆裂电影2
 https://lbds.us.ci/29982678
 #EXTINF:-1 tvg-name="爆裂电影2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%88%86%E8%A3%82%E7%94%B5%E5%BD%B12.png" group-title="影视轮播",爆裂电影2
 http://tv.zimtv.cn/tv/player/api/huya.php?id=29982678
+#EXTINF:-1 tvg-name="爆裂电影2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%88%86%E8%A3%82%E7%94%B5%E5%BD%B12.png" group-title="影视轮播",爆裂电影2
+http://tv.zimtv.cn/tv/player/api/huya.php?id=29982678
 #EXTINF:-1 tvg-name="电影探长官方" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E5%BD%B1%E6%8E%A2%E9%95%BF%E5%AE%98%E6%96%B9.png" group-title="影视轮播",电影探长官方
 https://lbds.us.ci/30277705
+#EXTINF:-1 tvg-name="电影探长官方" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E5%BD%B1%E6%8E%A2%E9%95%BF%E5%AE%98%E6%96%B9.png" group-title="影视轮播",电影探长官方
+http://tv.zimtv.cn/tv/player/api/huya.php?id=30277705
 #EXTINF:-1 tvg-name="电影探长官方" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E5%BD%B1%E6%8E%A2%E9%95%BF%E5%AE%98%E6%96%B9.png" group-title="影视轮播",电影探长官方
 http://tv.zimtv.cn/tv/player/api/huya.php?id=30277705
 #EXTINF:-1 tvg-name="文君看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%96%87%E5%90%9B%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",文君看剧
 https://lbds.us.ci/30363916
 #EXTINF:-1 tvg-name="文君看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%96%87%E5%90%9B%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",文君看剧
 http://tv.zimtv.cn/tv/player/api/huya.php?id=30363916
+#EXTINF:-1 tvg-name="文君看剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%96%87%E5%90%9B%E7%9C%8B%E5%89%A7.png" group-title="影视轮播",文君看剧
+http://tv.zimtv.cn/tv/player/api/huya.php?id=30363916
 #EXTINF:-1 tvg-name="吾聊电影2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%90%BE%E8%81%8A%E7%94%B5%E5%BD%B12.png" group-title="影视轮播",吾聊电影2
 https://lbds.us.ci/29982684
+#EXTINF:-1 tvg-name="吾聊电影2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%90%BE%E8%81%8A%E7%94%B5%E5%BD%B12.png" group-title="影视轮播",吾聊电影2
+http://tv.zimtv.cn/tv/player/api/huya.php?id=29982684
 #EXTINF:-1 tvg-name="吾聊电影2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%90%BE%E8%81%8A%E7%94%B5%E5%BD%B12.png" group-title="影视轮播",吾聊电影2
 http://tv.zimtv.cn/tv/player/api/huya.php?id=29982684
 #EXTINF:-1 tvg-name="大墨电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%A4%A7%E5%A2%A8%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",大墨电影
 https://lbds.us.ci/29458834
 #EXTINF:-1 tvg-name="大墨电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%A4%A7%E5%A2%A8%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",大墨电影
 http://tv.zimtv.cn/tv/player/api/huya.php?id=29458834
+#EXTINF:-1 tvg-name="大墨电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%A4%A7%E5%A2%A8%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",大墨电影
+http://tv.zimtv.cn/tv/player/api/huya.php?id=29458834
 #EXTINF:-1 tvg-name="短剧电影院" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%9F%AD%E5%89%A7%E7%94%B5%E5%BD%B1%E9%99%A2.png" group-title="影视轮播",短剧电影院
 https://lbds.us.ci/31002899
+#EXTINF:-1 tvg-name="短剧电影院" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%9F%AD%E5%89%A7%E7%94%B5%E5%BD%B1%E9%99%A2.png" group-title="影视轮播",短剧电影院
+http://tv.zimtv.cn/tv/player/api/huya.php?id=31002899
 #EXTINF:-1 tvg-name="短剧电影院" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%9F%AD%E5%89%A7%E7%94%B5%E5%BD%B1%E9%99%A2.png" group-title="影视轮播",短剧电影院
 http://tv.zimtv.cn/tv/player/api/huya.php?id=31002899
 #EXTINF:-1 tvg-name="轮播 英雄纪元碰撞 从蝙蝠" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E8%8B%B1%E9%9B%84%E7%BA%AA%E5%85%83%E7%A2%B0%E6%92%9E%20%E4%BB%8E%E8%9D%99%E8%9D%A0.png" group-title="影视轮播",轮播 英雄纪元碰撞 从蝙蝠
 https://lbds.us.ci/11601980
 #EXTINF:-1 tvg-name="轮播 英雄纪元碰撞 从蝙蝠" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E8%8B%B1%E9%9B%84%E7%BA%AA%E5%85%83%E7%A2%B0%E6%92%9E%20%E4%BB%8E%E8%9D%99%E8%9D%A0.png" group-title="影视轮播",轮播 英雄纪元碰撞 从蝙蝠
 http://tv.zimtv.cn/tv/player/api/huya.php?id=11601980
+#EXTINF:-1 tvg-name="轮播 英雄纪元碰撞 从蝙蝠" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E8%8B%B1%E9%9B%84%E7%BA%AA%E5%85%83%E7%A2%B0%E6%92%9E%20%E4%BB%8E%E8%9D%99%E8%9D%A0.png" group-title="影视轮播",轮播 英雄纪元碰撞 从蝙蝠
+http://tv.zimtv.cn/tv/player/api/huya.php?id=11601980
 #EXTINF:-1 tvg-name="酱婶儿电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E9%85%B1%E5%A9%B6%E5%84%BF%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",酱婶儿电影
 https://lbds.us.ci/24396474
+#EXTINF:-1 tvg-name="酱婶儿电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E9%85%B1%E5%A9%B6%E5%84%BF%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",酱婶儿电影
+http://tv.zimtv.cn/tv/player/api/huya.php?id=24396474
 #EXTINF:-1 tvg-name="酱婶儿电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E9%85%B1%E5%A9%B6%E5%84%BF%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",酱婶儿电影
 http://tv.zimtv.cn/tv/player/api/huya.php?id=24396474
 #EXTINF:-1 tvg-name="熊妹撩电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%86%8A%E5%A6%B9%E6%92%A9%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",熊妹撩电影
 https://lbds.us.ci/15966357
 #EXTINF:-1 tvg-name="熊妹撩电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%86%8A%E5%A6%B9%E6%92%A9%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",熊妹撩电影
 http://tv.zimtv.cn/tv/player/api/huya.php?id=15966357
+#EXTINF:-1 tvg-name="熊妹撩电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%86%8A%E5%A6%B9%E6%92%A9%E7%94%B5%E5%BD%B1.png" group-title="影视轮播",熊妹撩电影
+http://tv.zimtv.cn/tv/player/api/huya.php?id=15966357
 #EXTINF:-1 tvg-name="港剧影视汇" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B8%AF%E5%89%A7%E5%BD%B1%E8%A7%86%E6%B1%87.png" group-title="影视轮播",港剧影视汇
 https://lbds.us.ci/23903142
+#EXTINF:-1 tvg-name="港剧影视汇" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B8%AF%E5%89%A7%E5%BD%B1%E8%A7%86%E6%B1%87.png" group-title="影视轮播",港剧影视汇
+http://tv.zimtv.cn/tv/player/api/huya.php?id=23903142
 #EXTINF:-1 tvg-name="港剧影视汇" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B8%AF%E5%89%A7%E5%BD%B1%E8%A7%86%E6%B1%87.png" group-title="影视轮播",港剧影视汇
 http://tv.zimtv.cn/tv/player/api/huya.php?id=23903142
 #EXTINF:-1 tvg-name="轮播 爆燃屏幕 经典武打电" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E7%88%86%E7%87%83%E5%B1%8F%E5%B9%95%20%E7%BB%8F%E5%85%B8%E6%AD%A6%E6%89%93%E7%94%B5.png" group-title="影视轮播",轮播 爆燃屏幕 经典武打电
 https://lbds.us.ci/23865179
 #EXTINF:-1 tvg-name="轮播 爆燃屏幕 经典武打电" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E7%88%86%E7%87%83%E5%B1%8F%E5%B9%95%20%E7%BB%8F%E5%85%B8%E6%AD%A6%E6%89%93%E7%94%B5.png" group-title="影视轮播",轮播 爆燃屏幕 经典武打电
 http://tv.zimtv.cn/tv/player/api/huya.php?id=23865179
+#EXTINF:-1 tvg-name="轮播 爆燃屏幕 经典武打电" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E7%88%86%E7%87%83%E5%B1%8F%E5%B9%95%20%E7%BB%8F%E5%85%B8%E6%AD%A6%E6%89%93%E7%94%B5.png" group-title="影视轮播",轮播 爆燃屏幕 经典武打电
+http://tv.zimtv.cn/tv/player/api/huya.php?id=23865179
 #EXTINF:-1 tvg-name="轮播 致命女人联盟 从黑寡" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E8%87%B4%E5%91%BD%E5%A5%B3%E4%BA%BA%E8%81%94%E7%9B%9F%20%E4%BB%8E%E9%BB%91%E5%AF%A1.png" group-title="影视轮播",轮播 致命女人联盟 从黑寡
 https://lbds.us.ci/30080157
 #EXTINF:-1 tvg-name="轮播 致命女人联盟 从黑寡" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E8%87%B4%E5%91%BD%E5%A5%B3%E4%BA%BA%E8%81%94%E7%9B%9F%20%E4%BB%8E%E9%BB%91%E5%AF%A1.png" group-title="影视轮播",轮播 致命女人联盟 从黑寡
 http://tv.zimtv.cn/tv/player/api/huya.php?id=30080157
+#EXTINF:-1 tvg-name="轮播 致命女人联盟 从黑寡" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E8%BD%AE%E6%92%AD%20%E8%87%B4%E5%91%BD%E5%A5%B3%E4%BA%BA%E8%81%94%E7%9B%9F%20%E4%BB%8E%E9%BB%91%E5%AF%A1.png" group-title="影视轮播",轮播 致命女人联盟 从黑寡
+http://tv.zimtv.cn/tv/player/api/huya.php?id=30080157
 #EXTINF:-1 tvg-name="电影旅者" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E5%BD%B1%E6%97%85%E8%80%85.png" group-title="影视轮播",电影旅者
 https://lbds.us.ci/20969136
+#EXTINF:-1 tvg-name="电影旅者" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E5%BD%B1%E6%97%85%E8%80%85.png" group-title="影视轮播",电影旅者
+http://tv.zimtv.cn/tv/player/api/huya.php?id=20969136
 #EXTINF:-1 tvg-name="电影旅者" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E7%94%B5%E5%BD%B1%E6%97%85%E8%80%85.png" group-title="影视轮播",电影旅者
 http://tv.zimtv.cn/tv/player/api/huya.php?id=20969136
 #EXTINF:-1 tvg-name="조선중앙텔레비죤" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%9C%9D%E9%B2%9C%E4%B8%AD%E5%A4%AE%E5%8F%B0.png" group-title="朝鲜/综合",조선중앙텔레비죤
