@@ -6309,6 +6309,10 @@ https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/ind
 https://stream.skynewsarabia.com/ott/ott.m3u8
 #EXTINF:-1 tvg-name="Sky News Arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="国外频道",Sky News Arabia
 https://stream.skynewsarabia.com/vertical/vertical.m3u8
+#EXTINF:-1 tvg-name="CNA" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/cna-sg.png" group-title="国外频道",CNA
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-name="CNA" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/cna-sg.png" group-title="国外频道",CNA
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 #EXTINF:-1 tvg-id="586610" tvg-name="安徽公共" tvg-logo="http://www.tvyan.com/uploads/dianshi/ahgg.jpg" group-title="安徽",安徽公共
 http://149.129.100.78/anhui.php?id=50
 #EXTINF:-1 tvg-id="586595" tvg-name="安徽农业科教" tvg-logo="http://www.tvyan.com/uploads/dianshi/ahkj.jpg" group-title="安徽",安徽农业科教
