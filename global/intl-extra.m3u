@@ -9,8 +9,6 @@ https://live-hls-web-ajm.getaj.net/AJM/index.m3u8
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
 #EXTINF:-1 tvg-name="CNBC Asia" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CNBC%20Asia.png" group-title="新加坡/财经",CNBC Asia
 https://freem3u.xyz/api/live/play.m3u8?vid=9855
-#EXTINF:-1 tvg-name="NASA TV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/NASA.png" group-title="美国/科技",NASA TV
-https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8
 #EXTINF:-1 tvg-name="RTHK TV 31" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="香港/综合",RTHK TV 31
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-name="RTHK TV 32" tvg-logo="https://i.imgur.com/MXLuUoU.png" group-title="香港/综合",RTHK TV 32
