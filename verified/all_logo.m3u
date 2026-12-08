@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_CN.xml"
+#EXTM3U
 #EXTINF:-1 tvg-name="CCTV-1 综合" tvg-id="545932" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="央视频道",CCTV-1 综合
 http://118.193.115.2:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-1 综合" tvg-id="545932" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="央视频道",CCTV-1 综合
@@ -18753,3 +18753,11 @@ https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8
 https://meietv.eglisemeiemali.org/hls/meie.m3u8
 #EXTINF:-1 tvg-name="Noursat English" tvg-logo="" group-title="黎巴嫩/宗教",Noursat English
 https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="CNBC Asia" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CNBC%20Asia.png" group-title="新加坡/财经",CNBC Asia
+https://freem3u.xyz/api/live/play.m3u8?vid=9855
+#EXTINF:-1 tvg-name="NASA TV" group-title="美国/科技",NASA TV
+https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8
+#EXTINF:-1 tvg-name="RTHK TV 31" group-title="香港/综合",RTHK TV 31
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-name="RTHK TV 32" group-title="香港/综合",RTHK TV 32
+https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
