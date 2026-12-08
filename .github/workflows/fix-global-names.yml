@@ -1,0 +1,33 @@
+name: fix-global-names
+
+on:
+  push:
+    paths:
+      - .github/workflows/fix-global-names.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: fix names
+        run: python3 tools/fix_names.py
+
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A output verified || true
+          if git diff --staged --quiet; then echo "no change"; exit 0; fi
+          git commit -m "fix: 国外台名去中文翻译 + 国际频道桶内国内台归位 $(date -u '+%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then echo pushed; exit 0; fi
+            git pull --rebase --autostash origin main || true
+            sleep 5
+          done
+          exit 1
