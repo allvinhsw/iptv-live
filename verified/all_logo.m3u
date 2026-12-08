@@ -20601,7 +20601,7 @@ https://cdn3.wowza.com/5/RGtVZkFxL3FOQkxX/LWU/ngrp:lwu.stream_all/playlist.m3u8
 https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/index.m3u8
 #EXTINF:-1 tvg-name="AP TV" tvg-logo="" group-title="加纳",AP TV
 https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="Lixdof TV" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Lixdof%2520TV.jpeg" group-title="加纳",Lixdof TV
+#EXTINF:-1 tvg-name="Lixdof TV" tvg-logo="" group-title="加纳",Lixdof TV
 https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="Pent TV" tvg-logo="" group-title="加纳",Pent TV
 https://playlist.dacast.com/live/a72117af-d78e-7ffe-7c12-1af6cd4a8483-live-42172a86-494b-a866-498f-dbaff4b5e3c0/master.m3u8
@@ -20643,7 +20643,7 @@ https://vdo2.pro-fhi.net:3297/stream/play.m3u8
 https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8
 #EXTINF:-1 tvg-name="ACN TV" tvg-logo="" group-title="喀麦隆",ACN TV
 https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8
-#EXTINF:-1 tvg-name="Allo Cine" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Allo%2520Cine.jpeg" group-title="喀麦隆",Allo Cine
+#EXTINF:-1 tvg-name="Allo Cine" tvg-logo="" group-title="喀麦隆",Allo Cine
 https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8
 #EXTINF:-1 tvg-name="Balafon TV" tvg-logo="" group-title="喀麦隆",Balafon TV
 https://broadcasting-channels.com:9044/hls/test.m3u8
