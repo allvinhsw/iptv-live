@@ -5,6 +5,8 @@ on:
     paths:
       - .github/workflows/fix-global-names.yml
       - tools/fix_names.py
+      - tools/merge_extra.py
+      - global/intl-extra.m3u
   workflow_dispatch:
 
 permissions:
@@ -16,8 +18,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: fix names
+      - name: 去翻译与归位
         run: python3 tools/fix_names.py
+
+      - name: 新增台并入主清单
+        run: python3 tools/merge_extra.py
 
       - name: commit
         run: |
@@ -25,7 +30,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A output verified || true
           if git diff --staged --quiet; then echo "no change"; exit 0; fi
-          git commit -m "fix: 国外台名去中文翻译 + 国际频道桶内国内台归位 $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git commit -m "fix: 台名/归位 + 新增台并入 $(date -u '+%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3; do
             if git push origin HEAD:main; then echo pushed; exit 0; fi
             git pull --rebase --autostash origin main || true
