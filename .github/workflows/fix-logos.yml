@@ -1,0 +1,53 @@
+name: fix-logos
+
+on:
+  push:
+    paths:
+      - tools/logo_gate.py
+      - tools/drop_bad.py
+      - tools/fm_tv.txt
+  schedule:
+    - cron: "10 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 依赖
+        run: pip install zhconv pypinyin
+
+      - name: 影视仓：清脏源 + 台标闸门
+        run: |
+          python3 tools/drop_bad.py verified/all_logo.m3u
+          python3 tools/logo_gate.py verified/all_logo.m3u
+          grep -c '#EXTINF' verified/all_logo.m3u
+
+      - name: myTV：台标闸门
+        run: |
+          python3 tools/logo_gate.py cn-merged/cn-merged.m3u || true
+          grep -c '#EXTINF' cn-merged/cn-merged.m3u || true
+
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A verified cn-merged
+          if git diff --staged --quiet; then echo "no change"; exit 0; fi
+          git commit -m "fix-logos: 台标重配 + 脏源清理 $(date -u '+%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3 4 5; do
+            if git push origin HEAD:main; then echo pushed; exit 0; fi
+            git pull --rebase --autostash origin main || true
+            sleep 5
+          done
+          exit 1
