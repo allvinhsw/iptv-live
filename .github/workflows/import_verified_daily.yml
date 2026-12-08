@@ -27,6 +27,10 @@ jobs:
           curl -sL --retry 3 "https://aka.doubaocdn.com/s/klRKkUBx53" -o /tmp/gap.m3u
           head -1 /tmp/gap.m3u
           python3 tools/merge_gap.py /tmp/gap.m3u
+      - name: 国际桶细分归位
+        run: |
+          curl -sL --retry 3 "https://aka.doubaocdn.com/s/Ny7eUUTei2" -o /tmp/split_intl.py
+          python3 /tmp/split_intl.py verified/all_logo.m3u
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
@@ -35,7 +39,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "no change"
           else
-            git commit -m "daily reprobe CN+world + logos/EPG 2026-12-08 + gap-merge"
+            git commit -m "daily reprobe + gap-merge + intl-split 2026-12-08"
             git pull --rebase origin main || true
             git push || (sleep 5; git pull --rebase origin main; git push)
           fi
