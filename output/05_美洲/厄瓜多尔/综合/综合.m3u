@@ -112,6 +112,8 @@ https://tvdatta.com:3578/live/antenaunolive.m3u8
 https://asomatv.cloud-ip.cc/livestream/stream.m3u8
 #EXTINF:-1 tvg-name="Duran TV (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/8k8DsBL.png" group-title="厄瓜多尔·综合",Duran TV (480p) [Not 24/7]
 https://cloudvideo.servers10.com:8081/8074/index.m3u8
+#EXTINF:-1 tvg-name="El Canal del Futbol (576p)" tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="厄瓜多尔·综合",El Canal del Futbol (576p)
+http://186.33.57.100:8000/play/a2bk/index.m3u8
 #EXTINF:-1 tvg-name="GM7 Digital [Not 24/7]" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3708-294x165-FFFFFF.jpg" group-title="厄瓜多尔·综合",GM7 Digital [Not 24/7]
 https://s2.tvdatta.com:3858/live/gm7digitallive.m3u8
 #EXTINF:-1 tvg-name="Manavision (480p)" tvg-logo="https://i.imgur.com/mZkW342.png" group-title="厄瓜多尔·综合",Manavision (480p)

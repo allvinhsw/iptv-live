@@ -153,7 +153,7 @@ http://141.94.193.53:80/Film4_HD/index.m3u8
 http://141.94.193.53:80/Film+_HD/index.m3u8
 #EXTINF:-1 tvg-name="Food Network (Hungary)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="匈牙利·综合",Food Network (Hungary)
 http://88.212.7.14/live/fn_hungary/index.m3u8
-#EXTINF:-1 tvg-name="Galaxy4" tvg-logo="https://i.imgur.com/fTG99xh.png" group-title="匈牙利·综合",Galaxy4
+#EXTINF:-1 tvg-name="Galaxy4" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/db/Galaxy4_2026.svg/revision/latest?cb=20260903131001" group-title="匈牙利·综合",Galaxy4
 https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-name="Galaxy4 Ⓖ" tvg-logo="https://www.tvmustra.hu/logok/csatikon/galaxy4.gif" group-title="匈牙利·综合",Galaxy4 Ⓖ
 http://141.94.193.53:80/Galaxy4_HD/index.m3u8
@@ -373,7 +373,7 @@ http://88.212.7.14/live/test_tv_2_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV2 Sef" tvg-logo="https://i.imgur.com/8GFj3XP.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV2 Sef
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV4 (Hungary)" tvg-logo="https://i.imgur.com/cjypCfu.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV4 (Hungary)
+#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV4 (Hungary)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/71/TV4_2026.svg/revision/latest?cb=20260903131018" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV4 (Hungary)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Viasat2" tvg-logo="https://i.imgur.com/lEAhKPa.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Viasat2

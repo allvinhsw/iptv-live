@@ -47,7 +47,7 @@ https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 https://srv.streamserver.gr:3451/stream/play.m3u8
 #EXTINF:-1 tvg-name="One Channel (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/37/One_Channel_Logo_2019.png" group-title="希腊·综合",One Channel (1080p) [Geo-blocked]
 https://onechannel.siliconweb.com/one/stream/chunks.m3u8
-#EXTINF:-1 tvg-name="Open TV HD (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/el/thumb/e/e5/Open_TV_logo.png/960px-Open_TV_logo.png" group-title="希腊·综合",Open TV HD (720p)
+#EXTINF:-1 tvg-name="Open TV HD (720p)" tvg-logo="https://opentv-static.siliconweb.com/images/Mac-512pt.png" group-title="希腊·综合",Open TV HD (720p)
 https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 #EXTINF:-1 tvg-name="Star Channel (Greece) (1080p)" tvg-logo="https://i.imgur.com/6NUpxhr.png" group-title="希腊·综合",Star Channel (Greece) (1080p)
 http://livestar.siliconweb.com/starvod/star4/star4.m3u8

@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="13eme Rue (1080p)" tvg-logo="https://i.imgur.com/k0DCMTL.png" group-title="法国·娱乐",13eme Rue (1080p)
+http://92.5.166.217:3000/direct/1295685361
 #EXTINF:-1 tvg-name="Canal+ (1080p)" tvg-logo="https://i.imgur.com/5HcyMnW.png" group-title="法国·娱乐",Canal+ (1080p)
 https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de
 #EXTINF:-1 tvg-name="M6 SD (1080p)" tvg-logo="https://i.imgur.com/7GVp3fW.png" group-title="法国·娱乐",M6 SD (1080p)

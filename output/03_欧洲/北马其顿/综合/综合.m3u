@@ -31,7 +31,7 @@ https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8
 http://tv1.intv.mk:1935/live/intv/index.m3u8
 #EXTINF:-1 tvg-name="Jazz TV" tvg-logo="https://i.imgur.com/4U6Ju5G.png" group-title="北马其顿·综合",Jazz TV
 https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
-#EXTINF:-1 tvg-name="Kanal 5 (360p)" tvg-logo="https://i.imgur.com/Qw7N3S2.png" group-title="北马其顿·综合",Kanal 5 (360p)
+#EXTINF:-1 tvg-name="Kanal 5 (North Macedonia) (360p)" tvg-logo="https://i.imgur.com/Qw7N3S2.png" group-title="北马其顿·综合",Kanal 5 (North Macedonia) (360p)
 https://s2.teve.mk/tvstanici/2/playlist.m3u8
 #EXTINF:-1 tvg-name="Kanal 5 Ⓢ Ⓖ" tvg-logo="https://i.imgur.com/Qw7N3S2.png" group-title="北马其顿·综合",Kanal 5 Ⓢ Ⓖ
 https://teve.mk/tvstanici/2/playlist.m3u8

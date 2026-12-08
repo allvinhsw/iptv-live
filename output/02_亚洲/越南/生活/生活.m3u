@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="HTVC Travel and Life (1080p)" tvg-logo="https://i.ibb.co/wrLsstBH/IMG-2901.jpg" group-title="越南·生活",HTVC Travel and Life (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=133
+#EXTINF:-1 tvg-name="ON O2TV (1080p)" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab7%20-%20ON%20O2TV.png" group-title="越南·生活",ON O2TV (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=136
+#EXTINF:-1 tvg-name="ON Style TV (1080p)" tvg-logo="https://i.ibb.co/JFw65Mtk/IMG-2529.webp" group-title="越南·生活",ON Style TV (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=184
+#EXTINF:-1 tvg-name="HTVC Women (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/a/a9/HTVC_PHUNU.png" group-title="越南·生活",HTVC Women (720p)
+https://dethich.pw/htvcphunu/index.m3u8
+#EXTINF:-1 tvg-name="ON Life (720p)" tvg-logo="https://i.ibb.co/XxtcgQQv/IMG-2513.webp" group-title="越南·生活",ON Life (720p)
+https://freem3u.xyz/api/live/play.m3u8?vid=188

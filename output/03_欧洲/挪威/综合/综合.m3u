@@ -17,6 +17,8 @@ https://frikanalen.no/stream/index.m3u8
 http://185.19.191.171:8090/NRK1/index.m3u8
 #EXTINF:-1 tvg-name="TVModum (720p)" tvg-logo="https://i.imgur.com/kljua5X.png" group-title="挪威·综合",TVModum (720p)
 https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8
+#EXTINF:-1 tvg-name="Eurosport (Norway)" tvg-logo="https://i.imgur.com/zrvkTRL.png" group-title="挪威·综合",Eurosport (Norway)
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485
 #EXTINF:-1 tvg-name="Frikanalen" tvg-logo="https://i.imgur.com/rY3Owxl.png" group-title="挪威·综合",Frikanalen
 https://frikanalen.no/stream/index.m3u8
 #EXTINF:-1 tvg-name="Kanal 10 Norge Ⓨ" tvg-logo="https://i.imgur.com/2fOcZfK.png" group-title="挪威·综合",Kanal 10 Norge Ⓨ

@@ -5,8 +5,36 @@
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/%E5%85%A8%E9%87%8F.m3u"
     },
     {
-      "name": "cn-merged",
-      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/cn-merged.m3u"
+      "name": "all",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/all.m3u"
+    },
+    {
+      "name": "all_flat",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/all_flat.m3u"
+    },
+    {
+      "name": "all_flat_logo",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/all_flat_logo.m3u"
+    },
+    {
+      "name": "all_logo",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/all_logo.m3u"
+    },
+    {
+      "name": "cctv",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/cctv.m3u"
+    },
+    {
+      "name": "hotel",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/hotel.m3u"
+    },
+    {
+      "name": "migu",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/migu.m3u"
+    },
+    {
+      "name": "satellite",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/satellite.m3u"
     },
     {
       "name": "verified",
@@ -549,8 +577,20 @@
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/02_%E4%BA%9A%E6%B4%B2/%E9%BB%8E%E5%B7%B4%E5%AB%A9/%E9%9F%B3%E4%B9%90/%E9%9F%B3%E4%B9%90.m3u"
     },
     {
+      "name": "全量_台标版",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/%E5%85%A8%E9%87%8F_%E5%8F%B0%E6%A0%87%E7%89%88.m3u"
+    },
+    {
       "name": "全量_合并分组",
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/%E5%85%A8%E9%87%8F_%E5%90%88%E5%B9%B6%E5%88%86%E7%BB%84.m3u"
+    },
+    {
+      "name": "全量_合并分组_台标版",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/%E5%85%A8%E9%87%8F_%E5%90%88%E5%B9%B6%E5%88%86%E7%BB%84_%E5%8F%B0%E6%A0%87%E7%89%88.m3u"
+    },
+    {
+      "name": "咪咕候选",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/%E5%92%AA%E5%92%95%E5%80%99%E9%80%89.m3u"
     },
     {
       "name": "国内/中国/体育",
@@ -757,6 +797,14 @@
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/00_%E5%9B%BD%E5%86%85/%E5%85%B6%E4%BB%96%E9%A2%91%E9%81%93/%E4%BD%93%E8%82%B2/%E4%BD%93%E8%82%B2.m3u"
     },
     {
+      "name": "国内/其他频道/卫视4K",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/00_%E5%9B%BD%E5%86%85/%E5%85%B6%E4%BB%96%E9%A2%91%E9%81%93/%E5%8D%AB%E8%A7%864K/%E5%8D%AB%E8%A7%864K.m3u"
+    },
+    {
+      "name": "国内/其他频道/咪咕体育",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/00_%E5%9B%BD%E5%86%85/%E5%85%B6%E4%BB%96%E9%A2%91%E9%81%93/%E5%92%AA%E5%92%95%E4%BD%93%E8%82%B2/%E5%92%AA%E5%92%95%E4%BD%93%E8%82%B2.m3u"
+    },
+    {
       "name": "国内/其他频道/宗教",
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/00_%E5%9B%BD%E5%86%85/%E5%85%B6%E4%BB%96%E9%A2%91%E9%81%93/%E5%AE%97%E6%95%99/%E5%AE%97%E6%95%99.m3u"
     },
@@ -771,6 +819,10 @@
     {
       "name": "国内/其他频道/新闻",
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/00_%E5%9B%BD%E5%86%85/%E5%85%B6%E4%BB%96%E9%A2%91%E9%81%93/%E6%96%B0%E9%97%BB/%E6%96%B0%E9%97%BB.m3u"
+    },
+    {
+      "name": "国内/其他频道/未分类",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/00_%E5%9B%BD%E5%86%85/%E5%85%B6%E4%BB%96%E9%A2%91%E9%81%93/%E6%9C%AA%E5%88%86%E7%B1%BB/%E6%9C%AA%E5%88%86%E7%B1%BB.m3u"
     },
     {
       "name": "国内/其他频道/生活",
@@ -2059,6 +2111,10 @@
     {
       "name": "美洲/马提尼克/综合",
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/05_%E7%BE%8E%E6%B4%B2/%E9%A9%AC%E6%8F%90%E5%B0%BC%E5%85%8B/%E7%BB%BC%E5%90%88/%E7%BB%BC%E5%90%88.m3u"
+    },
+    {
+      "name": "酒店民间候选",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/%E9%85%92%E5%BA%97%E6%B0%91%E9%97%B4%E5%80%99%E9%80%89.m3u"
     },
     {
       "name": "非洲/乌干达/综合",

@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Belle Amie (1080p)" tvg-logo="https://i.imgur.com/tOlN5Rz.png" group-title="塞尔维亚·综合",Belle Amie (1080p)
 http://93.86.254.37:52935/live/web/playlist.m3u8
+#EXTINF:-1 tvg-name="KTV (Serbia) (1080p)" tvg-logo="https://www.ktv.rs/wp-content/uploads/2024/03/KTV-LOGO-ZA-SAJT.png" group-title="塞尔维亚·综合",KTV (Serbia) (1080p)
+https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8
 #EXTINF:-1 tvg-name="Nova (Serbia) (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2c/Nova_RS_2023.svg/revision/latest" group-title="塞尔维亚·综合",Nova (Serbia) (1080p)
 https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&player=m3u8&sp=novas&stream=hp7000&u=novas
 #EXTINF:-1 tvg-name="Novosadska TV (1080p)" tvg-logo="https://i.imgur.com/s0SCAeV.png" group-title="塞尔维亚·综合",Novosadska TV (1080p)

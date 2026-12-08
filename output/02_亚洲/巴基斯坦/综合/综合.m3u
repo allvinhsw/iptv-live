@@ -52,8 +52,6 @@ http://103.250.28.74:8000/play/a00m/index.m3u8
 http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62
 #EXTINF:-1 tvg-name="Paigham Television (576p)" tvg-logo="https://papaji.freetvindia.com/media/1655_FreeTV_Paigam.png" group-title="巴基斯坦·综合",Paigham Television (576p)
 https://samitaorigin.tangotv.in/PAIGAMTV/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-name="Rohi (576p)" tvg-logo="https://i.imgur.com/zC8hXi4.png" group-title="巴基斯坦·综合",Rohi (576p)
-http://103.250.28.74:8000/play/a00d/index.m3u8
 #EXTINF:-1 tvg-name="Samaa TV (576p)" tvg-logo="https://i.imgur.com/r3U4A1P.png" group-title="巴基斯坦·综合",Samaa TV (576p)
 http://103.250.28.74:8000/play/a022/index.m3u8
 #EXTINF:-1 tvg-name="Silver Screen (576p)" tvg-logo="https://i.imgur.com/s4Rv6pK.png" group-title="巴基斯坦·综合",Silver Screen (576p)

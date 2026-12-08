@@ -19,6 +19,8 @@ https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
 http://15.204.246.24:8080/Canal13HD/index.m3u8
 #EXTINF:-1 tvg-name="ChileVision (1080p)" tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="智利·综合",ChileVision (1080p)
 http://15.204.246.24:8080/CHVHD/index.m3u8
+#EXTINF:-1 tvg-name="Ciudadano Radio (1080p)" tvg-logo="https://cdn.m3u.cl/logo/1655_Ciudadano_Radio.png" group-title="智利·综合",Ciudadano Radio (1080p)
+https://5eaccbab48461.streamlock.net:1936/8222/8222/playlist.m3u8
 #EXTINF:-1 tvg-name="DCH TV (1080p)" tvg-logo="https://i.imgur.com/65Xk6oI.png" group-title="智利·综合",DCH TV (1080p)
 https://v2.tustreaming.cl/dchtv/index.m3u8
 #EXTINF:-1 tvg-name="El 3 de Conce (1080p)" tvg-logo="https://i.imgur.com/KvsrWyE.png" group-title="智利·综合",El 3 de Conce (1080p)
