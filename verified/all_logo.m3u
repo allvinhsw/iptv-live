@@ -3242,6 +3242,7 @@ https://live.gdtv.ah.cn/live/newsTV.m3u8
 https://ahlive.ahwanyun.cn/live/09c5ad9fdb8a44fbaf152b03f8402589/hls.m3u8
 #EXTINF:-1 tvg-name="祁门综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/祁门综合.png" group-title="安徽",祁门综合
 http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
+#EXTINF:-1 tvg-name="六安公共" tvg-logo="" group-title="安徽",六安公共
 #EXTINF:-1 tvg-name="北京冬奥纪实" tvg-logo="" group-title="北京",北京冬奥纪实
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225729/index.m3u8
 #EXTINF:-1 tvg-name="北京卫视" tvg-id="539726" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="北京",北京卫视
@@ -3513,6 +3514,7 @@ http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8
 https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="河北文旅体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/jamsluuuuu/iptv/main/logos/%E6%B2%B3%E5%8C%97%E6%96%87%E6%97%85%E4%BD%93%E8%82%B2.png" group-title="河北",河北文旅体育
 http://1.94.31.214/php/hebei.php?id=hbds
+#EXTINF:-1 tvg-name="衡水公共" tvg-logo="" group-title="河北",衡水公共
 #EXTINF:-1 tvg-name="山西公共" tvg-id="588453" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E5%85%AC%E5%85%B1.png" group-title="山西",山西公共
 http://113.25.252.226:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山西卫视" tvg-id="539843" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="山西",山西卫视
@@ -4067,6 +4069,7 @@ https://stream.hrbtv.net/ylpd/sd/live.m3u8
 #EXTINF:-1 tvg-name="哈尔滨资讯" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/哈尔滨资讯.png" group-title="黑龙江",哈尔滨资讯
 http://stream.hrbtv.net/zxpd/sd/live.m3u8
 http://stream.hrbtv.net/zxpd/playlist.m3u8
+#EXTINF:-1 tvg-name="黑龙江新闻" tvg-logo="" group-title="黑龙江",黑龙江新闻
 #EXTINF:-1 tvg-name="上海东方影视频道" tvg-logo="" group-title="上海",上海东方影视频道
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226348/index.m3u8
 #EXTINF:-1 tvg-name="上海卫视" tvg-logo="" group-title="上海",上海卫视
@@ -5047,6 +5050,7 @@ http://59.175.226.142:280/gb28181/xwzh.m3u8
 http://107.150.60.122/live/hbjs.m3u8
 #EXTINF:-1 tvg-name="麻城综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/麻城综合.png" group-title="湖北",麻城综合
 https://video.yscxy.cn:8888/mctv1.m3u8
+#EXTINF:-1 tvg-name="灌阳新闻综合" tvg-logo="" group-title="湖北",灌阳新闻综合
 #EXTINF:-1 tvg-name="湖南公共" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/湖南公共.png" group-title="湖南",湖南公共
 http://124.228.160.3:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖南卫视" tvg-id="539731" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="湖南",湖南卫视
@@ -19093,6 +19097,8 @@ https://live-3.otcnet.ru/sportivny/index.m3u8
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-name="Volleyball" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png" group-title="俄罗斯/体育",Volleyball
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
+#EXTINF:-1 tvg-name="MMA-TV.com ()" tvg-logo="" group-title="俄罗斯/体育",MMA-TV.com ()
+#EXTINF:-1 tvg-name="viju+ Sport ()" tvg-logo="" group-title="俄罗斯/体育",viju+ Sport ()
 #EXTINF:-1 tvg-name="Baby Time" tvg-logo="https://i.imgur.com/lW3WIBD.png" group-title="俄罗斯/少儿",Baby Time
 http://178.134.1.158:8081/babytime/index.m3u8
 #EXTINF:-1 tvg-name="Carousel +4" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="俄罗斯/少儿",Carousel +4
@@ -19159,6 +19165,7 @@ https://cdn.ntv.ru/th_style/playlist.m3u8
 https://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 tvg-name="Vkus" tvg-logo="https://www.cableman.ru/sites/default/files/logo%20%287%29%20%281%29.png" group-title="俄罗斯/生活",Vkus
 http://178.134.1.158:8081/vkus/index.m3u8
+#EXTINF:-1 tvg-name="Zdorovoe TV (576p)" tvg-logo="" group-title="俄罗斯/生活",Zdorovoe TV (576p)
 #EXTINF:-1 tvg-name="3ABN Russia" tvg-logo="https://i.imgur.com/4fhBbam.png" group-title="俄罗斯/宗教",3ABN Russia
 https://hls.tv.3angels.ru/stream.m3u8
 #EXTINF:-1 tvg-name="Hope Channel Russia" tvg-logo="https://i.imgur.com/ah6VnFJ.png" group-title="俄罗斯/宗教",Hope Channel Russia
@@ -22822,6 +22829,12 @@ https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
 https://stream.russian-tv.com/stream?channel=karusel
 #EXTINF:-1 tvg-name="Tooku" tvg-logo="https://tooku.ru/wp-content/uploads/2024/11/tooku-kanal-logo.png" group-title="俄罗斯/少儿",Tooku
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
+#EXTINF:-1 tvg-name="Detskiy (576p)" tvg-logo="" group-title="俄罗斯/少儿",Detskiy (576p)
+#EXTINF:-1 tvg-name="Gulli Girl ()" tvg-logo="" group-title="俄罗斯/少儿",Gulli Girl ()
+#EXTINF:-1 tvg-name="Multilandia ()" tvg-logo="" group-title="俄罗斯/少儿",Multilandia ()
+#EXTINF:-1 tvg-name="Nicktoons CIS ()" tvg-logo="" group-title="俄罗斯/少儿",Nicktoons CIS ()
+#EXTINF:-1 tvg-name="Ryzhiy (576i)" tvg-logo="" group-title="俄罗斯/少儿",Ryzhiy (576i)
+#EXTINF:-1 tvg-name="V gostyakh u skazki ()" tvg-logo="" group-title="俄罗斯/少儿",V gostyakh u skazki ()
 #EXTINF:-1 tvg-name="Smotrim 100% Talk-show" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg" group-title="俄罗斯/影视",Smotrim 100% Talk-show
 https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
 #EXTINF:-1 tvg-name="Smotrim 100% k 1" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg" group-title="俄罗斯/影视",Smotrim 100% k 1
@@ -22842,10 +22855,24 @@ https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 #EXTINF:-1 tvg-name="Muzhskoy()" tvg-logo="https://i.imgur.com/xyztpBf.png" group-title="俄罗斯/影视",Muzhskoy()
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
+#EXTINF:-1 tvg-name="Dom kino ()" tvg-logo="" group-title="俄罗斯/影视",Dom kino ()
+#EXTINF:-1 tvg-name="Dorama ()" tvg-logo="" group-title="俄罗斯/影视",Dorama ()
+#EXTINF:-1 tvg-name="Indiyskoye Kino ()" tvg-logo="" group-title="俄罗斯/影视",Indiyskoye Kino ()
+#EXTINF:-1 tvg-name="KinoHit ()" tvg-logo="" group-title="俄罗斯/影视",KinoHit ()
+#EXTINF:-1 tvg-name="Kinopokaz ()" tvg-logo="" group-title="俄罗斯/影视",Kinopokaz ()
+#EXTINF:-1 tvg-name="Kinosvidanie ()" tvg-logo="" group-title="俄罗斯/影视",Kinosvidanie ()
+#EXTINF:-1 tvg-name="Nashe Novoe Kino ()" tvg-logo="" group-title="俄罗斯/影视",Nashe Novoe Kino ()
+#EXTINF:-1 tvg-name="Rodnoe Kino ()" tvg-logo="" group-title="俄罗斯/影视",Rodnoe Kino ()
+#EXTINF:-1 tvg-name="viju TV1000 action ()" tvg-logo="" group-title="俄罗斯/影视",viju TV1000 action ()
+#EXTINF:-1 tvg-name="viju TV1000 russkoe ()" tvg-logo="" group-title="俄罗斯/影视",viju TV1000 russkoe ()
 #EXTINF:-1 tvg-name="Vesti FM" tvg-logo="https://i.imgur.com/ZBHqSZj.png" group-title="俄罗斯/新闻",Vesti FM
 https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
+#EXTINF:-1 tvg-name="Mir 24 ()" tvg-logo="" group-title="俄罗斯/新闻",Mir 24 ()
+#EXTINF:-1 tvg-name="Russia-24()" tvg-logo="" group-title="俄罗斯/新闻",Russia-24()
 #EXTINF:-1 tvg-name="Smotrim 100% Fakty" tvg-logo="https://i.imgur.com/dB3cJzO.png" group-title="俄罗斯/纪录",Smotrim 100% Fakty
 https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
+#EXTINF:-1 tvg-name="Arsenal (576p)" tvg-logo="" group-title="俄罗斯/纪录",Arsenal (576p)
+#EXTINF:-1 tvg-name="viju Nature ()" tvg-logo="" group-title="俄罗斯/纪录",viju Nature ()
 #EXTINF:-1 tvg-name="TV Centr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg" group-title="俄罗斯/综合",TV Centr
 http://31.148.5.241/kanal_10/index.m3u8
 #EXTINF:-1 tvg-name="Sankt-Peterburg" tvg-logo="https://i.imgur.com/9At4oG7.png" group-title="俄罗斯/综合",Sankt-Peterburg
@@ -22948,12 +22975,28 @@ https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
 https://stream.smotrim.ru/hls/vesti_fm/playlist.m3u8?entity=channel&id=199&sign=7a04ce47ac48dd9b7ee0a99025656417
 #EXTINF:-1 tvg-name="Россия-Культура Ⓢ" tvg-logo="https://i.imgur.com/S12gaLc.png" group-title="俄罗斯/综合",Россия-Культура Ⓢ
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+#EXTINF:-1 tvg-name="Auto Plus ()" tvg-logo="" group-title="俄罗斯/综合",Auto Plus ()
+#EXTINF:-1 tvg-name="Da Vinci ()" tvg-logo="" group-title="俄罗斯/综合",Da Vinci ()
+#EXTINF:-1 tvg-name="Dikij (576p)" tvg-logo="" group-title="俄罗斯/综合",Dikij (576p)
+#EXTINF:-1 tvg-name="Drive (576i)" tvg-logo="" group-title="俄罗斯/综合",Drive (576i)
+#EXTINF:-1 tvg-name="Insayt TV (2160p)" tvg-logo="" group-title="俄罗斯/综合",Insayt TV (2160p)
+#EXTINF:-1 tvg-name="Ohotnik i rybolov()" tvg-logo="" group-title="俄罗斯/综合",Ohotnik i rybolov()
+#EXTINF:-1 tvg-name="Okhota i rybalka ()" tvg-logo="" group-title="俄罗斯/综合",Okhota i rybalka ()
+#EXTINF:-1 tvg-name="Priklyucheniya()" tvg-logo="" group-title="俄罗斯/综合",Priklyucheniya()
+#EXTINF:-1 tvg-name="Retro ()" tvg-logo="" group-title="俄罗斯/综合",Retro ()
+#EXTINF:-1 tvg-name="Russia-1()" tvg-logo="" group-title="俄罗斯/综合",Russia-1()
+#EXTINF:-1 tvg-name="T24 ()" tvg-logo="" group-title="俄罗斯/综合",T24 ()
+#EXTINF:-1 tvg-name="TNV-Planet ()" tvg-logo="" group-title="俄罗斯/综合",TNV-Planet ()
+#EXTINF:-1 tvg-name="TV Centr International (576p)" tvg-logo="" group-title="俄罗斯/综合",TV Centr International (576p)
+#EXTINF:-1 tvg-name="Zagorodnaya Zhizn ()" tvg-logo="" group-title="俄罗斯/综合",Zagorodnaya Zhizn ()
+#EXTINF:-1 tvg-name="Zhivaya Planeta (576p)" tvg-logo="" group-title="俄罗斯/综合",Zhivaya Planeta (576p)
 #EXTINF:-1 tvg-name="Yuvelirochka" tvg-logo="https://i.imgur.com/IcWtXCZ.png" group-title="俄罗斯/购物",Yuvelirochka
 https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
 #EXTINF:-1 tvg-name="Muz Soyuz" tvg-logo="https://i.imgur.com/Puk1Bhx.png" group-title="俄罗斯/音乐",Muz Soyuz
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 #EXTINF:-1 tvg-name="Shanson TV" tvg-logo="https://i.imgur.com/Fk4sd8t.png" group-title="俄罗斯/音乐",Shanson TV
 http://catchup.videoline.ru/shanson/index.m3u8
+#EXTINF:-1 tvg-name="Muzyka Pervogo ()" tvg-logo="" group-title="俄罗斯/音乐",Muzyka Pervogo ()
 #EXTINF:-1 tvg-name="Kabaddi 24x7" tvg-logo="https://papaji.freetvindia.com/media/kabaddi_24x7.png" group-title="印度/体育",Kabaddi 24x7
 https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="Aastha Kannada" tvg-logo="https://dtil.tmsimg.com/assets/s158134_ld_h15_aa.png?lock=720x540" group-title="印度/宗教",Aastha Kannada
@@ -24433,6 +24476,7 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8
 https://s7.iptv-24.net/1439/playlist.m3u8
 #EXTINF:-1 tvg-name="Eurosport 2 Russia ()" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="法国/体育",Eurosport 2 Russia ()
 https://s7.iptv-24.net/1452/playlist.m3u8
+#EXTINF:-1 tvg-name="Trace Sport Stars Russia ()" tvg-logo="" group-title="法国/体育",Trace Sport Stars Russia ()
 #EXTINF:-1 tvg-name="Boomerang" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/BOOMERANG.png" group-title="法国/少儿",Boomerang
 http://41.205.93.154/BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-name="Gulli" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/18._Gulli.png/60px-18._Gulli.png" group-title="法国/少儿",Gulli
@@ -24451,6 +24495,7 @@ https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
 https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8
 #EXTINF:-1 tvg-name="Euronews Portuguese ()" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="法国/新闻",Euronews Portuguese ()
 https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
+#EXTINF:-1 tvg-name="Euronews Russian ()" tvg-logo="" group-title="法国/新闻",Euronews Russian ()
 #EXTINF:-1 tvg-name="TMC" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png" group-title="法国/综合",TMC
 http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8
 #EXTINF:-1 tvg-name="Generations TV (576p)" tvg-logo="https://i.imgur.com/NgBrDMe.png" group-title="法国/综合",Generations TV (576p)
@@ -24639,6 +24684,9 @@ http://92.114.85.87:8003/play/a007/index.m3u8
 http://92.114.85.87:8010/play/a009/index.m3u8
 #EXTINF:-1 tvg-name="TV Puls" tvg-logo="https://i.imgur.com/gXA7pai.png" group-title="波兰/综合",TV Puls
 https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8
+#EXTINF:-1 tvg-name="TTV (Poland)" tvg-logo="" group-title="波兰/综合",TTV (Poland)
+#EXTINF:-1 tvg-name="TVN24 (Poland)" tvg-logo="" group-title="波兰/综合",TVN24 (Poland)
+#EXTINF:-1 tvg-name="TVN (Poland)" tvg-logo="" group-title="波兰/综合",TVN (Poland)
 #EXTINF:-1 tvg-name="GOD TV Asia" tvg-logo="" group-title="英国/宗教",GOD TV Asia
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon Global" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="英国/少儿",Nickelodeon Global
@@ -24744,6 +24792,8 @@ https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8
 https://live-3.otcnet.ru/Balapan/index.m3u8
 #EXTINF:-1 tvg-name="Novoe televidenie ()" tvg-logo="https://i.imgur.com/mmKWrWs.png" group-title="哈萨克斯坦/综合",Novoe televidenie ()
 https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon CIS ()" tvg-logo="" group-title="哈萨克斯坦/综合",Nickelodeon CIS ()
+#EXTINF:-1 tvg-name="Qazaqstan International ()" tvg-logo="" group-title="哈萨克斯坦/综合",Qazaqstan International ()
 #EXTINF:-1 tvg-name="Super Cable" tvg-logo="https://i.imgur.com/KYtJp8F.png" group-title="哥斯达黎加/影视",Super Cable
 http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
 #EXTINF:-1 tvg-name="Garabito TV" tvg-logo="https://i.imgur.com/sAYNKJ8.png" group-title="哥斯达黎加/综合",Garabito TV
@@ -24840,6 +24890,7 @@ http://m.live.net.sa:1935/live/quran/gmswf.m3u8
 http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
 #EXTINF:-1 tvg-name="Az TV" tvg-logo="https://i.imgur.com/snBMMeH.png" group-title="阿塞拜疆/综合",Az TV
 https://operativmm.az/tvs/az/stream9/index.m3u8
+#EXTINF:-1 tvg-name="Muz-TV ()" tvg-logo="" group-title="阿塞拜疆/综合",Muz-TV ()
 #EXTINF:-1 tvg-name="KN Music TV" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" group-title="阿塞拜疆/音乐",KN Music TV
 https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="TVMarineret" tvg-logo="https://i.imgur.com/r1Caske.jpg" group-title="丹麦/综合",TVMarineret
@@ -25993,3 +26044,30 @@ https://freem3u.xyz/api/live/play.m3u8?vid=9855
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-name="RTHK TV 32" tvg-logo="" group-title="香港/综合",RTHK TV 32
 https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
+#EXTINF:-1 tvg-name="Aqlvoy ()" tvg-logo="" group-title="乌兹别克斯坦/综合",Aqlvoy ()
+#EXTINF:-1 tvg-name="Bolajon (576p)" tvg-logo="" group-title="乌兹别克斯坦/综合",Bolajon (576p)
+#EXTINF:-1 tvg-name="Dasturxon TV (576p)" tvg-logo="" group-title="乌兹别克斯坦/综合",Dasturxon TV (576p)
+#EXTINF:-1 tvg-name="Dunyo bo'ylab ()" tvg-logo="" group-title="乌兹别克斯坦/综合",Dunyo bo'ylab ()
+#EXTINF:-1 tvg-name="Farg'ona MTRK ()" tvg-logo="" group-title="乌兹别克斯坦/综合",Farg'ona MTRK ()
+#EXTINF:-1 tvg-name="Futbol TV ()" tvg-logo="" group-title="乌兹别克斯坦/综合",Futbol TV ()
+#EXTINF:-1 tvg-name="Kinoteatr ()" tvg-logo="" group-title="乌兹别克斯坦/综合",Kinoteatr ()
+#EXTINF:-1 tvg-name="MY5 (576p)" tvg-logo="" group-title="乌兹别克斯坦/综合",MY5 (576p)
+#EXTINF:-1 tvg-name="Madaniyat va ma'rifat (576p)" tvg-logo="" group-title="乌兹别克斯坦/综合",Madaniyat va ma'rifat (576p)
+#EXTINF:-1 tvg-name="Mahalla (576p)" tvg-logo="" group-title="乌兹别克斯坦/综合",Mahalla (576p)
+#EXTINF:-1 tvg-name="Makon TV (576i)" tvg-logo="" group-title="乌兹别克斯坦/综合",Makon TV (576i)
+#EXTINF:-1 tvg-name="Milliy ()" tvg-logo="" group-title="乌兹别克斯坦/综合",Milliy ()
+#EXTINF:-1 tvg-name="Muz TV Uzbekistan ()" tvg-logo="" group-title="乌兹别克斯坦/综合",Muz TV Uzbekistan ()
+#EXTINF:-1 tvg-name="Navo (576p)" tvg-logo="" group-title="乌兹别克斯坦/综合",Navo (576p)
+#EXTINF:-1 tvg-name="Navoiy MTRK (576i)" tvg-logo="" group-title="乌兹别克斯坦/综合",Navoiy MTRK (576i)
+#EXTINF:-1 tvg-name="Nurafshon TV ()" tvg-logo="" group-title="乌兹别克斯坦/综合",Nurafshon TV ()
+#EXTINF:-1 tvg-name="O'zbekiston (576p)" tvg-logo="" group-title="乌兹别克斯坦/综合",O'zbekiston (576p)
+#EXTINF:-1 tvg-name="O'zbekiston 24 ()" tvg-logo="" group-title="乌兹别克斯坦/综合",O'zbekiston 24 ()
+#EXTINF:-1 tvg-name="O'zbekiston Tarixi ()" tvg-logo="" group-title="乌兹别克斯坦/综合",O'zbekiston Tarixi ()
+#EXTINF:-1 tvg-name="Qaraqalpaqstan ()" tvg-logo="" group-title="乌兹别克斯坦/综合",Qaraqalpaqstan ()
+#EXTINF:-1 tvg-name="Renessans TV (576p)" tvg-logo="" group-title="乌兹别克斯坦/综合",Renessans TV (576p)
+#EXTINF:-1 tvg-name="Sevimli TV ()" tvg-logo="" group-title="乌兹别克斯坦/综合",Sevimli TV ()
+#EXTINF:-1 tvg-name="Taraqqiyot TV ()" tvg-logo="" group-title="乌兹别克斯坦/综合",Taraqqiyot TV ()
+#EXTINF:-1 tvg-name="Toshkent (576p)" tvg-logo="" group-title="乌兹别克斯坦/综合",Toshkent (576p)
+#EXTINF:-1 tvg-name="UzReport TV ()" tvg-logo="" group-title="乌兹别克斯坦/综合",UzReport TV ()
+#EXTINF:-1 tvg-name="Yoshlar ()" tvg-logo="" group-title="乌兹别克斯坦/综合",Yoshlar ()
+#EXTINF:-1 tvg-name="Zo'r TV (576p)" tvg-logo="" group-title="乌兹别克斯坦/综合",Zo'r TV (576p)
