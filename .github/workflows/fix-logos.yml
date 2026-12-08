@@ -5,7 +5,6 @@ on:
     paths:
       - tools/logo_gate.py
       - tools/drop_bad.py
-      - tools/fm_tv.txt
   schedule:
     - cron: "10 20 * * *"
   workflow_dispatch:
@@ -28,12 +27,18 @@ jobs:
         run: pip install zhconv pypinyin
 
       - name: 影视仓：清脏源 + 台标闸门
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 tools/drop_bad.py verified/all_logo.m3u
           python3 tools/logo_gate.py verified/all_logo.m3u
           grep -c '#EXTINF' verified/all_logo.m3u
+          grep -c 'tvg-logo=""' verified/all_logo.m3u || true
+          grep -c 'gh-proxy.com' verified/all_logo.m3u || true
 
       - name: myTV：台标闸门
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 tools/logo_gate.py cn-merged/cn-merged.m3u || true
           grep -c '#EXTINF' cn-merged/cn-merged.m3u || true
