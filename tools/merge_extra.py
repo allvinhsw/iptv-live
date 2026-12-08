@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """把 global/intl-extra.m3u（新增台登记表）并入主清单，并校准台标/分组/线路。
-规则：同名台已存在 -> 补缺失线路、修正空台或残缺台标、归到登记表分组；不存在 -> 插到目标分组末尾。幂等。"""
+规则：同名台（严格区分大小写）已存在 -> 补缺失线路、修正空/坏台标、归到登记表分组；不存在 -> 插到目标分组末尾。幂等。"""
 import re, os
 
 EXTRA = 'global/intl-extra.m3u'
@@ -44,7 +44,8 @@ def main():
         ents = load(t)
         changed = 0
         for w in want:
-            hits = [e for e in ents if e['name'].lower() == w['name'].lower()]
+            # 严格同名（大小写敏感），避免 Nasa TV(北马其顿) 被当成 NASA TV(美国)
+            hits = [e for e in ents if e['name'] == w['name']]
             if not hits:
                 pos = None
                 for i, e in enumerate(ents):
