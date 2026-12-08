@@ -18,13 +18,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: 下载大陆合并源（全量频道+台标齐全+含EPG）
+      - name: 下载大陆合并源（去聚合目录+卫视4K后置+台标齐全）
         run: |
           mkdir -p cn-merged
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" \
             -H "Referer: https://www.doubao.com/" \
             --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 \
-            "https://aka.doubaocdn.com/s/EaCUUloHBd" -o cn-merged/cn-merged.m3u
+            "https://aka.doubaocdn.com/s/G1UffoFt02" -o cn-merged/cn-merged.m3u
           test -s cn-merged/cn-merged.m3u
           N=$(grep -c '#EXTINF' cn-merged/cn-merged.m3u)
           echo "EXTINF=$N"
