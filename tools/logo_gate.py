@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
-# 台标质量闸门：官方库优先 -> 台标文件名必須与台名对得上 -> 对不上一律清空；所有 github 图改走 gh-proxy
-import re, os, sys, urllib.parse, urllib.request
+# 台标质量闸门：官方库优先 -> 台标文件名必須与台名对得上 -> 对不上一律清空；github 图统一走 gh-proxy
+import os, re, sys, json, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from canon import canon
 
 FM = 'https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/'
-FMLIST = os.environ.get('FM_LIST', 'https://aka.doubaocdn.com/s/pxqD24j9EJ')
-
 BAD_HOST = ('aka.doubaocdn.com', 'jrys.top', '4gtv.tv', 'litv.tv', 'media-chain.com.tw',
             'epg.pw/logo', 'xn--rgv465a.top', 'vip.ffzy', 'img.picui')
 TW_GROUPS = ('台湾', '香港', '澳门', '中国台湾', '中國台灣', '中國香港', '中國澳門')
@@ -28,26 +26,27 @@ def variants(n):
 
 
 def load_official():
-    idx, local = {}, '/tmp/fm_tv.txt'
+    """从 fanmingming/live 的文件树拿官方台标文件名（用 GITHUB_TOKEN 调 API，免鉴权限额）"""
+    idx = {}
+    token = os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN')
+    url = 'https://api.github.com/repos/fanmingming/live/git/trees/main?recursive=1'
+    hdr = {'User-Agent': 'Mozilla/5.0', 'Accept': 'application/vnd.github+json'}
+    if token:
+        hdr['Authorization'] = 'Bearer ' + token
     try:
-        if FMLIST.startswith('http'):
-            req = urllib.request.Request(FMLIST, headers={'User-Agent': 'Mozilla/5.0'})
-            with urllib.request.urlopen(req, timeout=120) as r:
-                open(local, 'wb').write(r.read())
-        else:
-            local = FMLIST
+        req = urllib.request.Request(url, headers=hdr)
+        with urllib.request.urlopen(req, timeout=120) as r:
+            tree = json.load(r).get('tree', [])
     except Exception as e:
-        print('官方台标清单拉取失败：%s' % e)
+        print('官方台标树拉取失败：%s' % e)
         return idx
-    for n in open(local, encoding='utf-8'):
-        n = n.strip()
-        if n:
-            idx.setdefault(norm(re.sub(r'\.png$', '', n, flags=re.I)), n)
+    for t in tree:
+        p = t.get('path', '')
+        if p.startswith('tv/') and p.endswith('.png'):
+            name = p[3:]
+            idx.setdefault(norm(re.sub(r'\.png$', '', name, flags=re.I)), name)
     print('官方台标清单 %d 条' % len(idx))
     return idx
-
-
-fmk = load_official()
 
 
 def official(n):
@@ -123,6 +122,8 @@ def gate(path):
     open(path, 'w', encoding='utf-8').write('\n'.join(out))
     print('%s 官方替换 %d，保留 %d，清空 %d' % (path, off, kept, cleared))
 
+
+fmk = load_official()
 
 if __name__ == '__main__':
     for p in sys.argv[1:]:
