@@ -5,36 +5,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from canon import canon
 
 FM = 'https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/'
-FMLIST = os.environ.get('FM_LIST', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fm_tv.txt'))
-
-
-def load_official():
-    idx = {}
-    if not os.path.exists(FMLIST) and FMLIST.startswith('http'):
-        try:
-            req = urllib.request.Request(FMLIST, headers={'User-Agent': 'Mozilla/5.0'})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                data = r.read().decode('utf-8')
-            open('/tmp/fm_tv.txt', 'w', encoding='utf-8').write(data)
-            FMLIST_LOCAL = '/tmp/fm_tv.txt'
-        except Exception as e:
-            print('官方台标清单下载失败：%s' % e)
-            return idx
-    else:
-        FMLIST_LOCAL = FMLIST
-    if not os.path.exists(FMLIST_LOCAL):
-        return idx
-    for n in open(FMLIST_LOCAL, encoding='utf-8'):
-        n = n.strip()
-        if not n:
-            continue
-        idx.setdefault(norm(re.sub(r'\.png$', '', n, flags=re.I)), n)
-    return idx
-
+FMLIST = os.environ.get('FM_LIST', 'https://aka.doubaocdn.com/s/pxqD24j9EJ')
 
 BAD_HOST = ('aka.doubaocdn.com', 'jrys.top', '4gtv.tv', 'litv.tv', 'media-chain.com.tw',
-            'epg.pw/logo', 'xn--rgv465a.top', 'vip.ffzy', 'img.picui', 'images.pluto.tv')
+            'epg.pw/logo', 'xn--rgv465a.top', 'vip.ffzy', 'img.picui')
 TW_GROUPS = ('台湾', '香港', '澳门', '中国台湾', '中國台灣', '中國香港', '中國澳門')
+
+
+def norm(n):
+    return canon(re.sub(r'(高清|超清|标清|HD|FHD|4K|8K)', '', n, flags=re.I).strip())
 
 
 def variants(n):
@@ -48,8 +27,24 @@ def variants(n):
     return list(dict.fromkeys(v))
 
 
-def norm(n):
-    return canon(re.sub(r'(高清|超清|标清|HD|FHD|4K|8K)', '', n, flags=re.I).strip())
+def load_official():
+    idx, local = {}, '/tmp/fm_tv.txt'
+    try:
+        if FMLIST.startswith('http'):
+            req = urllib.request.Request(FMLIST, headers={'User-Agent': 'Mozilla/5.0'})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                open(local, 'wb').write(r.read())
+        else:
+            local = FMLIST
+    except Exception as e:
+        print('官方台标清单拉取失败：%s' % e)
+        return idx
+    for n in open(local, encoding='utf-8'):
+        n = n.strip()
+        if n:
+            idx.setdefault(norm(re.sub(r'\.png$', '', n, flags=re.I)), n)
+    print('官方台标清单 %d 条' % len(idx))
+    return idx
 
 
 fmk = load_official()
