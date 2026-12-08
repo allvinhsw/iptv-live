@@ -1,3 +1,4 @@
+# 触发用注释：sync cn-merged（改这行会重新拉取 aka 并发布）
 name: sync-cn-merged
 
 on:
@@ -33,17 +34,11 @@ jobs:
           if grep -E '^http' cn-merged/cn-merged.m3u | grep -qP '[^\x21-\x7e]|#|\\|&amp;'; then echo "非法地址字符，停止发布"; exit 1; fi
           echo "地址体检通过"
 
-      - name: 清掉 verified/ 里的旧副本，与影视仓产物彻底解耦
-        run: |
-          rm -f verified/cn-merged.m3u || true
-          git rm --cached -q verified/cn-merged.m3u 2>/dev/null || true
-
       - name: 提交
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A cn-merged
-          git add -A verified 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "no change"
             exit 0
