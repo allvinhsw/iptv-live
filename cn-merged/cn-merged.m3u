@@ -232,12 +232,12 @@ http://117.169.120.140:8080/live/cctv-7/.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd
 http://1.iii666.top:8188/udp/239.69.1.103:10256
 #EXTINF:-1 group-title="央视频道",CCTV-8K超高清
-http://ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
 http://38.75.136.137:98/gslb/dsdqbv/cctv8k.m3u8?auth=test20251009
-https://tv.cry33.com/ys4k.php?id=8k
-https://stream1.freetv.fun/05906e877c5f810d88781ba5fde9ae5a2cf8e00cfdee254673f6c2add3557130.m3u8
 http://192.151.150.154/live/cctv8k.m3u8
 http://107.150.60.122/live/cctv8k.m3u8
+http://ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
+https://tv.cry33.com/ys4k.php?id=8k
+https://stream1.freetv.fun/05906e877c5f810d88781ba5fde9ae5a2cf8e00cfdee254673f6c2add3557130.m3u8
 http://198.204.240.250:82/live/cctv8k.m3u8
 http://[2409:8087:2001:20:2800:0:df6e:eb03]/ott.mobaibox.com/PLTV/4/224/3221228165/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-8电视剧
@@ -4148,69 +4148,42 @@ http://[2409:8087:2001:20:2800:0:df6e:eb04]/ott.mobaibox.com/PLTV/3/224/32212255
 #EXTINF:-1 group-title="影视轮播",龙哥盘电影
 https://goodiptv.club/douyu/9736161
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Aqlvoy
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · BIZ Cinema
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · BIZ Music
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · BIZ TV
 https://thegateway.app/BizAndYou/BizTV/playlist.m3u8
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Bolajon
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Dasturxon TV
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Dunyo bo'ylab
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Farg'ona MTRK
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · FTV
 https://master.tucableip.com/ftvhd/index.m3u8
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Futbol TV
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Kinoteatr
 http://185.121.1.163:8083/Kinoteatr/index.m3u8
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Madaniyat va ma'rifat
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Mahalla
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Makon TV
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Milliy
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Muz TV Uzbekistan
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · MY5
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Navo
 http://185.121.1.163:8083/Navo/index.m3u8
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Navoiy MTRK
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Nurafshon TV
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · O'zbekiston
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · O'zbekiston 24
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · O'zbekiston Tarixi
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Qaraqalpaqstan
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Renessans TV
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Sevimli TV
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Sport
 http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Taraqqiyot TV
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Toshkent
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · UzReport TV
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Yoshlar
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",乌兹别克斯坦 · Zo'r TV
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",也门 · Al-Sahat TV
 https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
 #EXTINF:-1 group-title="亚洲",也门 · Yemen Today TV
@@ -7434,7 +7407,6 @@ http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 #EXTINF:-1 group-title="亚洲",哈萨克斯坦 · MTRK
 https://tvcdn01.oktv.kz/tv/mtrk/playlist.m3u8
 #EXTINF:-1 group-title="亚洲",哈萨克斯坦 · Nickelodeon CIS
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",哈萨克斯坦 · Novoe televidenie
 https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8
 http://120.70.60.179:9901/tsfile/live/1010_1.m3u8?authid=0&key=txiptv&playlive=0
@@ -7445,7 +7417,6 @@ https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
 https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8
 http://120.70.60.179:9901/tsfile/live/1011_1.m3u8?authid=0&key=txiptv&playlive=0
 #EXTINF:-1 group-title="亚洲",哈萨克斯坦 · Qazaqstan International
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",哈萨克斯坦 · QazSport
 https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
 #EXTINF:-1 group-title="亚洲",哈萨克斯坦 · Rika TV
@@ -9135,7 +9106,6 @@ http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 #EXTINF:-1 group-title="亚洲",韩国 · Hyundai Home Shopping + Shop
 https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
 #EXTINF:-1 group-title="亚洲",韩国 · KBS World
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="亚洲",韩国 · KCTV
 http://119.77.96.184:1935/chn05/chn05/playlist.m3u8
 #EXTINF:-1 group-title="亚洲",韩国 · Korean Entertainment
@@ -9466,7 +9436,6 @@ http://cdnua05.hls.tv/650/hls/f62d71219200da4130d13b21d23fb23c/4788/stream.m3u8
 https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
 http://178.134.1.158:8081/red/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · 1HD Music Television
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · 2x2
 https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
 http://185.23.80.23:8080/2x2/index.m3u8
@@ -9479,7 +9448,6 @@ https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/play
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · 365 days TV
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · 3ABN Russia
 https://hls.tv.3angels.ru/stream.m3u8
 https://3abn.bozztv.com/3abn2/Rus_live/smil:Rus_live.smil/playlist.m3u8
@@ -9504,7 +9472,6 @@ https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Arktika 24
 https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Arsenal
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · ART
 http://89.104.114.24:8080/art/index.m3u8
 http://185.23.80.23:8080/ART/index.m3u8
@@ -9516,7 +9483,6 @@ https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Astrahan.Ru TV
 https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Auto Plus
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Avto24
 http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Baby Time
@@ -9591,28 +9557,23 @@ https://cdn4.skygo.mn/live/disk1/CinemaTV/HLSv3-FTA/CinemaTV.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Crimea 24
 https://streaming.televizor-24-tochka.ru/live/28.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Da Vinci
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Dagestan
 https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Detskiy
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Dikij
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Doctor
 http://178.134.1.158:8081/doktor/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Dom kino
 https://streaming.thestream.cyou/live/44.m3u8
 http://185.121.1.163:8083/DomKino/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Domashnie Zhivotnye
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Domashniy
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Dorama
 https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Drive
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Duma TV
 http://185.23.80.23:8080/DumaTV/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Enisey
@@ -9629,7 +9590,6 @@ https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Friday!
 https://vod.tuva.ru/friday/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Glazami Turista
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Govorit Moskva
 https://video.govoritmoskva.ru/rufm/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Groznyj
@@ -9637,7 +9597,6 @@ https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Gubernia Samara
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Gulli Girl
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Home 4K
 http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Hope Channel Russia
@@ -9653,13 +9612,11 @@ http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Ingushetia
 https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Insayt TV
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Istoki
 https://istoki.tv/live/stream1/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Izvestia
 http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Kapitan Fantastika
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Kavkaz 24
 https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Kineko
@@ -9671,14 +9628,12 @@ http://kino-1.catcast.tv/content/38617/index.m3u8
 https://vod.tuva.ru/kinotv/index.m3u8
 http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · KinoHit
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Kinoman
 http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Kinomix
 http://93.170.254.17/Kinomiks/index.m3u8
 http://185.121.1.163:8083/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Kinopokaz
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Kinopremyera
 http://185.121.1.163:8083/Kinopremyera/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Kinosemja
@@ -9686,7 +9641,6 @@ http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Kinoseriya
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Kinosvidanie
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Kinouzhas
 http://185.121.1.163:8083/Kinouzhas/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Klukva TV
@@ -9700,7 +9654,6 @@ http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
 https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
 http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Kuban 24 SD
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Kulinar TV
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Kuraj-TV
@@ -9714,7 +9667,6 @@ https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Maidan
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Mama
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Match! Premier
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Match! Ultra
@@ -9748,7 +9700,6 @@ https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · MTV Volgograd
 http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Mult
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Multilandia
 http://217.11.177.55/streams/media/multilandiya_720x576/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Muz Soyuz
@@ -9766,7 +9717,6 @@ https://kino-1.catcast.tv/content/37742/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Muzyka Kino
 https://kino-1.catcast.tv/content/37739/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Muzyka Pervogo
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Nano
 http://185.23.80.23:8080/NANO_HD/index.m3u8
 http://s1.tv-nano.com/Nano_rec/index.m3u8
@@ -9783,7 +9733,6 @@ http://102.129.186.182:81/nick/index.m3u8
 http://92.114.85.87:8013/play/a004/index.m3u8
 http://91.235.165.117:8001/play/a038/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Nicktoons CIS
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Nika TV
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Nizhniy Novgorod 24
@@ -9833,7 +9782,6 @@ http://178.134.1.158:8081/ntvhit/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · NVK Sakha
 https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Ohotnik i rybolov
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Okhota i rybalka
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Oplot 2
@@ -9847,7 +9795,6 @@ https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · OSN
 http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Otkritiy mir. Zdorove
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · OTR
 https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · OTV-Prim
@@ -9862,7 +9809,6 @@ https://cdn-dvr.ntv.ru/Pes/index.m3u8
 https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8
 https://streaming.thestream.cyou/live/43.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Priklyucheniya
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Prima
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
 http://88.212.15.50/live/prima_avc_25p/playlist.m3u8
@@ -9888,9 +9834,7 @@ http://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · REN TV
 http://185.23.80.23:8080/REN/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Retro
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Rodnoe Kino
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Rossiya 1 Vainah
 http://live.chechensoft.ru:1935/vainahtv/vaynahtv/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · RT
@@ -10159,7 +10103,6 @@ https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8
 https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8
 https://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Ryzhiy
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · S1
 https://sitv.ru/hls/stv.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Salyam
@@ -10278,7 +10221,6 @@ https://streaming.astrakhan.ru/telplushd/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · The Explorers
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · TiJi
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · TKR
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · TNT
@@ -10292,7 +10234,6 @@ https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · TNV-Tatarstan
 https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Tochka otryva
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Tolk
 https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
@@ -10313,7 +10254,6 @@ https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
 https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · TV Centr International
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · TV PRO
 http://rtmp.tvpro-online.ru/hls/ch1.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · TV3
@@ -10336,23 +10276,18 @@ http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Ural 24
 https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Usadba
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · V gostyakh u skazki
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Vesti FM
 https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Vetta 24
 http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · viju Nature
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · viju TV1000
 http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · viju TV1000 action
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · viju TV1000 russkoe
 http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · viju+ Sport
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Vitrina TV
 https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
 https://v4.proofix.ru/vitrina-live/index.m3u8
@@ -10387,11 +10322,8 @@ http://185.57.68.33/40/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Zapad 24
 https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Zdorovoe TV
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Zhivaya Planeta
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Zoopark
-# 暂无可用源（原源不可用或为推广占位页）
 #EXTINF:-1 group-title="欧洲",俄罗斯 · Zvezda
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
