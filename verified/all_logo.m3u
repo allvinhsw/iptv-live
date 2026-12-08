@@ -2569,6 +2569,7 @@ http://111.0.115.129:8081/live/000ztxw.m3u8
 http://dev.sugonedu.com:8081/live/999ztxw.m3u8
 #EXTINF:-1 tvg-name="中天综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%AD%E5%A4%A9%E7%BB%BC%E5%90%88.png" group-title="台湾",中天综合
 http://50.7.38.210:8072/ctizhonghe/playlist.m3u8
+https://cc.qquu.bid/nas2-hotel/stream/live1022.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="TVBS" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS.png" group-title="台湾",TVBS
 https://hrtv.118138.xyz/hr/VFZCUw.m3u8
 #EXTINF:-1 tvg-name="TVBS" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS.png" group-title="台湾",TVBS
@@ -2617,6 +2618,7 @@ http://50.7.38.210:8072/sanlizhonghe/playlist.m3u8?tid=m3362167a08a014596868&ct=
 https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8
 #EXTINF:-1 tvg-name="三立都會" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%89%E7%AB%8B%E9%83%BD%E6%9C%83.png" group-title="台湾",三立都會
 http://50.7.38.210:8072/sanlidouhui_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=2c0d60d8f77bb34a41a164142275f92a&st2=1607353323&ss=43c885aa8ccfd39765ccca8fc967ee5f
+https://cc.qquu.bid/nas2-hotel/stream/live1020.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="三立都會" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%89%E7%AB%8B%E9%83%BD%E6%9C%83.png" group-title="台湾",三立都會
 https://cc.qquu.bid/nas2-hotel/stream/live1020.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="东森新闻台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%9C%E6%A3%AE%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="台湾",东森新闻台
@@ -2639,8 +2641,12 @@ http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 http://38.64.72.148:80/hls/modn/list/2013/chunklist0.m3u8
 #EXTINF:-1 tvg-name="中视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%AD%E8%A7%86.png" group-title="台湾",中视
 http://37.27.111.214:8080/live/7/hls.m3u8
+http://50.7.38.210:8072/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e
+https://cc.qquu.bid/nas2-hotel/stream/live1048.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="中视新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%AD%E8%A7%86%E6%96%B0%E9%97%BB.png" group-title="台湾",中视新闻
 https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
+http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1115.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="八大娱乐台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%85%AB%E5%A4%A7%E5%A8%B1%E4%B9%90%E5%8F%B0.png" group-title="台湾",八大娱乐台
 https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
 #EXTINF:-1 tvg-name="八大戏剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%85%AB%E5%A4%A7%E6%88%8F%E5%89%A7.png" group-title="台湾",八大戏剧
@@ -2649,12 +2655,14 @@ http://50.7.38.210:8072/badadrama/playlist.m3u8
 https://cc.qquu.bid/nas2-hotel/stream/live1057.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="八大第一" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%85%AB%E5%A4%A7%E7%AC%AC%E4%B8%80.png" group-title="台湾",八大第一
 http://50.7.38.210:8072/badafirst/playlist.m3u8
+https://cc.qquu.bid/nas2-hotel/stream/live1043.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="八大第一" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%85%AB%E5%A4%A7%E7%AC%AC%E4%B8%80.png" group-title="台湾",八大第一
 https://cc.qquu.bid/nas2-hotel/stream/live1043.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="八大精彩台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%85%AB%E5%A4%A7%E7%B2%BE%E5%BD%A9%E5%8F%B0.png" group-title="台湾",八大精彩台
 http://45.192.97.170:8880/play/1329.m3u8
 #EXTINF:-1 tvg-name="八大综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E5%90%88.png" group-title="台湾",八大综合
 http://50.7.38.210:8072/badazhonghe/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=658e11d4816deae0611ac7f69bc772bc&st2=1607355381&ss=352740687ca035766595d9e73c245d13
+https://cc.qquu.bid/nas2-hotel/stream/live1019.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="八大综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E5%90%88.png" group-title="台湾",八大综合
 https://cc.qquu.bid/nas2-hotel/stream/live1019.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="华视新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8D%8E%E8%A7%86%E6%96%B0%E9%97%BB.png" group-title="台湾",华视新闻
@@ -2663,8 +2671,12 @@ http://45.192.97.170:8880/play/1311.m3u8
 https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-name="台视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8F%B0%E8%A7%86.png" group-title="台湾",台视
 http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
+http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=5da2149d2e402b68b184766dd4402a21
+https://cc.qquu.bid/nas2-hotel/stream/live1047.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="台视新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8F%B0%E8%A7%86%E6%96%B0%E9%97%BB.png" group-title="台湾",台视新闻
 http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
+http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=391680939e45cff3dafd9a2dca2a06a8&st2=1607355890&ss=0f712d52ef8cd3ae3f76e5c420bfcac4
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1107.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="台视新闻台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8F%B0%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="台湾",台视新闻台
 http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
 #EXTINF:-1 tvg-name="年代MUCH" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%B9%B4%E4%BB%A3MUCH.png" group-title="台湾",年代MUCH
@@ -2677,6 +2689,7 @@ http://50.7.38.210:8072/niandainews_twn/playlist.m3u8
 https://cc.qquu.bid/nas2-hotel/stream/live1192.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="民视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B0%91%E8%A7%86.png" group-title="台湾",民视
 http://183.239.108.37:1698/hls/133/index.m3u8
+http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8
 #EXTINF:-1 tvg-name="民视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B0%91%E8%A7%86.png" group-title="台湾",民视
 http://37.27.111.214:8080/live/6/hls.m3u8
 #EXTINF:-1 tvg-name="民视台湾台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="台湾",民视台湾台
@@ -2720,8 +2733,10 @@ http://50.7.38.210:8072/bositennis_twn/playlist.m3u8?tid=11171012&ct=18052&tsum=
 #EXTINF:-1 tvg-name="博斯运动二台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8D%9A%E6%96%AF%E8%BF%90%E5%8A%A8%E4%BA%8C%E5%8F%B0.png" group-title="台湾",博斯运动二台
 https://hami.gxdx.org/hami/2110.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
 #EXTINF:-1 tvg-name="博斯運動一台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8D%9A%E6%96%AF%E9%81%8B%E5%8B%95%E4%B8%80%E5%8F%B0.png" group-title="台湾",博斯運動一台
+https://sg.jjg.ccwu.cc/ovo-stream/live1261.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 https://hami.gxdx.org/hami/1845.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="博斯高球一台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8D%9A%E6%96%AF%E9%AB%98%E7%90%83%E4%B8%80%E5%8F%B0.png" group-title="台湾",博斯高球一台
+http://sg.jjg.ccwu.cc/alt-stream/live1117.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 https://hami.gxdx.org/hami/1846.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="博斯魅力网" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8D%9A%E6%96%AF%E9%AD%85%E5%8A%9B%E7%BD%91.png" group-title="台湾",博斯魅力网
 https://hami.gxdx.org/hami/1972.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
@@ -2757,6 +2772,7 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476271.m3u8
 #EXTINF:-1 tvg-name="壹电视新闻台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%A3%B9%E7%94%B5%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="台湾",壹电视新闻台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488993.m3u8
 #EXTINF:-1 tvg-name="寰宇新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%AF%B0%E5%AE%87%E6%96%B0%E9%97%BB.png" group-title="台湾",寰宇新闻
+http://50.7.38.210:8072/huanyuxinwen_twn/playlist.m3u8
 https://hami.gxdx.org/hami/2069.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="寰宇财经台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%AF%B0%E5%AE%87%E8%B4%A2%E7%BB%8F%E5%8F%B0.png" group-title="台湾",寰宇财经台
 https://hami.gxdx.org/hami/1841.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
@@ -2793,26 +2809,17 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476288.m3u8
 #EXTINF:-1 tvg-name="三立新聞HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%89%E7%AB%8B%E6%96%B0%E8%81%9EHD.png" group-title="台湾",三立新聞HD
 https://cc.qquu.bid/nas2-hotel/stream/live1016.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="三立綜合HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%89%E7%AB%8B%E7%B6%9C%E5%90%88HD.png" group-title="台湾",三立綜合HD
-http://50.7.38.210:8072/sanlizhonghe/playlist.m3u8?tid=m3362167a08a014596868&ct=17874&tsum=4472a7c943b67bf52fe5e836ca9f3b6b
 #EXTINF:-1 tvg-name="三立都會HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%89%E7%AB%8B%E9%83%BD%E6%9C%83HD.png" group-title="台湾",三立都會HD
-http://50.7.38.210:8072/sanlidouhui_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=2c0d60d8f77bb34a41a164142275f92a&st2=1607353323&ss=43c885aa8ccfd39765ccca8fc967ee5f
-https://cc.qquu.bid/nas2-hotel/stream/live1020.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="中天亚洲台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%AD%E5%A4%A9%E4%BA%9A%E6%B4%B2%E5%8F%B0.png" group-title="台湾",中天亚洲台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476241.m3u8
 #EXTINF:-1 tvg-name="中天娛樂HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%AD%E5%A4%A9%E5%A8%9B%E6%A8%82HD.png" group-title="台湾",中天娛樂HD
 http://50.7.38.210:8072/ctient/playlist.m3u8
 https://cc.qquu.bid/nas2-hotel/stream/live1023.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="中天綜合HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%AD%E5%A4%A9%E7%B6%9C%E5%90%88HD.png" group-title="台湾",中天綜合HD
-http://50.7.38.210:8072/ctizhonghe/playlist.m3u8
-https://cc.qquu.bid/nas2-hotel/stream/live1022.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="中央气象署影音频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%AD%E5%A4%AE%E6%B0%94%E8%B1%A1%E7%BD%B2%E5%BD%B1%E9%9F%B3%E9%A2%91%E9%81%93.png" group-title="台湾",中央气象署影音频道
 https://hami.gxdx.org/hami/1508.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="中視HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%AD%E8%A6%96HD.png" group-title="台湾",中視HD
-http://50.7.38.210:8072/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e
-https://cc.qquu.bid/nas2-hotel/stream/live1048.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="中視新聞HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%AD%E8%A6%96%E6%96%B0%E8%81%9EHD.png" group-title="台湾",中視新聞HD
-http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8
-https://cc.qquu.bid/nas2-wireless/alt-stream/live1115.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="中視菁采HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%AD%E8%A6%96%E8%8F%81%E9%87%87HD.png" group-title="台湾",中視菁采HD
 https://cc.qquu.bid/nas2-hotel/stream/live1235.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="中视经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E4%B8%AD%E8%A7%86%E7%BB%8F%E5%85%B8.png" group-title="台湾",中视经典
@@ -2831,11 +2838,7 @@ https://cc.qquu.bid/nas2-hotel/stream/live1219.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvl
 http://50.7.38.210:8072/badadrama/playlist.m3u8
 https://cc.qquu.bid/nas2-hotel/stream/live1057.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="八大第一HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%85%AB%E5%A4%A7%E7%AC%AC%E4%B8%80HD.png" group-title="台湾",八大第一HD
-http://50.7.38.210:8072/badafirst/playlist.m3u8
-https://cc.qquu.bid/nas2-hotel/stream/live1043.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="八大綜合HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%85%AB%E5%A4%A7%E7%B6%9C%E5%90%88HD.png" group-title="台湾",八大綜合HD
-http://50.7.38.210:8072/badazhonghe/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=658e11d4816deae0611ac7f69bc772bc&st2=1607355381&ss=352740687ca035766595d9e73c245d13
-https://cc.qquu.bid/nas2-hotel/stream/live1019.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="八大综艺台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E8%89%BA%E5%8F%B0.png" group-title="台湾",八大综艺台
 https://hami.gxdx.org/hami/1549.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="公視HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%85%AC%E8%A6%96HD.png" group-title="台湾",公視HD
@@ -2849,17 +2852,11 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476298.m3u8
 https://hami.gxdx.org/hami/1825.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 http://50.7.38.210:8072/weishichinese_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="博斯運動一台HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8D%9A%E6%96%AF%E9%81%8B%E5%8B%95%E4%B8%80%E5%8F%B0HD.png" group-title="台湾",博斯運動一台HD
-https://sg.jjg.ccwu.cc/ovo-stream/live1261.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="博斯運動二台HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8D%9A%E6%96%AF%E9%81%8B%E5%8B%95%E4%BA%8C%E5%8F%B0HD.png" group-title="台湾",博斯運動二台HD
 http://sg.jjg.ccwu.cc/stream/live1225.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="博斯高球一台HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8D%9A%E6%96%AF%E9%AB%98%E7%90%83%E4%B8%80%E5%8F%B0HD.png" group-title="台湾",博斯高球一台HD
-http://sg.jjg.ccwu.cc/alt-stream/live1117.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="台視HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8F%B0%E8%A6%96HD.png" group-title="台湾",台視HD
-http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=5da2149d2e402b68b184766dd4402a21
-https://cc.qquu.bid/nas2-hotel/stream/live1047.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="台視新聞HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8F%B0%E8%A6%96%E6%96%B0%E8%81%9EHD.png" group-title="台湾",台視新聞HD
-http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=391680939e45cff3dafd9a2dca2a06a8&st2=1607355890&ss=0f712d52ef8cd3ae3f76e5c420bfcac4
-https://cc.qquu.bid/nas2-wireless/alt-stream/live1107.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="台視綜合HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%8F%B0%E8%A6%96%E7%B6%9C%E5%90%88HD.png" group-title="台湾",台視綜合HD
 http://50.7.38.210:8072/ttvzhonghe/playlist.m3u8
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1109.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
@@ -2882,9 +2879,7 @@ https://cc.qquu.bid/nas2-hotel/stream/live1231.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvl
 http://50.7.38.210:8072/hollywoodmovies_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=ca189342da76b37db533b8735ad5648b&st2=1607359965&ss=7ccac264ad3c387cb90586015e58e4d1
 http://sg.jjg.ccwu.cc/stream/live1025.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="寰宇新聞HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9EHD.png" group-title="台湾",寰宇新聞HD
-http://50.7.38.210:8072/huanyuxinwen_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="年代新聞HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%B9%B4%E4%BB%A3%E6%96%B0%E8%81%9EHD.png" group-title="台湾",年代新聞HD
-http://50.7.38.210:8072/niandainews_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="影迷数位电影台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%BD%B1%E8%BF%B7%E6%95%B0%E4%BD%8D%E7%94%B5%E5%BD%B1%E5%8F%B0.png" group-title="台湾",影迷数位电影台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708907.m3u8
 https://hami.gxdx.org/hami/1689.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
@@ -2902,7 +2897,6 @@ http://50.7.38.210:8072/ettvcaijing_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="東森電影HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%9D%B1%E6%A3%AE%E9%9B%BB%E5%BD%B1HD.png" group-title="台湾",東森電影HD
 http://50.7.38.210:8072/ettvmovie/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=1917ff051dd5221acc839c32956b0171
 #EXTINF:-1 tvg-name="民視HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B0%91%E8%A6%96HD.png" group-title="台湾",民視HD
-http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8
 #EXTINF:-1 tvg-name="民視新聞HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9EHD.png" group-title="台湾",民視新聞HD
 http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=20942af899eaa58ebf0bff8a7e9ce46b
 #EXTINF:-1 tvg-name="民视第一台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E6%B0%91%E8%A7%86%E7%AC%AC%E4%B8%80%E5%8F%B0.png" group-title="台湾",民视第一台
@@ -2984,7 +2978,6 @@ http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476285.m3u8
 https://hami.gxdx.org/hami/2096.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="非凡新聞HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E9%9D%9E%E5%87%A1%E6%96%B0%E8%81%9EHD.png" group-title="台湾",非凡新聞HD
-http://50.7.38.210:8072/feifannews_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="麦卡贝综艺" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E9%BA%A6%E5%8D%A1%E8%B4%9D%E7%BB%BC%E8%89%BA.png" group-title="台湾",麦卡贝综艺
 https://hami.gxdx.org/hami/2115.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="龍祥時代HD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E9%BE%8D%E7%A5%A5%E6%99%82%E4%BB%A3HD.png" group-title="台湾",龍祥時代HD
