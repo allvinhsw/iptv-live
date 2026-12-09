@@ -2475,7 +2475,7 @@ http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
 http://101.66.199.201:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0
 http://125.42.150.191:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 http://124.228.160.3:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="" tvg-logo="https://iptv-pro.github.io/logo/zhongtiannew.png" group-title="台湾",中天新聞台
+#EXTINF:-1 tvg-id="" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="台湾",中天新聞台
 https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
 http://50.7.38.210:8072/ctinews/playlist.m3u8
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
@@ -2524,7 +2524,7 @@ http://31.43.191.125:8080/restream/restream/34898
 https://vsn1-cdn-phx.icastcenter.com/EBC1/EBC1/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="台湾",NOWnews
 http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
-#EXTINF:-1 tvg-id="456557" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917032546980305_30.jpg" group-title="台湾",TVBS
+#EXTINF:-1 tvg-id="456557" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/TVBS.png" group-title="台湾",TVBS
 http://50.7.38.210:8072/tvbs/playlist.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477042.m3u8
 https://hrtv.118138.xyz/hr/VFZCUw.m3u8
@@ -2532,7 +2532,7 @@ http://4gtv.cnlive.club/channel/58f128b2/index.m3u8?q=1782639885837
 http://iptv12k.com:35461/live/test167/12345/1272.m3u8
 http://iptv12k.com:35461/live/8032022060101/452381/1272.m3u8
 http://50.7.233.114:8278/tvbs/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="台湾",TVBS亞洲台
+#EXTINF:-1 tvg-id="" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/TVBS%E4%BA%9A%E6%B4%B2.png" group-title="台湾",TVBS亞洲台
 http://50.7.38.210:8072/Tvbasia/playlist.m3u8
 http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
 http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
@@ -2547,7 +2547,7 @@ http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 http://50.7.233.114:8278/Tvbasia/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="台湾",TVBS娛樂新聞台
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
-#EXTINF:-1 tvg-id="456556" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917032519951049_21.jpg" group-title="台湾",TVBS 新聞台
+#EXTINF:-1 tvg-id="456556" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/TVBS%E6%96%B0%E9%97%BB.png" group-title="台湾",TVBS 新聞台
 https://cc.qquu.bid/nas2-hotel/stream/live1051.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 http://50.7.38.210:8072/tvbs_n/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=aeb784b1c69b56b185406e99a456d29d
 https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
@@ -2559,17 +2559,17 @@ http://50.7.233.114:8278/tvbs_n/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&
 http://61.221.215.25:8800/hls/9/index.m3u8
 http://4gtv.cnlive.club/channel/n1ea96b20/index.m3u8?q=1782639885837
 http://50.7.233.114:8278/tvbs_n/playlist.m3u8
-#EXTINF:-1 tvg-id="456543" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917032145508911_51.jpg" group-title="台湾",TVBS歡樂台
+#EXTINF:-1 tvg-id="456543" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/TVBS%E6%AC%A2%E4%B9%90.png" group-title="台湾",TVBS歡樂台
 http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=68469d6aac158931d2da4f76b6208105
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477068.m3u8
 http://xsmt.ccwu.cc/xsmt/smt.php?id=1936
 https://hami.gxdx.org/hami/1559.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 http://litv.zapi.us.kg/?id=4gtv-4gtv068
-#EXTINF:-1 tvg-id="370148" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110251247350_42.png" group-title="台湾",TVBS精采台
+#EXTINF:-1 tvg-id="370148" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/TVBS%E7%B2%BE%E9%87%87.png" group-title="台湾",TVBS精采台
 http://50.7.38.210:8072/jingtianintl_twn/playlist.m3u8?tid=MC7C4153806141538061&ct=19254&tsum=79854f3ccdc23693ea39da52af54d35b
 https://hami.gxdx.org/hami/1789.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 http://50.7.233.114:8278/jingtianintl_twn/playlist.m3u8?tid=MC7C4153806141538061&ct=19254&tsum=79854f3ccdc23693ea39da52af54d35b
-#EXTINF:-1 tvg-id="456640" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917034835381409_82.jpg" group-title="台湾",TaiwanPlus
+#EXTINF:-1 tvg-id="456640" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/TaiwanPlus.png" group-title="台湾",TaiwanPlus
 https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8
 #EXTINF:-1 tvg-id="370173" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110842913601_69.png" group-title="台湾",三立新聞iNEWS
 http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8
@@ -2643,7 +2643,7 @@ http://38.64.72.148/hls/modn/list/2016/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="台湾",东森美洲卫视
 http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
 http://38.64.72.148/hls/modn/list/2015/playlist.m3u8
-#EXTINF:-1 tvg-id="370141" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110203905586_95.png" group-title="台湾",中視
+#EXTINF:-1 tvg-id="370141" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E8%A7%86.png" group-title="台湾",中視
 http://50.7.38.210:8072/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476983.m3u8
 http://37.27.111.214:8080/live/7/hls.m3u8
@@ -2655,7 +2655,7 @@ http://iptv12k.com:35461/live/test167/12345/1291.m3u8
 http://iptv12k.com:35461/live/8032022060101/452381/1291.m3u8
 http://50.7.233.114:8278/zhongshihd_twn/playlist.m3u8
 http://50.7.233.114:8278/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e
-#EXTINF:-1 tvg-id="457298" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919171248960811_15.png" group-title="台湾",中視菁采台
+#EXTINF:-1 tvg-id="457298" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E8%A7%86%E8%8F%81%E9%87%87.png" group-title="台湾",中視菁采台
 http://167.88.62.43:64009/0.ts
 https://hami.gxdx.org/hami/1541.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 https://tv.iill.top/litv/4gtv-4gtv064
@@ -2663,7 +2663,7 @@ http://litv.zapi.us.kg/?id=4gtv-4gtv064
 http://31.43.191.125:8080/restream/restream/34894
 http://iptv12k.com:35461/live/8032022060101/452381/1273.m3u8
 http://iptv12k.com:35461/live/test167/12345/1273.m3u8
-#EXTINF:-1 tvg-id="370176" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110902803415_50.png" group-title="台湾",中視新聞
+#EXTINF:-1 tvg-id="370176" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E8%A7%86%E6%96%B0%E9%97%BB.png" group-title="台湾",中視新聞
 http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8
 https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
@@ -2674,7 +2674,7 @@ http://198.16.100.186:8278/zhongshinews_twn/playlist.m3u8?tid=MD0D33777111337771
 http://4gtv.cnlive.club/channel/7e6461d6/index.m3u8?q=1782639885837
 http://31.43.191.125:8080/restream/restream/34896
 http://50.7.233.114:8278/zhongshinews_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="457296" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919171222336167_77.png" group-title="台湾",中視經典台
+#EXTINF:-1 tvg-id="457296" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E8%A7%86%E7%BB%8F%E5%85%B8.png" group-title="台湾",中視經典台
 https://hami.gxdx.org/hami/1566.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 http://167.88.62.43:64008/0.ts
 https://tv.iill.top/litv/4gtv-4gtv080
@@ -2718,7 +2718,7 @@ http://50.7.233.114:8278/badazhonghe/playlist.m3u8?tid=m1edef566466e&ct=18603&ts
 #EXTINF:-1 tvg-id="370146" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110237815701_88.png" group-title="台湾",八大綜藝台
 https://hami.gxdx.org/hami/1549.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 https://tv.iill.top/litv/4gtv-4gtv039
-#EXTINF:-1 tvg-id="457215" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919165120743160_73.png" group-title="台湾",公視
+#EXTINF:-1 tvg-id="457215" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%85%AC%E8%A7%86.png" group-title="台湾",公視
 http://50.7.38.210:8072/ctv_taiwan/playlist.m3u8?tid=m33b41eb996d0&ct=18336&tsum=ea5304d5140e9a3d2a32aece896feeed
 https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
 http://iptv12k.com:35461/live/8032022060101/452381/1289.m3u8
@@ -2731,10 +2731,10 @@ http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="456513" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917031235354496_59.jpg" group-title="台湾",公視台語台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476235.m3u8
 http://50.7.233.114:8278/ctv2_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="370226" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111443528309_38.png" group-title="台湾",公視戲劇
+#EXTINF:-1 tvg-id="370226" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%85%AC%E8%A7%86%E6%88%8F%E5%89%A7%E5%8F%B0.png" group-title="台湾",公視戲劇
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476298.m3u8
 https://tv.iill.top/litv/4gtv-4gtv042
-#EXTINF:-1 tvg-id="370171" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110829650925_83.png" group-title="台湾",華視新聞
+#EXTINF:-1 tvg-id="370171" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8D%8E%E8%A7%86%E6%96%B0%E9%97%BB.png" group-title="台湾",華視新聞
 https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
 http://45.192.97.170:8880/play/1311.m3u8
 http://seb.sason.top/sc/hsxw_fhd.m3u8
@@ -2746,7 +2746,7 @@ http://37.27.111.214:8080/live/8/hls.m3u8
 #EXTINF:-1 tvg-id="457218" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919165206451248_43.png" group-title="台湾",原住民族電視台
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="456505" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917031034704095_77.jpg" group-title="台湾",台視
+#EXTINF:-1 tvg-id="456505" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8F%B0%E8%A7%86.png" group-title="台湾",台視
 http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=5da2149d2e402b68b184766dd4402a21
 https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
 http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
@@ -2757,17 +2757,17 @@ http://iptv12k.com:35461/live/test167/12345/1290.m3u8
 http://50.7.233.114:8278/ttv_taiwan/playlist.m3u8
 http://50.7.233.114:8278/ttvzhonghe/playlist.m3u8
 http://50.7.233.114:8278/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=5da2149d2e402b68b184766dd4402a21
-#EXTINF:-1 tvg-id="456647" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917035053435180_29.jpg" group-title="台湾",台視綜合台
+#EXTINF:-1 tvg-id="456647" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8F%B0%E8%A7%86%E7%BB%BC%E5%90%88.png" group-title="台湾",台視綜合台
 http://50.7.38.210:8072/ttvzhonghe/playlist.m3u8
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1109.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 http://xsmt.ccwu.cc/xsmt/smt.php?id=745
 https://hami.gxdx.org/hami/1790.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 http://50.7.233.114:8278/ttvzhonghe/playlist.m3u8
-#EXTINF:-1 tvg-id="456646" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917035036471417_10.jpg" group-title="台湾",台視財經台
+#EXTINF:-1 tvg-id="456646" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8F%B0%E8%A7%86%E8%B4%A2%E7%BB%8F.png" group-title="台湾",台視財經台
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1108.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476271.m3u8
 https://hami.gxdx.org/hami/1791.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-#EXTINF:-1 tvg-id="456645" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917035019942493_61.jpg" group-title="台湾",台視新聞台
+#EXTINF:-1 tvg-id="456645" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8F%B0%E8%A7%86%E6%96%B0%E9%97%BB.png" group-title="台湾",台視新聞台
 http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=391680939e45cff3dafd9a2dca2a06a8&st2=1607355890&ss=0f712d52ef8cd3ae3f76e5c420bfcac4
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 http://seb.sason.top/sc/tsxw_fhd.m3u8
@@ -2775,7 +2775,7 @@ https://live.wcetv.com/hls/master-ttvnews.m3u8
 http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
 http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
 http://50.7.233.114:8278/ttvnews_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=391680939e45cff3dafd9a2dca2a06a8&st2=1607355890&ss=0f712d52ef8cd3ae3f76e5c420bfcac4
-#EXTINF:-1 tvg-id="370140" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110156983154_52.png" group-title="台湾",大愛一台
+#EXTINF:-1 tvg-id="370140" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A7%E7%88%B1%E4%B8%80%E5%8F%B0.png" group-title="台湾",大愛一台
 https://pulltv1.wanfudaluye.com/live/tv1.m3u8
 #EXTINF:-1 tvg-id="370250" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111725174854_54.png" group-title="台湾",大愛二台
 https://pulltv2.wanfudaluye.com/live/tv2.m3u8
@@ -2790,14 +2790,14 @@ http://50.7.38.210:8072/good2_twn/playlist.m3u8
 http://50.7.233.114:8278/good2_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="370145" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110230969148_39.png" group-title="台湾",客家電視台
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
-#EXTINF:-1 tvg-id="370179" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110923398442_35.png" group-title="台湾",寰宇新聞台
+#EXTINF:-1 tvg-id="370179" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AF%B0%E5%AE%87%E6%96%B0%E9%97%BB.png" group-title="台湾",寰宇新聞台
 http://50.7.38.210:8072/huanyuxinwen_twn/playlist.m3u8
 https://gdfire2.67890123.cn:8088/live/hyxw01.m3u8
 https://hami.gxdx.org/hami/2069.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="565677" tvg-logo="https://epg.pw/media/images/epg/2026/09/01/20260901045907456944_72.png" group-title="台湾",寰宇財經台
 https://hami.gxdx.org/hami/1841.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-#EXTINF:-1 tvg-id="456538" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917032026216969_63.png" group-title="台湾",年代MUCH TV
+#EXTINF:-1 tvg-id="456538" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%B4%E4%BB%A3MUCH.png" group-title="台湾",年代MUCH TV
 http://50.7.38.210:8072/niandaitv_twn/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=bc1a723541cab0c6323b5137bd8c852f
 http://50.7.233.114:8278/niandaitv_twn/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=bc1a723541cab0c6323b5137bd8c852f
 #EXTINF:-1 tvg-id="456551" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917032401871162_38.png" group-title="台湾",年代新聞台
@@ -2878,7 +2878,7 @@ http://live4play.uk/livehttpplay?channel_id=20077
 http://iptv12k.com:35461/live/8032022060101/452381/1254.m3u8
 http://iptv12k.com:35461/live/test167/12345/1254.m3u8
 http://50.7.233.114:8278/ettvmovie/playlist.m3u8
-#EXTINF:-1 tvg-id="370139" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110150198707_96.png" group-title="台湾",民視
+#EXTINF:-1 tvg-id="370139" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B0%91%E8%A7%86.png" group-title="台湾",民視
 http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8
 http://183.239.108.37:1698/hls/133/index.m3u8
 http://37.27.111.214:8080/live/6/hls.m3u8
@@ -2893,7 +2893,7 @@ http://iptv12k.com:35461/live/test167/12345/5204.m3u8
 http://iptv12k.com:35461/live/8032022060101/452381/5204.m3u8
 http://50.7.233.114:8278/ftvhd_taiwan/playlist.m3u8
 http://211.72.174.95:8115/0.ts
-#EXTINF:-1 tvg-id="370172" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110836326598_60.png" group-title="台湾",民視新聞台
+#EXTINF:-1 tvg-id="370172" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="台湾",民視新聞台
 http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=20942af899eaa58ebf0bff8a7e9ce46b
 https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
@@ -2914,7 +2914,7 @@ http://live4play.uk/livehttpplay?channel_id=20097
 http://4gtv.cnlive.club/channel/nca14742/index.m3u8?q=1782639885837
 http://50.7.233.114:8278/ftvnew_taiwan/playlist.m3u8
 http://50.7.233.114:8278/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=20942af899eaa58ebf0bff8a7e9ce46b
-#EXTINF:-1 tvg-id="370138" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110143527850_51.png" group-title="台湾",民視台灣台
+#EXTINF:-1 tvg-id="370138" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="台湾",民視台灣台
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2033
 https://hami.gxdx.org/hami/1579.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 https://smart.pendy.dpdns.org/Smart.php?id=ftvtaiwan_twn
@@ -2928,10 +2928,10 @@ https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
 https://tv.iill.top/litv/litv-ftv09
 https://hami.gxdx.org/hami/1551.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 http://litv.zapi.us.kg/?id=litv-ftv09
-#EXTINF:-1 tvg-id="370214" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111321930292_24.png" group-title="台湾",民視旅遊台
+#EXTINF:-1 tvg-id="370214" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B0%91%E8%A7%86%E6%97%85%E6%B8%B8%E5%8F%B0.png" group-title="台湾",民視旅遊台
 https://tv.iill.top/litv/litv-ftv07
 https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
-#EXTINF:-1 tvg-id="370137" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110134547243_53.png" group-title="台湾",民視第一台
+#EXTINF:-1 tvg-id="370137" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B0%91%E8%A7%86%E7%AC%AC%E4%B8%80%E5%8F%B0.png" group-title="台湾",民視第一台
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1103.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 https://hami.gxdx.org/hami/1535.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 https://smart.pendy.dpdns.org/Smart.php?id=lunghuajingdian_twn
@@ -2939,7 +2939,7 @@ https://tv.iill.top/litv/4gtv-4gtv003
 https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
 http://seb.sason.top/ptv/ftv.php?id=dy
 http://4gtv.cnlive.club/channel/nc56ba28/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="370185" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111004078240_28.png" group-title="台湾",民視綜藝台
+#EXTINF:-1 tvg-id="370185" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B0%91%E8%A7%86%E7%BB%BC%E8%89%BA%E5%8F%B0.png" group-title="台湾",民視綜藝台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476242.m3u8
 http://45.192.97.170:8880/play/1321.m3u8
 https://hami.gxdx.org/hami/1550.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
@@ -3000,7 +3000,7 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477081.m3u8
 https://live.catvod.com/live.php?id=videolandyule
 http://zby.lskk.top/cdnlive.php?mode=play&id=74cc4c3b644c367a8b56dea754e67692&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 https://hls-gateway.vpstv.net/streams/477081.m3u8
-#EXTINF:-1 tvg-id="370143" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110217658961_41.png" group-title="台湾",華視
+#EXTINF:-1 tvg-id="370143" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8D%8E%E8%A7%86.png" group-title="台湾",華視
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV12.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476985.m3u8
 https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
@@ -3012,27 +3012,27 @@ http://50.7.233.114:8278/ctshd_twn/playlist.m3u8?tid=m760743cf1f5e&ct=18335&tsum
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1119.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="台湾",靖天中文台
 https://hami.gxdx.org/hami/2114.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-#EXTINF:-1 tvg-id="370163" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110735125320_14.png" group-title="台湾",靖天卡通台
+#EXTINF:-1 tvg-id="370163" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A.png" group-title="台湾",靖天卡通台
 http://50.7.38.210:8072/jingtiancartoon_twn/playlist.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476249.m3u8
 http://xsmt.ccwu.cc/xsmt/smt.php?id=1585
 http://50.7.233.114:8278/jingtiancartoon_twn/playlist.m3u8
 http://4gtv.cnlive.club/channel/3ed78a45/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="370188" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111024170973_85.png" group-title="台湾",靖天國際台
+#EXTINF:-1 tvg-id="370188" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%96%E5%A4%A9%E5%9B%BD%E9%99%85.png" group-title="台湾",靖天國際台
 https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8
 http://50.7.233.114:8278/jingtianintl_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="370233" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111530642925_67.png" group-title="台湾",靖天戲劇台
+#EXTINF:-1 tvg-id="370233" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%96%E5%A4%A9%E6%88%8F%E5%89%A7.png" group-title="台湾",靖天戲劇台
 http://zby.lskk.top/cdnlive.php?mode=play&id=7523f262f2a702630ac401b50879c11c&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv058&token=https://t.me/GPT_858
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708958.m3u8
 https://tmxk.pp.ua/litv.php?token=tmxk&id=4gtv-4gtv058
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv058
 http://4gtv.cnlive.club/channel/3f07b409/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="370151" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110311314723_46.png" group-title="台湾",靖天日本台
+#EXTINF:-1 tvg-id="370151" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%96%E5%A4%A9%E6%97%A5%E6%9C%AC%E5%8F%B0.png" group-title="台湾",靖天日本台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476256.m3u8
 https://hami.gxdx.org/hami/1652.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 http://4gtv.cnlive.club/channel/3f1816f7/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="370241" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111624337709_78.png" group-title="台湾",靖天映畫
+#EXTINF:-1 tvg-id="370241" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%96%E5%A4%A9%E6%98%A0%E7%94%BB.png" group-title="台湾",靖天映畫
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv055
 http://45.192.97.170:8880/play/1267.m3u8
 https://hls-gateway.vpstv.net/streams/476302.m3u8
@@ -3041,23 +3041,23 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476302.m3u8
 https://hrtv.118138.xyz/hr/6Z2W5aSp5pig55S7.m3u8
 http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34838
 http://4gtv.cnlive.club/channel/n610faa83/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="370189" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111031068542_59.png" group-title="台湾",靖天歡樂台
+#EXTINF:-1 tvg-id="370189" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%96%E5%A4%A9%E6%AC%A2%E4%B9%90.png" group-title="台湾",靖天歡樂台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476253.m3u8
-#EXTINF:-1 tvg-id="370242" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111630952405_89.png" group-title="台湾",靖天電影台
+#EXTINF:-1 tvg-id="370242" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%96%E5%A4%A9%E7%94%B5%E5%BD%B1%E5%8F%B0.png" group-title="台湾",靖天電影台
 https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476290.m3u8
 https://tv.iill.top/litv/4gtv-4gtv061
 http://live4play.uk/livehttpplay?channel_id=12037
 http://4gtv.cnlive.club/channel/3fcf6ae8/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="370150" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110304607222_48.png" group-title="台湾",靖天綜合台
+#EXTINF:-1 tvg-id="370150" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%96%E5%A4%A9%E7%BB%BC%E5%90%88.png" group-title="台湾",靖天綜合台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476259.m3u8
 https://hrtv.118138.xyz/hr/6Z2W5aSp57u85ZCI.m3u8
 http://4gtv.cnlive.club/channel/3f6ecb92/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="370187" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111017476846_77.png" group-title="台湾",靖天育樂台
+#EXTINF:-1 tvg-id="370187" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%96%E5%A4%A9%E8%82%B2%E4%B9%90.png" group-title="台湾",靖天育樂台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/481789.m3u8
 https://hami.gxdx.org/hami/2095.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 http://4gtv.cnlive.club/channel/3f7d0a6e/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="370190" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111037812565_65.png" group-title="台湾",靖天資訊台
+#EXTINF:-1 tvg-id="370190" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%96%E5%A4%A9%E8%B5%84%E8%AE%AF.png" group-title="台湾",靖天資訊台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476258.m3u8
 http://zby.lskk.top/cdnlive.php?mode=play&id=14cc21b7b4bf570db94cd3b91fa9dea6&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 https://hls-gateway.vpstv.net/streams/476258.m3u8
@@ -3073,7 +3073,7 @@ http://50.7.38.210:8072/feifannews_twn/playlist.m3u8
 https://hami.gxdx.org/hami/1650.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
 http://50.7.233.114:8278/feifannews_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="457314" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919171708780431_98.png" group-title="台湾",龍華偶像台
+#EXTINF:-1 tvg-id="457314" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BE%99%E5%8D%8E%E5%81%B6%E5%83%8F.png" group-title="台湾",龍華偶像台
 http://cdn5.163189.xyz/163189/lhox
 http://8.fast.hidns.vip/163189/lhox
 https://cdn8.163189.xyz/live/lhox/stream.m3u8
@@ -3090,9 +3090,9 @@ http://8.fast.hidns.vip/163189/lhkt
 https://cdn8.163189.xyz/live/lhkt/stream.m3u8
 https://8.fast.hidns.vip/163189/lhkt
 https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8
-#EXTINF:-1 tvg-id="457315" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919171721333904_52.png" group-title="台湾",龍華影劇台
+#EXTINF:-1 tvg-id="457315" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BE%99%E5%8D%8E%E5%BD%B1%E5%89%A7.png" group-title="台湾",龍華影劇台
 https://hami.gxdx.org/hami/1542.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-#EXTINF:-1 tvg-id="457313" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919171656153616_95.png" group-title="台湾",龍華戲劇台
+#EXTINF:-1 tvg-id="457313" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BE%99%E5%8D%8E%E6%88%8F%E5%89%A7.png" group-title="台湾",龍華戲劇台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476293.m3u8
 http://cdn5.163189.xyz/163189/lhxj
 http://cdn8.163189.xyz/163189/lhxj
@@ -3103,15 +3103,15 @@ https://tv.iill.top/litv/litv-longturn18
 https://hrtv.118138.xyz/hr/6b6Z5Y2O5oiP5Ymn.m3u8
 https://hami.gxdx.org/hami/1839.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 http://50.7.233.114:8278/lunghuaxiju_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="台湾",龍華日韓台
+#EXTINF:-1 tvg-id="" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BE%99%E5%8D%8E%E6%97%A5%E9%9F%A9%E5%8F%B0.png" group-title="台湾",龍華日韓台
 https://cdn8.163189.xyz/live/lhrh/stream.m3u8
 https://8.fast.hidns.vip/163189/lhrh
-#EXTINF:-1 tvg-id="457364" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919173210969684_85.png" group-title="台湾",龍華洋片台
+#EXTINF:-1 tvg-id="457364" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BE%99%E5%8D%8E%E6%B4%8B%E7%89%87.png" group-title="台湾",龍華洋片台
 http://cdn5.163189.xyz/163189/lhyp
 https://cdn8.163189.xyz/live/lhyp/stream.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477076.m3u8
 https://8.fast.hidns.vip/163189/lhyp
-#EXTINF:-1 tvg-id="457361" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919173121682426_53.png" group-title="台湾",龍華電影台
+#EXTINF:-1 tvg-id="457361" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BE%99%E5%8D%8E%E7%94%B5%E5%BD%B1.png" group-title="台湾",龍華電影台
 https://hrtv.118138.xyz/hr/6b6Z5Y2O55S15b2x.m3u8
 http://cdn5.163189.xyz/163189/lhdy
 http://8.fast.hidns.vip/163189/lhdy
@@ -3125,7 +3125,7 @@ https://hami.gxdx.org/hami/1840.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 http://iptv.4666888.xyz/iptv2A.php?id=45
 http://cdn.qd.je/163189.php?id=lhdy
 http://37.27.111.214:8080/live/19/hls.m3u8
-#EXTINF:-1 tvg-id="457370" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919173330371551_43.png" group-title="台湾",龍華經典台
+#EXTINF:-1 tvg-id="457370" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BE%99%E5%8D%8E%E7%BB%8F%E5%85%B8.png" group-title="台湾",龍華經典台
 http://cdn5.163189.xyz/163189/lhjd
 http://8.fast.hidns.vip/163189/lhjd
 https://8.fast.hidns.vip/163189/lhjd
@@ -3173,7 +3173,7 @@ http://50.7.38.210:8072/yinews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&t
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488993.m3u8
 #EXTINF:-1 tvg-id="456603" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917033841323442_28.jpg" group-title="台湾",壹電視電影台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476280.m3u8
-#EXTINF:-1 tvg-id="370244" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111644621881_28.png" group-title="台湾",影迷數位電影台
+#EXTINF:-1 tvg-id="370244" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%BD%B1%E8%BF%B7%E6%95%B0%E4%BD%8D%E7%94%B5%E5%BD%B1.png" group-title="台湾",影迷數位電影台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708907.m3u8
 https://hami.gxdx.org/hami/1689.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="410773" tvg-logo="https://epg.pw/media/images/epg/2025/02/05/20250205050136985134_71.png" group-title="台湾",影迷數位紀實台
@@ -3201,11 +3201,11 @@ http://50.7.38.210:8072/eltazonghe/playlist.m3u8
 https://hami.gxdx.org/hami/1573.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="370158" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110700193866_80.png" group-title="台湾",達文西頻道
 https://hami.gxdx.org/hami/1547.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-#EXTINF:-1 tvg-id="370240" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111617747154_24.png" group-title="台湾",采昌影劇台
+#EXTINF:-1 tvg-id="370240" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%87%E6%98%8C%E5%BD%B1%E5%89%A7.png" group-title="台湾",采昌影劇台
 https://hami.gxdx.org/hami/1635.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="370169" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110816477487_17.png" group-title="台湾",鏡電視新聞台
 https://hami.gxdx.org/hami/2006.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-#EXTINF:-1 tvg-id="370234" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111537323882_17.png" group-title="台湾",靖洋戲劇台
+#EXTINF:-1 tvg-id="370234" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%9D%96%E6%B4%8B%E6%88%8F%E5%89%A7.png" group-title="台湾",靖洋戲劇台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476285.m3u8
 https://hami.gxdx.org/hami/2096.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 http://4gtv.cnlive.club/channel/48117ce7/index.m3u8?q=1782639885837
@@ -3220,7 +3220,7 @@ https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w117
 #EXTINF:-1 tvg-id="456622" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917034310233025_43.jpg" group-title="台湾",大立電視台
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 http://[2409:8087:1:20:20::2a]/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226510/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EIfgL7tTUNqHAIdgvKuwj8A%7E_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNPr9j5nfyiWS_jEXD6m401A%2CEND
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="台湾",民视台湾台
+#EXTINF:-1 tvg-id="" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="台湾",民视台湾台
 http://50.7.38.210:8072/ftvtaiwan_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="台湾",CATCHPLAY電影
 http://50.7.38.210:8072/catchplay_twn/playlist.m3u8?tid=ma51023a5bb5c15986498&ct=17874&tsum=2de38c0bcaece3cb5c50d0d600357cb0
@@ -3272,7 +3272,7 @@ http://php.jdshipin.com/TVOD/iptv.php?id=tvbp
 #EXTINF:-1 tvg-id="368323" group-title="香港",TVB 娛樂新聞台
 http://ali.hlspull.yximgs.com/live/6425965d63a08c85ca806bfcc8c75cf4.flv
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
-#EXTINF:-1 tvg-id="368369" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%98%8E%E7%8F%A0%E5%8F%B0.png" group-title="香港",TVB 明珠台
+#EXTINF:-1 tvg-id="368369" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/TVB%E6%98%8E%E7%8F%A0%E5%8F%B0.png" group-title="香港",TVB 明珠台
 http://183.62.8.58:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
 https://cdn5.163189.xyz/163189/mztvtt
 http://r.jdshipin.com/jUx8K
@@ -3293,7 +3293,8 @@ http://php.jdshipin.com/TVOD/iptv.php?id=mzt
 http://116.199.5.51:8114/hls/Fsv_chan_hls_se_idx=12?Fsv_CMSID=&Fsv_SV_PARAM1=0&Fsv_ShiftEnable=0&Fsv_ShiftTsp=0&Fsv_chan_hls_se_idx=12&Fsv_cid=0&Fsv_ctype=LIVES&Fsv_filetype=1&Fsv_otype=1&Fsv_rate_id=2&FvSeid=1&Pcontent_id=8114.m3u8&Provider_id=0
 http://116.199.5.51:8114/00000000/hls/index.m3u8?Fsv_chan_hls_se_idx=12&Fsv_ctype=LIVES&Fsv_otype=1&FvSeid=1&Pcontent_id=.m3u8&Provider_id=
 http://116.199.5.51:8114/00000000/index.m3u8?Fsv_CMSID=&Fsv_SV_PARAM1=0&Fsv_ShiftEnable=0&Fsv_ShiftTsp=0&Fsv_chan_hls_se_idx=12&Fsv_cid=0&Fsv_ctype=LIVES&Fsv_ctype=LIVES&Fsv_filetype=1&Fsv_otype=1&Fsv_otype=1&Fsv_rate_id=0&FvSeid=5abd1660af1babb4&Pcontent_id=&Provider_id=
-#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/TVB%20%E6%98%9F%E6%B2%B3.png" group-title="香港",TVB 星河
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/TVB%E6%98%9F%E6%B2%B3.png" group-title="香港",TVB 星河
+http://tv.cloudcdn.me:80/live.ts?channelId=133059&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 http://cdn5.163189.xyz/163189/tvbxh2
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476993.m3u8
 http://50.7.161.82:8278/streams/d/Xinhe/playlist.m3u8
@@ -3334,7 +3335,7 @@ http://php.jdshipin.com/TVOD/iptv.php?id=tvbxw
 http://iptv12k.com:35461/live/8032022060101/452381/1012.m3u8
 http://iptv12k.com:35461/live/test167/12345/1012.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8
-#EXTINF:-1 tvg-id="368366" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="香港",TVB 翡翠台
+#EXTINF:-1 tvg-id="368366" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/TVB%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="香港",TVB 翡翠台
 http://cdn5.163189.xyz/163189/fct2
 http://120.198.95.220:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&down=1
 http://120.198.86.186:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -3360,7 +3361,6 @@ http://cdn6.163189.xyz/163189/fct4k
 http://api.kkitv.itv888.vip:8080/streams/jutaw8wu0j9/index.m3u8
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1
 #EXTINF:-1 tvg-id="368325" group-title="香港",TVB千禧经典
-http://tv.cloudcdn.me:80/live.ts?channelId=133059&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 http://tv.cloudcdn.me:80/live.ts?channelId=133057&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbc
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbc
@@ -3507,7 +3507,7 @@ https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
 https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
 #EXTINF:-1 tvg-id="574572" group-title="香港",港台電視 35
 https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
-#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Aoya.png" group-title="澳门",澳亞衛視
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%BE%B3%E4%BA%9A%E5%8D%AB%E8%A7%86.png" group-title="澳门",澳亞衛視
 http://cdn9.163189.xyz/live/as/stream.m3u8
 http://116.199.5.51:8114/00000000/index.m3u8?Fsv_CMSID=&Fsv_SV_PARAM1=0&Fsv_ShiftEnable=0&Fsv_ShiftTsp=0&Fsv_chan_hls_se_idx=192&Fsv_cid=0&Fsv_ctype=LIVES&Fsv_ctype=LIVES&Fsv_filetype=1&Fsv_otype=1&Fsv_otype=1&Fsv_rate_id=0&FvSeid=5abd1660af1babb4&Pcontent_id=&Provider_id=
 http://stream.mastvnet.com/MASTV/sd/live.m3u8
@@ -3537,7 +3537,7 @@ http://php.jdshipin.com:8880/iptv.php?id=hnjs
 #EXTINF:-1 tvg-id="582304" tvg-logo="" group-title="澳门",澳视卫星
 http://r.jdshipin.com/QFhCq
 https://cdn6.163189.xyz/163189/as
-#EXTINF:-1 tvg-id="582306" tvg-logo="" group-title="澳门",澳视澳门
+#EXTINF:-1 tvg-id="582306" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%BE%B3%E8%A7%86%E6%BE%B3%E9%97%A8.png" group-title="澳门",澳视澳门
 http://r.jdshipin.com/n2YZI
 https://cdn6.163189.xyz/163189/asam
 https://live3.tdm.com.mo/ch2/ch2.live/playlist.m3u8
