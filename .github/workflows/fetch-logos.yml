@@ -16,84 +16,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: 生成候选清单
-        run: |
-          python3 - <<'PY'
-          import json,urllib.request
-          def get(u):
-              return json.load(urllib.request.urlopen(u, timeout=180))
-          ch=get("https://iptv-org.github.io/api/channels.json")
-          lo=get("https://iptv-org.github.io/api/logos.json")
-          BRANDS = ["KBS","MBC","SBS","TV Asahi","Fuji TV","TV Tokyo","NTV","NHK","MediaCorp","Channel 5","Channel 8","Channel U","Suria","Vasantham","Astro","ABS-CBN","GMA","TV5","ONE","ViuTV","TVB","now TV","Cable TV","Phoenix","Eastern","CTV","TTV","FTV","PTS","SET","Sanlih","EBC","TVBS","Zee","Star Plus","Colors","Sony","Doordarshan","PTV","Geo","ARY","TRT","Rotana","CNN","BBC","HBO","Discovery","National Geographic","FOX","Bloomberg","Sky News","ESPN","MTV","Cartoon Network","Animal Planet","France 24","Al Jazeera","CNBC","Euronews","Rai","ProSieben","RTL","ZDF","ARD","Globo","Telemundo","Univision","CBS","NBC","ABC","PBS","Comedy Central","Nickelodeon","Disney","History","Travel","Food Network","HGTV","TLC","AMC","Starz","Showtime","Paramount","AXN","NRK","SVT","DR","YLE","TV4","TV2","Nova","HRT","RTS","Pink","BNT","Pro TV","TVR","BTV"]
-          have={}
-          for l in lo:
-              if l["in_use"] and l["format"] in ("PNG","JPG","JPEG"):
-                  have.setdefault(l["channel"], l["url"])
-          rows=[]
-          for c in ch:
-              nm=c["name"]
-              pri=None
-              for k,b in enumerate(BRANDS):
-                  if b.lower() in nm.lower():
-                      pri=k; break
-              if pri is None:
-                  continue
-              if c["id"] in have:
-                  rows.append((pri, c["id"], nm.replace("\t"," "), have[c["id"]]))
-          rows.sort()
-          seen={}
-          for p,i,n,u in rows:
-              if i not in seen:
-                  seen[i]=(i,n,u)
-          out=list(seen.values())[:560]
-          with open("src.tsv","w") as f:
-              for i,n,u in out:
-                  f.write("%s\t%s\t%s\n" % (i,n,u))
-          print("candidates", len(out))
-          PY
-
-      - name: 下载图片与导出源
-        run: |
-          mkdir -p logos
-          ok=0
-          while IFS=$'\t' read -r id name url; do
-            f="logos/${id}.png"
-            [ -f "$f" ] && { ok=$((ok+1)); continue; }
-            if curl -fsSL -A "Mozilla/5.0" --retry 3 --retry-delay 2 --max-time 25 "$url" -o "$f"; then
-              s=$(stat -c%s "$f")
-              if [ "$s" -lt 500 ]; then rm -f "$f"; fi
-            fi
-            [ -f "$f" ] && ok=$((ok+1))
-          done < src.tsv
-          echo "downloaded=$ok"
-          python3 - <<'PY'
-          import os,json,urllib.request
-          idx={}
-          for l in open("src.tsv"):
-              i,n,u=l.rstrip("\n").split("\t")
-              p="logos/%s.png"%i
-              if os.path.exists(p) and os.path.getsize(p)>500:
-                  idx[i]={"name":n,"file":p}
-          json.dump(idx, open("logos/index.json","w"), ensure_ascii=False, indent=0)
-          print("index", len(idx))
-          ids=set(idx.keys())
-          st=json.load(urllib.request.urlopen("https://iptv-org.github.io/api/streams.json", timeout=240))
-          rows=[]
-          for s in st:
-              cid=s.get("channel")
-              if cid in ids and s.get("url"):
-                  rows.append((cid, idx[cid]["name"], s.get("quality") or "", s["url"]))
-          with open("logos/streams.tsv","w") as f:
-              for cid,n,q,u in rows:
-                  f.write("%s\t%s\t%s\t%s\n" % (cid,n,q,u))
-          print("streams", len(rows), "channels", len({r[0] for r in rows}))
-          PY
+      - name: 拉取台标与源清单
+        run: python3 scripts/fetch_logos.py
 
       - name: 提交
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A logos src.tsv
+          git add -A logos
           if git diff --staged --quiet; then echo "no change"; exit 0; fi
           git commit -m "fetch-logos $(date -u '+%Y-%m-%d %H:%M')"
           for i in 1 2 3 4 5; do
