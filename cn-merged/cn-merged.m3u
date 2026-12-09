@@ -2901,8 +2901,6 @@ http://r.jdshipin.com/sFw4S
 http://php.jdshipin.com/TVOD/iptv.php?id=hoytv
 http://php.jdshipin.com/TVOD/iptv.php?id=hoytv2
 #EXTINF:-1 group-title="香港",HOY TV 國際財經 76
-https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
-https://hoytv-live-stream.hoy.tv/ch76/va2-index.m3u8
 #EXTINF:-1 group-title="香港",HOY 資訊台 78
 https://cdn5.163189.xyz/163189/hoy78
 https://fast.hidns.vip/163189/hoy78
@@ -3134,8 +3132,6 @@ http://iot-mqqt.111yao.cn:8080/live/diyp_xingkong.m3u8
 http://218.202.220.2:5000/nn_live.ts?id=STARTV
 http://116.199.5.51:8114/00000000/index.m3u8?Fsv_CMSID=&Fsv_SV_PARAM1=0&Fsv_ShiftEnable=0&Fsv_ShiftTsp=0&Fsv_chan_hls_se_idx=233&Fsv_cid=0&Fsv_ctype=LIVES&Fsv_ctype=LIVES&Fsv_filetype=1&Fsv_otype=1&Fsv_otype=1&Fsv_rate_id=0&FvSeid=5abd1660af1babb4&Pcontent_id=&Provider_id=
 http://wouu.net:9977/rtp/239.93.1.10:2193
-#EXTINF:-1 group-title="香港",有线新闻
-http://iptv.4666888.xyz/iptv2A.php?id=31
 #EXTINF:-1 group-title="香港",港台電視 31
 https://cdn5.163189.xyz/163189/rthk31
 https://cdn5.163189.xyz/live/rthk31/stream.m3u8
@@ -3182,8 +3178,6 @@ https://stream1.freetv.fun/5335c88a9a7d8b74173b491f480d4f94e8d3bd596af54478106aa
 https://stream1.freetv.fun/ae7eaf28d8610cdc1651ef6a1f7dbb24b49c5a87627d0d881330afaea37a1616.m3u8
 http://cctvtxyh5c.liveplay.myqcloud.com/cstv/xianggangweishi_2/index.m3u8
 http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8
-#EXTINF:-1 group-title="香港",香港国际财经
-http://61.10.2.140/live_freedirect/opentvhd002_h.live/playlist.m3u8
 #EXTINF:-1 group-title="澳门",亞洲衛視
 https://ysp.lml1971.ccwu.cc/mg_hnjs/playlist.m3u8
 http://tvbox6.icu/tv/mgtv.php?id=280
