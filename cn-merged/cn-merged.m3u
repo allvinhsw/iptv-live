@@ -527,7 +527,6 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225602/index.m3u8
 http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/doc/1000/index.m3u8?msisdn=42c9443a8b4194831dcafcbc3c13dc6f&mdspid=&spid=699004&netType=0&sid=2200179356&pid=2028597139&timestamp=20261107075034&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609006487&ParentNodeID=-99&assertID=2200179356&client_ip=39.103.182.111&SecurityKey=20261107075034&promotionId=&mvid=2200179356&mcid=500020&playurlVersion=WX-A1-9.10.1-SNAPSHOT&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d64351319a4c3a2e10ace0d7241c909a&ddCalcu=ad96v04a93yc5a11432179da04ecc3aa021e&sv=10004&ct=android
 https://hlszymgsplive.miguvideo.com:443/envivo_v/2018/SD/cctv/doc/1000/index.m3u8?msisdn=5284dcbc-9f47-4fd4-8a77-4ac7729783a2&mdspid=&spid=699004&netType=0&sid=2200179356&pid=2028597139&timestamp=20250506200206&Channel_ID=0131_10010001005&ProgramID=609006487&ParentNodeID=-99&assertID=2200179356&client_ip=117.136.92.152&SecurityKey=20250506200206&promotionId=&mvid=2200179356&mcid=500020&playurlVersion=WX-A1-8.4.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgsph5&tid=h5&conFee=0&encrypt=56db44eb15da59fe8b2e1b48b6ed88f0&sv=10000&ct=h5
 https://livedoc.cgtn.com/500d/prog_index.m3u8
-https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
 https://news.cgtn.com/resource/live/document/cgtn-doc.m3u8
 https://0472.org/hls/cgtnd.m3u8
@@ -739,7 +738,6 @@ http://120.87.4.10:80/PLTV/88888973/224/3221226614/10000100000000060000000001611
 http://120.87.19.109:80/PLTV/88888973/224/3221226614/10000100000000060000000001611743_0.smil/01.m3u8?fmt=ts2hls
 http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226972/index.m3u8
 http://www.lizhinas.top:1009/rtp/239.252.219.90:5140
-http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 http://httpdvb.slave.homed.hrtn.net/playurl?playtype=live&protocol=hls&accesstoken=R5D22D2B7U309E0093K7735BBEDIAC2DC601PBM3187915V10453Z6B7EDWE3620470C71&&playtoken=&programid=4200000089.m3u8
 #EXTINF:-1 tvg-logo="https://simlive.github.io/tvlogo/img/sctx.png" group-title="央视频道",收藏天下
 http://www.cdnstv.com:6398/hls/1118/index.m3u8
@@ -920,7 +918,6 @@ http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3
 http://1.iii666.top:8188/udp/239.69.1.74:10084
 https://stream1.freetv.fun/62caf261ff5c23c742e464f4875e53eaff8f262cdd1ea1b612a6537163a32a7a.m3u8
 http://www.lizhinas.top:1009/rtp/239.252.219.86:5140
-https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 group-title="央视频道",精品体育
 http://117.169.124.37:6610/ysten-businessmobile/live/jtiyu/yst.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225674/index.m3u8
@@ -1276,7 +1273,6 @@ http://222.89.19.132:808/hls/42/index.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
 http://192.151.150.154/live/hebws.m3u8
 http://198.204.228.26/live/hebws.m3u8
-https://event.pull.hebtv.com/live/live101.m3u8
 #EXTINF:-1 tvg-logo="https://simlive.github.io/tvlogo/img/Shanxi_.png" tvg-id="539843" group-title="卫视频道",山西卫视
 http://58.56.162.102:4466/newlive/live/hls/32/live.m3u8
 http://106.46.169.202:9000/hls/39/index.m3u8
@@ -1422,12 +1418,7 @@ http://t.061899.xyz/tl/tl.php?id=hxws
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226342/index.m3u8
 http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269806.ts
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=MwwhZ5&tk=FgM0vQMejxvG
-http://cdn5.163189.xyz/163189/hxws2
-http://8.138.7.223/tv/xxqg1.php?id=hxws
-http://183.250.156.180:9999/newlive/live/hls/27/live.m3u8
-https://168.sryze.cc/163189/hxws
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/haixiaws/50/20230724/index.m3u8?msisdn=20261208120247676710f5abca45aeb3d69f179c877a11&mdspid=&spid=600717&netType=0&sid=5910022183&pid=2028597139&timestamp=20261208120247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=849119120&ParentNodeID=-99&assertID=5910022183&client_ip=171.8.79.254&SecurityKey=20261208120247&promotionId=&mvid=5900006231&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ff22b28a08b0895f684bb495400ab8fb
-http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226342/index.m3u8
 #EXTINF:-1 tvg-logo="https://simlive.github.io/tvlogo/img/Jiangxi.png" tvg-id="539876" group-title="卫视频道",江西卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
 http://125.42.150.191:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1487,7 +1478,6 @@ http://175.24.134.198:1234/609154353
 http://xch819.cn:7788/609154353
 http://dassby.qqff.top:99/live/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86/index.m3u8
 http://mg.cttv.vip/609154353
-https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
 https://iptv.raind.fun/609154353
 http://107.150.60.122/live/sdjy.m3u8
 http://gslbmgsplive.miguvideo.com/migu/kailu/sdjyws/51/20250915/index.m3u8?msisdn=6e075728bf610af7900f7cf95f79d198&mdspid=&spid=600697&netType=0&sid=5910022199&pid=2028597139&timestamp=20261107075112&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609154353&ParentNodeID=-99&assertID=5910022199&client_ip=39.103.188.159&SecurityKey=20261107075112&promotionId=&mvid=2200208305&mcid=500020&playurlVersion=WX-A1-9.10.1-SNAPSHOT&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4617a0883a4b477aba0bb6a53cf13739&ddCalcu=9436v71a37b1aaf0c83853aa64bbb407a7ba&sv=10004&ct=android
@@ -1783,7 +1773,6 @@ http://101.35.240.114:88/live.php?id=%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86
 #EXTINF:-1 group-title="卫视频道",西藏卫视藏语
 https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
-https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 #EXTINF:-1 tvg-id="586907" group-title="卫视频道",陕西农林卫视
 https://stream1.freetv.fun/3560edca61a3e10ce94bf15bb670a1e422c82696550d5c16de4c7ebab0de304f.ctv
 https://live.chinacert.cftest5.cn/cnmg/live/956904896
@@ -1962,7 +1951,6 @@ http://101.66.198.68:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.198.48:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
 http://1.iii666.top:8188/udp/239.69.1.108:10286
-http://218.13.170.98:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://simlive.github.io/tvlogo/img/Bingtuan.png" tvg-id="539743" group-title="卫视频道",兵团卫视
 http://120.238.84.45:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
 http://61.138.99.166:10080/hls/89/index.m3u8
@@ -2916,6 +2904,8 @@ http://php.jdshipin.com/TVOD/iptv.php?id=hoytv2
 https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
 https://hoytv-live-stream.hoy.tv/ch76/va2-index.m3u8
 #EXTINF:-1 group-title="香港",HOY 資訊台 78
+https://cdn5.163189.xyz/163189/hoy78
+https://fast.hidns.vip/163189/hoy78
 http://cdn.163189.xyz/live/hoy/stream.m3u8
 https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 http://api.kkitv.itv888.vip:8080/streams/o6fp2zqodp/index.m3u8
@@ -3000,17 +2990,9 @@ http://php.jdshipin.com/TVOD/iptv.php?id=tvbxw
 http://iptv12k.com:35461/live/8032022060101/452381/1012.m3u8
 http://iptv12k.com:35461/live/test167/12345/1012.m3u8
 #EXTINF:-1 group-title="香港",TVB 翡翠台
-http://120.198.95.220:9901/tsfile/live/1004_1.m3u8?key=txiptv
-http://120.198.86.186:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
-http://cdn5.163189.xyz/163189/fct2
-http://120.198.95.220:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&down=1
-http://cc.123.rr.kg/163189/hlfct
-http://cdn5.163189.xyz/163189/hlfct
-http://cdn5.163189.xyz/163189/fct
-http://r.jdshipin.com/qrfbg
-http://r.jdshipin.com/n90gt
-http://r.jdshipin.com/GeWKr
+https://cdn5.163189.xyz/163189/fct2
 http://r.jdshipin.com/62WM7
+http://50.7.38.210:8072/jade_twn/playlist.m3u8
 http://r.jdshipin.com/qClQf
 http://api.kkitv.itv888.vip:8080/streams/91wc8xdtj8/index.m3u8
 http://iptv.4666888.xyz/iptv2A.php?id=34
@@ -3039,6 +3021,7 @@ https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 #EXTINF:-1 group-title="香港",TVB财经资讯
 http://e1.vdowowza.vip.hk1.tvb.com/tvblive/smil:mobilehd_financeintl.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="565569" tvg-logo="https://epg.pw/media/images/epg/2026/09/01/20260901042303957414_25" group-title="香港",ViuTV
+http://50.7.38.210:8072/viu1_twn/playlist.m3u8
 https://cdn5.163189.xyz/163189/viu
 https://hrtv.118138.xyz/hr/VklVVFY.m3u8
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
@@ -3056,6 +3039,8 @@ http://cdn10.123.rr.kg/163189/viu6/
 http://iptv12k.com:35461/live/8032022060101/452381/1008.m3u8
 http://iptv12k.com:35461/live/test167/12345/1008.m3u8
 http://50.7.233.114:8278/viu1_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="565570" tvg-logo="https://epg.pw/media/images/epg/2026/09/01/20260901042303957414_25" group-title="香港",ViuTVsix 96
+http://50.7.38.210:8072/viusix_twn/playlist.m3u8
 #EXTINF:-1 group-title="香港",iHOY 爱历史
 http://111.22.153.159:35455/itv/2000000004000000046.m3u8?cdn=hnbblive
 #EXTINF:-1 group-title="香港",凤凰卫视中文台
@@ -3279,12 +3264,10 @@ http://live.metshop.top/huya/11342424?cdn=alicdn
 #EXTINF:-1 group-title="影视轮播",电影_功夫片
 http://live.metshop.top/huya/11352941?cdn=alicdn
 https://lbds.us.ci/11352941
-http://live.metshop.top/huya/11352941?cdn=alicdn
 #EXTINF:-1 group-title="影视轮播",电影_动作电影
 http://tv.zimtv.cn/tv/player/api/huya.php?id=11602077
 http://live.metshop.top/huya/11602077?cdn=alicdn
 https://lbds.us.ci/11602077
-http://live.metshop.top/huya/11602077?cdn=alicdn
 #EXTINF:-1 group-title="影视轮播",电影_变形金刚
 http://tv.zimtv.cn/tv/player/api/huya.php?id=21059596
 #EXTINF:-1 group-title="影视轮播",电影_古墓系列
@@ -3372,7 +3355,6 @@ https://live.iill.top/huya/21059585
 http://live.metshop.top/huya/21059585?cdn=alicdn
 #EXTINF:-1 group-title="影视轮播",电影_谍战片
 http://tv.zimtv.cn/tv/player/api/huya.php?id=21059587
-http://live.metshop.top/huya/21059587?cdn=alicdn
 http://live.metshop.top/huya/21059587?cdn=alicdn
 #EXTINF:-1 group-title="影视轮播",电影_贺岁
 https://live.iill.top/huya/11601971
@@ -7902,7 +7884,7 @@ http://88.212.7.14/live/bbc_first/index.m3u8
 http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
 http://190.93.224.42/GLOBAL/index.m3u8
 http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
-#EXTINF:-1 group-title="亚洲",新加坡 · 
+#EXTINF:-1 group-title="亚洲",新加坡 ·
 https://video-eu1.streamerr.co/hls/scb80244b91/live.m3u8
 #EXTINF:-1 group-title="亚洲",新加坡 · Asian Food Network
 https://hami.gxdx.org/hami/2039.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
@@ -24417,7 +24399,6 @@ https://stream1.freetv.fun/217f4f75f9a74bf1809629bcbb3fa197c1ba1b4ba529514de80cd
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
 #EXTINF:-1 tvg-logo="https://simlive.github.io/tvlogo/img/Beijing5.png" group-title="北京",北京纪实科教
 http://120.76.248.139/live/bfgd/4200000113.m3u8
-http://120.76.248.139/live/bfgd/4200000113.m3u8
 http://player.cntv.cn/standard/live_HLSDRM20180606.swf?ChannelID=btv3&P2PChannelID=pd://cctv_p2p_hdbtv3
 http://183.207.249.7/PLTV/3/224/3221225574/index.m3u8
 http://ivi.bupt.edu.cn/hls/btv3.m3u8
@@ -24637,7 +24618,6 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd
 #EXTINF:-1 tvg-logo="https://simlive.github.io/tvlogo/img/Shanghai3.png" group-title="上海",上海东方影视
 http://112.25.48.68/live/program/live/dsjpdhd/4000000/mnf.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226348/index.m3u8
-http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226348/index.m3u8
 #EXTINF:-1 group-title="上海",上海东方购物
 http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229588/index.m3u8
 #EXTINF:-1 tvg-logo="https://simlive.github.io/tvlogo/img/Shanghai5.png" group-title="上海",上海五星体育
@@ -24698,7 +24678,6 @@ http://bp-livetytv.bestv.cn/ch/bestvdspd.m3u8
 http://112.25.48.68/live/program/live/ylpdhd/4000000/mnf.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226347/index.m3u8
 http://8.138.7.223/tv/shtv.php?id=ds
-http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226347/index.m3u8
 #EXTINF:-1 group-title="上海",上海金山电视台
 http://live.mudu.tv/watch/4zbn2f.m3u8
 #EXTINF:-1 group-title="上海",上视新闻综合
@@ -24921,7 +24900,6 @@ http://222.89.19.132:808/hls/42/index.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
 http://192.151.150.154/live/hebws.m3u8
 http://198.204.228.26/live/hebws.m3u8
-https://event.pull.hebtv.com/live/live101.m3u8
 #EXTINF:-1 tvg-logo="https://simlive.github.io/tvlogo/img/Hebei5.png" group-title="河北",河北公共频道
 http://1.94.31.214/php/hebei.php?id=hbgg
 http://live7.plus.hebtv.com/hbggx/playlist.m3u8
@@ -27351,7 +27329,6 @@ http://101.66.198.68:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.198.48:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
 http://1.iii666.top:8188/udp/239.69.1.108:10286
-http://218.13.170.98:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="福建",福建乡村振兴公共
 http://8.138.7.223/tv/fjtv1.php?id=fjxc
 #EXTINF:-1 group-title="福建",福建公共
@@ -29253,7 +29230,6 @@ http://gslbmgsplive.miguvideo.com/migu/kailu/szxwzh/51/20250604/index.m3u8?msisd
 http://iptv.4666888.xyz/iptv2A.php?id=19
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226250/index.m3u8
 http://qjrhc.jydjd.top:2911/udp/224.1.100.24:11111
-http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226250/index.m3u8
 #EXTINF:-1 group-title="广东",广东科教
 https://stream1.freetv.fun/039e1ba71e52af4dc60920c30cf124cbd0db69b2dd672c6550c5d590db530f73.m3u8
 #EXTINF:-1 tvg-logo="https://simlive.github.io/tvlogo/img/Guangdong7.png" group-title="广东",广东经济科教
@@ -29467,7 +29443,6 @@ http://www.szmgiptv.com:14436/hls/10.m3u8
 #EXTINF:-1 tvg-id="586929" tvg-logo="https://simlive.github.io/tvlogo/img/Shenzhen2.png" group-title="广东",深圳电视剧频道
 http://183.11.239.36:808/hls/141/index.m3u8
 http://149.129.100.78/sztv.php?id=3
-http://183.11.239.36:808/hls/141/index.m3u8
 #EXTINF:-1 group-title="广东",深圳移动电视
 http://173.208.212.130:8181/1080p/gdszyd.m3u8
 http://173.208.212.130:8181/720p/gdszyd.m3u8
@@ -30304,7 +30279,6 @@ http://101.35.240.114:88/live.php?id=%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86
 #EXTINF:-1 group-title="西藏",西藏卫视藏语
 https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
-https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 #EXTINF:-1 tvg-id="539697" tvg-logo="https://simlive.github.io/tvlogo/img/Shanxi.png" group-title="陕西",陕西卫视
 http://60.223.94.153:9003/hls/21/index.m3u8
 http://106.46.169.202:9000/hls/23/index.m3u8
