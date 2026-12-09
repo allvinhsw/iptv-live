@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Amedia Hit (1080p)" tvg-logo="https://i.imgur.com/a8ZBGBw.png" group-title="俄罗斯·影视",Amedia Hit (1080p)
-http://stream.mcquack.net/162/index.m3u8
-#EXTINF:-1 tvg-name="Blokbaster HD (1080p)" tvg-logo="https://i.imgur.com/KcOi4Os.png" group-title="俄罗斯·影视",Blokbaster HD (1080p)
-http://stream.mcquack.net/364/index.m3u8
 #EXTINF:-1 tvg-name="Bollywood HD (1080p)" tvg-logo="https://i.imgur.com/YLQRnXt.png" group-title="俄罗斯·影视",Bollywood HD (1080p)
 http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 tvg-name="Cinema (Russia) (1080p)" tvg-logo="https://i.imgur.com/b5e9qUA.png" group-title="俄罗斯·影视",Cinema (Russia) (1080p)
@@ -12,57 +8,37 @@ https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Dom kino Premium (1080p)" tvg-logo="https://i.imgur.com/rJpQtvK.png" group-title="俄罗斯·影视",Dom kino Premium (1080p)
 http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8
 #EXTINF:-1 tvg-name="Dom kino Premium HD (1080p)" tvg-logo="https://i.imgur.com/rJpQtvK.png" group-title="俄罗斯·影视",Dom kino Premium HD (1080p)
-http://stream.mcquack.net/108/index.m3u8
+https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Dorama (1080p)" tvg-logo="https://i.imgur.com/ZH5LuXU.png" group-title="俄罗斯·影视",Dorama (1080p)
 https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Evrokino HD (1080p)" tvg-logo="https://i.imgur.com/8LPtPf6.png" group-title="俄罗斯·影视",Evrokino HD (1080p)
-http://stream.mcquack.net/385/index.m3u8
 #EXTINF:-1 tvg-name="FAN (1080p)" tvg-logo="https://i.imgur.com/mDeTbaF.png" group-title="俄罗斯·影视",FAN (1080p)
 http://31.148.48.15/Fan/index.m3u8
-#EXTINF:-1 tvg-name="Hit HD (1080p)" tvg-logo="https://i.imgur.com/jl3MNPe.png" group-title="俄罗斯·影视",Hit HD (1080p)
-http://stream.mcquack.net/363/index.m3u8
 #EXTINF:-1 tvg-name="Hollywood (1080p)" tvg-logo="https://i.imgur.com/1j7cT2I.png" group-title="俄罗斯·影视",Hollywood (1080p)
 http://31.148.48.15/MGM_HD/index.m3u8
 #EXTINF:-1 tvg-name="Indiyskoye Kino (1080p)" tvg-logo="https://i.imgur.com/LL8GyCh.png" group-title="俄罗斯·影视",Indiyskoye Kino (1080p)
 https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Kineko (1080p)" tvg-logo="https://i.imgur.com/Otfvlmf.png" group-title="俄罗斯·影视",Kineko (1080p)
 http://31.148.48.15/Kineko_HD/index.m3u8
-#EXTINF:-1 tvg-name="Kineko HD (1080p)" tvg-logo="https://i.imgur.com/Otfvlmf.png" group-title="俄罗斯·影视",Kineko HD (1080p)
-http://s7.merlive.am/kineko/index.m3u8
 #EXTINF:-1 tvg-name="Kino TV HD (1080p)" tvg-logo="https://i.imgur.com/sMpamNO.png" group-title="俄罗斯·影视",Kino TV HD (1080p)
 http://176.118.197.101/KinoTvHD/playlist.m3u8
 #EXTINF:-1 tvg-name="KinoHit (1080p)" tvg-logo="https://i.imgur.com/Ge8vkQM.png" group-title="俄罗斯·影视",KinoHit (1080p)
 https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Kinomix HD (1080p)" tvg-logo="https://i.imgur.com/D4q2XUT.png" group-title="俄罗斯·影视",Kinomix HD (1080p)
-http://s7.merlive.am/Kinomix/index.m3u8
 #EXTINF:-1 tvg-name="Kinopokaz (1080p)" tvg-logo="https://i.imgur.com/nNjMyAq.png" group-title="俄罗斯·影视",Kinopokaz (1080p)
 https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Kinopremyera (1080p)" tvg-logo="https://i.imgur.com/s0UYT8T.png" group-title="俄罗斯·影视",Kinopremyera (1080p)
-http://s7.merlive.am/Kinopremera/index.m3u8
+https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Kinosvidanie (1080p)" tvg-logo="https://i.imgur.com/ZRaWqxj.png" group-title="俄罗斯·影视",Kinosvidanie (1080p)
 https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Kinouzhas (1080p)" tvg-logo="https://i.imgur.com/mAcAAQF.png" group-title="俄罗斯·影视",Kinouzhas (1080p)
-http://s7.merlive.am/Kinoujas/index.m3u8
 #EXTINF:-1 tvg-name="Muzhskoy HD (1080p)" tvg-logo="https://i.imgur.com/xyztpBf.png" group-title="俄罗斯·影视",Muzhskoy HD (1080p)
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
-#EXTINF:-1 tvg-name="Nashe HD (576p)" tvg-logo="https://i.imgur.com/KO8dhi9.png" group-title="俄罗斯·影视",Nashe HD (576p)
-http://stream.mcquack.net/217/index.m3u8
 #EXTINF:-1 tvg-name="Nashe Novoe Kino (1080p)" tvg-logo="https://i.imgur.com/IOxIsPj.png" group-title="俄罗斯·影视",Nashe Novoe Kino (1080p)
 https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Nashe muzhskoe HD (1080p)" tvg-logo="https://i.imgur.com/QRWKpmb.png" group-title="俄罗斯·影视",Nashe muzhskoe HD (1080p)
-http://stream.mcquack.net/362/index.m3u8
-#EXTINF:-1 tvg-name="Ostrosyuzhetnoye HD (1080p)" tvg-logo="https://i.imgur.com/NwQ7GBy.png" group-title="俄罗斯·影视",Ostrosyuzhetnoye HD (1080p)
-http://stream.mcquack.net/214/index.m3u8
-#EXTINF:-1 tvg-name="Premialnoe HD (1080p)" tvg-logo="https://i.imgur.com/ck4aLBP.png" group-title="俄罗斯·影视",Premialnoe HD (1080p)
-http://stream.mcquack.net/421/index.m3u8
 #EXTINF:-1 tvg-name="Rodnoe Kino (1080p)" tvg-logo="https://i.imgur.com/H70LxoZ.png" group-title="俄罗斯·影视",Rodnoe Kino (1080p)
 https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Russkiy roman (1080p)" tvg-logo="https://i.imgur.com/cQN0P2B.png" group-title="俄罗斯·影视",Russkiy roman (1080p)
 http://31.148.48.15/Russkiy_Roman_HD/index.m3u8
 #EXTINF:-1 tvg-name="START Air (1080p)" tvg-logo="https://images.iptv.rt.ru/images/d60qp8omife4gis72tk0.png" group-title="俄罗斯·影视",START Air (1080p)
 http://176.118.197.101/START_AIR/index.m3u8
-#EXTINF:-1 tvg-name="Shokiruyushchee HD (1080p)" tvg-logo="https://i.imgur.com/UG63hZ0.png" group-title="俄罗斯·影视",Shokiruyushchee HD (1080p)
-http://stream.mcquack.net/75/index.m3u8
 #EXTINF:-1 tvg-name="Smotrim 100% Gorkogo (1080p)" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg" group-title="俄罗斯·影视",Smotrim 100% Gorkogo (1080p)
 https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
 #EXTINF:-1 tvg-name="Smotrim 100% Klassika (1080p)" tvg-logo="https://i.imgur.com/aASNpKq.png" group-title="俄罗斯·影视",Smotrim 100% Klassika (1080p)
@@ -79,17 +55,12 @@ https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8
 https://cdn.rostelekom-tv.xyz/live/nF4sFCa49nFPHSF_.m3u8
 #EXTINF:-1 tvg-name="alpha Cinema (1080p)" tvg-logo="https://i.imgur.com/146OgfU.png" group-title="俄罗斯·影视",alpha Cinema (1080p)
 https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Movies",Dorama HD (1080p)" tvg-logo="https://i.imgur.com/ZH5LuXU.png" group-title="俄罗斯·影视",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Movies",Dorama HD (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/412/index.m3u8
 #EXTINF:-1 tvg-name="viju TV1000 action (1080p)" tvg-logo="https://i.imgur.com/TMmyuzh.png" group-title="俄罗斯·影视",viju TV1000 action (1080p)
 https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="viju TV1000 russkoe (1080p)" tvg-logo="https://i.imgur.com/Meak2y4.png" group-title="俄罗斯·影视",viju TV1000 russkoe (1080p)
 https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="viju+ Megahit HD (1080p)" tvg-logo="https://i.imgur.com/oIQNddV.png" group-title="俄罗斯·影视",viju+ Megahit HD (1080p)
-http://stream.mcquack.net/200/index.m3u8
-#EXTINF:-1 tvg-name="viju+ Premiere HD (1080p)" tvg-logo="https://i.imgur.com/klRvhR5.png" group-title="俄罗斯·影视",viju+ Premiere HD (1080p)
-http://stream.mcquack.net/202/index.m3u8
+#EXTINF:-1 tvg-name="Amedia Hit (720p)" tvg-logo="https://i.imgur.com/a8ZBGBw.png" group-title="俄罗斯·影视",Amedia Hit (720p)
+http://31.148.48.15/Amedia_HIT_HD/index.m3u8
 #EXTINF:-1 tvg-name="Amedia Premium (720p)" tvg-logo="https://i.imgur.com/UUjehw9.png" group-title="俄罗斯·影视",Amedia Premium (720p)
 http://31.148.48.15/Amedia_Premium_HD/index.m3u8
 #EXTINF:-1 tvg-name="Horoshee Kino (720p)" tvg-logo="https://i.imgur.com/ZbOqfy4.png" group-title="俄罗斯·影视",Horoshee Kino (720p)
@@ -168,7 +139,7 @@ http://176.118.197.101/Evrokino/index.m3u8
 http://31.148.48.15/Feniks_plus_kino/index.m3u8
 #EXTINF:-1 tvg-name="Illusion+ (576p)" tvg-logo="https://i.imgur.com/9GvuHQ5.png" group-title="俄罗斯·影视",Illusion+ (576p)
 http://176.118.197.101/Illuzion+/index.m3u8
-#EXTINF:-1 tvg-name="Kino 1 (Russia) [Not 24/7]" tvg-logo="https://i.imgur.com/zsCPLs4.png" group-title="俄罗斯·影视",Kino 1 (Russia) [Not 24/7]
+#EXTINF:-1 tvg-name="Kino 1 [Not 24/7]" tvg-logo="https://i.imgur.com/zsCPLs4.png" group-title="俄罗斯·影视",Kino 1 [Not 24/7]
 http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 tvg-name="KinoSat (576p)" tvg-logo="https://i.imgur.com/7KsNvBz.png" group-title="俄罗斯·影视",KinoSat (576p)
 http://31.148.48.15/Kineko/index.m3u8
@@ -177,32 +148,28 @@ http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 tvg-name="Kinomix (576p)" tvg-logo="https://i.imgur.com/D4q2XUT.png" group-title="俄罗斯·影视",Kinomix (576p)
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 tvg-name="Kinosemja (576p)" tvg-logo="https://i.imgur.com/4BF5VeK.png" group-title="俄罗斯·影视",Kinosemja (576p)
-http://s7.merlive.am/Kinosemya/index.m3u8
+https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Kinoseriya (576p)" tvg-logo="https://i.imgur.com/iao7zLZ.png" group-title="俄罗斯·影视",Kinoseriya (576p)
-http://s7.merlive.am/Kinoseria/index.m3u8
+https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-name="Kinouzhas (576p)" tvg-logo="https://i.imgur.com/mAcAAQF.png" group-title="俄罗斯·影视",Kinouzhas (576p)
+https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Mosfilm Gold Collection (576p)" tvg-logo="https://i.imgur.com/95Y8jb6.png" group-title="俄罗斯·影视",Mosfilm Gold Collection (576p)
 http://31.222.235.15/mosfilm/index.m3u8
 #EXTINF:-1 tvg-name="Muzhskoe kino (576p)" tvg-logo="https://i.imgur.com/8RN3tQC.png" group-title="俄罗斯·影视",Muzhskoe kino (576p)
-http://stream.mcquack.net/107/index.m3u8
-#EXTINF:-1 tvg-name="Nashe Lubimoe Kino (576p)" tvg-logo="https://i.imgur.com/iKPfM5K.png" group-title="俄罗斯·影视",Nashe Lubimoe Kino (576p)
-http://s7.merlive.am/lubimoekino/index.m3u8
+https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Russkiy Bestseller (576p)" tvg-logo="https://i.imgur.com/w0ZE9QJ.png" group-title="俄罗斯·影视",Russkiy Bestseller (576p)
-http://stream.mcquack.net/208/index.m3u8
+http://31.148.48.15/Russkiy_Bestseller/index.m3u8
 #EXTINF:-1 tvg-name="Russkiy Detektiv (576p)" tvg-logo="https://i.imgur.com/H3qhN8S.png" group-title="俄罗斯·影视",Russkiy Detektiv (576p)
-http://stream.mcquack.net/204/index.m3u8
+http://31.148.48.15/Russkiy_Detektiv/index.m3u8
 #EXTINF:-1 tvg-name="Russkiy Illusion (576p)" tvg-logo="https://tv-stream.ru/uploads/LOGO_RUSSKI_ILLUSION_300x300_belaya_nadpis_bf458e37d8.svg" group-title="俄罗斯·影视",Russkiy Illusion (576p)
 http://31.148.48.15/Russkiy_illusion/index.m3u8
 #EXTINF:-1 tvg-name="START World (576p)" tvg-logo="https://images.iptv.rt.ru/images/d6iist8mifeailfopupg.png" group-title="俄罗斯·影视",START World (576p)
 https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-name="Shot TV (576p)" tvg-logo="https://i.imgur.com/MLSG7tA.png" group-title="俄罗斯·影视",Shot TV (576p)
-http://s7.merlive.am/SHOTTV/index.m3u8
-#EXTINF:-1 tvg-name="Star Cinema (576p)" tvg-logo="https://i.imgur.com/5sis895.png" group-title="俄罗斯·影视",Star Cinema (576p)
-http://s7.merlive.am/starsinema/index.m3u8
+#EXTINF:-1 tvg-name="Star Cinema" tvg-logo="https://i.imgur.com/5sis895.png" group-title="俄罗斯·影视",Star Cinema
+https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 #EXTINF:-1 tvg-name="TV1000 Russian Kino Global" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png/1280px-TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png" group-title="俄罗斯·影视",TV1000 Russian Kino Global
 http://213.91.179.28:8000/play/a0bx
 #EXTINF:-1 tvg-name="TV 21 (576p)" tvg-logo="https://i.imgur.com/nSmSnH6.png" group-title="俄罗斯·影视",TV 21 (576p)
 http://178.134.1.158:8081/TVXXI/index.m3u8
-#EXTINF:-1 tvg-name="TV 21 International (576p)" tvg-logo="https://ibb.co/BH6CZx3K" group-title="俄罗斯·影视",TV 21 International (576p)
-http://stream.mcquack.net/152/index.m3u8
 #EXTINF:-1 tvg-name="viju TV1000 (576p)" tvg-logo="https://i.imgur.com/ZMsyjSr.png" group-title="俄罗斯·影视",viju TV1000 (576p)
-http://stream.mcquack.net/110/index.m3u8
+https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv

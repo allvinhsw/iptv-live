@@ -1,18 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Fashion&LifeStyle (1080p)" tvg-logo="https://i.imgur.com/ETmpllL.png" group-title="俄罗斯·生活",Fashion&LifeStyle (1080p)
-http://stream.mcquack.net/119/index.m3u8
+http://31.148.48.15/Fashion_One_HD/index.m3u8
 #EXTINF:-1 tvg-name="FashionTV (Russia) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png" group-title="俄罗斯·生活",FashionTV (Russia) (1080p)
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
-#EXTINF:-1 tvg-name="Glazami Turista (1080p)" tvg-logo="https://i.imgur.com/GXJKWdy.png" group-title="俄罗斯·生活",Glazami Turista (1080p)
-http://s7.merlive.am/glazamituristahd/index.m3u8
-#EXTINF:-1 tvg-name="Moya stikhiya HD (1080p)" tvg-logo="https://i.imgur.com/Sl8c9eB.png" group-title="俄罗斯·生活",Moya stikhiya HD (1080p)
-http://stream.mcquack.net/141/index.m3u8
 #EXTINF:-1 tvg-name="Nasha Tema (1080p)" tvg-logo="https://i.imgur.com/67ZVDKW.png" group-title="俄罗斯·生活",Nasha Tema (1080p)
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
-#EXTINF:-1 tvg-name="RTG TV HD (1080p)" tvg-logo="https://i.imgur.com/ZMKPAho.png" group-title="俄罗斯·生活",RTG TV HD (1080p)
-http://s7.merlive.am/rtgtv/index.m3u8
-#EXTINF:-1 tvg-name="TLC (Russia) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="俄罗斯·生活",TLC (Russia) (1080p)
-http://stream.mcquack.net/168/index.m3u8
 #EXTINF:-1 tvg-name="Travel+Adventure (1080p)" tvg-logo="https://i.imgur.com/AlpdXC4.png" group-title="俄罗斯·生活",Travel+Adventure (1080p)
 http://31.148.48.15/Travel_Adventure_HD/index.m3u8
 #EXTINF:-1 tvg-name="Travel+Adventure HD (1080p)" tvg-logo="https://i.imgur.com/AlpdXC4.png" group-title="俄罗斯·生活",Travel+Adventure HD (1080p)
@@ -27,8 +19,8 @@ https://cityeden.catcast.tv/content/47519/index.m3u8
 https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Domashniy (576p)" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" group-title="俄罗斯·生活",Domashniy (576p)
 http://31.148.5.241/kanal_14/index.m3u8
-#EXTINF:-1 tvg-name="NTV Stil zhizn (576p)" tvg-logo="https://mbmh5s36ok.a.trbcdn.net/572aecd6-static/channel/10294/logo_256.webp" group-title="俄罗斯·生活",NTV Stil zhizn (576p)
-http://s7.merlive.am/ntvstil/index.m3u8
+#EXTINF:-1 tvg-name="Glazami Turista (576i)" tvg-logo="https://i.imgur.com/GXJKWdy.png" group-title="俄罗斯·生活",Glazami Turista (576i)
+https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="NTV Style (576p)" tvg-logo="https://i.imgur.com/rX6K6qT.png" group-title="俄罗斯·生活",NTV Style (576p)
 https://cdn.ntv.ru/th_style/playlist.m3u8
 #EXTINF:-1 tvg-name="Otkritiy mir. Zdorove (576p)" tvg-logo="https://i.imgur.com/7orZOJA.png" group-title="俄罗斯·生活",Otkritiy mir. Zdorove (576p)

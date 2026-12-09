@@ -19,6 +19,8 @@ http://74.91.26.218:82/live/cctv8hd.m3u8
 https://xykt-fix.github.io/Y77.m3u8
 #EXTINF:-1 tvg-name="CCTV-9 纪录" tvg-logo="https://i.imgur.com/Ruyzhu5.png" group-title="中国·纪录",CCTV-9 纪录
 http://74.91.26.218:82/live/cctv9hd.m3u8
+#EXTINF:-1 tvg-name="CETV-3" tvg-logo="https://i.imgur.com/nkXzRJ6.png" group-title="中国·纪录",CETV-3
+http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CND Film Discovery Channel (576p)" tvg-logo="https://i.imgur.com/2FJfPDx.png" group-title="中国·纪录",CND Film Discovery Channel (576p)
 http://125.210.152.18:9090/live/FXZL_750.m3u8
 #EXTINF:-1 tvg-name="Lanzhou Culture & Tourism Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/lanzhou.jpg" group-title="中国·纪录",Lanzhou Culture & Tourism Channel

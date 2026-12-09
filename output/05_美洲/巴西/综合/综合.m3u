@@ -91,7 +91,7 @@ https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
 https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 #EXTINF:-1 tvg-name="Conexao TV (720p)" tvg-logo="https://i.imgur.com/CJ9SPsZ.png" group-title="巴西·综合",Conexao TV (720p)
 https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="Cultura Fast (720p)" tvg-logo="https://eitv6.cdn.broadpeak.io/account351-i1438/channel/53/quadrada_-3-_pequeno-1723832301.png" group-title="巴西·综合",Cultura Fast (720p)
+#EXTINF:-1 tvg-name="Cultura Fast (720p)" tvg-logo="https://i.ibb.co/HDv0ZPZ1/quadrada-3-pequeno-1723832301.png" group-title="巴西·综合",Cultura Fast (720p)
 https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
 #EXTINF:-1 tvg-name="Cultura Para (720p)" tvg-logo="https://i.imgur.com/5jPEI5c.png" group-title="巴西·综合",Cultura Para (720p)
 http://170.84.165.204/CANAL_21_HD/index.m3u8

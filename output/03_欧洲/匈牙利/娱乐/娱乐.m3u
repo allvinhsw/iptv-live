@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Alfold TV (1080p)" tvg-logo="https://i.imgur.com/W6jg8iM.png" group-title="匈牙利·娱乐",Alfold TV (1080p)
 https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="M2 (Hungary) (1080p)" tvg-logo="https://i.imgur.com/B0nYT0l.png" group-title="匈牙利·娱乐",M2 (Hungary) (1080p)
+#EXTINF:-1 tvg-name="M2 (1080p)" tvg-logo="https://i.imgur.com/B0nYT0l.png" group-title="匈牙利·娱乐",M2 (1080p)
 http://88.212.7.14/live/m2_hun/index.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Entertainment",Izaura TV (1080p)" tvg-logo="https://i.imgur.com/p9YFnpw.png" group-title="匈牙利·娱乐",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Entertainment",Izaura TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36

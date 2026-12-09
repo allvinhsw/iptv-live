@@ -5,21 +5,14 @@ https://s1.dcdn.lt/live/televizija/playlist.m3u8
 https://lnk5511.bstrm.net/live/687e3fd2679c8d4d68fab65b/hd/manifest.mpd
 #EXTINF:-1 tvg-name="LRT Lituanica (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/LRT_Lituanica_Logo_2022.svg/960px-LRT_Lituanica_Logo_2022.svg.png" group-title="立陶宛·综合",LRT Lituanica (1080p) [Geo-blocked]
 https://stream-live.lrt.lt/lituanica/master.m3u8
-#EXTINF:-1 tvg-name="LRT Plius (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/LRT_Plius_Logo_2022.svg/960px-LRT_Plius_Logo_2022.svg.png" group-title="立陶宛·综合",LRT Plius (1080p)
-http://stream.mcquack.net/353/index.m3u8
+#EXTINF:-1 tvg-name="LRT Plius (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/LRT_Plius_Logo_2022.svg/960px-LRT_Plius_Logo_2022.svg.png" group-title="立陶宛·综合",LRT Plius (1080p) [Geo-blocked]
+https://stream-live.lrt.lt/plius/master.m3u8
 #EXTINF:-1 tvg-name="LRT Radijas (1080p)" tvg-logo="https://i.imgur.com/gYoaqju.png" group-title="立陶宛·综合",LRT Radijas (1080p)
 https://stream-live.lrt.lt/radijas/master.m3u8
+#EXTINF:-1 tvg-name="LRT TV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/FL2ZuGC.png" group-title="立陶宛·综合",LRT TV (1080p) [Geo-blocked]
+https://stream-syncwords.lrt.lt/out/v1/channel-group-lrt-portal-prod-01/channel-lrt-portal-prod-01/endpoint-lrt-portal-prod-01/index.m3u8
 #EXTINF:-1 tvg-name="Lietuvos Rytas TV (1080p)" tvg-logo="https://i.imgur.com/5wpxVI0.png" group-title="立陶宛·综合",Lietuvos Rytas TV (1080p)
 https://live.lietuvosryto.tv/live/hls/eteris.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",LNK (1080p)" tvg-logo="https://i.imgur.com/arCZ56g.png" group-title="立陶宛·综合",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",LNK (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/30/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",LRT TV (1080p)" tvg-logo="https://i.imgur.com/FL2ZuGC.png" group-title="立陶宛·综合",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",LRT TV (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/31/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",TV3 (Lithuania) (1080p)" tvg-logo="https://i.imgur.com/7nipq0y.png" group-title="立陶宛·综合",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",TV3 (Lithuania) (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/29/index.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",TV1 (Lithuania) (1080p)" tvg-logo="https://i.imgur.com/KLWDcFy.png" group-title="立陶宛·综合",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",TV1 (Lithuania) (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://lnk5511.bstrm.net/live/687e3fa8679c8d4d68fab5dd/hd/manifest.mpd
@@ -42,16 +35,4 @@ http://stream.mcquack.net/29/index.m3u8
 #EXTINF:-1 tvg-name="TV6 Ⓢ" tvg-logo="https://i.imgur.com/oC0jiFW.png" group-title="立陶宛·综合",TV6 Ⓢ
 http://stream.mcquack.net/375/index.m3u8
 #EXTINF:-1 tvg-name="TV8 Ⓢ" tvg-logo="https://i.imgur.com/9g3wknl.png" group-title="立陶宛·综合",TV8 Ⓢ
-http://stream.mcquack.net/374/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",BTV (Lithuania) (576p)" tvg-logo="https://i.imgur.com/AeplGsP.png" group-title="立陶宛·综合",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",BTV (Lithuania) (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/35/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",Balticum TV (576p)" tvg-logo="https://i.imgur.com/35tm57M.png" group-title="立陶宛·综合",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",Balticum TV (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/376/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",TV6 (Lithuania) (576p)" tvg-logo="https://i.imgur.com/oC0jiFW.png" group-title="立陶宛·综合",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",TV6 (Lithuania) (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/375/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",TV8 (Lithuania) (576p)" tvg-logo="https://i.imgur.com/9g3wknl.png" group-title="立陶宛·综合",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",TV8 (Lithuania) (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/374/index.m3u8

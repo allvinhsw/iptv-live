@@ -38,8 +38,8 @@ RAN1 (1080p),http://58bd5b7a98e04.streamlock.net/medienasa-live/ran1_high/playli
 RBW (1080p),http://58bd5b7a98e04.streamlock.net/medienasa-live/rbw_high/playlist.m3u8
 RFH (1080p),http://58bd5b7a98e04.streamlock.net/medienasa-live/RFH_high/playlist.m3u8
 RFO (1080p),https://stream01.stream.welocal.world/stream/fhd-rfo_66876/ngrp:stream_all/playlist.m3u8
-RTL Super HD (576p),https://s6.hopslan.com/superX/index.m3u8
-RTL Zwei HD (576p),https://s6.hopslan.com/rtl2q/index.m3u8
+RTL Super HD (576p),https://wer.hopslan.com/superX/index.m3u8
+RTL Zwei HD (576p),https://wer.hopslan.com/3/index.m3u8
 Radio Bremen Fernsehen (1080p) [Geo-blocked],https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
 Regio TV Bodensee (1080p),https://regiotv-b.iptv-playoutcenter.de/regiotv-b/regiotv-b.stream_1/playlist.m3u8
 Regio TV Stuttgart (1080p),https://regiotv-s.iptv-playoutcenter.de/regiotv-s/regiotv-s.stream_1/playlist.m3u8
@@ -187,7 +187,7 @@ Pluto TV Sitcoms,https://jmp2.uk/plu-5d767ab2b456c8cf265ce921.m3u8
 Pluto TV Sitcoms GB,https://jmp2.uk/plu-62f53dc6ee9a0400071dc22b.m3u8
 Pluto TV Telenovelas Clasicas,https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8
 Pluto TV Western Serien,https://jmp2.uk/plu-682453215c646751955e1204.m3u8
-ProSieben Maxx (576p),https://s6.hopslan.com/pro7maxxX/index.m3u8
+ProSieben Maxx (576p),https://wer.hopslan.com/pro7maxxX/index.m3u8
 QVC Style (Germany) (540p),https://qvcde-live.akamaized.net/hls/live/2097104/qby/master.m3u8
 QVC Zwei (540p),https://qvcde-live.akamaized.net/hls/live/2097104/qps/master.m3u8
 RBB Berlin Ⓖ,https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
@@ -195,7 +195,7 @@ RBB Brandenburg Ⓖ,https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/r
 RTL (Germany),https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
 RTL Zwei,https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
 RTL Zwei Schweiz (540p),https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8
-RTLup (576p),https://s6.hopslan.com/rtltupz/index.m3u8
+RTLup (576p),https://wer.hopslan.com/2/index.m3u8
 Radio Bremen Ⓖ,https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
 RiC.today,http://88.212.7.14/live/test_ric_international_avc_25p/playlist.m3u8
 Rock Antenne [Not 24/7],https://stream.rockantenne.de/rockantenne/stream/mp3
@@ -209,7 +209,7 @@ Sabrina The Teenage Witch,https://jmp2.uk/plu-66276091cee0d900085fe053.m3u8
 Sabrina: Total verhext!,https://jmp2.uk/plu-622f40c901d4b70007ad7609.m3u8
 Sender Neu Jerusalem (576p),https://bild-und-ton.stream/snj-de/snj-de.smil/.m3u8
 Series by Pluto TV,https://jmp2.uk/plu-5f8ed2d1c34c2300073bf02c.m3u8
-TELE 5 (576p),https://s6.hopslan.com/tele5X/index.m3u8
+TELE 5 (576p),https://wer.hopslan.com/tele5X/index.m3u8
 TVRUS+ (576p),http://91.235.255.32:8001/1:0:1:6AC:3138:13E:820000:0:0:0
 Tagesschau24,https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 Takeshi's Castle,https://jmp2.uk/plu-6054a9f4bc8a5f000771504c.m3u8
@@ -217,7 +217,7 @@ The L Word – Wenn Frauen lieben,https://jmp2.uk/plu-68d2759a59fd82da3226492d.m
 Tout le monde deteste Chris,https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8
 True Crime by Pluto TV,https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8
 VOX,https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
-Voxup (576p),https://s6.hopslan.com/voxupz/index.m3u8
+Voxup (576p),https://wer.hopslan.com/5/index.m3u8
 WDR Ⓖ,https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8
 Welt,https://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8
 Welt der Wunder TV (576p),https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8

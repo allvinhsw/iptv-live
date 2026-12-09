@@ -173,6 +173,10 @@
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/02_%E4%BA%9A%E6%B4%B2/%E5%9C%9F%E8%80%B3%E5%85%B6/%E5%BD%B1%E8%A7%86/%E5%BD%B1%E8%A7%86.m3u"
     },
     {
+      "name": "亚洲/土耳其/教育",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/02_%E4%BA%9A%E6%B4%B2/%E5%9C%9F%E8%80%B3%E5%85%B6/%E6%95%99%E8%82%B2/%E6%95%99%E8%82%B2.m3u"
+    },
+    {
       "name": "亚洲/土耳其/新闻",
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/02_%E4%BA%9A%E6%B4%B2/%E5%9C%9F%E8%80%B3%E5%85%B6/%E6%96%B0%E9%97%BB/%E6%96%B0%E9%97%BB.m3u"
     },
@@ -1099,6 +1103,10 @@
     {
       "name": "欧洲/荷兰/娱乐",
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/03_%E6%AC%A7%E6%B4%B2/%E8%8D%B7%E5%85%B0/%E5%A8%B1%E4%B9%90/%E5%A8%B1%E4%B9%90.m3u"
+    },
+    {
+      "name": "欧洲/荷兰/影视",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/03_%E6%AC%A7%E6%B4%B2/%E8%8D%B7%E5%85%B0/%E5%BD%B1%E8%A7%86/%E5%BD%B1%E8%A7%86.m3u"
     },
     {
       "name": "欧洲/荷兰/纪录",

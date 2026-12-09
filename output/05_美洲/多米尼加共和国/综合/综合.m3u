@@ -23,6 +23,8 @@ https://cdnfox.hostlagarto.com/cct49/index.m3u8
 https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 17 RTVD (1080p)" tvg-logo="https://i.ibb.co/2YvKhjW4/Quisqueya-17-AZUL.png" group-title="多米尼加共和国·综合",Canal 17 RTVD (1080p)
 https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 70 (1080p)" tvg-logo="https://imgur.com/LfcHA2d.jpg" group-title="多米尼加共和国·综合",Canal 70 (1080p)
+https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal Catorce (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/iKLGBbA.png" group-title="多米尼加共和国·综合",Canal Catorce (1080p) [Not 24/7]
 https://stream.haislin.com/14tv/index.m3u8
 #EXTINF:-1 tvg-name="Canal del Sol (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/gK0M1jB.png" group-title="多米尼加共和国·综合",Canal del Sol (1080p) [Not 24/7]
@@ -93,6 +95,8 @@ https://edge.livestreaminggroup.info/ruta66tvlive/index.m3u8
 https://host.streamingnation.live/p/3345/hybrid/play.m3u8
 #EXTINF:-1 tvg-name="SiTV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/f8bDccF.png" group-title="多米尼加共和国·综合",SiTV (1080p) [Not 24/7]
 http://190.122.104.210:5080/LiveApp/streams/sitv2.m3u8
+#EXTINF:-1 tvg-name="Simavision Canal 18 (1080p)" tvg-logo="https://i.imgur.com/io9o30K.jpg" group-title="多米尼加共和国·综合",Simavision Canal 18 (1080p)
+https://stream1.28tv.online/Simavision/index.m3u8
 #EXTINF:-1 tvg-name="Super Canal (Dominican Republic) (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/AZBamNi.png" group-title="多米尼加共和国·综合",Super Canal (Dominican Republic) (1080p) [Not 24/7]
 https://cnn.hostlagarto.com/supercanalhd/playlist.m3u8
 #EXTINF:-1 tvg-name="Super Digital TV (1080p) [Not 24/7]" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3431-294x165-FFFFFF.jpg" group-title="多米尼加共和国·综合",Super Digital TV (1080p) [Not 24/7]
@@ -236,8 +240,6 @@ https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8
 https://5790d294af2dc.streamlock.net/expresooriental/expresooriental/playlist.m3u8
 #EXTINF:-1 tvg-name="Santiago TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/10SUxGZ.png" group-title="多米尼加共和国·综合",Santiago TV (720p) [Not 24/7]
 https://edge.essastream.com/telemilenio/playlist.m3u8
-#EXTINF:-1 tvg-name="Simavision Canal 18 (720p)" tvg-logo="https://i.imgur.com/io9o30K.jpg" group-title="多米尼加共和国·综合",Simavision Canal 18 (720p)
-https://soportedvb.click:3668/live/simavisiontvlive.m3u8
 #EXTINF:-1 tvg-name="Super TV 55 (720p) [Geo-blocked]" tvg-logo="https://3.bp.blogspot.com/-WO2ZKryfWoU/Wr1pO5clk_I/AAAAAAAAdJk/QYRg8_bp4OgmIWI55Y4m6i5o8RiWfCHWwCLcBGAs/s200/SuperTV55.jpg" group-title="多米尼加共和国·综合",Super TV 55 (720p) [Geo-blocked]
 https://ss2.tvrdomi.com:1936/supertv55/supertv55/playlist.m3u8
 #EXTINF:-1 tvg-name="Sur TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/oAyvK0N.jpeg" group-title="多米尼加共和国·综合",Sur TV (720p) [Not 24/7]

@@ -4,9 +4,6 @@
 https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/560706/index.mpd
 #EXTINF:-1 tvg-name="TBN Baltia (1080p)" tvg-logo="https://i.imgur.com/rKBaK56.png" group-title="爱沙尼亚·综合",TBN Baltia (1080p)
 http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports",Go3 Sport 1 (1080p)" tvg-logo="https://i.imgur.com/0eZa0qh.png" group-title="爱沙尼亚·综合",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports",Go3 Sport 1 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/416/index.m3u8
 #EXTINF:-1 tvg-name="ETV 2 (720p)" tvg-logo="https://i.imgur.com/fUjGHDa.png" group-title="爱沙尼亚·综合",ETV 2 (720p)
 https://sb.err.ee/live/etv2.m3u8
 #EXTINF:-1 tvg-name="ETV (Estonia) (720p)" tvg-logo="https://i.imgur.com/5URjPgG.png" group-title="爱沙尼亚·综合",ETV (Estonia) (720p)

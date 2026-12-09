@@ -103,7 +103,7 @@ https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/a
 http://46.149.222.219:18002/tv4hd
 #EXTINF:-1 tvg-name="TV4 (Poland) (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d4/TV4Polska.png" group-title="波兰·综合",TV4 (Poland) (1080p) [Geo-blocked]
 https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd
-#EXTINF:-1 tvg-name="TV6 (Poland) (1080p)" tvg-logo="https://i.imgur.com/sW2PQ9z.png" group-title="波兰·综合",TV6 (Poland) (1080p)
+#EXTINF:-1 tvg-name="TV6 (1080p)" tvg-logo="https://i.imgur.com/sW2PQ9z.png" group-title="波兰·综合",TV6 (1080p)
 http://57.128.210.196:8080/160/index.m3u8
 #EXTINF:-1 tvg-name="TV Puls (1080p)" tvg-logo="https://i.imgur.com/gXA7pai.png" group-title="波兰·综合",TV Puls (1080p)
 https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8
@@ -165,7 +165,7 @@ https://b6c7c7d1020a4588982ca7c2625f85d1.mediatailor.us-east-1.amazonaws.com/v1/
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
 #EXTINF:-1 tvg-name="Moconomy (720p)" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/9da0ec4d-85ea-45f4-b3f9-ae917d1714f9-width200-quality90.jpeg" group-title="波兰·综合",Moconomy (720p)
 https://3ee905090d464be5a51478fd9c642e93.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pl_Moconomy/playlist.m3u8
-#EXTINF:-1 tvg-name="PanerexTV (720p)" tvg-logo="https://panerexos.rudd-adhara.ts.net/panerextv-icon.jpeg" group-title="波兰·综合",PanerexTV (720p)
+#EXTINF:-1 tvg-name="PanerexTV (720p)" group-title="波兰·综合",PanerexTV (720p)
 https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Royalworld (720p)" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/39438460-99ba-412e-ac19-9342249384af-width200-quality90.jpeg" group-title="波兰·综合",Royalworld (720p)
 https://ac76260b1102416c93f3d20958bfeb4b.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pl_Royalworld/playlist.m3u8
@@ -365,14 +365,6 @@ https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285c
 http://92.114.85.87:8011/play/a00d/index.m3u8
 #EXTINF:-1 tvg-name="Travel Channel (Poland) (576i) Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Travel_Channel_logo-cerulean_blue.png/960px-Travel_Channel_logo-cerulean_blue.png" group-title="波兰·综合",Travel Channel (Poland) (576i) Ⓢ
 http://92.114.85.87:8011/play/a00d/index.m3u8
-#EXTINF:-1 tvg-name="VOD 205 (576p)" group-title="波兰·综合",VOD 205 (576p)
-http://91.228.35.249:8001/1:0:1:3F:1964:13E:820000:0:0:0
-#EXTINF:-1 tvg-name="VOD 206 (576p)" group-title="波兰·综合",VOD 206 (576p)
-http://91.228.35.249:8001/1:0:1:40:1964:13E:820000:0:0:0
-#EXTINF:-1 tvg-name="VOD 207 (576p)" group-title="波兰·综合",VOD 207 (576p)
-http://91.228.35.249:8001/1:0:1:41:1964:13E:820000:0:0:0
-#EXTINF:-1 tvg-name="VOD 208 (576p)" group-title="波兰·综合",VOD 208 (576p)
-http://91.228.35.249:8001/1:0:1:42:1964:13E:820000:0:0:0
 #EXTINF:-1 tvg-name="Viasat True Crime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Viasat_True_Crime_%2820.05.2026%29.png" group-title="波兰·综合",Viasat True Crime
 http://92.114.85.87:8010/play/a00a/index.m3u8
 #EXTINF:-1 tvg-name="WP TV (576i)" tvg-logo="https://ocdn.eu/ptv2-images-transforms/1/NIbkrRsb2dvLW1pZ3JhdGVkL3dwLnBuZ5KVAmQAwsOVAgAowsM" group-title="波兰·综合",WP TV (576i)

@@ -161,8 +161,6 @@ http://141.94.193.53:80/Galaxy4_HD/index.m3u8
 https://cloudfront41.lexanetwork.com:1344/relay02/livestream005.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="Gyöngyös TV" tvg-logo="https://i.imgur.com/RHgaPCk.png" group-title="匈牙利·综合",Gyöngyös TV
 https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE043.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="H!t Music Channel (Hungary) (480p)" tvg-logo="https://i.imgur.com/sqC2hqV.png" group-title="匈牙利·综合",H!t Music Channel (Hungary) (480p)
-http://hitmusic.hu/hitmusic.m3u8
 #EXTINF:-1 tvg-name="HGTV (Hungary)" tvg-logo="https://i.imgur.com/KMcR9z9.png" group-title="匈牙利·综合",HGTV (Hungary)
 http://88.212.7.14/live/hgtv_hun/index.m3u8
 #EXTINF:-1 tvg-name="Halom TV" tvg-logo="https://www.halomtv.hu/sites/all/themes/gfx_zen/logo.png" group-title="匈牙利·综合",Halom TV

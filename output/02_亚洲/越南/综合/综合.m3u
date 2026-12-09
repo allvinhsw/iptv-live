@@ -141,6 +141,8 @@ https://dethich.pw/thvl1/index.m3u8
 https://dethich.pw/thvl3/index.m3u8
 #EXTINF:-1 tvg-name="An Giang TV 1 (576p)" tvg-logo="https://i.imgur.com/mgp6RAU.png" group-title="越南·综合",An Giang TV 1 (576p)
 https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
+#EXTINF:-1 tvg-name="HiTV" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/HiTV.png" group-title="越南·综合",HiTV
+https://freem3u.xyz/api/live/play.m3u8?vid=32
 #EXTINF:-1 tvg-name="Hung Yen TV (480p)" tvg-logo="https://i.imgur.com/TH1DWdm.png" group-title="越南·综合",Hung Yen TV (480p)
 https://ott3.nethubtv.vn/live/hungyentv/playlist.m3u8
 #EXTINF:-1 tvg-name="Lao SV TV (480p)" tvg-logo="https://i.imgur.com/ZIXtazI.png" group-title="越南·综合",Lao SV TV (480p)

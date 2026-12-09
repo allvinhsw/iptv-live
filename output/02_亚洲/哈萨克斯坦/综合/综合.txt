@@ -8,8 +8,7 @@ KTK HD (720p) [Not 24/7],http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 KinoBoevik (1080p),https://fs.uplink.kz/kinoboevik/mono.m3u8?token=onlinetv
 Mirovoe kino (1080p),https://fs.uplink.kz/mirovoe_kino/mono.m3u8?token=onlinetv
 Nickelodeon CIS (1080p),https://stream8.cinerama.uz/1500/playlist.m3u8
-QazSport (1080p),http://stream.mcquack.net/72/index.m3u8
-Qazaqstan HD (1080p),http://stream.mcquack.net/71/index.m3u8
+Qazaqstan HD (1080p) [Not 24/7],https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8
 Qazaqstan International (1080p),https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
 Semei (1080p),https://stream.kaztrk.kz/regional/semeytv/index.m3u8
 Silk Way (1080p),https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
@@ -25,27 +24,28 @@ Qyzylorda (720p),https://stream.kaztrk.kz/regional/kyzylordatv/index.m3u8
 Saryarqa (720p) [Not 24/7],https://stream.kaztrk.kz/regional/karagandytv/index.m3u8
 TDK 42 (720p),https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
 Ulytau (720p),https://ulytau.tv/hls/master.m3u8
-31 Kanal (576p),http://stream.mcquack.net/388/index.m3u8
+31 Kanal (576p),https://fs.uplink.kz/31kanal/mono.m3u8?token=onlinetv
 Alau TV (576p),https://otv.wotom.net/alau/stream.m3u8
 Almaty TV (576p),https://fs.uplink.kz/almaty/mono.m3u8?token=onlinetv
 Aqjaiyq (576p),https://stream.kaztrk.kz/regional/oraltv/index.m3u8
 Aqtobe (576p),https://stream.kaztrk.kz/regional/aktobetv/index.m3u8
-Astana TV (576p),http://stream.mcquack.net/28/index.m3u8
+Astana TV (576p),https://fs.uplink.kz/astana/mono.m3u8?token=onlinetv
 Atameken Business (576p),https://fs.uplink.kz/atameken/mono.m3u8?token=onlinetv
 Balapan (576p),https://fs.uplink.kz/balapan/mono.m3u8?token=onlinetv
 Balapan TV,https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
-Channel 7 (Kazakhstan) (576p),http://stream.mcquack.net/27/index.m3u8
+Channel 7 (Kazakhstan) (576p),https://fs.uplink.kz/7_kanal/mono.m3u8?token=onlinetv
 Channel One Eurasia (576p),https://fs.uplink.kz/perviy_kanal_evrasia/mono.m3u8?token=onlinetv
 Jambyl (360p) [Not 24/7],https://stream.kaztrk.kz/regional/taraztv/index.m3u8
 Jibek Joly (576p),https://fs.uplink.kz/jibek_joly/mono.m3u8?token=onlinetv
-KTK (576p),http://stream.mcquack.net/26/index.m3u8
+KTK (576p),https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv
 Khabar (576p),https://fs.uplink.kz/habar/mono.m3u8?token=onlinetv
 MTRK (576p),https://tvcdn01.esilnet.kz/tv/mtrk/index.m3u8
 Mangystay (540p) [Not 24/7],https://stream.kaztrk.kz/regional/mangystautv/index.m3u8
 MuzzOne,https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8
-NTK (576p),http://stream.mcquack.net/389/index.m3u8
+NTK (576p),https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv
 Ontustik (360p),https://stream.kaztrk.kz/regional/shymkenttv/index.m3u8
 QazSport,http://stream.mcquack.net/72/index.m3u8
+QazSport (480p) [Geo-blocked],https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
 Qazaqstan,https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
 Qonaev Media,https://s.qonaevtv.kz/live/qonaev/playlist.m3u8
 Qostanai (576p) [Not 24/7],https://stream.kaztrk.kz/regional/kostanaytv/index.m3u8
