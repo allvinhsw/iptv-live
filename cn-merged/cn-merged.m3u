@@ -16197,6 +16197,14 @@ https://tv.rtv-niksic.me/hls/stream.m3u8
 http://143.244.204.5/tvteuta/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="欧洲",黑山 · TVCG MNE
 https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/Antena3CNN.ro.png" group-title="欧洲",罗马尼亚 · Antena 3 CNN
+https://live3vox.antenaplay.ro/a3free/a3free.m3u8
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/BBCFirst.uk.png" group-title="欧洲",英国 · BBC First
+http://88.212.7.14/live/bbc_first/index.m3u8
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/BBCNewsPashto.uk.png" group-title="欧洲",英国 · BBC News Pashto
+https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/CNNPrimaNews.cz.png" group-title="欧洲",捷克 · CNN Prima News
+http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8
 #EXTINF:-1 group-title="北美洲",伯利兹 · Guadalupe Media
 https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8
 https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8
@@ -21139,6 +21147,14 @@ https://vdo2.pro-fhi.net:3769/stream/play.m3u8
 https://vdo.pro-fhi.net:3228/stream/play.m3u8
 #EXTINF:-1 group-title="北美洲",马提尼克 · TV Famille
 https://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/DiscoveryChannelMiddleEastAfrica.us.png" group-title="北美洲",美国 · Discovery Channel Middle East & Africa
+http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/DiscoveryScienceLatinAmerica.us.png" group-title="北美洲",美国 · Discovery Science Latin America
+http://45.171.64.30:6060/play/a007/index.m3u8
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/FoxBusinessNetwork.us.png" group-title="北美洲",美国 · Fox Business Network
+https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/InvestigationDiscoveryLatinAmerica.us.png" group-title="北美洲",美国 · Investigation Discovery Latin America
+http://38.250.174.39:8199/play/a03f/index.m3u8
 #EXTINF:-1 group-title="南美洲",乌拉圭 · Canal 4
 https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
 http://45.186.106.207:8000/play/a09t/index.m3u8
