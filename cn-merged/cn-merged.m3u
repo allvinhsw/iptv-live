@@ -7954,6 +7954,7 @@ http://88.212.15.50/live/test_disney/playlist.m3u8
 http://88.212.7.14/live/disney_channel_hun/index.m3u8
 http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
 #EXTINF:-1 tvg-id="10816" group-title="亚洲",日本 · Fuji TV
+#EXTVLCOPT:http-referrer=https://mov3.co/
 https://fujitv4.mov3.co/hls/fujitv.m3u8
 #EXTINF:-1 tvg-id="10826" group-title="亚洲",日本 · GSTV
 https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
@@ -7971,6 +7972,8 @@ https://cc.qquu.bid/nas2-wireless/alt-stream/live1155.m3u8?key=XqVGqY6w4-aUy3ROc
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1154.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-id="365911" group-title="亚洲",日本 · NHK General TV
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
+#EXTVLCOPT:http-referrer=https://mov3.co/
+https://nhk4.mov3.co/hls/nhk.m3u8
 #EXTINF:-1 tvg-id="365911" group-title="亚洲",日本 · NHK General TV JOJG-DTV (1080i)
 https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 #EXTINF:-1 tvg-id="10703" group-title="亚洲",日本 · NHK World-Japan
@@ -7984,6 +7987,7 @@ https://hami.gxdx.org/hami/1974.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 https://freem3u.xyz/api/live/play.m3u8?vid=106
 http://170.83.16.50/NHK_WORLD/index.m3u8
 #EXTINF:-1 tvg-id="10752" group-title="亚洲",日本 · Nippon TV
+#EXTVLCOPT:http-referrer=https://mov3.co/
 https://ntv5.mov3.co/hls/ntv.m3u8
 #EXTINF:-1 tvg-id="10777" group-title="亚洲",日本 · QVC
 https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
@@ -7996,10 +8000,13 @@ https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156feb
 #EXTINF:-1 group-title="亚洲",日本 · Shop Channel
 https://stream3.shopch.jp/HLS/master.m3u8
 #EXTINF:-1 tvg-id="10693" group-title="亚洲",日本 · TBS
+#EXTVLCOPT:http-referrer=https://mov3.co/
 https://tbs5.mov3.co/hls/tbs.m3u8
 #EXTINF:-1 tvg-id="10805" group-title="亚洲",日本 · TV Asahi
+#EXTVLCOPT:http-referrer=https://mov3.co/
 https://tvasahi.mov3.co/hls/tvasahi.m3u8
 #EXTINF:-1 tvg-id="10736" group-title="亚洲",日本 · TV Tokyo
+#EXTVLCOPT:http-referrer=https://mov3.co/
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 #EXTINF:-1 group-title="亚洲",日本 · TV-U Yamagata
 https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
