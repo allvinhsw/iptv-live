@@ -4966,7 +4966,7 @@ https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01
 #EXTINF:-1 tvg-id="577075" group-title="亚洲",印度 · CNBC TV18 Prime HD
 https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8
 https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="576952" group-title="亚洲",印度 · CNN News 18
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/CNNNews18.in.png" tvg-id="576952" group-title="亚洲",印度 · CNN News 18
 https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 tvg-id="577007" group-title="亚洲",印度 · Colors
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8
@@ -5643,7 +5643,7 @@ https://samitaorigin.tangotv.in/KHABARFAST/SAMITAORIGIN/index.m3u8
 https://fta.ektv.in/live/308/master.m3u8
 https://mumt05.tangotv.in/87NeALx2KHABRAINABHITAK/index.m3u8
 https://d1msejlow1t3l4.cloudfront.net/fta/khabreinabhitak/playlist.m3u8
-#EXTINF:-1 group-title="亚洲",印度 · Khushboo Bangla
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/KhushbooBangla.in.png" group-title="亚洲",印度 · Khushboo Bangla
 https://fta.ektv.in/live/375/master.m3u8
 https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8
 https://cdn.pishow.tv/ott/live/1473/master.m3u8
@@ -7068,7 +7068,7 @@ https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
 https://stream.carubantv.id/hls/0/stream.m3u8
 #EXTINF:-1 group-title="亚洲",印度尼西亚 · CNBC Indonesia
 https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
-#EXTINF:-1 group-title="亚洲",印度尼西亚 · CNN Indonesia
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/CNNIndonesia.id.png" group-title="亚洲",印度尼西亚 · CNN Indonesia
 https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8
 #EXTINF:-1 group-title="亚洲",印度尼西亚 · DAAI TV
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
@@ -7385,7 +7385,7 @@ https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 #EXTINF:-1 group-title="亚洲",土耳其 · CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-#EXTINF:-1 group-title="亚洲",土耳其 · CNN Turk
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/CNNTurk.tr.png" group-title="亚洲",土耳其 · CNN Turk
 http://85.117.61.84/cnnturk/index.m3u8
 #EXTINF:-1 group-title="亚洲",土耳其 · Deniz Postasi TV
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
@@ -7945,7 +7945,7 @@ http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 group-title="亚洲",日本 · CGNTV Japan
 https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
-#EXTINF:-1 tvg-id="365999" group-title="亚洲",日本 · CNNj
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/CNNj.jp.png" tvg-id="365999" group-title="亚洲",日本 · CNNj
 http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
 #EXTINF:-1 group-title="亚洲",日本 · Disney Channel
 http://185.227.34.179:8080/disney-channel-hd/index.m3u8
@@ -8101,7 +8101,7 @@ https://list.iptvcat.com/my_list/s/c40a8dcdb403912a5a3d6a2a7b6be679.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8
 #EXTINF:-1 group-title="亚洲",沙特阿拉伯 · Alkhuzama Radio
 https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8
-#EXTINF:-1 group-title="亚洲",沙特阿拉伯 · Asharq Discovery
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/AsharqDiscovery.sa.png" group-title="亚洲",沙特阿拉伯 · Asharq Discovery
 https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
 #EXTINF:-1 group-title="亚洲",沙特阿拉伯 · Asharq Documentary
 https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
@@ -10357,7 +10357,7 @@ https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
 https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
 #EXTINF:-1 group-title="欧洲",匈牙利 · Dikh TV
 http://88.212.7.14/live/dikh/index.m3u8
-#EXTINF:-1 group-title="欧洲",匈牙利 · Discovery Channel
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/DiscoveryChannel.au.png" group-title="欧洲",匈牙利 · Discovery Channel
 http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 http://88.212.7.14/live/discovery_hungary/index.m3u8
@@ -10502,13 +10502,13 @@ http://88.212.7.14/live/moziverzum/index.m3u8
 http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",匈牙利 · Nat Geo
 http://141.94.193.53:80/Nat_Geo_HD/index.m3u8
-#EXTINF:-1 group-title="欧洲",匈牙利 · National Geographic
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/NationalGeographic.au.png" group-title="欧洲",匈牙利 · National Geographic
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
 http://88.212.15.50/live/test_ngc/playlist.m3u8
 http://88.212.7.14/live/ngc_hun/index.m3u8
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
 http://92.114.85.87:8006/play/a00a/index.m3u8
-#EXTINF:-1 group-title="欧洲",匈牙利 · National Geographic Wild
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/NationalGeographicWild.au.png" group-title="欧洲",匈牙利 · National Geographic Wild
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 http://88.212.15.50/live/test_ngw/playlist.m3u8
 http://88.212.7.14/live/ngw_hun/index.m3u8
@@ -11885,7 +11885,7 @@ https://59d7d6f47d7fc.streamlock.net/pierstyle/pierstyle/playlist.m3u8
 https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",意大利 · Digital Tv7 Benevento
 http://streaming.senecadot.com/live/flv:tv7.sdp/playlist.m3u8
-#EXTINF:-1 group-title="欧洲",意大利 · Discovery Channel
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/DiscoveryChannel.au.png" group-title="欧洲",意大利 · Discovery Channel
 http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 http://88.212.7.14/live/discovery_hungary/index.m3u8
@@ -12601,7 +12601,7 @@ http://88.212.15.50/live/test_ct24_hevc/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",捷克 · Current Time TV
 https://dash3.antik.sk/live/test_current_time_atktv/playlist.m3u8
 https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
-#EXTINF:-1 group-title="欧洲",捷克 · Discovery Channel
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/DiscoveryChannel.au.png" group-title="欧洲",捷克 · Discovery Channel
 http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
@@ -12634,11 +12634,11 @@ https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9r
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476278.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
-#EXTINF:-1 group-title="欧洲",捷克 · HBO 2
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/HBO2.br.png" group-title="欧洲",捷克 · HBO 2
 http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8
-#EXTINF:-1 group-title="欧洲",捷克 · HBO 3
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/HBO3.pl.png" group-title="欧洲",捷克 · HBO 3
 http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
 http://185.227.34.179:8080/hbo-3-hd/index.m3u8
 https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8
@@ -12653,7 +12653,7 @@ http://88.212.7.14/live/hgtv_hun/index.m3u8
 http://88.212.15.50/live/test_history/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://simlive.github.io/tvlogo/img/History2.png" group-title="欧洲",捷克 · History2
 http://88.212.15.50/live/test_h2/playlist.m3u8
-#EXTINF:-1 group-title="欧洲",捷克 · Investigation Discovery
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/InvestigationDiscovery.au.png" group-title="欧洲",捷克 · Investigation Discovery
 http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
 http://88.212.7.14/live/id_hun/index.m3u8
 #EXTINF:-1 group-title="欧洲",捷克 · JC1
@@ -12676,13 +12676,13 @@ http://88.212.15.50/live/mb_dance/index.m3u8
 http://88.212.15.50/live/mb_hits/index.m3u8
 #EXTINF:-1 group-title="欧洲",捷克 · Music Box Sexy
 http://88.212.15.50/live/mb_sexy/index.m3u8
-#EXTINF:-1 group-title="欧洲",捷克 · National Geographic
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/NationalGeographic.au.png" group-title="欧洲",捷克 · National Geographic
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
 http://88.212.15.50/live/test_ngc/playlist.m3u8
 http://88.212.7.14/live/ngc_hun/index.m3u8
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
 http://92.114.85.87:8006/play/a00a/index.m3u8
-#EXTINF:-1 group-title="欧洲",捷克 · National Geographic Wild
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/NationalGeographicWild.au.png" group-title="欧洲",捷克 · National Geographic Wild
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 http://88.212.15.50/live/test_ngw/playlist.m3u8
 http://88.212.7.14/live/ngw_hun/index.m3u8
@@ -13628,7 +13628,7 @@ http://186.33.57.100:8000/play/a1t9/index.m3u8
 http://92.114.85.87:8015/play/a00a/index.m3u8
 #EXTINF:-1 group-title="欧洲",波兰 · Hard Knocks Fighting Championship
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
-#EXTINF:-1 group-title="欧洲",波兰 · HBO 2
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/HBO2.br.png" group-title="欧洲",波兰 · HBO 2
 http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8
@@ -13655,7 +13655,7 @@ http://91.235.165.117:8001/play/a08t/index.m3u8
 http://777905.live.tvstitch.com/playlist.m3u8?master=57&source=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9NdXNpYy1Cb3gvdHJhY2tzLXYxYTEvbW9uby50cy5tM3U4P3Rva2VuPWV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpqYUdGdWJtVnNYMmxrSWpvMU55d2lZMmhoYm01bGJGOXVZVzFsSWpvaVRYVnphV01nUW05NElpd2lhWEFpT2lJeE56Z3VNVE0yTGpReUxqSXlNQ0lzSW1OdmRXNTBjbmtpT2lKVmEzSmhhVzVsSWl3aWRYTmxjbDlwWkNJNk56UXdOeXdpZFhObGNsOXdhRzl1WlNJNklpc3pPREE1TXpBNU5qYzBNak1pTENKMWMyVnlYM0p2YkdWeklqcGJJbU5zYVdWdWRDSmRMQ0p3Y205bWFXeGxYMmxrSWpvMk5EY3hMQ0p6WlhOemFXOXVYMmxrSWpvaVpEQXdPVFppWmpndE1qTmxOUzAwWldVMkxXSmxNelV0Wmpnd09ETTVaV1k1WkRnMElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hPRFV4TmpkOS5nYUo1WGRxTjJ3djY2SnFxYldnX0dGUzY3V3lZVEVOc0JQa3VpcU1sNTVN
 #EXTINF:-1 group-title="欧洲",波兰 · Music Box Polska Ukraine
 http://92.114.85.87:8016/play/a003/index.m3u8
-#EXTINF:-1 group-title="欧洲",波兰 · National Geographic
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/NationalGeographic.au.png" group-title="欧洲",波兰 · National Geographic
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
 http://88.212.15.50/live/test_ngc/playlist.m3u8
 http://88.212.7.14/live/ngc_hun/index.m3u8
@@ -14602,7 +14602,7 @@ https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_5000k.m3u8
 #EXTINF:-1 group-title="欧洲",罗马尼亚 · Happy Channel HD
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_5000k.m3u8
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8
-#EXTINF:-1 group-title="欧洲",罗马尼亚 · HBO 2
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/HBO2.br.png" group-title="欧洲",罗马尼亚 · HBO 2
 https://s2.netstreaming.eu/hd365.m3u8
 http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
@@ -14693,13 +14693,13 @@ https://live.nasul.tv/live/stream.m3u8
 http://91.235.165.117:8001/play/a01u/index.m3u8
 #EXTINF:-1 group-title="欧洲",罗马尼亚 · National 24 Plus
 https://hls01ns.antenaplay.ro/hls/n24-plus-sd/index.m3u8
-#EXTINF:-1 group-title="欧洲",罗马尼亚 · National Geographic
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/NationalGeographic.au.png" group-title="欧洲",罗马尼亚 · National Geographic
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
 http://88.212.15.50/live/test_ngc/playlist.m3u8
 http://88.212.7.14/live/ngc_hun/index.m3u8
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
 http://92.114.85.87:8006/play/a00a/index.m3u8
-#EXTINF:-1 group-title="欧洲",罗马尼亚 · National Geographic Wild
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/NationalGeographicWild.au.png" group-title="欧洲",罗马尼亚 · National Geographic Wild
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8
 http://88.212.15.50/live/test_ngw/playlist.m3u8
@@ -14987,10 +14987,10 @@ http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 https://cdnbarinas.tvzamora.com/babytv/index.m3u8
 http://138.121.15.230:9002/BABY-TV/index.m3u8
 http://181.78.12.119:16123/play/ch01/index.m3u8
-#EXTINF:-1 group-title="欧洲",英国 · BBC Arabic
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/BBCArabic.uk.png" group-title="欧洲",英国 · BBC Arabic
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/mobile_wifi_main_hd_abr_v2.m3u8
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8
-#EXTINF:-1 group-title="欧洲",英国 · BBC Drama
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/BBCDrama.uk.png" group-title="欧洲",英国 · BBC Drama
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
 https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
 https://amg00793-amg00793c41-rakuten-it-5445.playouts.now.amagi.tv/playlist.m3u8
@@ -15010,7 +15010,7 @@ https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://simlive.github.io/tvlogo/img/BBC3.png" group-title="欧洲",英国 · BBC Lifestyle
 https://hami.gxdx.org/hami/1513.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-#EXTINF:-1 tvg-id="12162" group-title="欧洲",英国 · BBC News
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/BBCNews.uk.png" tvg-id="12162" group-title="欧洲",英国 · BBC News
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_sd_abr_v2.m3u8
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
@@ -15024,12 +15024,12 @@ http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
 #EXTINF:-1 group-title="欧洲",英国 · BBC News North America
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/t=3840/v=pv14/b=5070016/main.m3u8
 http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
-#EXTINF:-1 group-title="欧洲",英国 · BBC One
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/BBCOne.uk.png" group-title="欧洲",英国 · BBC One
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="欧洲",英国 · BBC Persian
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/BBCPersian.uk.png" group-title="欧洲",英国 · BBC Persian
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/mobile_wifi_main_hd_abr_v2.m3u8
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2.m3u8
-#EXTINF:-1 tvg-id="12499" group-title="欧洲",英国 · BBC Two
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/BBCTwo.uk.png" tvg-id="12499" group-title="欧洲",英国 · BBC Two
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",英国 · Brit Asia TV
 https://hls.autopo.st/hls/britasiatv/index.m3u8
@@ -15599,7 +15599,7 @@ https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
 https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",葡萄牙 · AXN Movies
 http://50.7.120.34:8080/AXN_BLACK/index.m3u8
-#EXTINF:-1 group-title="欧洲",葡萄牙 · CNN Portugal
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/CNNPortugal.pt.png" group-title="欧洲",葡萄牙 · CNN Portugal
 https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
 https://github.com/LITUATUI/M3UPT/raw/main/M3U/CNN_Portugal.m3u8
 #EXTINF:-1 group-title="欧洲",葡萄牙 · FUEL TV
@@ -16136,7 +16136,7 @@ https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
 https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
 #EXTINF:-1 group-title="欧洲",西班牙 · XPTV2
 https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8
-#EXTINF:-1 group-title="欧洲",阿尔巴尼亚 · A2 CNN
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/A2CNN.al.png" group-title="欧洲",阿尔巴尼亚 · A2 CNN
 https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 #EXTINF:-1 group-title="欧洲",阿尔巴尼亚 · AlbKanale Music TV
 https://albportal.net/albkanalemusic.m3u8
@@ -16721,7 +16721,7 @@ http://38.19.41.46:8081/DEPELICULA/index.m3u8
 http://181.224.200.5:2277/play/a0d1/index.m3u8
 #EXTINF:-1 group-title="北美洲",墨西哥 · De Pelicula Plus
 http://200.115.120.1:8000/play/ca030/index.m3u8
-#EXTINF:-1 group-title="北美洲",墨西哥 · Discovery Home & Health Latin America
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/DiscoveryHomeHealthLatinAmerica.mx.png" group-title="北美洲",墨西哥 · Discovery Home & Health Latin America
 https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 group-title="北美洲",墨西哥 · Discovery Home & Health Latin America South
@@ -16746,7 +16746,7 @@ https://amg01438-amg01438c37-vizio-us-10912.playouts.now.amagi.tv/playlist.m3u8
 https://townnews.g-mana.live/media/c8c354e0-672f-4368-a17d-a862ee98af4a/main.m3u8
 http://186.33.57.100:8000/play/a1t9/index.m3u8
 http://92.114.85.87:8015/play/a00a/index.m3u8
-#EXTINF:-1 group-title="北美洲",墨西哥 · FOX Central
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/FOXCentral.mx.png" group-title="北美洲",墨西哥 · FOX Central
 http://181.78.106.127:5000/play/a009/index.m3u8
 http://186.33.57.100:8000/play/a2om/index.m3u8
 http://186.33.57.100:8000/play/a2po/index.m3u8
@@ -16836,7 +16836,7 @@ https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8
 https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
 https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8
 https://5ca9af4645e15.streamlock.net/mexicotravel/videomexicotravel/playlist.m3u8
-#EXTINF:-1 group-title="北美洲",墨西哥 · National Geographic
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/NationalGeographic.au.png" group-title="北美洲",墨西哥 · National Geographic
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
 http://88.212.15.50/live/test_ngc/playlist.m3u8
 http://88.212.7.14/live/ngc_hun/index.m3u8
@@ -17941,11 +17941,11 @@ https://livestream.telvue.com/billerica3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/pl
 https://livestream.telvue.com/billerica1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 group-title="北美洲",美国 · Baywatch
 https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · BBC Food
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/BBCFood.us.png" group-title="北美洲",美国 · BBC Food
 https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · BBC Home & Garden
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/BBCHomeGarden.us.png" group-title="北美洲",美国 · BBC Home & Garden
 https://d11r33s5i066xh.cloudfront.net/playlist.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · BBC Travel
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/BBCTravel.us.png" group-title="北美洲",美国 · BBC Travel
 https://jmp2.uk/plu-60e4519e6873180007d3cddb.m3u8
 #EXTINF:-1 group-title="北美洲",美国 · Beach TV Florida & Alabama
 https://5ed325193d4e1.streamlock.net:444/LiveTV/DTVHD/playlist.m3u8
@@ -18344,10 +18344,10 @@ http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/56588
 http://primep2.tv:826/live/SourPatchKid/nlnE4DVQUs/105877.ts
 http://31.43.191.125:8080/restream/restream/34577
 http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/1817
-#EXTINF:-1 group-title="北美洲",美国 · CNN en Espanol
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/CNNenEspanol.us.png" group-title="北美洲",美国 · CNN en Espanol
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
-#EXTINF:-1 tvg-id="465021" group-title="北美洲",美国 · CNN International
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/CNNInternational.us.png" tvg-id="465021" group-title="北美洲",美国 · CNN International
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
@@ -18505,7 +18505,7 @@ https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8
 https://media.streambrothers.com:1936/8276/8276/playlist.m3u8
 #EXTINF:-1 group-title="北美洲",美国 · Diff'rent Strokes Arnold
 https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8
-#EXTINF:-1 tvg-id="465364" group-title="北美洲",美国 · Discovery Channel
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/DiscoveryChannel.au.png" tvg-id="465364" group-title="北美洲",美国 · Discovery Channel
 http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 http://88.212.7.14/live/discovery_hungary/index.m3u8
@@ -18514,15 +18514,15 @@ http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2878
 http://iptv12k.com:35461/live/test167/12345/1231.m3u8
 http://iptv12k.com:35461/live/8032022060101/452381/1231.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · Discovery Channel Latin America
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/DiscoveryChannelLatinAmerica.us.png" group-title="北美洲",美国 · Discovery Channel Latin America
 https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
 http://45.171.64.30:6060/play/a032/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
 #EXTINF:-1 group-title="北美洲",美国 · Discovery Channel Latin America South
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · Discovery Family
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/DiscoveryFamily.us.png" group-title="北美洲",美国 · Discovery Family
 https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · Discovery Kids Latin America
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/DiscoveryKidsLatinAmerica.us.png" group-title="北美洲",美国 · Discovery Kids Latin America
 https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8
 http://38.224.231.176:8000/play/a01j/index.m3u8
 http://38.134.250.110:8000/play/a003/index.m3u8
@@ -18531,9 +18531,9 @@ http://181.224.200.5:2277/play/a00o/index.m3u8
 https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 http://38.224.231.176:8000/play/a01j/index.m3u8
 http://45.171.64.30:6060/play/a007/index.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · Discovery Theater Latin America
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/DiscoveryTheaterLatinAmerica.us.png" group-title="北美洲",美国 · Discovery Theater Latin America
 http://181.224.200.5:2277/play/a0bj/index.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · Discovery Turbo
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/DiscoveryTurbo.au.png" group-title="北美洲",美国 · Discovery Turbo
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 http://41.205.93.154/ESPNNEWS/index.m3u8
 #EXTINF:-1 group-title="北美洲",美国 · Discovery Turbo (United States)
@@ -18541,7 +18541,7 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 https://cdnbarinas.tvzamora.com/dturbo/index.m3u8
 http://41.205.93.154/ESPNNEWS/index.m3u8
 http://38.134.250.110:8000/play/a01y/index.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · Discovery World
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/DiscoveryWorld.us.png" group-title="北美洲",美国 · Discovery World
 http://168.196.127.137:6001/play/a097/index.m3u8
 http://38.250.174.39:8199/play/a01i/index.m3u8
 #EXTINF:-1 group-title="北美洲",美国 · Diya TV
@@ -18809,15 +18809,15 @@ https://townnews.g-mana.live/media/c8c354e0-672f-4368-a17d-a862ee98af4a/main.m3u
 https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
 #EXTINF:-1 group-title="北美洲",美国 · FOX Live Now
 https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="465372" group-title="北美洲",美国 · Fox News Channel
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/FoxNewsChannel.us.png" tvg-id="465372" group-title="北美洲",美国 · Fox News Channel
 https://fox-foxnewsnow-samsungus.amagi.tv/playlist720p.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · Fox News Radio
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/FoxNewsRadio.us.png" group-title="北美洲",美国 · Fox News Radio
 https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
-#EXTINF:-1 tvg-id="529205" group-title="北美洲",美国 · Fox Soul
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/FoxSoul.us.png" tvg-id="529205" group-title="北美洲",美国 · Fox Soul
 https://foxsoul-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · Fox Sports 1
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/FoxSports1.cl.png" group-title="北美洲",美国 · Fox Sports 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · Fox Weather
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/FoxWeather.us.png" group-title="北美洲",美国 · Fox Weather
 https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8
 https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8
 https://247wlive.foxweather.com/stream/index.m3u8
@@ -18927,22 +18927,22 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476278.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 http://31.43.191.125:8080/restream/restream/34571
-#EXTINF:-1 group-title="北美洲",美国 · HBO 2 Latin America
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/HBO2LatinAmerica.us.png" group-title="北美洲",美国 · HBO 2 Latin America
 https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
 http://45.171.64.30:6060/play/a00i/index.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · HBO Family Latin America
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/HBOFamilyLatinAmerica.us.png" group-title="北美洲",美国 · HBO Family Latin America
 https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
 http://45.171.64.30:6060/play/a00k/index.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · HBO Latin America
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/HBOLatinAmerica.us.png" group-title="北美洲",美国 · HBO Latin America
 https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
 https://streaming.onnethn.com/HBO/playlist.m3u8
 https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · HBO Latin America SD
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/HBOLatinAmerica.us.png" group-title="北美洲",美国 · HBO Latin America SD
 https://streaming.onnethn.com/HBO/playlist.m3u8
 https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · HBO Signature Latin America
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/HBOSignatureLatinAmerica.us.png" group-title="北美洲",美国 · HBO Signature Latin America
 https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · HBO Xtreme Latin America
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/HBOXtremeLatinAmerica.us.png" group-title="北美洲",美国 · HBO Xtreme Latin America
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
 #EXTINF:-1 group-title="北美洲",美国 · Heartland
 https://jmp2.uk/plu-61f07513227feb00073ee6bc.m3u8
@@ -19495,7 +19495,7 @@ https://livestream.telvue.com/natickpegasus1/f7b44cfafd5c52223d5498196c8a2e7b.sd
 https://livestream.telvue.com/natickpegasus3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 group-title="北美洲",美国 · Natick Public Access Channel
 https://livestream.telvue.com/natickpegasus2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 group-title="北美洲",美国 · National Geographic Latin America
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/NationalGeographicLatinAmerica.us.png" group-title="北美洲",美国 · National Geographic Latin America
 http://190.93.224.42/NAT-GEO/index.m3u8
 http://38.250.174.39:8199/play/a03a/index.m3u8
 #EXTINF:-1 group-title="北美洲",美国 · National Iranian Congress TV
@@ -21834,7 +21834,7 @@ https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:-1 group-title="南美洲",巴西 · Classique TV
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
-#EXTINF:-1 group-title="南美洲",巴西 · CNN Brasil
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/CNNBrasil.br.png" group-title="南美洲",巴西 · CNN Brasil
 https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
 #EXTINF:-1 group-title="南美洲",巴西 · COM Brasil
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
@@ -23220,7 +23220,7 @@ https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8
 http://200.115.120.1:8000/play/ca131/index.m3u8
 #EXTINF:-1 group-title="南美洲",阿根廷 · Folcloreando TV
 https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8
-#EXTINF:-1 group-title="南美洲",阿根廷 · Fox Sports
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/FoxSports.ar.png" group-title="南美洲",阿根廷 · Fox Sports
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
 #EXTINF:-1 group-title="南美洲",阿根廷 · Garage TV Latin America
 https://stream1.sersat.com/hls/garagetv.m3u8
@@ -23641,7 +23641,7 @@ https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8
 https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
 #EXTINF:-1 group-title="非洲",安哥拉 · TV Zimbo
 https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8
-#EXTINF:-1 group-title="非洲",尼日利亚 · ACNN
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/ACNN.ng.png" group-title="非洲",尼日利亚 · ACNN
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_014/Stream/playlist.m3u8
 #EXTINF:-1 group-title="非洲",尼日利亚 · Advocate Broadcasting Network
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_045/Stream/playlist.m3u8
