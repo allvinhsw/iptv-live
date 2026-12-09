@@ -2184,7 +2184,9 @@ http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
 http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="" tvg-logo="https://iptv-pro.github.io/logo/zhongtiannew.png" group-title="台湾",中天新聞台
 https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
+http://50.7.38.210:8072/ctinews/playlist.m3u8
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
+http://dev.sugonedu.com:8081/live/999ztxw.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477695.m3u8
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
 https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
@@ -2193,7 +2195,6 @@ http://cdn.iptv8k.top/dl/jspd.php?id=1
 http://flv3948069e.live.126.net/live/dabadqdszbtest78612.flv
 https://v.hystudio.cn:8088/live/yifatv-ztxw0.m3u8
 https://tv.iill.top/litv/4gtv-4gtv009
-http://dev.sugonedu.com:8081/live/999ztxw.m3u8
 http://4gtv.cnlive.club/channel/3824d067/index.m3u8?q=1782639885837
 http://31.43.191.125:8080/restream/restream/34817
 http://31.43.191.125:8080/vip9781785523997/cf645f65dca1/34817
