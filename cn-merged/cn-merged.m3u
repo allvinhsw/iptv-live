@@ -3073,9 +3073,8 @@ http://zby.lskk.top/cdnlive.php?mode=play&id=3ea54960d444c5950872b58000eeef4b&to
 http://221.7.175.154:85/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 http://iot-mqqt.111yao.cn:8080/live/diyp_fhdy.m3u8
 #EXTINF:-1 tvg-id="410355" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix2.png" group-title="香港",凤凰卫视资讯台
-https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
-http://183.239.108.37:1698/hls/96/index.m3u8
 http://183.236.161.115:8960/live1171.m3u8
+http://183.239.108.37:1698/hls/96/index.m3u8
 http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 http://31.43.191.125:8080/restream/restream/34641
 https://cc.123.rr.kg/163189/fhzx
@@ -3101,6 +3100,7 @@ http://117.169.120.138:8080/live/fhzixun/.m3u8
 http://cdn6.163189.xyz/163189/fhzx
 https://lihi.cc/R9JJ4
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix3.png" group-title="香港",凤凰卫视香港台
+https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 http://8.138.7.223/tv/fengshows.php?id=fhhk
 https://cc.123.rr.kg/163189/fhhk
 http://cc.123.rr.kg/163189/fhhk
