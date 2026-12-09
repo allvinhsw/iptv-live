@@ -7953,7 +7953,7 @@ https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/userg
 http://88.212.15.50/live/test_disney/playlist.m3u8
 http://88.212.7.14/live/disney_channel_hun/index.m3u8
 http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
-#EXTINF:-1 tvg-id="10816" group-title="亚洲",日本 · Fuji TV
+#EXTINF:-1 tvg-id="10816" group-title="亚洲",日本 · Fuji TV（限速源）
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://fujitv4.mov3.co/hls/fujitv.m3u8
 #EXTINF:-1 tvg-id="10826" group-title="亚洲",日本 · GSTV
@@ -7986,7 +7986,7 @@ https://master.nhkworld.jp/nhkworld-tv/playlist/live.m3u8
 https://hami.gxdx.org/hami/1974.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 https://freem3u.xyz/api/live/play.m3u8?vid=106
 http://170.83.16.50/NHK_WORLD/index.m3u8
-#EXTINF:-1 tvg-id="10752" group-title="亚洲",日本 · Nippon TV
+#EXTINF:-1 tvg-id="10752" group-title="亚洲",日本 · Nippon TV（限速源）
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://ntv5.mov3.co/hls/ntv.m3u8
 #EXTINF:-1 tvg-id="10777" group-title="亚洲",日本 · QVC
@@ -7999,13 +7999,13 @@ https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
 #EXTINF:-1 group-title="亚洲",日本 · Shop Channel
 https://stream3.shopch.jp/HLS/master.m3u8
-#EXTINF:-1 tvg-id="10693" group-title="亚洲",日本 · TBS
+#EXTINF:-1 tvg-id="10693" group-title="亚洲",日本 · TBS（限速源）
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://tbs5.mov3.co/hls/tbs.m3u8
-#EXTINF:-1 tvg-id="10805" group-title="亚洲",日本 · TV Asahi
+#EXTINF:-1 tvg-id="10805" group-title="亚洲",日本 · TV Asahi（限速源）
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://tvasahi.mov3.co/hls/tvasahi.m3u8
-#EXTINF:-1 tvg-id="10736" group-title="亚洲",日本 · TV Tokyo
+#EXTINF:-1 tvg-id="10736" group-title="亚洲",日本 · TV Tokyo（限速源）
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 #EXTINF:-1 group-title="亚洲",日本 · TV-U Yamagata
