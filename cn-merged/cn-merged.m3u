@@ -3394,6 +3394,8 @@ http://50.7.38.210:8072/viusix_twn/playlist.m3u8
 #EXTINF:-1 group-title="香港",iHOY 爱历史
 http://111.22.153.159:35455/itv/2000000004000000046.m3u8?cdn=hnbblive
 #EXTINF:-1 tvg-id="410378" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E4%B8%AD%E6%96%87%E5%8F%B0.png" group-title="香港",凤凰卫视中文台
+http://183.239.108.37:1698/hls/96/index.m3u8
+http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476959.m3u8
 https://7612-5516-affc-d88b.kylintv.tv/live/pxinhd_iphone.m3u8
 http://api.kkitv.itv888.vip:8080/streams/vny1wblsnch/index.m3u8
@@ -3401,7 +3403,6 @@ http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 http://cc.123.rr.kg/163189/fhzw
 http://120.198.95.220:9901/tsfile/live/1036_1.m3u8?key=txiptv
 http://xiangxiws.vip:6777/qlw.php?key=qq%E7%BE%A4746405779&id=fhzw
-http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
 http://cdn5.163189.xyz/163189/fhzw
 https://cdn.iptv8k.top/dl/jrys.php?id=19&time=20240926215313&ip=111.229.253.40
 http://31.43.191.125:8080/restream/restream/34629
@@ -3427,14 +3428,11 @@ http://221.7.175.154:85/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 http://iot-mqqt.111yao.cn:8080/live/diyp_fhdy.m3u8
 #EXTINF:-1 tvg-id="410355" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E8%B5%84%E8%AE%AF%E5%8F%B0.png" group-title="香港",凤凰卫视资讯台
 http://183.236.161.115:8960/live1171.m3u8
-http://183.239.108.37:1698/hls/96/index.m3u8
-http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 http://31.43.191.125:8080/restream/restream/34641
 https://cc.123.rr.kg/163189/fhzx
 http://cc.123.rr.kg/163189/fhzx
 http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv
 http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1
-http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8
 http://xiangxiws.vip:6777/qlw.php?key=qq%E7%BE%A4746405779&id=fhzx
 http://cdn5.163189.xyz/163189/fhzx
 https://hls-gateway.vpstv.net/streams/476958.m3u8
