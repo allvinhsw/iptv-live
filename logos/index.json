@@ -1,4 +1,3572 @@
 {
+"KBS1TV.kr": {
+"name": "KBS 1TV",
+"file": "logos/KBS1TV.kr.png"
+},
+"KBS24News.kr": {
+"name": "KBS 24 News",
+"file": "logos/KBS24News.kr.png"
+},
+"KBS2TV.kr": {
+"name": "KBS 2TV",
+"file": "logos/KBS2TV.kr.png"
+},
+"KBSDrama.kr": {
+"name": "KBS Drama",
+"file": "logos/KBSDrama.kr.png"
+},
+"KBSJoy.kr": {
+"name": "KBS Joy",
+"file": "logos/KBSJoy.kr.png"
+},
+"KBSKids.kr": {
+"name": "KBS Kids",
+"file": "logos/KBSKids.kr.png"
+},
+"KBSKorea.kr": {
+"name": "KBS Korea",
+"file": "logos/KBSKorea.kr.png"
+},
+"KBSKyoto.jp": {
+"name": "KBS Kyoto",
+"file": "logos/KBSKyoto.jp.png"
+},
+"KBSLife.kr": {
+"name": "KBS Life",
+"file": "logos/KBSLife.kr.png"
+},
+"KBSLiveCamDokDo.kr": {
+"name": "KBS LiveCam DokDo",
+"file": "logos/KBSLiveCamDokDo.kr.png"
+},
+"KBSNLife.kr": {
+"name": "KBS N Life",
+"file": "logos/KBSNLife.kr.png"
+},
+"KBSNSports.kr": {
+"name": "KBS N Sports",
+"file": "logos/KBSNSports.kr.png"
+},
+"KBSNewsD.kr": {
+"name": "KBS News D",
+"file": "logos/KBSNewsD.kr.png"
+},
+"KBSPrime.kr": {
+"name": "KBS Prime",
+"file": "logos/KBSPrime.kr.png"
+},
+"KBSStory.kr": {
+"name": "KBS Story",
+"file": "logos/KBSStory.kr.png"
+},
+"KBSTV.ug": {
+"name": "KBS TV",
+"file": "logos/KBSTV.ug.png"
+},
+"KBSV231.us": {
+"name": "KBSV 23.1",
+"file": "logos/KBSV231.us.png"
+},
+"KBSW.kr": {
+"name": "KBS W",
+"file": "logos/KBSW.kr.png"
+},
+"KBSWorld.kr": {
+"name": "KBS World",
+"file": "logos/KBSWorld.kr.png"
+},
+"KBSWorldJapan.jp": {
+"name": "KBS World Japan",
+"file": "logos/KBSWorldJapan.jp.png"
+},
+"MBC.mw": {
+"name": "MBC",
+"file": "logos/MBC.mw.png"
+},
+"MBC.us": {
+"name": "MBC",
+"file": "logos/MBC.us.png"
+},
+"MBC1.ae": {
+"name": "MBC 1",
+"file": "logos/MBC1.ae.png"
+},
+"MBC1.mu": {
+"name": "MBC 1",
+"file": "logos/MBC1.mu.png"
+},
+"MBC11.mu": {
+"name": "MBC 11",
+"file": "logos/MBC11.mu.png"
+},
+"MBC16.mu": {
+"name": "MBC 16",
+"file": "logos/MBC16.mu.png"
+},
+"MBC1Egypt.eg": {
+"name": "MBC 1 Egypt",
+"file": "logos/MBC1Egypt.eg.png"
+},
+"MBC1USA.us": {
+"name": "MBC 1 USA",
+"file": "logos/MBC1USA.us.png"
+},
+"MBC2.ae": {
+"name": "MBC 2",
+"file": "logos/MBC2.ae.png"
+},
+"MBC2.mu": {
+"name": "MBC 2",
+"file": "logos/MBC2.mu.png"
+},
+"MBC2.mw": {
+"name": "MBC 2",
+"file": "logos/MBC2.mw.png"
+},
+"MBC3.ae": {
+"name": "MBC 3",
+"file": "logos/MBC3.ae.png"
+},
+"MBC3.mu": {
+"name": "MBC 3",
+"file": "logos/MBC3.mu.png"
+},
+"MBC3USA.us": {
+"name": "MBC 3 USA",
+"file": "logos/MBC3USA.us.png"
+},
+"MBC4.ae": {
+"name": "MBC 4",
+"file": "logos/MBC4.ae.png"
+},
+"MBC4.mu": {
+"name": "MBC 4",
+"file": "logos/MBC4.mu.png"
+},
+"MBC5.ae": {
+"name": "MBC 5",
+"file": "logos/MBC5.ae.png"
+},
+"MBC5.mu": {
+"name": "MBC 5",
+"file": "logos/MBC5.mu.png"
+},
+"MBCAction.ae": {
+"name": "MBC Action",
+"file": "logos/MBCAction.ae.png"
+},
+"MBCAmerica.us": {
+"name": "MBC America",
+"file": "logos/MBCAmerica.us.png"
+},
+"MBCBollywood.ae": {
+"name": "MBC Bollywood",
+"file": "logos/MBCBollywood.ae.png"
+},
+"MBCChannel93.gy": {
+"name": "MBC Channel 93",
+"file": "logos/MBCChannel93.gy.png"
+},
+"MBCDrama.ae": {
+"name": "MBC Drama",
+"file": "logos/MBCDrama.ae.png"
+},
+"MBCDrama.kr": {
+"name": "MBC Drama",
+"file": "logos/MBCDrama.kr.png"
+},
+"MBCDramaUSA.us": {
+"name": "MBC Drama USA",
+"file": "logos/MBCDramaUSA.us.png"
+},
+"MBCEvery1.kr": {
+"name": "MBC Every1",
+"file": "logos/MBCEvery1.kr.png"
+},
+"MBCFM.ae": {
+"name": "MBC FM",
+"file": "logos/MBCFM.ae.png"
+},
+"MBCGaming.sa": {
+"name": "MBC Gaming",
+"file": "logos/MBCGaming.sa.png"
+},
+"MBCGyeongnamTV.kr": {
+"name": "MBC Gyeongnam TV",
+"file": "logos/MBCGyeongnamTV.kr.png"
+},
+"MBCITV.ke": {
+"name": "MBCI TV",
+"file": "logos/MBCITV.ke.png"
+},
+"MBCIraq.iq": {
+"name": "MBC Iraq",
+"file": "logos/MBCIraq.iq.png"
+},
+"MBCLoud.sa": {
+"name": "MBC Loud",
+"file": "logos/MBCLoud.sa.png"
+},
+"MBCM.kr": {
+"name": "MBC M",
+"file": "logos/MBCM.kr.png"
+},
+"MBCMasr.eg": {
+"name": "MBC Masr",
+"file": "logos/MBCMasr.eg.png"
+},
+"MBCMasr2.eg": {
+"name": "MBC Masr 2",
+"file": "logos/MBCMasr2.eg.png"
+},
+"MBCMasrDrama.sa": {
+"name": "MBC Masr Drama",
+"file": "logos/MBCMasrDrama.sa.png"
+},
+"MBCMasrUSA.us": {
+"name": "MBC Masr USA",
+"file": "logos/MBCMasrUSA.us.png"
+},
+"MBCMax.sa": {
+"name": "MBC Max",
+"file": "logos/MBCMax.sa.png"
+},
+"MBCMood.sa": {
+"name": "MBC Mood",
+"file": "logos/MBCMood.sa.png"
+},
+"MBCNet.kr": {
+"name": "MBC Net",
+"file": "logos/MBCNet.kr.png"
+},
+"MBCNews.kr": {
+"name": "MBC News",
+"file": "logos/MBCNews.kr.png"
+},
+"MBCOn.kr": {
+"name": "MBC On",
+"file": "logos/MBCOn.kr.png"
+},
+"MBCPersia.ae": {
+"name": "MBC Persia",
+"file": "logos/MBCPersia.ae.png"
+},
+"MBCPlusDrama.sa": {
+"name": "MBC+ Drama",
+"file": "logos/MBCPlusDrama.sa.png"
+},
+"MBCPlusPower.ae": {
+"name": "MBC+ Power",
+"file": "logos/MBCPlusPower.ae.png"
+},
+"MBCPlusVariety.ae": {
+"name": "MBC+ Variety",
+"file": "logos/MBCPlusVariety.ae.png"
+},
+"MBCSat.mu": {
+"name": "MBC Sat",
+"file": "logos/MBCSat.mu.png"
+},
+"MBCSportsPlus.kr": {
+"name": "MBC Sports+",
+"file": "logos/MBCSportsPlus.kr.png"
+},
+"MBCTV.in": {
+"name": "MBC TV",
+"file": "logos/MBCTV.in.png"
+},
+"MBCTV.kr": {
+"name": "MBC TV",
+"file": "logos/MBCTV.kr.png"
+},
+"MBCTV.lc": {
+"name": "MBC TV",
+"file": "logos/MBCTV.lc.png"
+},
+"MBCTV.mn": {
+"name": "MBC TV",
+"file": "logos/MBCTV.mn.png"
+},
+"MBCTV.mz": {
+"name": "MBC TV",
+"file": "logos/MBCTV.mz.png"
+},
+"SwarajExpressSMBC.in": {
+"name": "Swaraj Express SMBC",
+"file": "logos/SwarajExpressSMBC.in.png"
+},
+"ESBS.ng": {
+"name": "ESBS",
+"file": "logos/ESBS.ng.png"
+},
+"SBS.au": {
+"name": "SBS",
+"file": "logos/SBS.au.png"
+},
+"SBS.kr": {
+"name": "SBS",
+"file": "logos/SBS.kr.png"
+},
+"SBS.us": {
+"name": "SBS",
+"file": "logos/SBS.us.png"
+},
+"SBS6.nl": {
+"name": "SBS 6",
+"file": "logos/SBS6.nl.png"
+},
+"SBS6Classics.nl": {
+"name": "SBS6 Classics",
+"file": "logos/SBS6Classics.nl.png"
+},
+"SBS9.nl": {
+"name": "SBS 9",
+"file": "logos/SBS9.nl.png"
+},
+"SBSBiz.kr": {
+"name": "SBS Biz",
+"file": "logos/SBSBiz.kr.png"
+},
+"SBSFL.kr": {
+"name": "SBS F!L",
+"file": "logos/SBSFL.kr.png"
+},
+"SBSFood.au": {
+"name": "SBS Food",
+"file": "logos/SBSFood.au.png"
+},
+"SBSGolf.kr": {
+"name": "SBS Golf",
+"file": "logos/SBSGolf.kr.png"
+},
+"SBSM.kr": {
+"name": "SBS M",
+"file": "logos/SBSM.kr.png"
+},
+"SBSNews.kr": {
+"name": "SBS News",
+"file": "logos/SBSNews.kr.png"
+},
+"SBSPlus.kr": {
+"name": "SBS Plus",
+"file": "logos/SBSPlus.kr.png"
+},
+"SBSSports.kr": {
+"name": "SBS Sports",
+"file": "logos/SBSSports.kr.png"
+},
+"SBSViceland.au": {
+"name": "SBS Viceland",
+"file": "logos/SBSViceland.au.png"
+},
+"SBSWorldMovies.au": {
+"name": "SBS World Movies",
+"file": "logos/SBSWorldMovies.au.png"
+},
+"SBSWorldWatch.au": {
+"name": "SBS WorldWatch",
+"file": "logos/SBSWorldWatch.au.png"
+},
+"SBSfunE.kr": {
+"name": "SBS funE",
+"file": "logos/SBSfunE.kr.png"
+},
+"CEBSTV.cd": {
+"name": "CEBS TV",
+"file": "logos/CEBSTV.cd.png"
+},
+"EBS.kr": {
+"name": "EBS",
+"file": "logos/EBS.kr.png"
+},
+"EBS.us": {
+"name": "EBS",
+"file": "logos/EBS.us.png"
+},
+"EBS1TV.kr": {
+"name": "EBS 1TV",
+"file": "logos/EBS1TV.kr.png"
+},
+"EBS2TV.kr": {
+"name": "EBS 2TV",
+"file": "logos/EBS2TV.kr.png"
+},
+"EBSAmerica.us": {
+"name": "EBS America",
+"file": "logos/EBSAmerica.us.png"
+},
+"EBSCinema.us": {
+"name": "EBS Cinema",
+"file": "logos/EBSCinema.us.png"
+},
+"EBSEnglish.kr": {
+"name": "EBS English",
+"file": "logos/EBSEnglish.kr.png"
+},
+"EBSKids.kr": {
+"name": "EBS Kids",
+"file": "logos/EBSKids.kr.png"
+},
+"EBSLearningPrimarySchool3.kr": {
+"name": "EBS Learning Primary School 3",
+"file": "logos/EBSLearningPrimarySchool3.kr.png"
+},
+"EBSLearningPrimarySchool4.kr": {
+"name": "EBS Learning Primary School 4",
+"file": "logos/EBSLearningPrimarySchool4.kr.png"
+},
+"EBSLearningPrimarySchool5.kr": {
+"name": "EBS Learning Primary School 5",
+"file": "logos/EBSLearningPrimarySchool5.kr.png"
+},
+"EBSLearningPrimarySchool6.kr": {
+"name": "EBS Learning Primary School 6",
+"file": "logos/EBSLearningPrimarySchool6.kr.png"
+},
+"EBSLearningSecondarySchool1.kr": {
+"name": "EBS Learning Secondary School 1",
+"file": "logos/EBSLearningSecondarySchool1.kr.png"
+},
+"EBSLearningSecondarySchool2.kr": {
+"name": "EBS Learning Secondary School 2",
+"file": "logos/EBSLearningSecondarySchool2.kr.png"
+},
+"EBSMusika.us": {
+"name": "EBS Musika",
+"file": "logos/EBSMusika.us.png"
+},
+"EBSPlus1.kr": {
+"name": "EBS Plus 1",
+"file": "logos/EBSPlus1.kr.png"
+},
+"EBSPlus2.kr": {
+"name": "EBS Plus 2",
+"file": "logos/EBSPlus2.kr.png"
+},
+"EbS.be": {
+"name": "EbS",
+"file": "logos/EbS.be.png"
+},
+"EbSPlus.be": {
+"name": "EbS+",
+"file": "logos/EbSPlus.be.png"
+},
+"RadiotecaWebstereo.cl": {
+"name": "Radioteca Webstereo",
+"file": "logos/RadiotecaWebstereo.cl.png"
+},
+"Vitebsk.by": {
+"name": "Vitebsk",
+"file": "logos/Vitebsk.by.png"
+},
+"JTBC.kr": {
+"name": "JTBC",
+"file": "logos/JTBC.kr.png"
+},
+"JTBC2.kr": {
+"name": "JTBC2",
+"file": "logos/JTBC2.kr.png"
+},
+"JTBC4.kr": {
+"name": "JTBC4",
+"file": "logos/JTBC4.kr.png"
+},
+"JTBCGolf.kr": {
+"name": "JTBC Golf",
+"file": "logos/JTBCGolf.kr.png"
+},
+"JTBCGolfSports.kr": {
+"name": "JTBC Golf & Sports",
+"file": "logos/JTBCGolfSports.kr.png"
+},
+"CTVNAKDPlus.in": {
+"name": "CTVN AKD Plus",
+"file": "logos/CTVNAKDPlus.in.png"
+},
+"ETVN.au": {
+"name": "ETVN",
+"file": "logos/ETVN.au.png"
+},
+"ITVN.za": {
+"name": "ITVN",
+"file": "logos/ITVN.za.png"
+},
+"ITVNEurope.pl": {
+"name": "ITVN Europe",
+"file": "logos/ITVNEurope.pl.png"
+},
+"ITVNExtra.pl": {
+"name": "ITVN Extra",
+"file": "logos/ITVNExtra.pl.png"
+},
+"ITVNKinshasa.cd": {
+"name": "ITVN Kinshasa",
+"file": "logos/ITVNKinshasa.cd.png"
+},
+"ITVNUSA.us": {
+"name": "ITVN USA",
+"file": "logos/ITVNUSA.us.png"
+},
+"TVN.cl": {
+"name": "TVN",
+"file": "logos/TVN.cl.png"
+},
+"TVN.do": {
+"name": "TVN",
+"file": "logos/TVN.do.png"
+},
+"TVN.ee": {
+"name": "TVN",
+"file": "logos/TVN.ee.png"
+},
+"TVN.pa": {
+"name": "TVN",
+"file": "logos/TVN.pa.png"
+},
+"TVN.pl": {
+"name": "TVN",
+"file": "logos/TVN.pl.png"
+},
+"TVN14.cr": {
+"name": "TVN 14",
+"file": "logos/TVN14.cr.png"
+},
+"TVN24.do": {
+"name": "TVN24",
+"file": "logos/TVN24.do.png"
+},
+"TVN24.pl": {
+"name": "TVN24",
+"file": "logos/TVN24.pl.png"
+},
+"TVN24BiS.pl": {
+"name": "TVN24 BiS",
+"file": "logos/TVN24BiS.pl.png"
+},
+"TVN3.cl": {
+"name": "TVN3",
+"file": "logos/TVN3.cl.png"
+},
+"TVN7.pl": {
+"name": "TVN 7",
+"file": "logos/TVN7.pl.png"
+},
+"TVNBN.br": {
+"name": "TVNBN",
+"file": "logos/TVNBN.br.png"
+},
+"TVNBrasil.br": {
+"name": "TVN Brasil",
+"file": "logos/TVNBrasil.br.png"
+},
+"TVNBulgaria.bg": {
+"name": "TVN-Bulgaria",
+"file": "logos/TVNBulgaria.bg.png"
+},
+"TVNCCanal14.mx": {
+"name": "TVNC Canal 14",
+"file": "logos/TVNCCanal14.mx.png"
+},
+"TVNCanal.ec": {
+"name": "TVN Canal",
+"file": "logos/TVNCanal.ec.png"
+},
+"TVNET.lv": {
+"name": "TVNET",
+"file": "logos/TVNET.lv.png"
+},
+"TVNET.tr": {
+"name": "TVNET",
+"file": "logos/TVNET.tr.png"
+},
+"TVNFabula.pl": {
+"name": "TVN Fabula",
+"file": "logos/TVNFabula.pl.png"
+},
+"TVNGlobal.co": {
+"name": "TVN Global",
+"file": "logos/TVNGlobal.co.png"
+},
+"TVNNews.in": {
+"name": "TVN News",
+"file": "logos/TVNNews.in.png"
+},
+"TVNStyle.pl": {
+"name": "TVN Style",
+"file": "logos/TVNStyle.pl.png"
+},
+"TVNTurbo.pl": {
+"name": "TVN Turbo",
+"file": "logos/TVNTurbo.pl.png"
+},
+"TVNZ1.nz": {
+"name": "TVNZ 1",
+"file": "logos/TVNZ1.nz.png"
+},
+"TVNZ2.nz": {
+"name": "TVNZ 2",
+"file": "logos/TVNZ2.nz.png"
+},
+"TVNZDUKE.nz": {
+"name": "TVNZ DUKE",
+"file": "logos/TVNZDUKE.nz.png"
+},
+"TVNetLagoCanal3.ec": {
+"name": "TVNet Lago Canal 3",
+"file": "logos/TVNetLagoCanal3.ec.png"
+},
+"TVNorge.no": {
+"name": "TVNorge",
+"file": "logos/TVNorge.no.png"
+},
+"TVNorteOcotal.ni": {
+"name": "TVNorte Ocotal",
+"file": "logos/TVNorteOcotal.ni.png"
+},
+"tvN.kr": {
+"name": "tvN",
+"file": "logos/tvN.kr.png"
+},
+"tvNAsia.hk": {
+"name": "tvN Asia",
+"file": "logos/tvNAsia.hk.png"
+},
+"tvNDrama.kr": {
+"name": "tvN Drama",
+"file": "logos/tvNDrama.kr.png"
+},
+"tvNMoviesAsia.hk": {
+"name": "tvN Movies Asia",
+"file": "logos/tvNMoviesAsia.hk.png"
+},
+"tvNShow.kr": {
+"name": "tvN Show",
+"file": "logos/tvNShow.kr.png"
+},
+"tvNSports.kr": {
+"name": "tvN Sports",
+"file": "logos/tvNSports.kr.png"
+},
+"tvNStory.kr": {
+"name": "tvN Story",
+"file": "logos/tvNStory.kr.png"
+},
+"MBN.kr": {
+"name": "MBN",
+"file": "logos/MBN.kr.png"
+},
+"MBNPlus.kr": {
+"name": "MBN Plus",
+"file": "logos/MBNPlus.kr.png"
+},
+"MBNTV.sv": {
+"name": "MBN TV",
+"file": "logos/MBNTV.sv.png"
+},
+"ChannelA.kr": {
+"name": "Channel A",
+"file": "logos/ChannelA.kr.png"
+},
+"ChannelA1.bd": {
+"name": "Channel A1",
+"file": "logos/ChannelA1.bd.png"
+},
+"ChannelAPlus.kr": {
+"name": "Channel A Plus",
+"file": "logos/ChannelAPlus.kr.png"
+},
+"ChannelAdult.hk": {
+"name": "Channel Adult",
+"file": "logos/ChannelAdult.hk.png"
+},
+"DreamWorksChannelAsia.us": {
+"name": "DreamWorks Channel Asia",
+"file": "logos/DreamWorksChannelAsia.us.png"
+},
+"GolfChannelAlternate.us": {
+"name": "Golf Channel Alternate",
+"file": "logos/GolfChannelAlternate.us.png"
+},
+"GolfChannelAsia.us": {
+"name": "Golf Channel Asia",
+"file": "logos/GolfChannelAsia.us.png"
+},
+"HopeChannelAfrica.za": {
+"name": "Hope Channel Africa",
+"file": "logos/HopeChannelAfrica.za.png"
+},
+"HopeChannelAustralia.au": {
+"name": "Hope Channel Australia",
+"file": "logos/HopeChannelAustralia.au.png"
+},
+"MyChannelAfrica.ao": {
+"name": "My Channel Africa",
+"file": "logos/MyChannelAfrica.ao.png"
+},
+"SmithsonianChannelAsia.us": {
+"name": "Smithsonian Channel Asia",
+"file": "logos/SmithsonianChannelAsia.us.png"
+},
+"SonyChannelAndes.us": {
+"name": "Sony Channel Andes",
+"file": "logos/SonyChannelAndes.us.png"
+},
+"TheFilipinoChannelAsia.us": {
+"name": "The Filipino Channel Asia",
+"file": "logos/TheFilipinoChannelAsia.us.png"
+},
+"TravelChannelAsia.sg": {
+"name": "Travel Channel Asia",
+"file": "logos/TravelChannelAsia.sg.png"
+},
+"UniversalChannelAsia.sg": {
+"name": "Universal Channel Asia",
+"file": "logos/UniversalChannelAsia.sg.png"
+},
+"WWEChannelAfrica.za": {
+"name": "WWE Channel Africa",
+"file": "logos/WWEChannelAfrica.za.png"
+},
+"eNewsChannelAfrica.za": {
+"name": "eNews Channel Africa",
+"file": "logos/eNewsChannelAfrica.za.png"
+},
+"YTN.kr": {
+"name": "YTN",
+"file": "logos/YTN.kr.png"
+},
+"YTN2.kr": {
+"name": "YTN2",
+"file": "logos/YTN2.kr.png"
+},
+"YTNDMB.kr": {
+"name": "YTN DMB",
+"file": "logos/YTNDMB.kr.png"
+},
+"YTNScience.kr": {
+"name": "YTN Science",
+"file": "logos/YTNScience.kr.png"
+},
+"YTNWorld.kr": {
+"name": "YTN World",
+"file": "logos/YTNWorld.kr.png"
+},
+"ArirangRadio.kr": {
+"name": "Arirang Radio",
+"file": "logos/ArirangRadio.kr.png"
+},
+"ArirangTV.kr": {
+"name": "Arirang TV",
+"file": "logos/ArirangTV.kr.png"
+},
+"ArirangUN.kr": {
+"name": "Arirang UN",
+"file": "logos/ArirangUN.kr.png"
+},
+"ArirangWorld.kr": {
+"name": "Arirang World",
+"file": "logos/ArirangWorld.kr.png"
+},
+"BSFuji.jp": {
+"name": "BS Fuji",
+"file": "logos/BSFuji.jp.png"
+},
+"BSFuji4K.jp": {
+"name": "BS Fuji 4K",
+"file": "logos/BSFuji4K.jp.png"
+},
+"FujiTV.jp": {
+"name": "Fuji TV",
+"file": "logos/FujiTV.jp.png"
+},
+"FujiTVNEXT.jp": {
+"name": "Fuji TV NEXT",
+"file": "logos/FujiTVNEXT.jp.png"
+},
+"FujiTVONE.jp": {
+"name": "Fuji TV ONE",
+"file": "logos/FujiTVONE.jp.png"
+},
+"FujiTVTWO.jp": {
+"name": "Fuji TV TWO",
+"file": "logos/FujiTVTWO.jp.png"
+},
+"FujianChildrensChannel.cn": {
+"name": "Fujian Children's Channel",
+"file": "logos/FujianChildrensChannel.cn.png"
+},
+"FujianComprehensiveChannel.cn": {
+"name": "Fujian Comprehensive Channel",
+"file": "logos/FujianComprehensiveChannel.cn.png"
+},
+"FujianCultureSportsChannel.cn": {
+"name": "Fujian Culture & Sports Channel",
+"file": "logos/FujianCultureSportsChannel.cn.png"
+},
+"FujianDramaChannel.cn": {
+"name": "Fujian Drama Channel",
+"file": "logos/FujianDramaChannel.cn.png"
+},
+"FujianEconomicChannel.cn": {
+"name": "Fujian Economic Channel",
+"file": "logos/FujianEconomicChannel.cn.png"
+},
+"FujianNewsChannel.cn": {
+"name": "Fujian News Channel",
+"file": "logos/FujianNewsChannel.cn.png"
+},
+"FujianPublicChannel.cn": {
+"name": "Fujian Public Channel",
+"file": "logos/FujianPublicChannel.cn.png"
+},
+"FujianSoutheastTV.cn": {
+"name": "Fujian Southeast TV",
+"file": "logos/FujianSoutheastTV.cn.png"
+},
+"FujianStraitsTV.cn": {
+"name": "Fujian Straits TV",
+"file": "logos/FujianStraitsTV.cn.png"
+},
+"FujianTravelChannel.cn": {
+"name": "Fujian Travel Channel",
+"file": "logos/FujianTravelChannel.cn.png"
+},
+"TVAsahi.jp": {
+"name": "TV Asahi",
+"file": "logos/TVAsahi.jp.png"
+},
+"TVAsahiChannel1.jp": {
+"name": "TV Asahi Channel 1",
+"file": "logos/TVAsahiChannel1.jp.png"
+},
+"TVAsahiChannel2.jp": {
+"name": "TV Asahi Channel 2",
+"file": "logos/TVAsahiChannel2.jp.png"
+},
+"BSNipponTV.jp": {
+"name": "BS Nippon TV",
+"file": "logos/BSNipponTV.jp.png"
+},
+"BSNipponTV4K.jp": {
+"name": "BS Nippon TV 4K",
+"file": "logos/BSNipponTV4K.jp.png"
+},
+"NipponTV.jp": {
+"name": "Nippon TV",
+"file": "logos/NipponTV.jp.png"
+},
+"NipponTVPlus.jp": {
+"name": "Nippon TV Plus",
+"file": "logos/NipponTVPlus.jp.png"
+},
+"BSTBS.jp": {
+"name": "BS-TBS",
+"file": "logos/BSTBS.jp.png"
+},
+"BSTBS4K.jp": {
+"name": "BS-TBS 4K",
+"file": "logos/BSTBS4K.jp.png"
+},
+"JTBSClassic.in": {
+"name": "JTBS Classic",
+"file": "logos/JTBSClassic.in.png"
+},
+"KTBSTV33.us": {
+"name": "KTBS-TV 3.3",
+"file": "logos/KTBSTV33.us.png"
+},
+"TBS.us": {
+"name": "TBS",
+"file": "logos/TBS.us.png"
+},
+"TBSChannel1.jp": {
+"name": "TBS Channel 1",
+"file": "logos/TBSChannel1.jp.png"
+},
+"TBSChannel2.jp": {
+"name": "TBS Channel 2",
+"file": "logos/TBSChannel2.jp.png"
+},
+"TBSLatinAmerica.us": {
+"name": "TBS Latin America",
+"file": "logos/TBSLatinAmerica.us.png"
+},
+"TBSNewsCS.jp": {
+"name": "TBS News CS",
+"file": "logos/TBSNewsCS.jp.png"
+},
+"TBSNewsDig.jp": {
+"name": "TBS News Dig",
+"file": "logos/TBSNewsDig.jp.png"
+},
+"TBSTV.et": {
+"name": "TBS TV",
+"file": "logos/TBSTV.et.png"
+},
+"TBSTV.jp": {
+"name": "TBS TV",
+"file": "logos/TBSTV.jp.png"
+},
+"TBSTV.kr": {
+"name": "TBS TV",
+"file": "logos/TBSTV.kr.png"
+},
+"TBSTV.ug": {
+"name": "TBS TV",
+"file": "logos/TBSTV.ug.png"
+},
+"BSTVTokyo.jp": {
+"name": "BS TV Tokyo",
+"file": "logos/BSTVTokyo.jp.png"
+},
+"BSTVTokyo4K.jp": {
+"name": "BS TV Tokyo 4K",
+"file": "logos/BSTVTokyo4K.jp.png"
+},
+"FashionTVTokyo.fr": {
+"name": "FashionTV Tokyo",
+"file": "logos/FashionTVTokyo.fr.png"
+},
+"TVTokyo.jp": {
+"name": "TV Tokyo",
+"file": "logos/TVTokyo.jp.png"
+},
+"WOWOW4K.jp": {
+"name": "WOWOW 4K",
+"file": "logos/WOWOW4K.jp.png"
+},
+"WOWOWCinema.jp": {
+"name": "WOWOW Cinema",
+"file": "logos/WOWOWCinema.jp.png"
+},
+"WOWOWLive.jp": {
+"name": "WOWOW Live",
+"file": "logos/WOWOWLive.jp.png"
+},
+"WOWOWPlus.jp": {
+"name": "WOWOW Plus",
+"file": "logos/WOWOWPlus.jp.png"
+},
+"WOWOWPrime.jp": {
+"name": "WOWOW Prime",
+"file": "logos/WOWOWPrime.jp.png"
+},
+"NHKBS.jp": {
+"name": "NHK BS",
+"file": "logos/NHKBS.jp.png"
+},
+"NHKBS1.jp": {
+"name": "NHK BS1",
+"file": "logos/NHKBS1.jp.png"
+},
+"NHKBS8K.jp": {
+"name": "NHK BS8K",
+"file": "logos/NHKBS8K.jp.png"
+},
+"NHKBSP4K.jp": {
+"name": "NHK BSP4K",
+"file": "logos/NHKBSP4K.jp.png"
+},
+"NHKBSPremium.jp": {
+"name": "NHK BS Premium",
+"file": "logos/NHKBSPremium.jp.png"
+},
+"NHKChineseVision.jp": {
+"name": "NHK Chinese Vision",
+"file": "logos/NHKChineseVision.jp.png"
+},
+"NHKEducationalTV.jp": {
+"name": "NHK Educational TV",
+"file": "logos/NHKEducationalTV.jp.png"
+},
+"NHKGeneralTV.jp": {
+"name": "NHK General TV",
+"file": "logos/NHKGeneralTV.jp.png"
+},
+"NHKKishouSaigai.jp": {
+"name": "NHK Kishou-Saigai",
+"file": "logos/NHKKishouSaigai.jp.png"
+},
+"NHKWorldEspanol.jp": {
+"name": "NHK World Espanol",
+"file": "logos/NHKWorldEspanol.jp.png"
+},
+"NHKWorldJapan.jp": {
+"name": "NHK World-Japan",
+"file": "logos/NHKWorldJapan.jp.png"
+},
+"NHKWorldPremium.jp": {
+"name": "NHK World Premium",
+"file": "logos/NHKWorldPremium.jp.png"
+},
+"AstroAEC.my": {
+"name": "Astro AEC",
+"file": "logos/AstroAEC.my.png"
+},
+"AstroAOD311.my": {
+"name": "Astro AOD 311",
+"file": "logos/AstroAOD311.my.png"
+},
+"AstroAOD352.my": {
+"name": "Astro AOD 352",
+"file": "logos/AstroAOD352.my.png"
+},
+"AstroAOD353.my": {
+"name": "Astro AOD 353",
+"file": "logos/AstroAOD353.my.png"
+},
+"AstroAOD354.my": {
+"name": "Astro AOD 354",
+"file": "logos/AstroAOD354.my.png"
+},
+"AstroAOD355.my": {
+"name": "Astro AOD 355",
+"file": "logos/AstroAOD355.my.png"
+},
+"AstroArena.my": {
+"name": "Astro Arena",
+"file": "logos/AstroArena.my.png"
+},
+"AstroArena2.my": {
+"name": "Astro Arena 2",
+"file": "logos/AstroArena2.my.png"
+},
+"AstroAura.my": {
+"name": "Astro Aura",
+"file": "logos/AstroAura.my.png"
+},
+"AstroAwani.my": {
+"name": "Astro Awani",
+"file": "logos/AstroAwani.my.png"
+},
+"AstroBlitarTV.id": {
+"name": "Astro Blitar TV",
+"file": "logos/AstroBlitarTV.id.png"
+},
+"AstroBollyOneHD.my": {
+"name": "Astro BollyOne HD",
+"file": "logos/AstroBollyOneHD.my.png"
+},
+"AstroBoxOfficeTayanganHebat.my": {
+"name": "Astro Box Office Tayangan Hebat",
+"file": "logos/AstroBoxOfficeTayanganHebat.my.png"
+},
+"AstroBoxOfficeThangathirai.my": {
+"name": "Astro Box Office Thangathirai",
+"file": "logos/AstroBoxOfficeThangathirai.my.png"
+},
+"AstroCeria.my": {
+"name": "Astro Ceria",
+"file": "logos/AstroCeria.my.png"
+},
+"AstroCh100.my": {
+"name": "Astro Ch 100",
+"file": "logos/AstroCh100.my.png"
+},
+"AstroCitra.my": {
+"name": "Astro Citra",
+"file": "logos/AstroCitra.my.png"
+},
+"AstroCricket.my": {
+"name": "Astro Cricket",
+"file": "logos/AstroCricket.my.png"
+},
+"AstroFAMTime.my": {
+"name": "Astro FAM Time",
+"file": "logos/AstroFAMTime.my.png"
+},
+"AstroFootball.my": {
+"name": "Astro Football",
+"file": "logos/AstroFootball.my.png"
+},
+"AstroHuaHeeDai.my": {
+"name": "Astro Hua Hee Dai",
+"file": "logos/AstroHuaHeeDai.my.png"
+},
+"AstroNet.ar": {
+"name": "Astro Net",
+"file": "logos/AstroNet.ar.png"
+},
+"AstroOasis.my": {
+"name": "Astro Oasis",
+"file": "logos/AstroOasis.my.png"
+},
+"AstroPremierLeague.my": {
+"name": "Astro Premier League",
+"file": "logos/AstroPremierLeague.my.png"
+},
+"AstroPremierLeague2.my": {
+"name": "Astro Premier League 2",
+"file": "logos/AstroPremierLeague2.my.png"
+},
+"AstroPremierLeague3.my": {
+"name": "Astro Premier League 3",
+"file": "logos/AstroPremierLeague3.my.png"
+},
+"AstroPrima.my": {
+"name": "Astro Prima",
+"file": "logos/AstroPrima.my.png"
+},
+"AstroQJ.my": {
+"name": "Astro QJ",
+"file": "logos/AstroQJ.my.png"
+},
+"AstroRania.my": {
+"name": "Astro Rania",
+"file": "logos/AstroRania.my.png"
+},
+"AstroRia.my": {
+"name": "Astro Ria",
+"file": "logos/AstroRia.my.png"
+},
+"AstroSensasi.sg": {
+"name": "Astro Sensasi",
+"file": "logos/AstroSensasi.sg.png"
+},
+"AstroShow.es": {
+"name": "AstroShow",
+"file": "logos/AstroShow.es.png"
+},
+"AstroShowcase.my": {
+"name": "Astro Showcase",
+"file": "logos/AstroShowcase.my.png"
+},
+"AstroShowtime.my": {
+"name": "Astro Showtime",
+"file": "logos/AstroShowtime.my.png"
+},
+"AstroShuangXing.my": {
+"name": "Astro Shuang Xing",
+"file": "logos/AstroShuangXing.my.png"
+},
+"AstroSuperSport.my": {
+"name": "Astro SuperSport",
+"file": "logos/AstroSuperSport.my.png"
+},
+"AstroSuperSport2.my": {
+"name": "Astro SuperSport 2",
+"file": "logos/AstroSuperSport2.my.png"
+},
+"AstroSuperSport3.my": {
+"name": "Astro SuperSport 3",
+"file": "logos/AstroSuperSport3.my.png"
+},
+"AstroSuperSport4.my": {
+"name": "Astro SuperSport 4",
+"file": "logos/AstroSuperSport4.my.png"
+},
+"AstroSuperSport5.my": {
+"name": "Astro SuperSport 5",
+"file": "logos/AstroSuperSport5.my.png"
+},
+"AstroTV.cl": {
+"name": "Astro TV",
+"file": "logos/AstroTV.cl.png"
+},
+"AstroTV.de": {
+"name": "AstroTV",
+"file": "logos/AstroTV.de.png"
+},
+"AstroTVIQ.my": {
+"name": "Astro TVIQ",
+"file": "logos/AstroTVIQ.my.png"
+},
+"AstroTelevision.zm": {
+"name": "Astro Television",
+"file": "logos/AstroTelevision.zm.png"
+},
+"AstroThangathirai.my": {
+"name": "Astro Thangathirai",
+"file": "logos/AstroThangathirai.my.png"
+},
+"AstroTutorTVPT3.my": {
+"name": "Astro Tutor TV PT3",
+"file": "logos/AstroTutorTVPT3.my.png"
+},
+"AstroTutorTVSPM.my": {
+"name": "Astro Tutor TV SPM",
+"file": "logos/AstroTutorTVSPM.my.png"
+},
+"AstroTutorTVUPSR.my": {
+"name": "Astro Tutor TV UPSR",
+"file": "logos/AstroTutorTVUPSR.my.png"
+},
+"AstroUHD.my": {
+"name": "Astro UHD",
+"file": "logos/AstroUHD.my.png"
+},
+"AstroVellithirai.my": {
+"name": "Astro Vellithirai",
+"file": "logos/AstroVellithirai.my.png"
+},
+"AstroVinmeen.my": {
+"name": "Astro Vinmeen",
+"file": "logos/AstroVinmeen.my.png"
+},
+"AstroWahLaiToi.my": {
+"name": "Astro Wah Lai Toi",
+"file": "logos/AstroWahLaiToi.my.png"
+},
+"AstroWarna.my": {
+"name": "Astro Warna",
+"file": "logos/AstroWarna.my.png"
+},
+"AstroXiaoTaiYang.my": {
+"name": "Astro Xiao Tai Yang",
+"file": "logos/AstroXiaoTaiYang.my.png"
+},
+"AstrocenterTV.fr": {
+"name": "Astrocenter TV",
+"file": "logos/AstrocenterTV.fr.png"
+},
+"AstrosTelevision.pe": {
+"name": "Astros Television",
+"file": "logos/AstrosTelevision.pe.png"
+},
+"Astroscience.in": {
+"name": "Astroscience",
+"file": "logos/Astroscience.in.png"
+},
+"CastroTelevision.cl": {
+"name": "Castro Television",
+"file": "logos/CastroTelevision.cl.png"
+},
+"CineCatastrophebyPlutoTV.de": {
+"name": "Cine Catastrophe by Pluto TV",
+"file": "logos/CineCatastrophebyPlutoTV.de.png"
+},
+"Mojastrolog.rs": {
+"name": "Moj astrolog",
+"file": "logos/Mojastrolog.rs.png"
+},
+"PlutoTVCatastrofes.de": {
+"name": "Pluto TV Catastrofes",
+"file": "logos/PlutoTVCatastrofes.de.png"
+},
+"Suria.sg": {
+"name": "Suria",
+"file": "logos/Suria.sg.png"
+},
+"Vasantham.sg": {
+"name": "Vasantham",
+"file": "logos/Vasantham.sg.png"
+},
+"VasanthamTV.lk": {
+"name": "Vasantham TV",
+"file": "logos/VasanthamTV.lk.png"
+},
+"ABSCBNSportsPlusActionGlobal.ph": {
+"name": "ABS-CBN Sports+Action Global",
+"file": "logos/ABSCBNSportsPlusActionGlobal.ph.png"
+},
+"BagmatiTV.np": {
+"name": "Bagmati TV",
+"file": "logos/BagmatiTV.np.png"
+},
+"GMALifeTV.ph": {
+"name": "GMA Life TV",
+"file": "logos/GMALifeTV.ph.png"
+},
+"GMANewsTV.ph": {
+"name": "GMA News TV",
+"file": "logos/GMANewsTV.ph.png"
+},
+"GMAPinoyTV.ph": {
+"name": "GMA Pinoy TV",
+"file": "logos/GMAPinoyTV.ph.png"
+},
+"GMAPinoyTVAsiaPacific.ph": {
+"name": "GMA Pinoy TV Asia-Pacific",
+"file": "logos/GMAPinoyTVAsiaPacific.ph.png"
+},
+"GMAPinoyTVMiddleEast.ph": {
+"name": "GMA Pinoy TV Middle East",
+"file": "logos/GMAPinoyTVMiddleEast.ph.png"
+},
+"GMAPinoyTVUSACanada.ph": {
+"name": "GMA Pinoy TV USA & Canada",
+"file": "logos/GMAPinoyTVUSACanada.ph.png"
+},
+"GMATV.ph": {
+"name": "GMA TV",
+"file": "logos/GMATV.ph.png"
+},
+"GMATWebTV.tg": {
+"name": "GMAT Web TV",
+"file": "logos/GMATWebTV.tg.png"
+},
+"MTVIgman.ba": {
+"name": "MTV Igman",
+"file": "logos/MTVIgman.ba.png"
+},
+"SigmaTV.cy": {
+"name": "Sigma TV",
+"file": "logos/SigmaTV.cy.png"
+},
+"Strongman.us": {
+"name": "Strongman",
+"file": "logos/Strongman.us.png"
+},
+"StrongmanChampionsLeague.uk": {
+"name": "Strongman Champions League",
+"file": "logos/StrongmanChampionsLeague.uk.png"
+},
+"CanalTV5SomosRegion.co": {
+"name": "Canal TV5 Somos Region",
+"file": "logos/CanalTV5SomosRegion.co.png"
+},
+"HTV5.vn": {
+"name": "HTV5",
+"file": "logos/HTV5.vn.png"
+},
+"IvoireTV5.fr": {
+"name": "Ivoire TV5",
+"file": "logos/IvoireTV5.fr.png"
+},
+"SCTV5.vn": {
+"name": "SCTV5",
+"file": "logos/SCTV5.vn.png"
+},
+"SportTV5.pt": {
+"name": "Sport TV5",
+"file": "logos/SportTV5.pt.png"
+},
+"TV5.dz": {
+"name": "TV5",
+"file": "logos/TV5.dz.png"
+},
+"TV5.fi": {
+"name": "TV5",
+"file": "logos/TV5.fi.png"
+},
+"TV5.mn": {
+"name": "TV5",
+"file": "logos/TV5.mn.png"
+},
+"TV5.pe": {
+"name": "TV5",
+"file": "logos/TV5.pe.png"
+},
+"TV5.ph": {
+"name": "TV5",
+"file": "logos/TV5.ph.png"
+},
+"TV5Artigas.uy": {
+"name": "TV5 Artigas",
+"file": "logos/TV5Artigas.uy.png"
+},
+"TV5Cambodia.kh": {
+"name": "TV5 Cambodia",
+"file": "logos/TV5Cambodia.kh.png"
+},
+"TV5Kannada.in": {
+"name": "TV5 Kannada",
+"file": "logos/TV5Kannada.in.png"
+},
+"TV5Linares.cl": {
+"name": "TV5 Linares",
+"file": "logos/TV5Linares.cl.png"
+},
+"TV5MONDEChefs.fr": {
+"name": "TV5MONDE Chefs",
+"file": "logos/TV5MONDEChefs.fr.png"
+},
+"TV5Monde.fr": {
+"name": "TV5 Monde",
+"file": "logos/TV5Monde.fr.png"
+},
+"TV5MondeAfrica.fr": {
+"name": "TV5Monde Africa",
+"file": "logos/TV5MondeAfrica.fr.png"
+},
+"TV5MondeAsia.fr": {
+"name": "TV5Monde Asia",
+"file": "logos/TV5MondeAsia.fr.png"
+},
+"TV5MondeEurope.fr": {
+"name": "TV5Monde Europe",
+"file": "logos/TV5MondeEurope.fr.png"
+},
+"TV5MondeFranceBelgiumSwitzerlandMonaco.fr": {
+"name": "TV5Monde France Belgium Switzerland Monaco",
+"file": "logos/TV5MondeFranceBelgiumSwitzerlandMonaco.fr.png"
+},
+"TV5MondeInfo.fr": {
+"name": "TV5Monde Info",
+"file": "logos/TV5MondeInfo.fr.png"
+},
+"TV5MondeLatinAmerica.fr": {
+"name": "TV5Monde Latin America",
+"file": "logos/TV5MondeLatinAmerica.fr.png"
+},
+"TV5MondeMaghrebOrient.fr": {
+"name": "TV5Monde Maghreb-Orient",
+"file": "logos/TV5MondeMaghrebOrient.fr.png"
+},
+"TV5MondePacific.fr": {
+"name": "TV5Monde Pacific",
+"file": "logos/TV5MondePacific.fr.png"
+},
+"TV5MondeStyle.fr": {
+"name": "TV5Monde Style",
+"file": "logos/TV5MondeStyle.fr.png"
+},
+"TV5MondeUSA.fr": {
+"name": "TV5 Monde USA",
+"file": "logos/TV5MondeUSA.fr.png"
+},
+"TV5Monteria.co": {
+"name": "TV5 Monteria",
+"file": "logos/TV5Monteria.co.png"
+},
+"TV5News.in": {
+"name": "TV5 News",
+"file": "logos/TV5News.in.png"
+},
+"TV5QuebecCanada.ca": {
+"name": "TV5 Quebec Canada",
+"file": "logos/TV5QuebecCanada.ca.png"
+},
+"TV5Samoa.ws": {
+"name": "TV5 Samoa",
+"file": "logos/TV5Samoa.ws.png"
+},
+"TV5TuCanal.mx": {
+"name": "TV5 Tu Canal",
+"file": "logos/TV5TuCanal.mx.png"
+},
+"VTV5.vn": {
+"name": "VTV5",
+"file": "logos/VTV5.vn.png"
+},
+"APTV.mq": {
+"name": "APTV",
+"file": "logos/APTV.mq.png"
+},
+"APTV.us": {
+"name": "APTV",
+"file": "logos/APTV.us.png"
+},
+"AdultIPTVnetAnal.us": {
+"name": "AdultIPTV.net Anal",
+"file": "logos/AdultIPTVnetAnal.us.png"
+},
+"AdultIPTVnetAsian.us": {
+"name": "AdultIPTV.net Asian",
+"file": "logos/AdultIPTVnetAsian.us.png"
+},
+"AdultIPTVnetBigAss.us": {
+"name": "AdultIPTV.net Big Ass",
+"file": "logos/AdultIPTVnetBigAss.us.png"
+},
+"AdultIPTVnetBigDick.us": {
+"name": "AdultIPTV.net Big Dick",
+"file": "logos/AdultIPTVnetBigDick.us.png"
+},
+"AdultIPTVnetBigTits.us": {
+"name": "AdultIPTV.net Big Tits",
+"file": "logos/AdultIPTVnetBigTits.us.png"
+},
+"AdultIPTVnetBlonde.us": {
+"name": "AdultIPTV.net Blonde",
+"file": "logos/AdultIPTVnetBlonde.us.png"
+},
+"AdultIPTVnetBlowjob.us": {
+"name": "AdultIPTV.net Blowjob",
+"file": "logos/AdultIPTVnetBlowjob.us.png"
+},
+"AdultIPTVnetBrunette.us": {
+"name": "AdultIPTV.net Brunette",
+"file": "logos/AdultIPTVnetBrunette.us.png"
+},
+"AdultIPTVnetCompilation.us": {
+"name": "AdultIPTV.net Compilation",
+"file": "logos/AdultIPTVnetCompilation.us.png"
+},
+"AdultIPTVnetCuckold.us": {
+"name": "AdultIPTV.net Cuckold",
+"file": "logos/AdultIPTVnetCuckold.us.png"
+},
+"AdultIPTVnetFetish.us": {
+"name": "AdultIPTV.net Fetish",
+"file": "logos/AdultIPTVnetFetish.us.png"
+},
+"AdultIPTVnetGangbang.us": {
+"name": "AdultIPTV.net Gangbang",
+"file": "logos/AdultIPTVnetGangbang.us.png"
+},
+"AdultIPTVnetGay.us": {
+"name": "AdultIPTV.net Gay",
+"file": "logos/AdultIPTVnetGay.us.png"
+},
+"AdultIPTVnetHardcore.us": {
+"name": "AdultIPTV.net Hardcore",
+"file": "logos/AdultIPTVnetHardcore.us.png"
+},
+"AdultIPTVnetInterracial.us": {
+"name": "AdultIPTV.net Interracial",
+"file": "logos/AdultIPTVnetInterracial.us.png"
+},
+"AdultIPTVnetLatina.us": {
+"name": "AdultIPTV.net Latina",
+"file": "logos/AdultIPTVnetLatina.us.png"
+},
+"AdultIPTVnetLesbian.us": {
+"name": "AdultIPTV.net Lesbian",
+"file": "logos/AdultIPTVnetLesbian.us.png"
+},
+"AdultIPTVnetLiveCams.us": {
+"name": "AdultIPTV.net Live Cams",
+"file": "logos/AdultIPTVnetLiveCams.us.png"
+},
+"AdultIPTVnetMILF.us": {
+"name": "AdultIPTV.net MILF",
+"file": "logos/AdultIPTVnetMILF.us.png"
+},
+"AdultIPTVnetPOV.us": {
+"name": "AdultIPTV.net POV",
+"file": "logos/AdultIPTVnetPOV.us.png"
+},
+"AdultIPTVnetPornstar.us": {
+"name": "AdultIPTV.net Pornstar",
+"file": "logos/AdultIPTVnetPornstar.us.png"
+},
+"AdultIPTVnetRough.us": {
+"name": "AdultIPTV.net Rough",
+"file": "logos/AdultIPTVnetRough.us.png"
+},
+"AdultIPTVnetRussian.us": {
+"name": "AdultIPTV.net Russian",
+"file": "logos/AdultIPTVnetRussian.us.png"
+},
+"AdultIPTVnetTeen.us": {
+"name": "AdultIPTV.net Teen",
+"file": "logos/AdultIPTVnetTeen.us.png"
+},
+"AdultIPTVnetThreesome.us": {
+"name": "AdultIPTV.net Threesome",
+"file": "logos/AdultIPTVnetThreesome.us.png"
+},
+"AdultIPTVnetWoman.us": {
+"name": "AdultIPTV.net Woman",
+"file": "logos/AdultIPTVnetWoman.us.png"
+},
+"BPTV.us": {
+"name": "BPTV",
+"file": "logos/BPTV.us.png"
+},
+"CCPTV.us": {
+"name": "CCPTV",
+"file": "logos/CCPTV.us.png"
+},
+"CPTV10.us": {
+"name": "CPTV-10",
+"file": "logos/CPTV10.us.png"
+},
+"Canal2CPTV.ar": {
+"name": "Canal 2 CPTV",
+"file": "logos/Canal2CPTV.ar.png"
+},
+"CrossingCanalIPTV.ar": {
+"name": "Crossing Canal IPTV",
+"file": "logos/CrossingCanalIPTV.ar.png"
+},
+"EPTVCampinaseregiao.br": {
+"name": "EPTV Campinas e regiao",
+"file": "logos/EPTVCampinaseregiao.br.png"
+},
+"EPTVCentral.br": {
+"name": "EPTV Central",
+"file": "logos/EPTVCentral.br.png"
+},
+"EPTVSuldeMinas.br": {
+"name": "EPTV Sul de Minas",
+"file": "logos/EPTVSuldeMinas.br.png"
+},
+"FPTV.ca": {
+"name": "FPTV",
+"file": "logos/FPTV.ca.png"
+},
+"FPTV.us": {
+"name": "FPTV",
+"file": "logos/FPTV.us.png"
+},
+"HGPTV.gy": {
+"name": "HGPTV",
+"file": "logos/HGPTV.gy.png"
+},
+"HPTVPersian.ca": {
+"name": "HPTV Persian",
+"file": "logos/HPTVPersian.ca.png"
+},
+"HipTV.ng": {
+"name": "HipTV",
+"file": "logos/HipTV.ng.png"
+},
+"IPTV3Plus.cn": {
+"name": "IPTV 3+",
+"file": "logos/IPTV3Plus.cn.png"
+},
+"IPTVPLAYFiction.ru": {
+"name": "IPTVPLAY Fiction",
+"file": "logos/IPTVPLAYFiction.ru.png"
+},
+"IPTVPLAYHorror.ru": {
+"name": "IPTVPLAY Horror",
+"file": "logos/IPTVPLAYHorror.ru.png"
+},
+"IPTVPLAYMemory.ru": {
+"name": "IPTVPLAY Memory",
+"file": "logos/IPTVPLAYMemory.ru.png"
+},
+"IPTVPLAYMultSkazki.ru": {
+"name": "IPTVPLAY MultSkazki",
+"file": "logos/IPTVPLAYMultSkazki.ru.png"
+},
+"IglgroupTv.ar": {
+"name": "IglgroupTv",
+"file": "logos/IglgroupTv.ar.png"
+},
+"KpopTVPlay.br": {
+"name": "KpopTV Play",
+"file": "logos/KpopTVPlay.br.png"
+},
+"LPTV.us": {
+"name": "LPTV",
+"file": "logos/LPTV.us.png"
+},
+"MINEDUIPTV1.pe": {
+"name": "MINEDU IPTV 1",
+"file": "logos/MINEDUIPTV1.pe.png"
+},
+"MINEDUIPTV2.pe": {
+"name": "MINEDU IPTV 2",
+"file": "logos/MINEDUIPTV2.pe.png"
+},
+"MPTV.us": {
+"name": "MPTV",
+"file": "logos/MPTV.us.png"
+},
+"MPTVWeather.us": {
+"name": "MPTV Weather",
+"file": "logos/MPTVWeather.us.png"
+},
+"PPTV.th": {
+"name": "PPTV",
+"file": "logos/PPTV.th.png"
+},
+"PTV.bo": {
+"name": "PTV",
+"file": "logos/PTV.bo.png"
+},
+"PTV.ph": {
+"name": "PTV",
+"file": "logos/PTV.ph.png"
+},
+"PTV.ua": {
+"name": "PTV",
+"file": "logos/PTV.ua.png"
+},
+"PTV4.ph": {
+"name": "PTV 4",
+"file": "logos/PTV4.ph.png"
+},
+"PTV8.tc": {
+"name": "PTV 8",
+"file": "logos/PTV8.tc.png"
+},
+"PTVAlmeria.es": {
+"name": "PTV Almeria",
+"file": "logos/PTVAlmeria.es.png"
+},
+"PTVBolan.pk": {
+"name": "PTV Bolan",
+"file": "logos/PTVBolan.pk.png"
+},
+"PTVCordoba.es": {
+"name": "PTV Cordoba",
+"file": "logos/PTVCordoba.es.png"
+},
+"PTVGOV.us": {
+"name": "PTV GOV",
+"file": "logos/PTVGOV.us.png"
+},
+"PTVGlobal.pk": {
+"name": "PTV Global",
+"file": "logos/PTVGlobal.pk.png"
+},
+"PTVGranada.es": {
+"name": "PTV Granada",
+"file": "logos/PTVGranada.es.png"
+},
+"PTVHome.pk": {
+"name": "PTV Home",
+"file": "logos/PTVHome.pk.png"
+},
+"PTVLinares.es": {
+"name": "PTV Linares",
+"file": "logos/PTVLinares.es.png"
+},
+"PTVMalaga.es": {
+"name": "PTV Malaga",
+"file": "logos/PTVMalaga.es.png"
+},
+"PTVNational.pk": {
+"name": "PTV National",
+"file": "logos/PTVNational.pk.png"
+},
+"PTVNews.pk": {
+"name": "PTV News",
+"file": "logos/PTVNews.pk.png"
+},
+"PTVSevilla.es": {
+"name": "PTV Sevilla",
+"file": "logos/PTVSevilla.es.png"
+},
+"PTVSports.pk": {
+"name": "PTV Sports",
+"file": "logos/PTVSports.pk.png"
+},
+"PTVSportsNetwork.ph": {
+"name": "PTV Sports Network",
+"file": "logos/PTVSportsNetwork.ph.png"
+},
+"PTVVienna.at": {
+"name": "PTV Vienna",
+"file": "logos/PTVVienna.at.png"
+},
+"PTVWorld.pk": {
+"name": "PTV World",
+"file": "logos/PTVWorld.pk.png"
+},
+"RFPtv.pt": {
+"name": "RFPtv",
+"file": "logos/RFPtv.pt.png"
+},
+"RPTV.ph": {
+"name": "RPTV",
+"file": "logos/RPTV.ph.png"
+},
+"RedeSPTV.br": {
+"name": "Rede SPTV",
+"file": "logos/RedeSPTV.br.png"
+},
+"SPTV.us": {
+"name": "SPTV",
+"file": "logos/SPTV.us.png"
+},
+"TPTV.us": {
+"name": "TPTV",
+"file": "logos/TPTV.us.png"
+},
+"USMPTV.pe": {
+"name": "USMPTV",
+"file": "logos/USMPTV.pe.png"
+},
+"WPTV.us": {
+"name": "WPTV",
+"file": "logos/WPTV.us.png"
+},
+"XPTV1.es": {
+"name": "XPTV1",
+"file": "logos/XPTV1.es.png"
+},
+"XPTV2.es": {
+"name": "XPTV2",
+"file": "logos/XPTV2.es.png"
+},
+"XPTVUS.es": {
+"name": "XPTV US",
+"file": "logos/XPTVUS.es.png"
+},
+"YuppTVVeda.in": {
+"name": "YuppTV Veda",
+"file": "logos/YuppTVVeda.in.png"
+},
+"30AGeorgiaHollywoodReview.us": {
+"name": "30A Georgia Hollywood Review",
+"file": "logos/30AGeorgiaHollywoodReview.us.png"
+},
+"CCTVWorldGeography.cn": {
+"name": "CCTV-World Geography",
+"file": "logos/CCTVWorldGeography.cn.png"
+},
+"DungeonTV.us": {
+"name": "Dungeon TV",
+"file": "logos/DungeonTV.us.png"
+},
+"DungeonsDragonsAdventures.us": {
+"name": "Dungeons & Dragons Adventures",
+"file": "logos/DungeonsDragonsAdventures.us.png"
+},
+"EuronewsGeorgia.ge": {
+"name": "Euronews Georgia",
+"file": "logos/EuronewsGeorgia.ge.png"
+},
+"FanDuelSportsNetworkSouthGeorgia.us": {
+"name": "FanDuel Sports Network South Georgia",
+"file": "logos/FanDuelSportsNetworkSouthGeorgia.us.png"
+},
+"FanDuelSportsNetworkSoutheastGeorgia.us": {
+"name": "FanDuel Sports Network Southeast Georgia",
+"file": "logos/FanDuelSportsNetworkSoutheastGeorgia.us.png"
+},
+"GEOTelevision.de": {
+"name": "GEO Television",
+"file": "logos/GEOTelevision.de.png"
+},
+"GeoCanada.pk": {
+"name": "Geo Canada",
+"file": "logos/GeoCanada.pk.png"
+},
+"GeoKahani.pk": {
+"name": "Geo Kahani",
+"file": "logos/GeoKahani.pk.png"
+},
+"GeoMiddleEast.pk": {
+"name": "Geo Middle East",
+"file": "logos/GeoMiddleEast.pk.png"
+},
+"GeoNews.pk": {
+"name": "Geo News",
+"file": "logos/GeoNews.pk.png"
+},
+"GeoNewsInternational.pk": {
+"name": "Geo News International",
+"file": "logos/GeoNewsInternational.pk.png"
+},
+"GeoSuper.pk": {
+"name": "Geo Super",
+"file": "logos/GeoSuper.pk.png"
+},
+"GeoTez.pk": {
+"name": "Geo Tez",
+"file": "logos/GeoTez.pk.png"
+},
+"GeoUK.pk": {
+"name": "Geo UK",
+"file": "logos/GeoUK.pk.png"
+},
+"GeoUSA.pk": {
+"name": "Geo USA",
+"file": "logos/GeoUSA.pk.png"
+},
+"GeopolisTV.cd": {
+"name": "Geopolis TV",
+"file": "logos/GeopolisTV.cd.png"
+},
+"GeorDavieTV.tz": {
+"name": "GeorDavie TV",
+"file": "logos/GeorDavieTV.tz.png"
+},
+"GeordieShore.de": {
+"name": "Geordie Shore",
+"file": "logos/GeordieShore.de.png"
+},
+"GeordieShore.se": {
+"name": "Geordie Shore",
+"file": "logos/GeordieShore.se.png"
+},
+"GeorgetownTV.us": {
+"name": "Georgetown TV",
+"file": "logos/GeorgetownTV.us.png"
+},
+"GeorgianTimesTV.ge": {
+"name": "Georgian Times TV",
+"file": "logos/GeorgianTimesTV.ge.png"
+},
+"Geovision.cl": {
+"name": "Geovision",
+"file": "logos/Geovision.cl.png"
+},
+"GorgeousSpaceTV.tw": {
+"name": "Gorgeous Space TV",
+"file": "logos/GorgeousSpaceTV.tw.png"
+},
+"HarPalGeo.pk": {
+"name": "HarPal Geo",
+"file": "logos/HarPalGeo.pk.png"
+},
+"MTVGeordieShore.au": {
+"name": "MTV Geordie Shore",
+"file": "logos/MTVGeordieShore.au.png"
+},
+"MTVGeordieShore.se": {
+"name": "MTV Geordie Shore",
+"file": "logos/MTVGeordieShore.se.png"
+},
+"MTVGeordies.de": {
+"name": "MTV Geordies",
+"file": "logos/MTVGeordies.de.png"
+},
+"MusicBoxGeorgia.ge": {
+"name": "MusicBox Georgia",
+"file": "logos/MusicBoxGeorgia.ge.png"
+},
+"NatGeoKidsAbuDhabi.ae": {
+"name": "Nat Geo Kids Abu Dhabi",
+"file": "logos/NatGeoKidsAbuDhabi.ae.png"
+},
+"NatGeoKidsLatinAmerica.us": {
+"name": "Nat Geo Kids Latin America",
+"file": "logos/NatGeoKidsLatinAmerica.us.png"
+},
+"NatGeoMundo.us": {
+"name": "Nat Geo Mundo",
+"file": "logos/NatGeoMundo.us.png"
+},
+"NatGeoPeople.au": {
+"name": "Nat Geo People",
+"file": "logos/NatGeoPeople.au.png"
+},
+"NatGeoPeople.de": {
+"name": "Nat Geo People",
+"file": "logos/NatGeoPeople.de.png"
+},
+"NatGeoPeople.it": {
+"name": "Nat Geo People",
+"file": "logos/NatGeoPeople.it.png"
+},
+"NatGeoPeople.my": {
+"name": "Nat Geo People",
+"file": "logos/NatGeoPeople.my.png"
+},
+"NatGeoPeople.pl": {
+"name": "Nat Geo People",
+"file": "logos/NatGeoPeople.pl.png"
+},
+"NatGeoPeople.ro": {
+"name": "Nat Geo People",
+"file": "logos/NatGeoPeople.ro.png"
+},
+"NatGeoPeople.tr": {
+"name": "Nat Geo People",
+"file": "logos/NatGeoPeople.tr.png"
+},
+"NationalGeographic.au": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.au.png"
+},
+"NationalGeographic.bg": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.bg.png"
+},
+"NationalGeographic.br": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.br.png"
+},
+"NationalGeographic.ca": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.ca.png"
+},
+"NationalGeographic.cz": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.cz.png"
+},
+"NationalGeographic.de": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.de.png"
+},
+"NationalGeographic.dk": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.dk.png"
+},
+"NationalGeographic.es": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.es.png"
+},
+"NationalGeographic.fi": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.fi.png"
+},
+"NationalGeographic.fr": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.fr.png"
+},
+"NationalGeographic.gr": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.gr.png"
+},
+"NationalGeographic.hk": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.hk.png"
+},
+"NationalGeographic.hr": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.hr.png"
+},
+"NationalGeographic.hu": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.hu.png"
+},
+"NationalGeographic.id": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.id.png"
+},
+"NationalGeographic.il": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.il.png"
+},
+"NationalGeographic.in": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.in.png"
+},
+"NationalGeographic.it": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.it.png"
+},
+"NationalGeographic.jp": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.jp.png"
+},
+"NationalGeographic.kr": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.kr.png"
+},
+"NationalGeographic.mt": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.mt.png"
+},
+"NationalGeographic.mx": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.mx.png"
+},
+"NationalGeographic.my": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.my.png"
+},
+"NationalGeographic.nl": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.nl.png"
+},
+"NationalGeographic.no": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.no.png"
+},
+"NationalGeographic.ph": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.ph.png"
+},
+"NationalGeographic.pl": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.pl.png"
+},
+"NationalGeographic.pt": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.pt.png"
+},
+"NationalGeographic.ro": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.ro.png"
+},
+"NationalGeographic.rs": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.rs.png"
+},
+"NationalGeographic.ru": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.ru.png"
+},
+"NationalGeographic.se": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.se.png"
+},
+"NationalGeographic.sg": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.sg.png"
+},
+"NationalGeographic.si": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.si.png"
+},
+"NationalGeographic.th": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.th.png"
+},
+"NationalGeographic.tr": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.tr.png"
+},
+"NationalGeographic.tw": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.tw.png"
+},
+"NationalGeographic.uk": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.uk.png"
+},
+"NationalGeographic.us": {
+"name": "National Geographic",
+"file": "logos/NationalGeographic.us.png"
+},
+"NationalGeographicAbuDhabi.ae": {
+"name": "National Geographic Abu Dhabi",
+"file": "logos/NationalGeographicAbuDhabi.ae.png"
+},
+"NationalGeographicLatinAmerica.us": {
+"name": "National Geographic Latin America",
+"file": "logos/NationalGeographicLatinAmerica.us.png"
+},
+"NationalGeographicMiddleEast.uk": {
+"name": "National Geographic Middle East",
+"file": "logos/NationalGeographicMiddleEast.uk.png"
+},
+"NationalGeographicSouthAfrica.za": {
+"name": "National Geographic South Africa",
+"file": "logos/NationalGeographicSouthAfrica.za.png"
+},
+"NationalGeographicWild.au": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.au.png"
+},
+"NationalGeographicWild.bg": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.bg.png"
+},
+"NationalGeographicWild.br": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.br.png"
+},
+"NationalGeographicWild.ca": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.ca.png"
+},
+"NationalGeographicWild.cz": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.cz.png"
+},
+"NationalGeographicWild.de": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.de.png"
+},
+"NationalGeographicWild.dk": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.dk.png"
+},
+"NationalGeographicWild.es": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.es.png"
+},
+"NationalGeographicWild.fi": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.fi.png"
+},
+"NationalGeographicWild.fr": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.fr.png"
+},
+"NationalGeographicWild.gr": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.gr.png"
+},
+"NationalGeographicWild.hk": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.hk.png"
+},
+"NationalGeographicWild.hr": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.hr.png"
+},
+"NationalGeographicWild.hu": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.hu.png"
+},
+"NationalGeographicWild.id": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.id.png"
+},
+"NationalGeographicWild.il": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.il.png"
+},
+"NationalGeographicWild.in": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.in.png"
+},
+"NationalGeographicWild.it": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.it.png"
+},
+"NationalGeographicWild.jp": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.jp.png"
+},
+"NationalGeographicWild.kr": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.kr.png"
+},
+"NationalGeographicWild.mt": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.mt.png"
+},
+"NationalGeographicWild.my": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.my.png"
+},
+"NationalGeographicWild.nl": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.nl.png"
+},
+"NationalGeographicWild.no": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.no.png"
+},
+"NationalGeographicWild.pl": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.pl.png"
+},
+"NationalGeographicWild.pt": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.pt.png"
+},
+"NationalGeographicWild.ro": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.ro.png"
+},
+"NationalGeographicWild.rs": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.rs.png"
+},
+"NationalGeographicWild.ru": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.ru.png"
+},
+"NationalGeographicWild.se": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.se.png"
+},
+"NationalGeographicWild.sg": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.sg.png"
+},
+"NationalGeographicWild.si": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.si.png"
+},
+"NationalGeographicWild.th": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.th.png"
+},
+"NationalGeographicWild.tr": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.tr.png"
+},
+"NationalGeographicWild.ua": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.ua.png"
+},
+"NationalGeographicWild.uk": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.uk.png"
+},
+"NationalGeographicWild.us": {
+"name": "National Geographic Wild",
+"file": "logos/NationalGeographicWild.us.png"
+},
+"NationalGeographicWildLatinAmerica.us": {
+"name": "National Geographic Wild Latin America",
+"file": "logos/NationalGeographicWildLatinAmerica.us.png"
+},
+"NationalGeographicWildMiddleEast.uk": {
+"name": "National Geographic Wild Middle East",
+"file": "logos/NationalGeographicWildMiddleEast.uk.png"
+},
+"NationalGeographicWildSouthAfrica.za": {
+"name": "National Geographic Wild South Africa",
+"file": "logos/NationalGeographicWildSouthAfrica.za.png"
+},
+"ParliamentofGeorgia.ge": {
+"name": "Parliament of Georgia",
+"file": "logos/ParliamentofGeorgia.ge.png"
+},
+"SangeorzTV.ro": {
+"name": "Sangeorz TV",
+"file": "logos/SangeorzTV.ro.png"
+},
+"SetantaSportsGeorgia.ge": {
+"name": "Setanta Sports Georgia",
+"file": "logos/SetantaSportsGeorgia.ge.png"
+},
+"SetantaSportsPlusGeorgia.ge": {
+"name": "Setanta Sports+ Georgia",
+"file": "logos/SetantaSportsPlusGeorgia.ge.png"
+},
+"ARYDigital.pk": {
+"name": "ARY Digital",
+"file": "logos/ARYDigital.pk.png"
+},
+"ARYMusik.pk": {
+"name": "ARY Musik",
+"file": "logos/ARYMusik.pk.png"
+},
+"ARYNews.pk": {
+"name": "ARY News",
+"file": "logos/ARYNews.pk.png"
+},
+"ARYQtv.pk": {
+"name": "ARY Qtv",
+"file": "logos/ARYQtv.pk.png"
+},
+"ARYWorld.pk": {
+"name": "ARY World",
+"file": "logos/ARYWorld.pk.png"
+},
+"ARYZauq.pk": {
+"name": "ARY Zauq",
+"file": "logos/ARYZauq.pk.png"
+},
+"ARYZindagi.pk": {
+"name": "ARY Zindagi",
+"file": "logos/ARYZindagi.pk.png"
+},
+"ATNARYDigital.ca": {
+"name": "ATN ARY Digital",
+"file": "logos/ATNARYDigital.ca.png"
+},
+"ATNARYMusik.ca": {
+"name": "ATN ARY Musik",
+"file": "logos/ATNARYMusik.ca.png"
+},
+"ATNARYNews.ca": {
+"name": "ATN ARY News",
+"file": "logos/ATNARYNews.ca.png"
+},
+"ATNARYZauq.ca": {
+"name": "ATN ARY Zauq",
+"file": "logos/ATNARYZauq.ca.png"
+},
+"AaryaaTV.in": {
+"name": "Aaryaa TV",
+"file": "logos/AaryaaTV.in.png"
+},
+"AlJazeeraDocumentary.qa": {
+"name": "Al Jazeera Documentary",
+"file": "logos/AlJazeeraDocumentary.qa.png"
+},
+"AlMajdDocumentary.sa": {
+"name": "Al-Majd Documentary",
+"file": "logos/AlMajdDocumentary.sa.png"
+},
+"AlkafeelTheentranceoftheholysanctuary.iq": {
+"name": "Alkafeel: The entrance of the holy sanctuary",
+"file": "logos/AlkafeelTheentranceoftheholysanctuary.iq.png"
+},
+"AmozhgaryTV.iq": {
+"name": "Amozhgary TV",
+"file": "logos/AmozhgaryTV.iq.png"
+},
+"AmudaryoTV.uz": {
+"name": "Amudaryo TV",
+"file": "logos/AmudaryoTV.uz.png"
+},
+"AndyHaryana.in": {
+"name": "Andy Haryana",
+"file": "logos/AndyHaryana.in.png"
+},
+"AryanTVNational.in": {
+"name": "Aryan TV National",
+"file": "logos/AryanTVNational.in.png"
+},
+"AryenTV.se": {
+"name": "Aryen TV",
+"file": "logos/AryenTV.se.png"
+},
+"AsharqDocumentary.sa": {
+"name": "Asharq Documentary",
+"file": "logos/AsharqDocumentary.sa.png"
+},
+"BETBeingMaryJane.us": {
+"name": "BET Being Mary Jane",
+"file": "logos/BETBeingMaryJane.us.png"
+},
+"BRTVWinterOlympicsDocumentaryChannel.cn": {
+"name": "BRTV Winter Olympics Documentary Channel",
+"file": "logos/BRTVWinterOlympicsDocumentaryChannel.cn.png"
+},
+"BaryaTV.af": {
+"name": "Barya TV",
+"file": "logos/BaryaTV.af.png"
+},
+"BilyonaryoNewsChannel.ph": {
+"name": "Bilyonaryo News Channel",
+"file": "logos/BilyonaryoNewsChannel.ph.png"
+},
+"CATSLibraryChannel.us": {
+"name": "CATS Library Channel",
+"file": "logos/CATSLibraryChannel.us.png"
+},
+"CGTNDocumentary.cn": {
+"name": "CGTN Documentary",
+"file": "logos/CGTNDocumentary.cn.png"
+},
+"CGTNDocumentary.tr": {
+"name": "CGTN Documentary",
+"file": "logos/CGTNDocumentary.tr.png"
+},
+"CalvaryFamilyTelevision.mw": {
+"name": "Calvary Family Television",
+"file": "logos/CalvaryFamilyTelevision.mw.png"
+},
+"CalvaryTV.in": {
+"name": "Calvary TV",
+"file": "logos/CalvaryTV.in.png"
+},
+"Ch4TeenDocumentary.kw": {
+"name": "Ch4Teen Documentary",
+"file": "logos/Ch4TeenDocumentary.kw.png"
+},
+"CitraCulinaryTravel.id": {
+"name": "Citra Culinary & Travel",
+"file": "logos/CitraCulinaryTravel.id.png"
+},
+"CityNewsCalgary.ca": {
+"name": "CityNews Calgary",
+"file": "logos/CityNewsCalgary.ca.png"
+},
+"CourtTVLegendaryTrials.us": {
+"name": "Court TV Legendary Trials",
+"file": "logos/CourtTVLegendaryTrials.us.png"
+},
+"DDHaryana.in": {
+"name": "DD Haryana",
+"file": "logos/DDHaryana.in.png"
+},
+"Dexary.uy": {
+"name": "Dexary",
+"file": "logos/Dexary.uy.png"
+},
+"DocumentaryChannel.ca": {
+"name": "Documentary Channel",
+"file": "logos/DocumentaryChannel.ca.png"
+},
+"DocumentaryHumanitiesChannel.cn": {
+"name": "Documentary Humanities Channel",
+"file": "logos/DocumentaryHumanitiesChannel.cn.png"
+},
+"DocumentaryPlus.us": {
+"name": "Documentary+",
+"file": "logos/DocumentaryPlus.us.png"
+},
+"FebruaryChannel.ly": {
+"name": "February Channel",
+"file": "logos/FebruaryChannel.ly.png"
+},
+"GoldenEagleDocumentary.cn": {
+"name": "Golden Eagle Documentary",
+"file": "logos/GoldenEagleDocumentary.cn.png"
+},
+"GuyanaLearningChannelElementary.gy": {
+"name": "Guyana Learning Channel Elementary",
+"file": "logos/GuyanaLearningChannelElementary.gy.png"
+},
+"HaryanaBeats.in": {
+"name": "Haryana Beats",
+"file": "logos/HaryanaBeats.in.png"
+},
+"HaryanaMusic.in": {
+"name": "Haryana Music",
+"file": "logos/HaryanaMusic.in.png"
+},
+"HaryanviComedy.in": {
+"name": "Haryanvi Comedy",
+"file": "logos/HaryanviComedy.in.png"
+},
+"HaryanviHits.in": {
+"name": "Haryanvi Hits",
+"file": "logos/HaryanviHits.in.png"
+},
+"HaryanviMastiii.in": {
+"name": "Haryanvi Mastiii",
+"file": "logos/HaryanviMastiii.in.png"
+},
+"HaryanviMovies.in": {
+"name": "Haryanvi Movies",
+"file": "logos/HaryanviMovies.in.png"
+},
+"HaryanviMusic.in": {
+"name": "Haryanvi Music",
+"file": "logos/HaryanviMusic.in.png"
+},
+"HaryanviRagni.in": {
+"name": "Haryanvi Ragni",
+"file": "logos/HaryanviRagni.in.png"
+},
+"HathwayHaryanvi.in": {
+"name": "Hathway Haryanvi",
+"file": "logos/HathwayHaryanvi.in.png"
+},
+"HolyMary.lk": {
+"name": "Holy Mary",
+"file": "logos/HolyMary.lk.png"
+},
+"IndiaNewsHaryana.in": {
+"name": "India News Haryana",
+"file": "logos/IndiaNewsHaryana.in.png"
+},
+"IraneAryaeeTV.ir": {
+"name": "Irane Aryaee TV",
+"file": "logos/IraneAryaeeTV.ir.png"
+},
+"KSTVCulinary.ua": {
+"name": "KS TV | Culinary",
+"file": "logos/KSTVCulinary.ua.png"
+},
+"KSTVDocumentary.ua": {
+"name": "KS TV | Documentary",
+"file": "logos/KSTVDocumentary.ua.png"
+},
+"KarbalaDocumentary.iq": {
+"name": "Karbala Documentary",
+"file": "logos/KarbalaDocumentary.iq.png"
+},
+"LibraryChannel.us": {
+"name": "Library Channel",
+"file": "logos/LibraryChannel.us.png"
+},
+"MWDDocumentary.mm": {
+"name": "MWD Documentary",
+"file": "logos/MWDDocumentary.mm.png"
+},
+"MilitaryHistory.us": {
+"name": "Military History",
+"file": "logos/MilitaryHistory.us.png"
+},
+"MusicChoiceContemporaryChristian.us": {
+"name": "Music Choice Contemporary Christian",
+"file": "logos/MusicChoiceContemporaryChristian.us.png"
+},
+"News18PunjabHaryanaHimachal.in": {
+"name": "News18 Punjab/Haryana/Himachal",
+"file": "logos/News18PunjabHaryanaHimachal.in.png"
+},
+"NewsreelDocumentary.cn": {
+"name": "Newsreel Documentary",
+"file": "logos/NewsreelDocumentary.cn.png"
+},
+"OntarioParliamentaryNetwork.ca": {
+"name": "Ontario Parliamentary Network",
+"file": "logos/OntarioParliamentaryNetwork.ca.png"
+},
+"PaciContemporaryChannel.it": {
+"name": "Paci Contemporary Channel",
+"file": "logos/PaciContemporaryChannel.it.png"
+},
+"ParliamentaryTV.tw": {
+"name": "Parliamentary TV",
+"file": "logos/ParliamentaryTV.tw.png"
+},
+"ParyawaranTV.np": {
+"name": "Paryawaran TV",
+"file": "logos/ParyawaranTV.np.png"
+},
+"PlutoTVMilitary.us": {
+"name": "Pluto TV Military",
+"file": "logos/PlutoTVMilitary.us.png"
+},
+"PlutoTVSanctuary.us": {
+"name": "Pluto TV Sanctuary",
+"file": "logos/PlutoTVSanctuary.us.png"
+},
+"PopPrimary.za": {
+"name": "Pop Primary",
+"file": "logos/PopPrimary.za.png"
+},
+"QashqadaryoMTRK.uz": {
+"name": "Qashqadaryo MTRK",
+"file": "logos/QashqadaryoMTRK.uz.png"
+},
+"RTDocumentary.ru": {
+"name": "RT Documentary",
+"file": "logos/RTDocumentary.ru.png"
+},
+"STVHaryanaNews.in": {
+"name": "STV Haryana News",
+"file": "logos/STVHaryanaNews.in.png"
+},
+"Saryarqa.kz": {
+"name": "Saryarqa",
+"file": "logos/Saryarqa.kz.png"
+},
+"SirdaryoMTRK.uz": {
+"name": "Sirdaryo MTRK",
+"file": "logos/SirdaryoMTRK.uz.png"
+},
+"SportsSquadHaryana.in": {
+"name": "Sports Squad Haryana",
+"file": "logos/SportsSquadHaryana.in.png"
+},
+"SurxondaryoMTRK.uz": {
+"name": "Surxondaryo MTRK",
+"file": "logos/SurxondaryoMTRK.uz.png"
+},
+"TelewizjaRegionalnaZary.pl": {
+"name": "Telewizja Regionalna Zary",
+"file": "logos/TelewizjaRegionalnaZary.pl.png"
+},
+"TheParliamentaryChannel.bs": {
+"name": "The Parliamentary Channel",
+"file": "logos/TheParliamentaryChannel.bs.png"
+},
+"TotalTVHaryana.in": {
+"name": "Total TV Haryana",
+"file": "logos/TotalTVHaryana.in.png"
+},
+"VelvetScary.ru": {
+"name": "Velvet. Scary",
+"file": "logos/VelvetScary.ru.png"
+},
+"WarMilitaryNow.us": {
+"name": "War & Military Now",
+"file": "logos/WarMilitaryNow.us.png"
+},
+"YemenDocumentary.ye": {
+"name": "Yemen Documentary",
+"file": "logos/YemenDocumentary.ye.png"
+},
+"YesTVCalgary.ca": {
+"name": "Yes TV Calgary",
+"file": "logos/YesTVCalgary.ca.png"
+},
+"ZeeDelhiNCRHaryana.in": {
+"name": "Zee Delhi NCR Haryana",
+"file": "logos/ZeeDelhiNCRHaryana.in.png"
+},
+"ZeePunjabHaryanaHimachal.in": {
+"name": "Zee Punjab Haryana Himachal",
+"file": "logos/ZeePunjabHaryanaHimachal.in.png"
+},
+"13Humor.cl": {
+"name": "13 Humor",
+"file": "logos/13Humor.cl.png"
+},
+"5Thukhuma.mm": {
+"name": "5 Thukhuma",
+"file": "logos/5Thukhuma.mm.png"
+},
+"5Thukhuma2.mm": {
+"name": "5 Thukhuma 2",
+"file": "logos/5Thukhuma2.mm.png"
+},
+"AccessHumboldt.us": {
+"name": "Access Humboldt",
+"file": "logos/AccessHumboldt.us.png"
+},
+"ChumbakTV.in": {
+"name": "Chumbak TV",
+"file": "logos/ChumbakTV.in.png"
+},
+"DishumTV.in": {
+"name": "Dishum TV",
+"file": "logos/DishumTV.in.png"
+},
+"HumEurope.pk": {
+"name": "Hum Europe",
+"file": "logos/HumEurope.pk.png"
+},
+"HumMENA.pk": {
+"name": "Hum MENA",
+"file": "logos/HumMENA.pk.png"
+},
+"HumNews.pk": {
+"name": "Hum News",
+"file": "logos/HumNews.pk.png"
+},
+"HumSitaray.pk": {
+"name": "Hum Sitaray",
+"file": "logos/HumSitaray.pk.png"
+},
+"HumSitarayWorld.pk": {
+"name": "Hum Sitaray World",
+"file": "logos/HumSitarayWorld.pk.png"
+},
+"HumTV.pk": {
+"name": "Hum TV",
+"file": "logos/HumTV.pk.png"
+},
+"HumWorld.pk": {
+"name": "Hum World",
+"file": "logos/HumWorld.pk.png"
+},
+"HumaBetangTV.id": {
+"name": "Huma Betang TV",
+"file": "logos/HumaBetangTV.id.png"
+},
+"HumanRightsTV.ng": {
+"name": "Human Rights TV",
+"file": "logos/HumanRightsTV.ng.png"
+},
+"HumanaTVPlus.rs": {
+"name": "Humana TV Plus",
+"file": "logos/HumanaTVPlus.rs.png"
+},
+"Humanity.fr": {
+"name": "Humanity",
+"file": "logos/Humanity.fr.png"
+},
+"Humor247.cr": {
+"name": "Humor 24-7",
+"file": "logos/Humor247.cr.png"
+},
+"HumorChannel.co": {
+"name": "Humor Channel",
+"file": "logos/HumorChannel.co.png"
+},
+"HumorMax.ve": {
+"name": "Humor Max",
+"file": "logos/HumorMax.ve.png"
+},
+"HumorMill.us": {
+"name": "Humor Mill",
+"file": "logos/HumorMill.us.png"
+},
+"HumourChannel.il": {
+"name": "Humour Channel",
+"file": "logos/HumourChannel.il.png"
+},
+"HumraazTV.us": {
+"name": "Humraaz TV",
+"file": "logos/HumraazTV.us.png"
+},
+"HumurizaTV.bi": {
+"name": "Humuriza TV",
+"file": "logos/HumurizaTV.bi.png"
+},
+"JonmoBhumiTV.au": {
+"name": "JonmoBhumi TV",
+"file": "logos/JonmoBhumiTV.au.png"
+},
+"KSTVHumorPlus.ua": {
+"name": "KS TV | Humor+",
+"file": "logos/KSTVHumorPlus.ua.png"
+},
+"Keralabhumi.in": {
+"name": "Keralabhumi",
+"file": "logos/Keralabhumi.in.png"
+},
+"MathrubhumiNews.in": {
+"name": "Mathrubhumi News",
+"file": "logos/MathrubhumiNews.in.png"
+},
+"MatribhumiTV.bd": {
+"name": "Matribhumi TV",
+"file": "logos/MatribhumiTV.bd.png"
+},
+"PlutoTVBeingHuman.us": {
+"name": "Pluto TV Being Human",
+"file": "logos/PlutoTVBeingHuman.us.png"
+},
+"PlutoTVHumor.us": {
+"name": "Pluto TV Humor",
+"file": "logos/PlutoTVHumor.us.png"
+},
+"SuwannabhumiChannel.th": {
+"name": "Suwannabhumi Channel",
+"file": "logos/SuwannabhumiChannel.th.png"
+},
+"TIKBohumin.cz": {
+"name": "TIK Bohumin",
+"file": "logos/TIKBohumin.cz.png"
+},
+"WiseHumanTv.ir": {
+"name": "WiseHumanTv",
+"file": "logos/WiseHumanTv.ir.png"
+},
+"AsiaExpressNonStop.ro": {
+"name": "Asia Express NonStop",
+"file": "logos/AsiaExpressNonStop.ro.png"
+},
+"BharatExpress.in": {
+"name": "Bharat Express",
+"file": "logos/BharatExpress.in.png"
+},
+"ExpressEntertainment.pk": {
+"name": "Express Entertainment",
+"file": "logos/ExpressEntertainment.pk.png"
+},
+"ExpressNews.in": {
+"name": "Express News",
+"file": "logos/ExpressNews.in.png"
+},
+"ExpressNews.pk": {
+"name": "Express News",
+"file": "logos/ExpressNews.pk.png"
+},
+"ExpressNewsBharat.in": {
+"name": "Express News Bharat",
+"file": "logos/ExpressNewsBharat.in.png"
+},
+"ExpressenTV.se": {
+"name": "Expressen TV",
+"file": "logos/ExpressenTV.se.png"
+},
+"HitExpressTV.ch": {
+"name": "HitExpress TV",
+"file": "logos/HitExpressTV.ch.png"
+},
+"MelodieExpress.at": {
+"name": "Melodie Express",
+"file": "logos/MelodieExpress.at.png"
+},
+"PuthiyaThalaimuraiExpress.in": {
+"name": "Puthiya Thalaimurai Express",
+"file": "logos/PuthiyaThalaimuraiExpress.in.png"
+},
+"SportExpressenTV.se": {
+"name": "SportExpressen TV",
+"file": "logos/SportExpressenTV.se.png"
+},
+"SuperExpressTV.pl": {
+"name": "Super Express TV",
+"file": "logos/SuperExpressTV.pl.png"
+},
+"nowVideoExpress.hk": {
+"name": "now Video Express",
+"file": "logos/nowVideoExpress.hk.png"
+},
+"MediaOne.in": {
+"name": "Media One",
+"file": "logos/MediaOne.in.png"
+},
+"VirginMediaOne.ie": {
+"name": "Virgin Media One",
+"file": "logos/VirginMediaOne.ie.png"
+},
+"AlJazeera.qa": {
+"name": "Al Jazeera",
+"file": "logos/AlJazeera.qa.png"
+},
+"AlJazeera2.qa": {
+"name": "Al Jazeera 2",
+"file": "logos/AlJazeera2.qa.png"
+},
+"AlJazeeraBalkans.ba": {
+"name": "Al Jazeera Balkans",
+"file": "logos/AlJazeeraBalkans.ba.png"
+},
+"AlJazeeraMubasher.qa": {
+"name": "Al Jazeera Mubasher",
+"file": "logos/AlJazeeraMubasher.qa.png"
+},
+"AlJazeeraMubasher24.qa": {
+"name": "Al Jazeera Mubasher 24",
+"file": "logos/AlJazeeraMubasher24.qa.png"
+},
+"AlJazeeraMubasherBroadcast2.qa": {
+"name": "Al Jazeera Mubasher Broadcast 2",
+"file": "logos/AlJazeeraMubasherBroadcast2.qa.png"
+},
+"LokaleOmroepZeewolde.nl": {
+"name": "Lokale Omroep Zeewolde",
+"file": "logos/LokaleOmroepZeewolde.nl.png"
+},
+"MzeeWaUpakoTV.tz": {
+"name": "Mzee Wa Upako TV",
+"file": "logos/MzeeWaUpakoTV.tz.png"
+},
+"OmroepZeeland.nl": {
+"name": "Omroep Zeeland",
+"file": "logos/OmroepZeeland.nl.png"
+},
+"TehzeebTV.in": {
+"name": "Tehzeeb TV",
+"file": "logos/TehzeebTV.in.png"
+},
+"Zee24Ghanta.in": {
+"name": "Zee 24 Ghanta",
+"file": "logos/Zee24Ghanta.in.png"
+},
+"Zee24Kalak.in": {
+"name": "Zee 24 Kalak",
+"file": "logos/Zee24Kalak.in.png"
+},
+"Zee24Taas.in": {
+"name": "Zee 24 Taas",
+"file": "logos/Zee24Taas.in.png"
+},
+"ZeeAction.in": {
+"name": "Zee Action",
+"file": "logos/ZeeAction.in.png"
+},
+"ZeeAflam.ae": {
+"name": "Zee Aflam",
+"file": "logos/ZeeAflam.ae.png"
+},
+"ZeeAlem.za": {
+"name": "Zee Alem",
+"file": "logos/ZeeAlem.za.png"
+},
+"ZeeAlwan.ae": {
+"name": "Zee Alwan",
+"file": "logos/ZeeAlwan.ae.png"
+},
+"ZeeAnmol.in": {
+"name": "Zee Anmol",
+"file": "logos/ZeeAnmol.in.png"
+},
+"ZeeAnmolCinema.in": {
+"name": "Zee Anmol Cinema",
+"file": "logos/ZeeAnmolCinema.in.png"
+},
+"ZeeBangla.in": {
+"name": "Zee Bangla",
+"file": "logos/ZeeBangla.in.png"
+},
+"ZeeBanglaCinema.in": {
+"name": "Zee Bangla Cinema",
+"file": "logos/ZeeBanglaCinema.in.png"
+},
+"ZeeBanglaSonar.in": {
+"name": "Zee Bangla Sonar",
+"file": "logos/ZeeBanglaSonar.in.png"
+},
+"ZeeBharat.in": {
+"name": "Zee Bharat",
+"file": "logos/ZeeBharat.in.png"
+},
+"ZeeBiharJharkhand.in": {
+"name": "Zee Bihar Jharkhand",
+"file": "logos/ZeeBiharJharkhand.in.png"
+},
+"ZeeBioskop.id": {
+"name": "Zee Bioskop",
+"file": "logos/ZeeBioskop.id.png"
+},
+"ZeeBiskope.in": {
+"name": "Zee Biskope",
+"file": "logos/ZeeBiskope.in.png"
+},
+"ZeeBollymovies.in": {
+"name": "Zee Bollymovies",
+"file": "logos/ZeeBollymovies.in.png"
+},
+"ZeeBollymovies.za": {
+"name": "Zee Bollymovies",
+"file": "logos/ZeeBollymovies.za.png"
+},
+"ZeeBollywood.in": {
+"name": "Zee Bollywood",
+"file": "logos/ZeeBollywood.in.png"
+},
+"ZeeBusiness.in": {
+"name": "Zee Business",
+"file": "logos/ZeeBusiness.in.png"
+},
+"ZeeCafe.in": {
+"name": "Zee Cafe",
+"file": "logos/ZeeCafe.in.png"
+},
+"ZeeChitramandir.in": {
+"name": "Zee Chitramandir",
+"file": "logos/ZeeChitramandir.in.png"
+},
+"ZeeCineClassic.in": {
+"name": "Zee Cine Classic",
+"file": "logos/ZeeCineClassic.in.png"
+},
+"ZeeCinema.in": {
+"name": "Zee Cinema",
+"file": "logos/ZeeCinema.in.png"
+},
+"ZeeCinemalu.in": {
+"name": "Zee Cinemalu",
+"file": "logos/ZeeCinemalu.in.png"
+},
+"ZeeClassic.in": {
+"name": "Zee Classic",
+"file": "logos/ZeeClassic.in.png"
+},
+"ZeeComedyNation.in": {
+"name": "Zee Comedy Nation",
+"file": "logos/ZeeComedyNation.in.png"
+},
+"ZeeDilSe.in": {
+"name": "Zee Dil Se",
+"file": "logos/ZeeDilSe.in.png"
+},
+"ZeeDunia.in": {
+"name": "Zee Dunia",
+"file": "logos/ZeeDunia.in.png"
+},
+"ZeeETCBollywood.in": {
+"name": "Zee ETC Bollywood",
+"file": "logos/ZeeETCBollywood.in.png"
+},
+"ZeeGanga.in": {
+"name": "Zee Ganga",
+"file": "logos/ZeeGanga.in.png"
+},
+"ZeeHorrorNights.in": {
+"name": "Zee Horror Nights",
+"file": "logos/ZeeHorrorNights.in.png"
+},
+"ZeeKannada.in": {
+"name": "Zee Kannada",
+"file": "logos/ZeeKannada.in.png"
+},
+"ZeeKannadaNews.in": {
+"name": "Zee Kannada News",
+"file": "logos/ZeeKannadaNews.in.png"
+},
+"ZeeKeralam.in": {
+"name": "Zee Keralam",
+"file": "logos/ZeeKeralam.in.png"
+},
+"ZeeMadhyaPradeshChhattisgarh.in": {
+"name": "Zee Madhya Pradesh Chhattisgarh",
+"file": "logos/ZeeMadhyaPradeshChhattisgarh.in.png"
+},
+"ZeeMagic.za": {
+"name": "Zee Magic",
+"file": "logos/ZeeMagic.za.png"
+},
+"ZeeMarathi.in": {
+"name": "Zee Marathi",
+"file": "logos/ZeeMarathi.in.png"
+},
+"ZeeNepal4KTV.np": {
+"name": "Zee Nepal 4K TV",
+"file": "logos/ZeeNepal4KTV.np.png"
+},
+"ZeeNews.in": {
+"name": "Zee News",
+"file": "logos/ZeeNews.in.png"
+},
+"ZeeNung.th": {
+"name": "Zee Nung",
+"file": "logos/ZeeNung.th.png"
+},
+"ZeeOne.pl": {
+"name": "Zee One",
+"file": "logos/ZeeOne.pl.png"
+},
+"ZeeOne.uk": {
+"name": "Zee One",
+"file": "logos/ZeeOne.uk.png"
+},
+"ZeeOneAfrica.za": {
+"name": "Zee One Africa",
+"file": "logos/ZeeOneAfrica.za.png"
+},
+"ZeePlex.in": {
+"name": "Zee Plex",
+"file": "logos/ZeePlex.in.png"
+},
+"ZeePower.in": {
+"name": "Zee Power",
+"file": "logos/ZeePower.in.png"
+},
+"ZeePunjabi.in": {
+"name": "Zee Punjabi",
+"file": "logos/ZeePunjabi.in.png"
+},
+"ZeeRajasthan.in": {
+"name": "Zee Rajasthan",
+"file": "logos/ZeeRajasthan.in.png"
+},
+"ZeeSarthak.in": {
+"name": "Zee Sarthak",
+"file": "logos/ZeeSarthak.in.png"
+},
+"ZeeSmile.us": {
+"name": "Zee Smile",
+"file": "logos/ZeeSmile.us.png"
+},
+"ZeeSouthFlix.in": {
+"name": "Zee South Flix",
+"file": "logos/ZeeSouthFlix.in.png"
+},
+"ZeeTV.in": {
+"name": "Zee TV",
+"file": "logos/ZeeTV.in.png"
+},
+"ZeeTV.ru": {
+"name": "Zee TV",
+"file": "logos/ZeeTV.ru.png"
+},
+"ZeeTVAfrica.za": {
+"name": "Zee TV Africa",
+"file": "logos/ZeeTVAfrica.za.png"
+},
+"ZeeTVAsiaPacific.sg": {
+"name": "Zee TV Asia Pacific",
+"file": "logos/ZeeTVAsiaPacific.sg.png"
+},
+"ZeeTVCanada.ca": {
+"name": "Zee TV Canada",
+"file": "logos/ZeeTVCanada.ca.png"
+},
+"ZeeTVMiddleEast.ae": {
+"name": "Zee TV Middle East",
+"file": "logos/ZeeTVMiddleEast.ae.png"
+},
+"ZeeTVUK.uk": {
+"name": "Zee TV UK",
+"file": "logos/ZeeTVUK.uk.png"
+},
+"ZeeTVUSA.us": {
+"name": "Zee TV USA",
+"file": "logos/ZeeTVUSA.us.png"
+},
+"ZeeTalkies.in": {
+"name": "Zee Talkies",
+"file": "logos/ZeeTalkies.in.png"
+},
+"ZeeTamil.in": {
+"name": "Zee Tamil",
+"file": "logos/ZeeTamil.in.png"
+},
+"ZeeTelugu.in": {
+"name": "Zee Telugu",
+"file": "logos/ZeeTelugu.in.png"
+},
+"ZeeTeluguNews.in": {
+"name": "Zee Telugu News",
+"file": "logos/ZeeTeluguNews.in.png"
+},
+"ZeeThirai.in": {
+"name": "Zee Thirai",
+"file": "logos/ZeeThirai.in.png"
+},
+"ZeeUttarPradeshUttarakhand.in": {
+"name": "Zee Uttar Pradesh/Uttarakhand",
+"file": "logos/ZeeUttarPradeshUttarakhand.in.png"
+},
+"ZeeVajwa.in": {
+"name": "Zee Vajwa",
+"file": "logos/ZeeVajwa.in.png"
+},
+"ZeeWorld.za": {
+"name": "Zee World",
+"file": "logos/ZeeWorld.za.png"
+},
+"ZeeYuva.in": {
+"name": "Zee Yuva",
+"file": "logos/ZeeYuva.in.png"
+},
+"ZeeZest.in": {
+"name": "Zee Zest",
+"file": "logos/ZeeZest.in.png"
+},
+"5STAR.uk": {
+"name": "5STAR",
+"file": "logos/5STAR.uk.png"
+},
+"5StarMax.us": {
+"name": "5StarMax",
+"file": "logos/5StarMax.us.png"
+},
+"5Stars.il": {
+"name": "5Stars",
+"file": "logos/5Stars.il.png"
+},
+"7StarsTV.jo": {
+"name": "7 Stars TV",
+"file": "logos/7StarsTV.jo.png"
+},
+"ABStarNews.in": {
+"name": "AB Star News",
+"file": "logos/ABStarNews.in.png"
+},
+"AccionporMovistarPlusPlus.es": {
+"name": "Accion por Movistar Plus+",
+"file": "logos/AccionporMovistarPlusPlus.es.png"
+},
+"AfricaMovieStar.cm": {
+"name": "Africa Movie Star",
+"file": "logos/AfricaMovieStar.cm.png"
+},
+"AntenaStars.ro": {
+"name": "Antena Stars",
+"file": "logos/AntenaStars.ro.png"
+},
+"AzStarTV.ca": {
+"name": "Az Star TV",
+"file": "logos/AzStarTV.ca.png"
+},
+"BCSStarCrossTV.ng": {
+"name": "BCS StarCross TV",
+"file": "logos/BCSStarCrossTV.ng.png"
+},
+"BattlestarGalactica.us": {
+"name": "Battlestar Galactica",
+"file": "logos/BattlestarGalactica.us.png"
+},
+"BlackStarNetwork.us": {
+"name": "Black Star Network",
+"file": "logos/BlackStarNetwork.us.png"
+},
+"BlueStars.ch": {
+"name": "Blue Stars",
+"file": "logos/BlueStars.ch.png"
+},
+"BusinessRockstars.us": {
+"name": "Business Rockstars",
+"file": "logos/BusinessRockstars.us.png"
+},
+"CMoreStars.se": {
+"name": "C More Stars",
+"file": "logos/CMoreStars.se.png"
+},
+"CStar.fr": {
+"name": "C Star",
+"file": "logos/CStar.fr.png"
+},
+"CanadaStarTV.ca": {
+"name": "Canada Star TV",
+"file": "logos/CanadaStarTV.ca.png"
+},
+"Canal2StarTV.bj": {
+"name": "Canal 2 Star TV",
+"file": "logos/Canal2StarTV.bj.png"
+},
+"Canal30StarsTV.mx": {
+"name": "Canal 30 Stars TV",
+"file": "logos/Canal30StarsTV.mx.png"
+},
+"CanalInformativoMovistar.ve": {
+"name": "Canal Informativo Movistar",
+"file": "logos/CanalInformativoMovistar.ve.png"
+},
+"CanalStar.ec": {
+"name": "Canal Star",
+"file": "logos/CanalStar.ec.png"
+},
+"CarsStarsTV.uk": {
+"name": "Cars & Stars TV",
+"file": "logos/CarsStarsTV.uk.png"
+},
+"CineStar1Bulgaria.bg": {
+"name": "CineStar 1 Bulgaria",
+"file": "logos/CineStar1Bulgaria.bg.png"
+},
+"CineStarActionBulgaria.bg": {
+"name": "CineStar Action Bulgaria",
+"file": "logos/CineStarActionBulgaria.bg.png"
+},
+"CineStarTV1.hr": {
+"name": "CineStar TV 1",
+"file": "logos/CineStarTV1.hr.png"
+},
+"CineStarTV1.rs": {
+"name": "CineStar TV 1",
+"file": "logos/CineStarTV1.rs.png"
+},
+"CineStarTV1.si": {
+"name": "CineStar TV 1",
+"file": "logos/CineStarTV1.si.png"
+},
+"CineStarTV2.hr": {
+"name": "CineStar TV 2",
+"file": "logos/CineStarTV2.hr.png"
+},
+"CineStarTV2.rs": {
+"name": "CineStar TV 2",
+"file": "logos/CineStarTV2.rs.png"
+},
+"CineStarTV2.si": {
+"name": "CineStar TV 2",
+"file": "logos/CineStarTV2.si.png"
+},
+"CineStarTVAction.hr": {
+"name": "CineStar TV Action",
+"file": "logos/CineStarTVAction.hr.png"
+},
+"CineStarTVAction.rs": {
+"name": "CineStar TV Action",
+"file": "logos/CineStarTVAction.rs.png"
+},
+"CineStarTVAction.si": {
+"name": "CineStar TV Action",
+"file": "logos/CineStarTVAction.si.png"
+},
+"CineStarTVComedy.hr": {
+"name": "CineStar TV Comedy",
+"file": "logos/CineStarTVComedy.hr.png"
+},
+"CineStarTVComedy.rs": {
+"name": "CineStar TV Comedy",
+"file": "logos/CineStarTVComedy.rs.png"
+},
+"CineStarTVComedy.si": {
+"name": "CineStar TV Comedy",
+"file": "logos/CineStarTVComedy.si.png"
+},
+"CineStarTVFantasy.hr": {
+"name": "CineStar TV Fantasy",
+"file": "logos/CineStarTVFantasy.hr.png"
+},
+"CineStarTVFantasy.rs": {
+"name": "CineStar TV Fantasy",
+"file": "logos/CineStarTVFantasy.rs.png"
+},
+"CineStarTVFantasy.si": {
+"name": "CineStar TV Fantasy",
+"file": "logos/CineStarTVFantasy.si.png"
+},
+"CineStarTVPremiere1.hr": {
+"name": "CineStar TV Premiere 1",
+"file": "logos/CineStarTVPremiere1.hr.png"
+},
+"CineStarTVPremiere1.rs": {
+"name": "CineStar TV Premiere 1",
+"file": "logos/CineStarTVPremiere1.rs.png"
+},
+"CineStarTVPremiere1.si": {
+"name": "CineStar TV Premiere 1",
+"file": "logos/CineStarTVPremiere1.si.png"
+},
+"CineStarTVPremiere2.hr": {
+"name": "CineStar TV Premiere 2",
+"file": "logos/CineStarTVPremiere2.hr.png"
+},
+"CineStarTVPremiere2.rs": {
+"name": "CineStar TV Premiere 2",
+"file": "logos/CineStarTVPremiere2.rs.png"
+},
+"CineStarTVPremiere2.si": {
+"name": "CineStar TV Premiere 2",
+"file": "logos/CineStarTVPremiere2.si.png"
+},
+"CongoStarsTV.cd": {
+"name": "Congo Stars TV",
+"file": "logos/CongoStarsTV.cd.png"
+},
+"CribsMaisonsDeStars.us": {
+"name": "Cribs Maisons De Stars",
+"file": "logos/CribsMaisonsDeStars.us.png"
+},
+"DanceStarTV.us": {
+"name": "DanceStar TV",
+"file": "logos/DanceStarTV.us.png"
+},
+"DaystarHD.us": {
+"name": "Daystar HD",
+"file": "logos/DaystarHD.us.png"
+},
+"DaystarReflections.us": {
+"name": "Daystar Reflections",
+"file": "logos/DaystarReflections.us.png"
+},
+"DaystarTV.us": {
+"name": "Daystar TV",
+"file": "logos/DaystarTV.us.png"
+},
+"DaystarTVCanada.ca": {
+"name": "Daystar TV Canada",
+"file": "logos/DaystarTVCanada.ca.png"
+},
+"DaystarTVEspanol.us": {
+"name": "Daystar TV Espanol",
+"file": "logos/DaystarTVEspanol.us.png"
+},
+"Deportes1porMovistarPlus.es": {
+"name": "Deportes 1 por Movistar+",
+"file": "logos/Deportes1porMovistarPlus.es.png"
+},
+"DreamstarTV.ph": {
+"name": "Dreamstar TV",
+"file": "logos/DreamstarTV.ph.png"
+},
+"EchoStarCommunicationsChannel.us": {
+"name": "EchoStar Communications Channel",
+"file": "logos/EchoStarCommunicationsChannel.us.png"
+},
+"EstarsTV.ng": {
+"name": "Estars TV",
+"file": "logos/EstarsTV.ng.png"
+},
+"Estrenos2porMovistarPlusPlus.es": {
+"name": "Estrenos 2 por Movistar Plus+",
+"file": "logos/Estrenos2porMovistarPlusPlus.es.png"
+},
+"EuroStar.tr": {
+"name": "EuroStar",
+"file": "logos/EuroStar.tr.png"
+},
+"FilmBoxStars.nl": {
+"name": "FilmBox Stars",
+"file": "logos/FilmBoxStars.nl.png"
+},
+"GasyStar.mg": {
+"name": "GasyStar",
+"file": "logos/GasyStar.mg.png"
+},
+"GlobalStarTV.ru": {
+"name": "Global Star TV",
+"file": "logos/GlobalStarTV.ru.png"
+},
+"GoldstarTV.de": {
+"name": "Goldstar TV",
+"file": "logos/GoldstarTV.de.png"
+},
+"Handystar.de": {
+"name": "Handystar",
+"file": "logos/Handystar.de.png"
+},
+"Handystar2.de": {
+"name": "Handystar 2",
+"file": "logos/Handystar2.de.png"
+},
+"HmongStarTV.us": {
+"name": "Hmong Star TV",
+"file": "logos/HmongStarTV.us.png"
+},
+"KStar.kr": {
+"name": "K-Star",
+"file": "logos/KStar.kr.png"
+},
+"LaLiga10porMovistarPlusPlus.es": {
+"name": "LaLiga 10 por Movistar Plus+",
+"file": "logos/LaLiga10porMovistarPlusPlus.es.png"
+},
+"LaLiga1porMovistarPlusPlus.es": {
+"name": "LaLiga 1 por Movistar Plus+",
+"file": "logos/LaLiga1porMovistarPlusPlus.es.png"
+},
+"LaLiga8porMovistarPlusPlus.es": {
+"name": "LaLiga 8 por Movistar Plus+",
+"file": "logos/LaLiga8porMovistarPlusPlus.es.png"
+},
+"LaLiga9porMovistarPlusPlus.es": {
+"name": "LaLiga 9 por Movistar Plus+",
+"file": "logos/LaLiga9porMovistarPlusPlus.es.png"
+},
+"LaoStar.us": {
+"name": "Lao Star",
+"file": "logos/LaoStar.us.png"
+},
+"LaoStarTV.la": {
+"name": "Lao Star TV",
+"file": "logos/LaoStarTV.la.png"
+},
+"LigadeCampeones1porMovistarPlusPlus.es": {
+"name": "Liga de Campeones 1 por Movistar Plus+",
+"file": "logos/LigadeCampeones1porMovistarPlusPlus.es.png"
+},
+"LittleStarsUniverse.us": {
+"name": "Little Stars Universe",
+"file": "logos/LittleStarsUniverse.us.png"
+},
+"LoneStar.us": {
+"name": "Lone Star",
+"file": "logos/LoneStar.us.png"
+},
+"MoreStarTrek.us": {
+"name": "More Star Trek",
+"file": "logos/MoreStarTrek.us.png"
+},
+"MovieStar.bg": {
+"name": "Movie Star",
+"file": "logos/MovieStar.bg.png"
+},
+"MovistarDeportes.pe": {
+"name": "Movistar Deportes",
+"file": "logos/MovistarDeportes.pe.png"
+},
+"MovistarEventos.pe": {
+"name": "Movistar Eventos",
+"file": "logos/MovistarEventos.pe.png"
+},
+"MovistarPlus.pe": {
+"name": "Movistar Plus",
+"file": "logos/MovistarPlus.pe.png"
+},
+"MovistarTV.cl": {
+"name": "Movistar TV",
+"file": "logos/MovistarTV.cl.png"
+},
+"NBSStar.ug": {
+"name": "NBS Star",
+"file": "logos/NBSStar.ug.png"
+},
+"NorthStarSportsEntertainmentNetwork.us": {
+"name": "North Star Sports & Entertainment Network",
+"file": "logos/NorthStarSportsEntertainmentNetwork.us.png"
+},
+"NovaTVStar.pe": {
+"name": "Nova TV Star",
+"file": "logos/NovaTVStar.pe.png"
+},
+"NovasportsStart.gr": {
+"name": "Novasports Start",
+"file": "logos/NovasportsStart.gr.png"
+},
+"OckoStar.cz": {
+"name": "Ocko Star",
+"file": "logos/OckoStar.cz.png"
+},
+"OscarsporMovistarPlus.es": {
+"name": "Oscars por Movistar+",
+"file": "logos/OscarsporMovistarPlus.es.png"
+},
+"POPSTAR.rs": {
+"name": "POP STAR",
+"file": "logos/POPSTAR.rs.png"
+},
+"PlutoTVStarTrek.de": {
+"name": "Pluto TV Star Trek",
+"file": "logos/PlutoTVStarTrek.de.png"
+},
+"PlutoTVStarTrek.se": {
+"name": "Pluto TV Star Trek",
+"file": "logos/PlutoTVStarTrek.se.png"
+},
+"PlutoTVStarTrekAnimation.de": {
+"name": "Pluto TV Star Trek: Animation",
+"file": "logos/PlutoTVStarTrekAnimation.de.png"
+},
+"PlutoTVStarTrekDiscovery.us": {
+"name": "Pluto TV Star Trek: Discovery",
+"file": "logos/PlutoTVStarTrekDiscovery.us.png"
+},
+"PlutoTVTeenStars.us": {
+"name": "Pluto TV Teen Stars",
+"file": "logos/PlutoTVTeenStars.us.png"
+},
+"PopstarTV.us": {
+"name": "Popstar! TV",
+"file": "logos/PopstarTV.us.png"
+},
+"PrimaStar.cz": {
+"name": "Prima Star",
+"file": "logos/PrimaStar.cz.png"
+},
+"RadioTeleSuperStar.ht": {
+"name": "Radio Tele SuperStar",
+"file": "logos/RadioTeleSuperStar.ht.png"
+},
+"RadioTeleUnistar.ht": {
+"name": "Radio-Tele Unistar",
+"file": "logos/RadioTeleUnistar.ht.png"
+},
+"RealitateaStar.ro": {
+"name": "Realitatea Star",
+"file": "logos/RealitateaStar.ro.png"
+},
+"RoyalStarTV.gh": {
+"name": "Royal Star TV",
+"file": "logos/RoyalStarTV.gh.png"
+},
+"STARChannel.fi": {
+"name": "STAR Channel",
+"file": "logos/STARChannel.fi.png"
+},
+"STARChannel.nl": {
+"name": "STAR Channel",
+"file": "logos/STARChannel.nl.png"
+},
+"STARTAir.ru": {
+"name": "START Air",
+"file": "logos/STARTAir.ru.png"
+},
+"STARTV.sl": {
+"name": "STAR TV",
+"file": "logos/STARTV.sl.png"
+},
+"STARTWorld.ru": {
+"name": "START World",
+"file": "logos/STARTWorld.ru.png"
+},
 "A2CNN.al": {
 "name": "A2 CNN",
 "file": "logos/A2CNN.al.png"
@@ -978,342 +4546,6 @@
 "OneTVDiscovery6.kh": {
 "name": "One TV Discovery 6",
 "file": "logos/OneTVDiscovery6.kh.png"
-},
-"PlutoTVStarTrekDiscovery.us": {
-"name": "Pluto TV Star Trek: Discovery",
-"file": "logos/PlutoTVStarTrekDiscovery.us.png"
-},
-"NationalGeographic.au": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.au.png"
-},
-"NationalGeographic.bg": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.bg.png"
-},
-"NationalGeographic.br": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.br.png"
-},
-"NationalGeographic.ca": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.ca.png"
-},
-"NationalGeographic.cz": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.cz.png"
-},
-"NationalGeographic.de": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.de.png"
-},
-"NationalGeographic.dk": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.dk.png"
-},
-"NationalGeographic.es": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.es.png"
-},
-"NationalGeographic.fi": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.fi.png"
-},
-"NationalGeographic.fr": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.fr.png"
-},
-"NationalGeographic.gr": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.gr.png"
-},
-"NationalGeographic.hk": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.hk.png"
-},
-"NationalGeographic.hr": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.hr.png"
-},
-"NationalGeographic.hu": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.hu.png"
-},
-"NationalGeographic.id": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.id.png"
-},
-"NationalGeographic.il": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.il.png"
-},
-"NationalGeographic.in": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.in.png"
-},
-"NationalGeographic.it": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.it.png"
-},
-"NationalGeographic.jp": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.jp.png"
-},
-"NationalGeographic.kr": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.kr.png"
-},
-"NationalGeographic.mt": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.mt.png"
-},
-"NationalGeographic.mx": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.mx.png"
-},
-"NationalGeographic.my": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.my.png"
-},
-"NationalGeographic.nl": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.nl.png"
-},
-"NationalGeographic.no": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.no.png"
-},
-"NationalGeographic.ph": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.ph.png"
-},
-"NationalGeographic.pl": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.pl.png"
-},
-"NationalGeographic.pt": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.pt.png"
-},
-"NationalGeographic.ro": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.ro.png"
-},
-"NationalGeographic.rs": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.rs.png"
-},
-"NationalGeographic.ru": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.ru.png"
-},
-"NationalGeographic.se": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.se.png"
-},
-"NationalGeographic.sg": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.sg.png"
-},
-"NationalGeographic.si": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.si.png"
-},
-"NationalGeographic.th": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.th.png"
-},
-"NationalGeographic.tr": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.tr.png"
-},
-"NationalGeographic.tw": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.tw.png"
-},
-"NationalGeographic.uk": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.uk.png"
-},
-"NationalGeographic.us": {
-"name": "National Geographic",
-"file": "logos/NationalGeographic.us.png"
-},
-"NationalGeographicAbuDhabi.ae": {
-"name": "National Geographic Abu Dhabi",
-"file": "logos/NationalGeographicAbuDhabi.ae.png"
-},
-"NationalGeographicLatinAmerica.us": {
-"name": "National Geographic Latin America",
-"file": "logos/NationalGeographicLatinAmerica.us.png"
-},
-"NationalGeographicMiddleEast.uk": {
-"name": "National Geographic Middle East",
-"file": "logos/NationalGeographicMiddleEast.uk.png"
-},
-"NationalGeographicSouthAfrica.za": {
-"name": "National Geographic South Africa",
-"file": "logos/NationalGeographicSouthAfrica.za.png"
-},
-"NationalGeographicWild.au": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.au.png"
-},
-"NationalGeographicWild.bg": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.bg.png"
-},
-"NationalGeographicWild.br": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.br.png"
-},
-"NationalGeographicWild.ca": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.ca.png"
-},
-"NationalGeographicWild.cz": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.cz.png"
-},
-"NationalGeographicWild.de": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.de.png"
-},
-"NationalGeographicWild.dk": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.dk.png"
-},
-"NationalGeographicWild.es": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.es.png"
-},
-"NationalGeographicWild.fi": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.fi.png"
-},
-"NationalGeographicWild.fr": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.fr.png"
-},
-"NationalGeographicWild.gr": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.gr.png"
-},
-"NationalGeographicWild.hk": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.hk.png"
-},
-"NationalGeographicWild.hr": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.hr.png"
-},
-"NationalGeographicWild.hu": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.hu.png"
-},
-"NationalGeographicWild.id": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.id.png"
-},
-"NationalGeographicWild.il": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.il.png"
-},
-"NationalGeographicWild.in": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.in.png"
-},
-"NationalGeographicWild.it": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.it.png"
-},
-"NationalGeographicWild.jp": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.jp.png"
-},
-"NationalGeographicWild.kr": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.kr.png"
-},
-"NationalGeographicWild.mt": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.mt.png"
-},
-"NationalGeographicWild.my": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.my.png"
-},
-"NationalGeographicWild.nl": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.nl.png"
-},
-"NationalGeographicWild.no": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.no.png"
-},
-"NationalGeographicWild.pl": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.pl.png"
-},
-"NationalGeographicWild.pt": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.pt.png"
-},
-"NationalGeographicWild.ro": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.ro.png"
-},
-"NationalGeographicWild.rs": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.rs.png"
-},
-"NationalGeographicWild.ru": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.ru.png"
-},
-"NationalGeographicWild.se": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.se.png"
-},
-"NationalGeographicWild.sg": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.sg.png"
-},
-"NationalGeographicWild.si": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.si.png"
-},
-"NationalGeographicWild.th": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.th.png"
-},
-"NationalGeographicWild.tr": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.tr.png"
-},
-"NationalGeographicWild.ua": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.ua.png"
-},
-"NationalGeographicWild.uk": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.uk.png"
-},
-"NationalGeographicWild.us": {
-"name": "National Geographic Wild",
-"file": "logos/NationalGeographicWild.us.png"
-},
-"NationalGeographicWildLatinAmerica.us": {
-"name": "National Geographic Wild Latin America",
-"file": "logos/NationalGeographicWildLatinAmerica.us.png"
-},
-"NationalGeographicWildMiddleEast.uk": {
-"name": "National Geographic Wild Middle East",
-"file": "logos/NationalGeographicWildMiddleEast.uk.png"
-},
-"NationalGeographicWildSouthAfrica.za": {
-"name": "National Geographic Wild South Africa",
-"file": "logos/NationalGeographicWildSouthAfrica.za.png"
 },
 "FOX.jp": {
 "name": "FOX",
