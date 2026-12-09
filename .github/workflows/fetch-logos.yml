@@ -12,19 +12,19 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
 
-      - name: 生成候选与下载
+      - name: 生成候选清单
         run: |
           python3 - <<'PY'
-          import json,os,urllib.request
+          import json,urllib.request
           def get(u):
               return json.load(urllib.request.urlopen(u, timeout=180))
           ch=get("https://iptv-org.github.io/api/channels.json")
           lo=get("https://iptv-org.github.io/api/logos.json")
-          BRANDS = ["KBS","MBC","SBS","EBS","JTBC","tvN","MBN","Channel A","YTN","Arirang","Fuji","TV Asahi","Nippon TV","TBS","TV Tokyo","Wowow","NHK","Astro","MediaCorp","Channel NewsAsia","Suria","Vasantham","ABS-CBN","GMA","TV5","PTV","Geo","ARY","Hum","Express","Media One","Zee","Star","Colors","Sony","Doordarshan","TVB","ViuTV","HOY","RTHK","Now TV","Phoenix","TVBS","CTi","SET","Channel 3","Workpoint","GMM25","True4U","One31","PPTV","Thairath","Mono","Rai","Mediaset","TV Azteca","Televisa","Caracol","RCN","Telefe","Canal 13","Mega","SBT","Record","Band","CNN","BBC","HBO","Discovery","National Geographic","FOX","Bloomberg","Sky News","ESPN","MTV","Cartoon Network","Animal Planet","France 24","Al Jazeera","CNBC","Euronews","DW","TRT","CCTV","CGTN"]
+          BRANDS = ["KBS","MBC","SBS","TV Asahi","Fuji TV","TV Tokyo","NTV","NHK","MediaCorp","Channel 5","Channel 8","Channel U","Suria","Vasantham","Astro","ABS-CBN","GMA","TV5","ONE","ViuTV","TVB","now TV","Cable TV","Phoenix","Eastern","CTV","TTV","FTV","PTS","SET","Sanlih","EBC","TVBS","Zee","Star Plus","Colors","Sony","Doordarshan","PTV","Geo","ARY","TRT","Rotana","CNN","BBC","HBO","Discovery","National Geographic","FOX","Bloomberg","Sky News","ESPN","MTV","Cartoon Network","Animal Planet","France 24","Al Jazeera","CNBC","Euronews","Rai","ProSieben","RTL","ZDF","ARD","Globo","Telemundo","Univision","CBS","NBC","ABC","PBS","Comedy Central","Nickelodeon","Disney","History","Travel","Food Network","HGTV","TLC","AMC","Starz","Showtime","Paramount","AXN","NRK","SVT","DR","YLE","TV4","TV2","Nova","HRT","RTS","Pink","BNT","Pro TV","TVR","BTV"]
           have={}
           for l in lo:
               if l["in_use"] and l["format"] in ("PNG","JPG","JPEG"):
@@ -36,52 +36,57 @@ jobs:
               for k,b in enumerate(BRANDS):
                   if b.lower() in nm.lower():
                       pri=k; break
-              if pri is None: continue
+              if pri is None:
+                  continue
               if c["id"] in have:
                   rows.append((pri, c["id"], nm.replace("\t"," "), have[c["id"]]))
           rows.sort()
           seen={}
           for p,i,n,u in rows:
-              if i not in seen: seen[i]=(i,n,u)
-          out=list(seen.values())[:900]
+              if i not in seen:
+                  seen[i]=(i,n,u)
+          out=list(seen.values())[:560]
           with open("src.tsv","w") as f:
-              for i,n,u in out: f.write("%s\t%s\t%s\n" % (i,n,u))
+              for i,n,u in out:
+                  f.write("%s\t%s\t%s\n" % (i,n,u))
           print("candidates", len(out))
-          import subprocess
-          os.makedirs("logos", exist_ok=True)
+          PY
+
+      - name: 下载图片与导出源
+        run: |
+          mkdir -p logos
           ok=0
-          for i,n,u in out:
-              p="logos/%s.png"%i
-              if os.path.exists(p):
-                  ok+=1; continue
-              r=subprocess.run(["curl","-fsSL","-A","Mozilla/5.0","--retry","3","--max-time","25",u,"-o",p])
-              if r.returncode==0 and os.path.exists(p) and os.path.getsize(p)>500:
-                  ok+=1
-              elif os.path.exists(p):
-                  os.remove(p)
-          print("downloaded", ok)
+          while IFS=$'\t' read -r id name url; do
+            f="logos/${id}.png"
+            [ -f "$f" ] && { ok=$((ok+1)); continue; }
+            if curl -fsSL -A "Mozilla/5.0" --retry 3 --retry-delay 2 --max-time 25 "$url" -o "$f"; then
+              s=$(stat -c%s "$f")
+              if [ "$s" -lt 500 ]; then rm -f "$f"; fi
+            fi
+            [ -f "$f" ] && ok=$((ok+1))
+          done < src.tsv
+          echo "downloaded=$ok"
+          python3 - <<'PY'
+          import os,json,urllib.request
           idx={}
-          old={}
-          if os.path.exists("logos/index.json"):
-              try: old=json.load(open("logos/index.json"))
-              except Exception: old={}
-          for i,n,u in out:
+          for l in open("src.tsv"):
+              i,n,u=l.rstrip("\n").split("\t")
               p="logos/%s.png"%i
               if os.path.exists(p) and os.path.getsize(p)>500:
                   idx[i]={"name":n,"file":p}
-          for k,v in old.items():
-              if k not in idx and os.path.exists("logos/%s.png"%k):
-                  idx[k]=v
           json.dump(idx, open("logos/index.json","w"), ensure_ascii=False, indent=0)
           print("index", len(idx))
-          st=get("https://iptv-org.github.io/api/streams.json")
           ids=set(idx.keys())
+          st=json.load(urllib.request.urlopen("https://iptv-org.github.io/api/streams.json", timeout=240))
+          rows=[]
+          for s in st:
+              cid=s.get("channel")
+              if cid in ids and s.get("url"):
+                  rows.append((cid, idx[cid]["name"], s.get("quality") or "", s["url"]))
           with open("logos/streams.tsv","w") as f:
-              for s in st:
-                  cid=s.get("channel")
-                  if cid in ids and s.get("url"):
-                      f.write("%s\t%s\t%s\t%s\n" % (cid, idx[cid]["name"], s.get("quality") or "", s["url"]))
-          print("done")
+              for cid,n,q,u in rows:
+                  f.write("%s\t%s\t%s\t%s\n" % (cid,n,q,u))
+          print("streams", len(rows), "channels", len({r[0] for r in rows}))
           PY
 
       - name: 提交
