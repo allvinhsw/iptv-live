@@ -551,46 +551,27 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226520/index.m3u8
 https://0472.org/hls/cgtnf.m3u8
 https://hlszymgsplive.miguvideo.com:443/envivo_v/2018/SD/cctv/fayu/1000/index.m3u8?msisdn=5284dcbc-9f47-4fd4-8a77-4ac7729783a2&mdspid=&spid=699004&netType=0&sid=2200179324&pid=2028597139&timestamp=20250506200216&Channel_ID=0131_10010001005&ProgramID=609006476&ParentNodeID=-99&assertID=2200179324&client_ip=2409:893d:399e:3f5f:d311:3fb8:32ae:937c&SecurityKey=20250506200216&promotionId=&mvid=2200179324&mcid=500020&playurlVersion=WX-A1-8.4.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgsph5&tid=h5&conFee=0&encrypt=b81f028387f76e0efd9390a27e5f815b&sv=10000&ct=h5
 #EXTINF:-1 group-title="央视频道",CCTV-风云音乐
-http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
 http://173.208.212.130:8181/1080p/fyyy.m3u8
 http://173.208.212.130:8181/720p/fyyy.m3u8
 http://183.11.239.36:808/hls/99/index.m3u8
 http://113.195.172.192:1808/hls/152/index.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqbv/fyyy.m3u8?auth=test20251009
-http://dassby.qqff.top:99/live/%E9%A3%8E%E4%BA%91%E9%9F%B3%E4%B9%90/index.m3u8
-https://live.264788.xyz/channel/fengyunyinyue?streamid=be37d16b874e7ba11dd383d7ecd75752&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-https://live.264788.xyz/channel/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-http://47.97.252.137:8088/daili/fyyy.m3u8?line=0
-http://121.199.48.54/live1/jsbv1.m3u8?id=fyyy&usign=iAC6PpvqWaMuHJ-udIHnjw
 http://121.199.48.54/live1/jsbv2b.m3u8?id=fyyy&usign=iAC6PpvqWaMuHJ-udIHnjw
-http://204.12.221.218:8181/3m1080p/fyyy.m3u8
-https://hls-gateway.vpstv.net/streams/708858.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyyy
 http://107.150.60.122/live/fyyy.m3u8
-http://192.151.150.154/live/fyyy.m3u8
-http://198.204.228.26/live/fyyy.m3u8
-http://207.56.13.146:81/cdnlive/fyyy.m3u8
-http://iptv.666230.xyz/iptv/jsyd.php/G_FENGYUNYY-CQ
-http://120.87.4.25:80/PLTV/88888973/224/3221226627/10000100000000060000000001611773_0.smil/01.m3u8?fmt=ts2hls
 http://120.87.19.109:80/PLTV/88888973/224/3221226627/10000100000000060000000001611773_0.smil/01.m3u8?fmt=ts2hls
-http://330459.xyz:8188/rtp/225.1.2.176:5002
 http://www.qfly9236.cn:8888/rtp/239.253.92.111:8060
 #EXTINF:-1 group-title="央视频道",CGNTV 中文台
 https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 #EXTINF:-1 group-title="央视频道",世界地理
-http://120.76.248.139/live/bfgd/4200000177.m3u8
+http://192.151.150.154/live/sjdl.m3u8
 http://111.61.236.247:9081/hls/62/index.m3u8
 http://dassby.qqff.top:99/live/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86/index.m3u8
 http://173.208.212.130:8181/720p/sjdl.m3u8
-http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
-http://121.199.48.54/live1/jsbv2b.m3u8?id=sjdl&usign=iAC6PpvqWaMuHJ-udIHnjw
-http://121.199.48.54/live1/jsbv1.m3u8?id=sjdl&usign=iAC6PpvqWaMuHJ-udIHnjw
 http://204.12.221.218:8181/3m1080p/sjdl.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sjdl
 http://107.150.60.122/live/sjdl.m3u8
-http://198.204.228.26/live/sjdl.m3u8
-http://192.151.150.154/live/sjdl.m3u8
 http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226947/index.m3u8
 #EXTINF:-1 group-title="央视频道",中华特产
 http://120.76.248.139/live/bfgd/4200000158.m3u8
@@ -605,28 +586,19 @@ http://183.11.239.36:808/hls/21/index.m3u8
 http://173.208.212.130:8181/1080p/gfjs.m3u8
 https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966bdad1e1cdf39a4d37dd776&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-http://47.97.252.137:8088/daili/gfjs.m3u8?line=0
-http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
-http://38.75.136.137:98/gslb/dsdqpub/bqkj.m3u8?auth=testpub
 http://121.199.48.54/live1/jsbv2b.m3u8?id=gfjs&usign=iAC6PpvqWaMuHJ-udIHnjw
 http://121.199.48.54/live1/jsbv1.m3u8?id=gfjs&usign=iAC6PpvqWaMuHJ-udIHnjw
 http://204.12.221.218:8181/3m1080p/gfjs.m3u8
 http://sagrad.org:8181/3m1080p/gfjs.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gfjs
 http://192.151.150.154/live/gfjs.m3u8
-http://107.150.60.122/live/gfjs.m3u8
 http://198.204.228.26/live/gfjs.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bqkj
 http://207.56.13.146:81/cdnlive/gfjs.m3u8
-http://120.87.4.10:80/PLTV/88888973/224/3221226613/10000100000000060000000001611737_0.smil/01.m3u8?fmt=ts2hls
 http://120.87.19.109:80/PLTV/88888973/224/3221226613/10000100000000060000000001611737_0.smil/01.m3u8?fmt=ts2hls
-http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226975/index.m3u8
 http://1.iii666.top:8188/udp/239.69.1.79:10114
 #EXTINF:-1 group-title="央视频道",劲爆体育
-http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
 http://173.208.212.130:8181/720p/jbtyhd.m3u8
+http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
 http://38.75.136.137:98/gslb/dsdqbv/jbtyhd.m3u8?auth=test20251009
-http://38.75.136.137:98/gslb/dsdqpub/jbtyhd.m3u8?auth=testpub
 http://121.199.48.54/live1/jsbv1.m3u8?id=jbtyhd&usign=iAC6PpvqWaMuHJ-udIHnjw
 http://121.199.48.54/live1/jsbv2b.m3u8?id=jbtyhd&usign=iAC6PpvqWaMuHJ-udIHnjw
 http://121.199.48.54/live1/jsbv2b.m3u8?id=jbtyhd&usign=wHmksju9hIEDgIVD22NMEQ
@@ -636,9 +608,7 @@ http://204.12.221.218:8181/3m1080p/jbtyhd.m3u8
 http://198.204.228.26/live/jbtyhd.m3u8
 http://107.150.60.122/live/jbtyhd.m3u8
 http://192.151.150.154/live/jbtyhd.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jbtyhd
 http://t.061899.xyz/tl/tl.php?id=jbty
-http://111.22.153.159:35455/itv/5000000002000029972.m3u8?cdn=bestzb
 http://183.237.95.108:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=0&authid=0
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001326/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 http://8.138.7.223/tv/migu3.php?id=jbty
@@ -646,8 +616,6 @@ http://8.138.7.223/tv/migu.php?id=jbty
 #EXTINF:-1 group-title="央视频道",卫生健康
 http://173.208.212.130:8181/1080p/wsjk.m3u8
 http://173.208.212.130:8181/720p/wsjk.m3u8
-http://47.97.252.137:8088/daili/wsjk.m3u8?line=0
-http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqbv/wsjk.m3u8?auth=test20251009
 http://121.199.48.54/live1/jsbv2b.m3u8?id=wsjk&usign=iAC6PpvqWaMuHJ-udIHnjw
 http://121.199.48.54/live1/jsbv1.m3u8?id=wsjk&usign=iAC6PpvqWaMuHJ-udIHnjw
@@ -657,12 +625,9 @@ http://204.12.221.218:8181/3m1080p/wsjk.m3u8
 http://sagrad.org:8181/3m1080p/wsjk.m3u8
 http://107.150.60.122/live/wsjk.m3u8
 http://192.151.150.154/live/wsjk.m3u8
-http://198.204.228.26/live/wsjk.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=wsjk
 #EXTINF:-1 group-title="央视频道",发现之旅
-https://my9.ltd/tv/migu/?pid=624878970
-http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 http://116.237.170.51:7788/624878970
+https://my9.ltd/tv/migu/?pid=624878970
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_FAXIANZL/G_FAXIANZL.m3u8
 http://124.165.188.116:7788/624878970
 http://xch819.cn:7788/624878970
@@ -678,13 +643,12 @@ https://hlszymgsplive.miguvideo.com:443/wd_r3/cnr/faxianzhilv/1000/index.m3u8?ms
 https://iptv.raind.fun/624878970
 http://107.150.60.122/live/fxzl.m3u8
 http://192.151.150.154/live/fxzl.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fxzl
 http://125.210.152.18:9090/live/FXZL_750.m3u8
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=8Nx7PR&tk=FgM0vQMejxvG
 http://121.29.157.53:7788/624878970
 #EXTINF:-1 group-title="央视频道",四海钓鱼
-http://120.76.248.139/live/bfgd/4200000229.m3u8
 http://107.150.60.122/live/shdy.m3u8
+http://120.76.248.139/live/bfgd/4200000229.m3u8
 http://gslbmgsplive.miguvideo.com/wd_r4/peoplecn/shdiaoyu/1200/index.m3u8?msisdn=bf41d04d08b8c87bffac755883ecb415&mdspid=&spid=600697&netType=0&sid=5910022184&pid=2028597139&timestamp=20261107075102&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=637444975&ParentNodeID=-99&assertID=5910022184&client_ip=39.103.182.111&SecurityKey=20261107075102&promotionId=&mvid=5100132656&mcid=500020&playurlVersion=WX-A1-9.10.1-SNAPSHOT&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7aa8fa5864b11aac7b1b762caeff04f6&ddCalcu=67fav4aa08lffafae5a8c6246b71b11aba7c&sv=10004&ct=android
 http://t.061899.xyz/tl/tl.php?id=shdy
 #EXTINF:-1 group-title="央视频道",天元围棋
