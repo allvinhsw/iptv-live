@@ -1,0 +1,84 @@
+name: fetch-logos
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 生成候选清单
+        run: |
+          python3 - <<'PY'
+          import json,re,urllib.request
+          def get(u):
+              return json.load(urllib.request.urlopen(u, timeout=120))
+          ch=get("https://iptv-org.github.io/api/channels.json")
+          lo=get("https://iptv-org.github.io/api/logos.json")
+          BRANDS = ["CNN","BBC","HBO","Discovery","National Geographic","FOX","Bloomberg","Sky News","ESPN","MTV","Cartoon Network","Animal Planet","NHK","France 24","Al Jazeera","CNBC","Euronews","TV5","Rai","ProSieben","RTL","ZDF","ARD","Globo","Telemundo","Univision","CBS","NBC","ABC","PBS","Comedy Central","Nickelodeon","Disney","History","Travel","Food Network","HGTV","TLC","AMC","Starz","Showtime","Paramount","AXN","KBS","MBC","SBS","TV Asahi","Fuji TV","NTV","Phoenix","TVB","ViuTV","Astro","ABS-CBN","GMA","Zee","Star Plus","Colors","PTV","Geo","TRT","Kanal","Show TV","Rotana","LBC","NRK","SVT","DR","YLE","TV4","TV2","RUV","LRT","Nova","HRT","RTS","Pink","BNT","Antena","Pro TV","TVR","BTV"]
+          have={}
+          for l in lo:
+              if l["in_use"] and l["format"] in ("PNG","JPG","JPEG"):
+                  have.setdefault(l["channel"], l["url"])
+          rows=[]
+          for c in ch:
+              nm=c["name"]
+              if not any(b.lower() in nm.lower() for b in BRANDS):
+                  continue
+              if c["id"] in have:
+                  rows.append((c["id"], nm.replace("\t"," "), have[c["id"]]))
+          seen={}
+          for i,n,u in rows:
+              if i not in seen:
+                  seen[i]=(i,n,u)
+          out=list(seen.values())[:260]
+          with open("src.tsv","w") as f:
+              for i,n,u in out:
+                  f.write("%s\t%s\t%s\n" % (i,n,u))
+          print("candidates", len(out))
+          PY
+
+      - name: 下载图片
+        run: |
+          mkdir -p logos
+          ok=0
+          while IFS=$'\t' read -r id name url; do
+            f="logos/${id}.png"
+            [ -f "$f" ] && { ok=$((ok+1)); continue; }
+            if curl -fsSL -A "Mozilla/5.0" --retry 3 --retry-delay 2 --max-time 25 "$url" -o "$f"; then
+              s=$(stat -c%s "$f")
+              if [ "$s" -lt 500 ]; then rm -f "$f"; fi
+            fi
+            [ -f "$f" ] && ok=$((ok+1))
+          done < src.tsv
+          echo "downloaded=$ok"
+          python3 - <<'PY'
+          import os,json
+          idx={}
+          for l in open("src.tsv"):
+              i,n,u=l.rstrip("\n").split("\t")
+              p="logos/%s.png"%i
+              if os.path.exists(p) and os.path.getsize(p)>500:
+                  idx[i]={"name":n,"file":p}
+          json.dump(idx, open("logos/index.json","w"), ensure_ascii=False, indent=0)
+          print("index", len(idx))
+          PY
+
+      - name: 提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A logos src.tsv
+          if git diff --staged --quiet; then echo "no change"; exit 0; fi
+          git commit -m "fetch-logos $(date -u '+%Y-%m-%d')"
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            echo "retry $i"; git pull --rebase || true; sleep 5
+          done
+          exit 1
