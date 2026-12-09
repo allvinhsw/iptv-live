@@ -2892,7 +2892,7 @@ https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w117
 #EXTINF:-1 tvg-id="456622" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917034310233025_43.jpg" group-title="台湾",大立電視台
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 http://[2409:8087:1:20:20::2a]/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226510/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EIfgL7tTUNqHAIdgvKuwj8A%7E_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNPr9j5nfyiWS_jEXD6m401A%2CEND
-#EXTINF:-1 group-title="香港",HOY TV 77
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/HOY1.png" group-title="香港",HOY TV 77
 https://fast.hidns.vip/163189/hoy
 https://cdn.123.rr.kg/163189/hoy
 https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
@@ -2900,8 +2900,8 @@ https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
 http://r.jdshipin.com/sFw4S
 http://php.jdshipin.com/TVOD/iptv.php?id=hoytv
 http://php.jdshipin.com/TVOD/iptv.php?id=hoytv2
-#EXTINF:-1 group-title="香港",HOY TV 國際財經 76
-#EXTINF:-1 group-title="香港",HOY 資訊台 78
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/HOY1.png" group-title="香港",HOY TV 國際財經 76
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/HOY1.png" group-title="香港",HOY 資訊台 78
 https://cdn5.163189.xyz/163189/hoy78
 https://fast.hidns.vip/163189/hoy78
 http://cdn.163189.xyz/live/hoy/stream.m3u8
@@ -2920,10 +2920,10 @@ http://r.jdshipin.com/Nr5jq
 http://bxtv.3a.ink/api.php?id=tvbp
 http://php.jdshipin.com/TVOD/iptv.php?id=j2
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbp
-#EXTINF:-1 group-title="香港",TVB 娛樂新聞台
+#EXTINF:-1 tvg-id="368323" group-title="香港",TVB 娛樂新聞台
 http://ali.hlspull.yximgs.com/live/6425965d63a08c85ca806bfcc8c75cf4.flv
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
-#EXTINF:-1 group-title="香港",TVB 明珠台
+#EXTINF:-1 tvg-id="368369" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB2.png" group-title="香港",TVB 明珠台
 https://cdn5.163189.xyz/163189/mztvtt
 http://r.jdshipin.com/jUx8K
 http://cdn5.163189.xyz/163189/mztvtt
@@ -2944,7 +2944,7 @@ http://php.jdshipin.com/TVOD/iptv.php?id=mzt
 http://116.199.5.51:8114/hls/Fsv_chan_hls_se_idx=12?Fsv_CMSID=&Fsv_SV_PARAM1=0&Fsv_ShiftEnable=0&Fsv_ShiftTsp=0&Fsv_chan_hls_se_idx=12&Fsv_cid=0&Fsv_ctype=LIVES&Fsv_filetype=1&Fsv_otype=1&Fsv_rate_id=2&FvSeid=1&Pcontent_id=8114.m3u8&Provider_id=0
 http://116.199.5.51:8114/00000000/hls/index.m3u8?Fsv_chan_hls_se_idx=12&Fsv_ctype=LIVES&Fsv_otype=1&FvSeid=1&Pcontent_id=.m3u8&Provider_id=
 http://116.199.5.51:8114/00000000/index.m3u8?Fsv_CMSID=&Fsv_SV_PARAM1=0&Fsv_ShiftEnable=0&Fsv_ShiftTsp=0&Fsv_chan_hls_se_idx=12&Fsv_cid=0&Fsv_ctype=LIVES&Fsv_ctype=LIVES&Fsv_filetype=1&Fsv_otype=1&Fsv_otype=1&Fsv_rate_id=0&FvSeid=5abd1660af1babb4&Pcontent_id=&Provider_id=
-#EXTINF:-1 group-title="香港",TVB 星河
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB6.png" group-title="香港",TVB 星河
 http://tv.cloudcdn.me:80/live.ts?channelId=133059&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 http://tv.cloudcdn.me:80/live.ts?channelId=133057&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476993.m3u8
@@ -2968,8 +2968,7 @@ http://php.jdshipin.com/TVOD/iptv.php?id=xinghe
 https://iptv.707626.xyz/ch/35a8b1635c056f83fcb56fe163a0b487/master.m3u8
 https://cdn6.101.qzz.io/163189/tvbxh
 http://r.jdshipin.com/Voac4
-#EXTINF:-1 group-title="香港",TVB 無綫新聞
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8
+#EXTINF:-1 tvg-id="368359" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB4.png" group-title="香港",TVB 無綫新聞
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 https://cc.123.rr.kg/163189/wxxw
 http://r.jdshipin.com/CkuBd
@@ -2987,7 +2986,8 @@ http://php.jdshipin.com/TVOD/iptv.php?id=wxxwt
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbxw
 http://iptv12k.com:35461/live/8032022060101/452381/1012.m3u8
 http://iptv12k.com:35461/live/test167/12345/1012.m3u8
-#EXTINF:-1 group-title="香港",TVB 翡翠台
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8
+#EXTINF:-1 tvg-id="368366" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png" group-title="香港",TVB 翡翠台
 https://cdn5.163189.xyz/163189/fct2
 http://r.jdshipin.com/62WM7
 http://50.7.38.210:8072/jade_twn/playlist.m3u8
@@ -3009,16 +3009,16 @@ http://php.jdshipin.com/TVOD/iptv.php?id=huali2
 http://cdn6.163189.xyz/163189/fct4k
 http://api.kkitv.itv888.vip:8080/streams/jutaw8wu0j9/index.m3u8
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1
-#EXTINF:-1 group-title="香港",TVB千禧经典
+#EXTINF:-1 tvg-id="368325" group-title="香港",TVB千禧经典
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbc
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbc
 #EXTINF:-1 group-title="香港",TVB生活台
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbsh
-#EXTINF:-1 group-title="香港",TVB经典台
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB8.png" group-title="香港",TVB经典台
 https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 #EXTINF:-1 group-title="香港",TVB财经资讯
 http://e1.vdowowza.vip.hk1.tvb.com/tvblive/smil:mobilehd_financeintl.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="565569" tvg-logo="https://epg.pw/media/images/epg/2026/09/01/20260901042303957414_25" group-title="香港",ViuTV
+#EXTINF:-1 tvg-id="565569" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/viutv.png" group-title="香港",ViuTV
 http://50.7.38.210:8072/viu1_twn/playlist.m3u8
 https://cdn5.163189.xyz/163189/viu
 https://hrtv.118138.xyz/hr/VklVVFY.m3u8
@@ -3037,13 +3037,11 @@ http://cdn10.123.rr.kg/163189/viu6/
 http://iptv12k.com:35461/live/8032022060101/452381/1008.m3u8
 http://iptv12k.com:35461/live/test167/12345/1008.m3u8
 http://50.7.233.114:8278/viu1_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="565570" tvg-logo="https://epg.pw/media/images/epg/2026/09/01/20260901042303957414_25" group-title="香港",ViuTVsix 96
+#EXTINF:-1 tvg-id="565551" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/viutv6.png" group-title="香港",ViuTVsix 96
 http://50.7.38.210:8072/viusix_twn/playlist.m3u8
 #EXTINF:-1 group-title="香港",iHOY 爱历史
 http://111.22.153.159:35455/itv/2000000004000000046.m3u8?cdn=hnbblive
-#EXTINF:-1 group-title="香港",凤凰卫视中文台
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476959.m3u8
-http://183.239.108.37:1698/hls/96/index.m3u8
+#EXTINF:-1 tvg-id="410378" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix1.png" group-title="香港",凤凰卫视中文台
 https://7612-5516-affc-d88b.kylintv.tv/live/pxinhd_iphone.m3u8
 http://api.kkitv.itv888.vip:8080/streams/vny1wblsnch/index.m3u8
 http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
@@ -3068,13 +3066,15 @@ http://cdn6.163189.xyz/163189/fhzw
 http://cdn.163189.xyz/live/fhzw/stream.m3u8
 http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052575.ts
 http://iptv12k.com:35461/live/test167/12345/997.m3u8
-#EXTINF:-1 group-title="香港",凤凰卫视电影台
-http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix4.png" group-title="香港",凤凰卫视电影台
 http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
+http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv
 http://zby.lskk.top/cdnlive.php?mode=play&id=3ea54960d444c5950872b58000eeef4b&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 http://221.7.175.154:85/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 http://iot-mqqt.111yao.cn:8080/live/diyp_fhdy.m3u8
-#EXTINF:-1 tvg-id="410355" tvg-logo="https://epg.pw/media/images/epg/2025/01/29/20250129074347363304_81" group-title="香港",凤凰卫视资讯台
+#EXTINF:-1 tvg-id="410355" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix2.png" group-title="香港",凤凰卫视资讯台
+https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
+http://183.239.108.37:1698/hls/96/index.m3u8
 http://183.236.161.115:8960/live1171.m3u8
 http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 http://31.43.191.125:8080/restream/restream/34641
@@ -3100,10 +3100,8 @@ http://117.169.124.37:6610/ysten-businessmobile/live/fhzixun/1.m3u8
 http://117.169.120.138:8080/live/fhzixun/.m3u8
 http://cdn6.163189.xyz/163189/fhzx
 https://lihi.cc/R9JJ4
-#EXTINF:-1 group-title="香港",凤凰卫视香港台
-https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix3.png" group-title="香港",凤凰卫视香港台
 http://8.138.7.223/tv/fengshows.php?id=fhhk
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476960.m3u8
 https://cc.123.rr.kg/163189/fhhk
 http://cc.123.rr.kg/163189/fhhk
 http://183.239.108.37:1698/hls/97/index.m3u8
@@ -3121,7 +3119,7 @@ http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
 http://223.110.245.136/PLTV/3/224/3221226975/index.m3u8
 http://183.207.249.35/PLTV/3/224/3221226975/index.m3u8
 http://cdn6.163189.xyz/163189/fhhk
-#EXTINF:-1 group-title="香港",星空卫视
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Startv.png" group-title="香港",星空卫视
 https://cdn.iptv8k.top/dl/jrys.php?id=21&time=20240926215313&ip=111.229.253.40
 https://stream1.freetv.fun/xing-kong-wei-shi-12.m3u8
 https://stream1.freetv.fun/xing-kong-wei-shi-4.ctv
@@ -3132,7 +3130,7 @@ http://iot-mqqt.111yao.cn:8080/live/diyp_xingkong.m3u8
 http://218.202.220.2:5000/nn_live.ts?id=STARTV
 http://116.199.5.51:8114/00000000/index.m3u8?Fsv_CMSID=&Fsv_SV_PARAM1=0&Fsv_ShiftEnable=0&Fsv_ShiftTsp=0&Fsv_chan_hls_se_idx=233&Fsv_cid=0&Fsv_ctype=LIVES&Fsv_ctype=LIVES&Fsv_filetype=1&Fsv_otype=1&Fsv_otype=1&Fsv_rate_id=0&FvSeid=5abd1660af1babb4&Pcontent_id=&Provider_id=
 http://wouu.net:9977/rtp/239.93.1.10:2193
-#EXTINF:-1 group-title="香港",港台電視 31
+#EXTINF:-1 tvg-id="368550" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/RTHK31.png" group-title="香港",港台電視 31
 https://cdn5.163189.xyz/163189/rthk31
 https://cdn5.163189.xyz/live/rthk31/stream.m3u8
 https://fast.hidns.vip/163189/rthk31
@@ -3143,20 +3141,20 @@ http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31
 https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
 https://cdn.123.rr.kg/163189/rthk31
 http://php.jdshipin.com/TVOD/iptv.php?id=rthk31
-#EXTINF:-1 group-title="香港",港台電視 32
+#EXTINF:-1 tvg-id="368551" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/RTHK32.png" group-title="香港",港台電視 32
 https://cdn5.163189.xyz/163189/rthk32
 https://cdn5.163189.xyz/live/rthk32/stream.m3u8
 https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
 http://api.kkitv.itv888.vip:8080/streams/emzampd6m1i/index.m3u8
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk32
 http://php.jdshipin.com/TVOD/iptv.php?id=rthk32
-#EXTINF:-1 group-title="香港",港台電視 33
+#EXTINF:-1 tvg-id="574571" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/RTHK33.png" group-title="香港",港台電視 33
 https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
-#EXTINF:-1 group-title="香港",港台電視 34
+#EXTINF:-1 tvg-id="368553" group-title="香港",港台電視 34
 https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
-#EXTINF:-1 group-title="香港",港台電視 35
+#EXTINF:-1 tvg-id="574572" group-title="香港",港台電視 35
 https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
-#EXTINF:-1 group-title="香港",澳亚卫视
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Aoya.png" group-title="澳门",澳亞衛視
 http://cdn9.163189.xyz/live/as/stream.m3u8
 http://116.199.5.51:8114/00000000/index.m3u8?Fsv_CMSID=&Fsv_SV_PARAM1=0&Fsv_ShiftEnable=0&Fsv_ShiftTsp=0&Fsv_chan_hls_se_idx=192&Fsv_cid=0&Fsv_ctype=LIVES&Fsv_ctype=LIVES&Fsv_filetype=1&Fsv_otype=1&Fsv_otype=1&Fsv_rate_id=0&FvSeid=5abd1660af1babb4&Pcontent_id=&Provider_id=
 http://stream.mastvnet.com/MASTV/sd/live.m3u8
@@ -3167,7 +3165,7 @@ http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8
 http://202.69.67.66:443/webcast/bshdlive-mobile/playlist.m3u8
 #EXTINF:-1 group-title="香港",香港-NOW新闻台
 https://cdn.qd.je/163189/now
-#EXTINF:-1 group-title="香港",香港卫视
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/HKS.png" group-title="香港",香港卫视
 https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2.m3u8
 https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
 http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
