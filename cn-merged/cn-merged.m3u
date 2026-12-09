@@ -7962,6 +7962,22 @@ https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1da
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
 https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&sign=83652f1317ad220efe74a7606d9a7f37
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 group-title="亚洲",日本 · TBS NEWS
+http://103.255.250.188:5002/cs11.m3u8?channel=zhongying&gid=cs11&token=guoziyun
+#EXTINF:-1 tvg-id="10788" group-title="亚洲",日本 · ファミリー劇場
+http://103.255.250.188:5002/cs20.m3u8?channel=zhongying&gid=cs20&token=guoziyun
+#EXTINF:-1 tvg-id="10772" group-title="亚洲",日本 · GAORA SPORTS
+http://103.255.250.188:5002/cs17.m3u8?channel=zhongying&gid=cs17&token=guoziyun
+#EXTINF:-1 tvg-id="10720" tvg-logo="https://iptv-pro.github.io/logo/disney.png" group-title="亚洲",日本 · Disney Junior
+http://103.255.250.188:5002/cs23.m3u8?channel=zhongying&gid=cs23&token=guoziyun
+#EXTINF:-1 tvg-id="10698" group-title="亚洲",日本 · タカラヅカ・スカイ・ステージ
+http://103.255.250.188:5002/cs28.m3u8?channel=zhongying&gid=cs28&token=guoziyun
+#EXTINF:-1 group-title="亚洲",日本 · ビンスポ
+http://103.255.250.188:5002/cs27.m3u8?channel=zhongying&gid=cs27&token=guoziyun
+#EXTINF:-1 group-title="亚洲",日本 · Act On
+http://103.255.250.188:5002/cs19.m3u8?channel=zhongying&gid=cs19&token=guoziyun
+#EXTINF:-1 tvg-id="10742" tvg-logo="https://iptv-pro.github.io/logo/animal.png" group-title="亚洲",日本 · Animal Planet
+http://103.255.250.188:5002/cs24.m3u8?channel=zhongying&gid=cs24&token=guoziyun
 #EXTINF:-1 group-title="亚洲",日本 · CGNTV Japan
 https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
 #EXTINF:-1 tvg-logo="https://iptv-pro.github.io/logo/disney.png" group-title="亚洲",日本 · Disney Channel
