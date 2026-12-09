@@ -2242,8 +2242,6 @@ http://4gtv.cnlive.club/channel/58f128b2/index.m3u8?q=1782639885837
 http://iptv12k.com:35461/live/test167/12345/1272.m3u8
 http://iptv12k.com:35461/live/8032022060101/452381/1272.m3u8
 http://50.7.233.114:8278/tvbs/playlist.m3u8
-#EXTINF:-1 group-title="台湾",TVBS Asia
-http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 group-title="台湾",TVBS亚洲
 http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
 http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
@@ -2268,8 +2266,6 @@ http://50.7.233.114:8278/tvbs_n/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&
 http://61.221.215.25:8800/hls/9/index.m3u8
 http://4gtv.cnlive.club/channel/n1ea96b20/index.m3u8?q=1782639885837
 http://50.7.233.114:8278/tvbs_n/playlist.m3u8
-#EXTINF:-1 group-title="台湾",TVBS歡樂
-http://50.7.233.114:8278/tvbshuanle_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=68469d6aac158931d2da4f76b6208105
 #EXTINF:-1 group-title="台湾",TVBS歡樂台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477068.m3u8
 http://xsmt.ccwu.cc/xsmt/smt.php?id=1936
@@ -2325,8 +2321,6 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=2026
 http://live4play.uk/livehttpplay?channel_id=20100
 http://iptv12k.com:35461/live/8032022060101/452381/1287.m3u8
 http://iptv12k.com:35461/live/test167/12345/1287.m3u8
-#EXTINF:-1 group-title="台湾",三立都會台
-http://50.7.233.114:8278/sanlidouhui_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=2c0d60d8f77bb34a41a164142275f92a&st2=1607353323&ss=43c885aa8ccfd39765ccca8fc967ee5f
 #EXTINF:-1 group-title="台湾",东森幼幼台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476246.m3u8
 http://50.7.233.114:8278/yoyo_twn/playlist.m3u8
@@ -2349,8 +2343,6 @@ http://38.64.72.148/hls/modn/list/2016/playlist.m3u8
 #EXTINF:-1 group-title="台湾",东森美洲卫视
 http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
 http://38.64.72.148/hls/modn/list/2015/playlist.m3u8
-#EXTINF:-1 group-title="台湾",东森财经
-http://seb.sason.top/sc/dscjxw_fhd.m3u8
 #EXTINF:-1 group-title="台湾",中視HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476983.m3u8
 http://37.27.111.214:8080/live/7/hls.m3u8
@@ -2362,8 +2354,6 @@ http://iptv12k.com:35461/live/test167/12345/1291.m3u8
 http://iptv12k.com:35461/live/8032022060101/452381/1291.m3u8
 http://50.7.233.114:8278/zhongshihd_twn/playlist.m3u8
 http://50.7.233.114:8278/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e
-#EXTINF:-1 group-title="台湾",中視新聞
-http://seb.sason.top/sc/zsxw_fhd.m3u8
 #EXTINF:-1 group-title="台湾",中視菁采HD
 http://167.88.62.43:64009/0.ts
 https://hami.gxdx.org/hami/1541.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
@@ -2430,10 +2420,6 @@ http://iptv12k.com:35461/live/test167/12345/1289.m3u8
 http://50.7.233.114:8278/ctv_taiwan/playlist.m3u8?tid=m33b41eb996d0&ct=18336&tsum=ea5304d5140e9a3d2a32aece896feeed
 #EXTINF:-1 group-title="台湾",公視兒少台
 https://cc.qquu.bid/nas2-hotel/stream/custom29.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 group-title="台湾",公視台語
-http://xsmt.ccwu.cc/xsmt/smt.php?id=2830
-#EXTINF:-1 group-title="台湾",公视2
-http://xsmt.ccwu.cc/xsmt/smt.php?id=2830
 #EXTINF:-1 group-title="台湾",公视3台
 http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="台湾",公视台语台
@@ -2454,12 +2440,8 @@ http://37.27.111.214:8080/live/8/hls.m3u8
 #EXTINF:-1 group-title="台湾",原住民族电视台
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
-#EXTINF:-1 group-title="台湾",原住民族電視
-https://cc.qquu.bid/nas2-wireless/alt-stream/live1122.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 group-title="台湾",原住民电视
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
-#EXTINF:-1 group-title="台湾",原住民電視
-http://streamipcf.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1 group-title="台湾",台視HD
 https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
 http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
@@ -2490,10 +2472,6 @@ https://cc.qquu.bid/nas2-hotel/stream/live1216.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvl
 https://pulltv1.wanfudaluye.com/live/tv1.m3u8
 #EXTINF:-1 group-title="台湾",大愛2
 https://pulltv2.wanfudaluye.com/live/tv2.m3u8
-#EXTINF:-1 group-title="台湾",大爱1台
-https://pulltv1.wanfudaluye.com/live/tv1.m3u8
-#EXTINF:-1 group-title="台湾",大爱2台
-https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 #EXTINF:-1 group-title="台湾",大爱海外
 https://pulltv3.wanfudaluye.com/live/tv3.m3u8
 #EXTINF:-1 group-title="台湾",好消息
@@ -2504,14 +2482,10 @@ https://live.streamingfast.net/osmflivech2.m3u8
 http://50.7.233.114:8278/good2_twn/playlist.m3u8
 #EXTINF:-1 group-title="台湾",客家电视台
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
-#EXTINF:-1 group-title="台湾",客家電視
-https://cc.qquu.bid/nas2-wireless/alt-stream/live1121.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 group-title="台湾",寰宇新聞HD
 https://gdfire2.67890123.cn:8088/live/hyxw01.m3u8
 https://hami.gxdx.org/hami/2069.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
-#EXTINF:-1 group-title="台湾",寰宇新闻台湾台
-https://hami.gxdx.org/hami/2133.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 group-title="台湾",寰宇财经台
 https://hami.gxdx.org/hami/1841.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 group-title="台湾",年代MUCH
@@ -2519,8 +2493,6 @@ http://50.7.233.114:8278/niandaitv_twn/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720
 #EXTINF:-1 group-title="台湾",年代新聞HD
 http://198.16.100.186:8278/niandainews_twn/playlist.m3u8?tid=MBCB9184423891844238&ct=19249&tsum=ac0331d98099429b19c53fe6d20972ec
 http://50.7.233.114:8278/niandainews_twn/playlist.m3u8
-#EXTINF:-1 group-title="台湾",東森幼幼
-http://50.7.233.114:8278/yoyo_twn/playlist.m3u8
 #EXTINF:-1 group-title="台湾",東森戲劇HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476994.m3u8
 https://cdn.qd.je/163189.php?id=dsxj
@@ -2558,8 +2530,6 @@ http://iptv12k.com:35461/live/test167/12345/1280.m3u8
 http://iptv12k.com:35461/live/8032022060101/452381/1280.m3u8
 http://50.7.233.114:8278/ettvzhonghe/playlist.m3u8
 http://50.7.233.114:8278/ettvzhonghe/playlist.m3u8?tid=m65c4e525f24617101171&ct=17874&tsum=663db593cfeefc92ce4b5d7461988f3f
-#EXTINF:-1 group-title="台湾",東森財經
-http://50.7.233.114:8278/ettvcaijing_twn/playlist.m3u8
 #EXTINF:-1 group-title="台湾",東森財經HD
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477062.m3u8
@@ -2626,8 +2596,6 @@ http://live4play.uk/livehttpplay?channel_id=20097
 http://4gtv.cnlive.club/channel/nca14742/index.m3u8?q=1782639885837
 http://50.7.233.114:8278/ftvnew_taiwan/playlist.m3u8
 http://50.7.233.114:8278/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=20942af899eaa58ebf0bff8a7e9ce46b
-#EXTINF:-1 group-title="台湾",民視第一台
-https://cc.qquu.bid/nas2-wireless/alt-stream/live1103.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 group-title="台湾",民视台湾台
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2033
 https://hami.gxdx.org/hami/1579.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
@@ -2660,20 +2628,6 @@ https://tv.iill.top/litv/4gtv-4gtv004
 https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
 http://litv.zapi.us.kg/?id=4gtv-4gtv004
 http://4gtv.cnlive.club/channel/nc46cff5/index.m3u8?q=1782639885837
-#EXTINF:-1 group-title="台湾",緯來戲劇
-http://xsmt.ccwu.cc/xsmt/smt.php?id=2472
-#EXTINF:-1 group-title="台湾",緯來日本
-http://50.7.233.114:8278/videolandjapan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=6ad55b92dd6a7921cac540ff08f82a82
-#EXTINF:-1 group-title="台湾",緯來綜合
-http://50.7.233.114:8278/videolandzonghe/playlist.m3u8
-#EXTINF:-1 group-title="台湾",緯來育樂
-http://sg.jjg.ccwu.cc/stream/live1045.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-http://50.7.233.114:8278/videolandmax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=c5825b23ddcf4e11b350a343e614e69d
-#EXTINF:-1 group-title="台湾",緯來電影
-http://50.7.233.114:8278/videolandmovie/playlist.m3u8
-#EXTINF:-1 group-title="台湾",緯來體育
-http://50.7.233.114:8278/videolandsport/playlist.m3u8
-http://sg.jjg.ccwu.cc/stream/live1011.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 group-title="台湾",纬来体育台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477026.m3u8
 http://8.138.7.223/%E3%80%90%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E6%A6%B4%E8%8A%92%E7%94%B5%E8%A7%86%E3%80%91/wlty.m3u8
@@ -2711,8 +2665,6 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=2472
 http://61.221.215.25:8800/hls/48/index.m3u8
 http://iptv12k.com:35461/live/test167/12345/1239.m3u8
 http://iptv12k.com:35461/live/8032022060101/452381/1239.m3u8
-#EXTINF:-1 group-title="台湾",纬来精采
-http://61.221.215.25:8800/hls/48/index.m3u8
 #EXTINF:-1 group-title="台湾",纬来综合台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477086.m3u8
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2053
@@ -2734,11 +2686,6 @@ http://211.72.174.95:8114/0.ts
 http://50.7.233.114:8278/ctshd_twn/playlist.m3u8?tid=m760743cf1f5e&ct=18335&tsum=9b0d2efb292253075aa4ec25cc439b81
 #EXTINF:-1 group-title="台湾",華視教育體育文化台
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1119.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 group-title="台湾",華視新聞
-http://seb.sason.top/sc/hsxw_fhd.m3u8
-#EXTINF:-1 group-title="台湾",華視新聞資訊HD
-https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
-https://hami.gxdx.org/hami/1569.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 group-title="台湾",靖天中文台
 https://hami.gxdx.org/hami/2114.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 group-title="台湾",靖天卡通
@@ -2796,8 +2743,6 @@ http://4gtv.cnlive.club/channel/3fae463b/index.m3u8?q=1782639885837
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv065
 #EXTINF:-1 group-title="台湾",非凡商业台
 https://hami.gxdx.org/hami/1649.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-#EXTINF:-1 group-title="台湾",非凡商業
-https://cc.qquu.bid/nas2-hotel/stream/live1012.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 group-title="台湾",非凡新聞HD
 https://hami.gxdx.org/hami/1650.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
@@ -2882,15 +2827,11 @@ https://hami.gxdx.org/hami/1973.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 https://hami.gxdx.org/hami/1882.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 group-title="台湾",博斯网球台
 https://hami.gxdx.org/hami/1903.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-#EXTINF:-1 group-title="台湾",博斯运动一台
-https://hami.gxdx.org/hami/1845.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 group-title="台湾",博斯运动二台
 https://hami.gxdx.org/hami/2110.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
 #EXTINF:-1 group-title="台湾",博斯運動一台
 https://sg.jjg.ccwu.cc/ovo-stream/live1261.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 http://50.7.233.114:8278/bosisport1_twn/playlist.m3u8
-#EXTINF:-1 group-title="台湾",博斯運動二台
-http://sg.jjg.ccwu.cc/stream/live1225.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 group-title="台湾",博斯高球一台
 http://sg.jjg.ccwu.cc/alt-stream/live1117.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 https://hami.gxdx.org/hami/1846.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
@@ -2927,8 +2868,6 @@ https://hami.gxdx.org/hami/1518.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 https://hami.gxdx.org/hami/1517.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 group-title="台湾",爱尔达综合
 https://hami.gxdx.org/hami/1573.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-#EXTINF:-1 group-title="台湾",華藝中文台
-http://50.7.233.114:8278/weishichinese_twn/playlist.m3u8
 #EXTINF:-1 group-title="台湾",达文西频道
 https://hami.gxdx.org/hami/1547.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 group-title="台湾",采昌影剧台
