@@ -7940,66 +7940,15 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01553-blueantmediaasi-zoomoonz-sa
 https://d1bpufuvfayfg8.cloudfront.net/ZooMoo.m3u8
 http://168.196.127.137:6001/play/a03k/index.m3u8
 #EXTINF:-1 tvg-id="365911" group-title="亚洲",日本 · NHK General TV
-https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
 #EXTVLCOPT:http-referrer=https://mov3.co/
+https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
 https://nhk4.mov3.co/hls/nhk.m3u8
-#EXTINF:-1 tvg-logo="https://iptv-pro.github.io/logo/cartoon.png" group-title="亚洲",日本 · Cartoon Network
-https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
-http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
-http://176.65.153.40:6002/play/a013/index.m3u8
-#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/CNNj.jp.png" tvg-id="365999" group-title="亚洲",日本 · CNNj
-http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
-#EXTINF:-1 group-title="亚洲",日本 · MBSニュース
-https://ma.anixa.tv/clips/stream/mtv/playlist.php
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
-http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
-http://23.237.104.106:8080/USA_MTV/index.m3u8
-#EXTINF:-1 group-title="亚洲",日本 · Sakuranbo TV
-https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
-#EXTINF:-1 group-title="亚洲",日本 · Weathernews
-https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
 #EXTINF:-1 group-title="亚洲",日本 · ウェザーニュースLiVE
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
 https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&sign=83652f1317ad220efe74a7606d9a7f37
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 group-title="亚洲",日本 · TBS NEWS
-http://103.255.250.188:5002/cs11.m3u8?channel=zhongying&gid=cs11&token=guoziyun
-#EXTINF:-1 tvg-id="10788" group-title="亚洲",日本 · ファミリー劇場
-http://103.255.250.188:5002/cs20.m3u8?channel=zhongying&gid=cs20&token=guoziyun
-#EXTINF:-1 tvg-id="10772" group-title="亚洲",日本 · GAORA SPORTS
-http://103.255.250.188:5002/cs17.m3u8?channel=zhongying&gid=cs17&token=guoziyun
-#EXTINF:-1 tvg-id="10720" tvg-logo="https://iptv-pro.github.io/logo/disney.png" group-title="亚洲",日本 · Disney Junior
-http://103.255.250.188:5002/cs23.m3u8?channel=zhongying&gid=cs23&token=guoziyun
-#EXTINF:-1 tvg-id="10698" group-title="亚洲",日本 · タカラヅカ・スカイ・ステージ
-http://103.255.250.188:5002/cs28.m3u8?channel=zhongying&gid=cs28&token=guoziyun
-#EXTINF:-1 group-title="亚洲",日本 · ビンスポ
-http://103.255.250.188:5002/cs27.m3u8?channel=zhongying&gid=cs27&token=guoziyun
-#EXTINF:-1 group-title="亚洲",日本 · Act On
-http://103.255.250.188:5002/cs19.m3u8?channel=zhongying&gid=cs19&token=guoziyun
-#EXTINF:-1 tvg-id="10742" tvg-logo="https://iptv-pro.github.io/logo/animal.png" group-title="亚洲",日本 · Animal Planet
-http://103.255.250.188:5002/cs24.m3u8?channel=zhongying&gid=cs24&token=guoziyun
-#EXTINF:-1 group-title="亚洲",日本 · CGNTV Japan
-https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
-#EXTINF:-1 tvg-logo="https://iptv-pro.github.io/logo/disney.png" group-title="亚洲",日本 · Disney Channel
-http://185.227.34.179:8080/disney-channel-hd/index.m3u8
-https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8
-http://88.212.15.50/live/test_disney/playlist.m3u8
-http://88.212.7.14/live/disney_channel_hun/index.m3u8
-http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
-#EXTINF:-1 tvg-id="10816" group-title="亚洲",日本 · Fuji TV（限速源）
-#EXTVLCOPT:http-referrer=https://mov3.co/
-https://fujitv4.mov3.co/hls/fujitv.m3u8
-#EXTINF:-1 tvg-id="10826" group-title="亚洲",日本 · GSTV
-https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
-https://cdnplay.peanutsquare.com/560828843292539228453915.m3u8
-#EXTINF:-1 group-title="亚洲",日本 · MBS NEWS
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 group-title="亚洲",日本 · NHK BS
-https://cc.qquu.bid/nas2-wireless/alt-stream/live1155.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 group-title="亚洲",日本 · NHK BSP
-https://cc.qquu.bid/nas2-wireless/alt-stream/live1154.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-id="365911" group-title="亚洲",日本 · NHK General TV JOJG-DTV (1080i)
-https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 group-title="亚洲",日本 · Weathernews
+https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
 #EXTINF:-1 tvg-id="10703" group-title="亚洲",日本 · NHK World-Japan
 https://cdn.pishow.tv/ott/live/455/master.m3u8
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
@@ -8010,17 +7959,88 @@ https://master.nhkworld.jp/nhkworld-tv/playlist/live.m3u8
 https://hami.gxdx.org/hami/1974.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 https://freem3u.xyz/api/live/play.m3u8?vid=106
 http://170.83.16.50/NHK_WORLD/index.m3u8
-#EXTINF:-1 tvg-id="10752" group-title="亚洲",日本 · Nippon TV（限速源）
-#EXTVLCOPT:http-referrer=https://mov3.co/
-https://ntv5.mov3.co/hls/ntv.m3u8
+#EXTINF:-1 group-title="亚洲",日本 · Shop Channel
+https://stream3.shopch.jp/HLS/master.m3u8
+#EXTINF:-1 group-title="亚洲",日本 · 日本购物频道
+https://stream3.shopch.jp/HLS/master.m3u8
+https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
+#EXTINF:-1 tvg-id="10772" group-title="亚洲",日本 · GAORA SPORTS
+http://103.255.250.188:5002/cs17.m3u8?channel=zhongying&gid=cs17&token=guoziyun
+#EXTINF:-1 group-title="亚洲",日本 · Act On
+http://103.255.250.188:5002/cs19.m3u8?channel=zhongying&gid=cs19&token=guoziyun
+#EXTINF:-1 tvg-logo="https://iptv-pro.github.io/logo/cartoon.png" group-title="亚洲",日本 · Cartoon Network
+https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
+http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 group-title="亚洲",日本 · TBS NEWS
+http://103.255.250.188:5002/cs11.m3u8?channel=zhongying&gid=cs11&token=guoziyun
+#EXTINF:-1 tvg-id="10698" group-title="亚洲",日本 · タカラヅカ・スカイ・ステージ
+http://103.255.250.188:5002/cs28.m3u8?channel=zhongying&gid=cs28&token=guoziyun
+#EXTINF:-1 group-title="亚洲",日本 · ビンスポ
+http://103.255.250.188:5002/cs27.m3u8?channel=zhongying&gid=cs27&token=guoziyun
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/allvinhsw/iptv-live/main/logos/CNNj.jp.png" tvg-id="365999" group-title="亚洲",日本 · CNNj
+http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
+#EXTINF:-1 tvg-id="10742" tvg-logo="https://iptv-pro.github.io/logo/animal.png" group-title="亚洲",日本 · Animal Planet
+http://103.255.250.188:5002/cs24.m3u8?channel=zhongying&gid=cs24&token=guoziyun
+#EXTINF:-1 tvg-id="10788" group-title="亚洲",日本 · ファミリー劇場
+http://103.255.250.188:5002/cs20.m3u8?channel=zhongying&gid=cs20&token=guoziyun
+#EXTINF:-1 tvg-id="10720" tvg-logo="https://iptv-pro.github.io/logo/disney.png" group-title="亚洲",日本 · Disney Junior
+http://103.255.250.188:5002/cs23.m3u8?channel=zhongying&gid=cs23&token=guoziyun
+#EXTINF:-1 group-title="亚洲",日本 · NHK BS
+http://103.255.250.188:5002/bs11.m3u8?channel=zhongying&gid=bs11&token=guoziyun
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1155.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 group-title="亚洲",日本 · WOWOW プライム
+http://103.255.250.188:5002/bs12.m3u8?channel=zhongying&gid=bs12&token=guoziyun
+#EXTINF:-1 group-title="亚洲",日本 · WOWOW プラス
+http://103.255.250.188:5002/bs20.m3u8?channel=zhongying&gid=bs20&token=guoziyun
+#EXTINF:-1 group-title="亚洲",日本 · BS11
+http://103.255.250.188:5002/bs14.m3u8?channel=zhongying&gid=bs14&token=guoziyun
+#EXTINF:-1 tvg-id="10769" group-title="亚洲",日本 · TOKYO MX
+http://103.255.250.188:5002/bs22.m3u8?channel=zhongying&gid=bs22&token=guoziyun
+#EXTINF:-1 tvg-logo="https://iptv-pro.github.io/logo/animax.png" group-title="亚洲",日本 · アニマックス
+http://103.255.250.188:5002/bs15.m3u8?channel=zhongying&gid=bs15&token=guoziyun
+#EXTINF:-1 group-title="亚洲",日本 · スペースシャワーTV
+http://103.255.250.188:5002/bs26.m3u8?channel=zhongying&gid=bs26&token=guoziyun
+#EXTINF:-1 group-title="亚洲",日本 · J SPORTS 1
+http://103.255.250.188:5002/bs18.m3u8?channel=zhongying&gid=bs18&token=guoziyun
+#EXTINF:-1 group-title="亚洲",日本 · J:COM BS
+http://103.255.250.188:5002/bs31.m3u8?channel=zhongying&gid=bs31&token=guoziyun
+#EXTINF:-1 tvg-logo="https://iptv-pro.github.io/logo/disney.png" group-title="亚洲",日本 · Disney Channel
+http://185.227.34.179:8080/disney-channel-hd/index.m3u8
+https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8
+http://88.212.15.50/live/test_disney/playlist.m3u8
+http://88.212.7.14/live/disney_channel_hun/index.m3u8
+http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
+#EXTINF:-1 group-title="亚洲",日本 · MBSニュース
+https://ma.anixa.tv/clips/stream/mtv/playlist.php
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
+http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
+http://23.237.104.106:8080/USA_MTV/index.m3u8
 #EXTINF:-1 tvg-id="10777" group-title="亚洲",日本 · QVC
 https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8
 https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
 https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8
-#EXTINF:-1 group-title="亚洲",日本 · Shop Channel
-https://stream3.shopch.jp/HLS/master.m3u8
+#EXTINF:-1 group-title="亚洲",日本 · Sakuranbo TV
+https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
+#EXTINF:-1 group-title="亚洲",日本 · CGNTV Japan
+https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
+#EXTINF:-1 group-title="亚洲",日本 · NHK BSP
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1154.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="365911" group-title="亚洲",日本 · NHK General TV JOJG-DTV (1080i)
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 tvg-id="10826" group-title="亚洲",日本 · GSTV
+https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
+https://cdnplay.peanutsquare.com/560828843292539228453915.m3u8
+#EXTINF:-1 group-title="亚洲",日本 · MBS NEWS
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="10816" group-title="亚洲",日本 · Fuji TV（限速源）
+#EXTVLCOPT:http-referrer=https://mov3.co/
+https://fujitv4.mov3.co/hls/fujitv.m3u8
+#EXTINF:-1 tvg-id="10752" group-title="亚洲",日本 · Nippon TV（限速源）
+#EXTVLCOPT:http-referrer=https://mov3.co/
+https://ntv5.mov3.co/hls/ntv.m3u8
 #EXTINF:-1 tvg-id="10693" group-title="亚洲",日本 · TBS（限速源）
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://tbs5.mov3.co/hls/tbs.m3u8
@@ -8034,9 +8054,6 @@ https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
 #EXTINF:-1 group-title="亚洲",日本 · YTS Yamagata TV
 https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
-#EXTINF:-1 group-title="亚洲",日本 · 日本购物频道
-https://stream3.shopch.jp/HLS/master.m3u8
-https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 #EXTINF:-1 group-title="亚洲",柬埔寨 · Bayon TV
 https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
 #EXTINF:-1 group-title="亚洲",柬埔寨 · CTN
