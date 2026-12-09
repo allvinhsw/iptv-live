@@ -12,19 +12,19 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
 
       - name: 生成候选清单
         run: |
           python3 - <<'PY'
-          import json,re,urllib.request
+          import json,urllib.request
           def get(u):
-              return json.load(urllib.request.urlopen(u, timeout=120))
+              return json.load(urllib.request.urlopen(u, timeout=180))
           ch=get("https://iptv-org.github.io/api/channels.json")
           lo=get("https://iptv-org.github.io/api/logos.json")
-          BRANDS = ["CNN","BBC","HBO","Discovery","National Geographic","FOX","Bloomberg","Sky News","ESPN","MTV","Cartoon Network","Animal Planet","NHK","France 24","Al Jazeera","CNBC","Euronews","TV5","Rai","ProSieben","RTL","ZDF","ARD","Globo","Telemundo","Univision","CBS","NBC","ABC","PBS","Comedy Central","Nickelodeon","Disney","History","Travel","Food Network","HGTV","TLC","AMC","Starz","Showtime","Paramount","AXN","KBS","MBC","SBS","TV Asahi","Fuji TV","NTV","Phoenix","TVB","ViuTV","Astro","ABS-CBN","GMA","Zee","Star Plus","Colors","PTV","Geo","TRT","Kanal","Show TV","Rotana","LBC","NRK","SVT","DR","YLE","TV4","TV2","RUV","LRT","Nova","HRT","RTS","Pink","BNT","Antena","Pro TV","TVR","BTV"]
+          BRANDS = ["CNN","BBC","HBO","Discovery","National Geographic","FOX","Bloomberg","Sky News","ESPN","MTV","Cartoon Network","Animal Planet","NHK","France 24","Al Jazeera","CNBC","Euronews","TV5","Rai","ProSieben","RTL","ZDF","ARD","Globo","Telemundo","Univision","CBS","NBC","ABC","PBS","Comedy Central","Nickelodeon","Disney","History","Travel","Food Network","HGTV","TLC","AMC","Starz","Showtime","Paramount","AXN","KBS","MBC","SBS","TV Asahi","Fuji TV","Phoenix","TVB","ViuTV","Astro","ABS-CBN","GMA","Zee","Star Plus","PTV","TRT","Rotana","LBC","NRK","SVT","DR","YLE","TV4","TV2","Nova","HRT","RTS","Pink","BNT","Pro TV","TVR","BTV"]
           have={}
           for l in lo:
               if l["in_use"] and l["format"] in ("PNG","JPG","JPEG"):
@@ -32,15 +32,20 @@ jobs:
           rows=[]
           for c in ch:
               nm=c["name"]
-              if not any(b.lower() in nm.lower() for b in BRANDS):
+              pri=None
+              for k,b in enumerate(BRANDS):
+                  if b.lower() in nm.lower():
+                      pri=k; break
+              if pri is None:
                   continue
               if c["id"] in have:
-                  rows.append((c["id"], nm.replace("\t"," "), have[c["id"]]))
+                  rows.append((pri, c["id"], nm.replace("\t"," "), have[c["id"]]))
+          rows.sort()
           seen={}
-          for i,n,u in rows:
+          for p,i,n,u in rows:
               if i not in seen:
                   seen[i]=(i,n,u)
-          out=list(seen.values())[:260]
+          out=list(seen.values())[:420]
           with open("src.tsv","w") as f:
               for i,n,u in out:
                   f.write("%s\t%s\t%s\n" % (i,n,u))
@@ -79,7 +84,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A logos src.tsv
           if git diff --staged --quiet; then echo "no change"; exit 0; fi
-          git commit -m "fetch-logos $(date -u '+%Y-%m-%d')"
+          git commit -m "fetch-logos $(date -u '+%Y-%m-%d %H:%M')"
           for i in 1 2 3 4 5; do
             git push && exit 0
             echo "retry $i"; git pull --rebase || true; sleep 5
