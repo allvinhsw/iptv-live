@@ -1,6 +1,9 @@
 name: fetch-logos
 
 on:
+  push:
+    paths:
+      - .github/workflows/fetch-logos.yml
   workflow_dispatch:
 
 permissions:
