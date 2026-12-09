@@ -12,26 +12,76 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
-      - name: 下载图片与导出源
+      - name: 生成候选与下载
         run: |
           python3 - <<'PY'
-          import json,urllib.request
-          idx=json.load(open("logos/index.json"))
-          ids=set(idx.keys())
-          st=json.load(urllib.request.urlopen("https://iptv-org.github.io/api/streams.json", timeout=180))
+          import json,os,urllib.request
+          def get(u):
+              return json.load(urllib.request.urlopen(u, timeout=180))
+          ch=get("https://iptv-org.github.io/api/channels.json")
+          lo=get("https://iptv-org.github.io/api/logos.json")
+          BRANDS = ["KBS","MBC","SBS","EBS","JTBC","tvN","MBN","Channel A","YTN","Arirang","Fuji","TV Asahi","Nippon TV","TBS","TV Tokyo","Wowow","NHK","Astro","MediaCorp","Channel NewsAsia","Suria","Vasantham","ABS-CBN","GMA","TV5","PTV","Geo","ARY","Hum","Express","Media One","Zee","Star","Colors","Sony","Doordarshan","TVB","ViuTV","HOY","RTHK","Now TV","Phoenix","TVBS","CTi","SET","Channel 3","Workpoint","GMM25","True4U","One31","PPTV","Thairath","Mono","Rai","Mediaset","TV Azteca","Televisa","Caracol","RCN","Telefe","Canal 13","Mega","SBT","Record","Band","CNN","BBC","HBO","Discovery","National Geographic","FOX","Bloomberg","Sky News","ESPN","MTV","Cartoon Network","Animal Planet","France 24","Al Jazeera","CNBC","Euronews","DW","TRT","CCTV","CGTN"]
+          have={}
+          for l in lo:
+              if l["in_use"] and l["format"] in ("PNG","JPG","JPEG"):
+                  have.setdefault(l["channel"], l["url"])
           rows=[]
-          for s in st:
-              cid=s.get("channel")
-              if cid in ids and s.get("url"):
-                  rows.append((cid, idx[cid]["name"], s.get("quality") or "", s["url"]))
+          for c in ch:
+              nm=c["name"]
+              pri=None
+              for k,b in enumerate(BRANDS):
+                  if b.lower() in nm.lower():
+                      pri=k; break
+              if pri is None: continue
+              if c["id"] in have:
+                  rows.append((pri, c["id"], nm.replace("\t"," "), have[c["id"]]))
+          rows.sort()
+          seen={}
+          for p,i,n,u in rows:
+              if i not in seen: seen[i]=(i,n,u)
+          out=list(seen.values())[:900]
+          with open("src.tsv","w") as f:
+              for i,n,u in out: f.write("%s\t%s\t%s\n" % (i,n,u))
+          print("candidates", len(out))
+          import subprocess
+          os.makedirs("logos", exist_ok=True)
+          ok=0
+          for i,n,u in out:
+              p="logos/%s.png"%i
+              if os.path.exists(p):
+                  ok+=1; continue
+              r=subprocess.run(["curl","-fsSL","-A","Mozilla/5.0","--retry","3","--max-time","25",u,"-o",p])
+              if r.returncode==0 and os.path.exists(p) and os.path.getsize(p)>500:
+                  ok+=1
+              elif os.path.exists(p):
+                  os.remove(p)
+          print("downloaded", ok)
+          idx={}
+          old={}
+          if os.path.exists("logos/index.json"):
+              try: old=json.load(open("logos/index.json"))
+              except Exception: old={}
+          for i,n,u in out:
+              p="logos/%s.png"%i
+              if os.path.exists(p) and os.path.getsize(p)>500:
+                  idx[i]={"name":n,"file":p}
+          for k,v in old.items():
+              if k not in idx and os.path.exists("logos/%s.png"%k):
+                  idx[k]=v
+          json.dump(idx, open("logos/index.json","w"), ensure_ascii=False, indent=0)
+          print("index", len(idx))
+          st=get("https://iptv-org.github.io/api/streams.json")
+          ids=set(idx.keys())
           with open("logos/streams.tsv","w") as f:
-              for cid,n,q,u in rows:
-                  f.write("%s\t%s\t%s\t%s\n" % (cid,n,q,u))
-          print("streams", len(rows), "channels", len({r[0] for r in rows}))
+              for s in st:
+                  cid=s.get("channel")
+                  if cid in ids and s.get("url"):
+                      f.write("%s\t%s\t%s\t%s\n" % (cid, idx[cid]["name"], s.get("quality") or "", s["url"]))
+          print("done")
           PY
 
       - name: 提交
@@ -40,7 +90,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A logos src.tsv
           if git diff --staged --quiet; then echo "no change"; exit 0; fi
-          git commit -m "export streams $(date -u '+%Y-%m-%d %H:%M')"
+          git commit -m "fetch-logos $(date -u '+%Y-%m-%d %H:%M')"
           for i in 1 2 3 4 5; do
             git push && exit 0
             echo "retry $i"; git pull --rebase || true; sleep 5
