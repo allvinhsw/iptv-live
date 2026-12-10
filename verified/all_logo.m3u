@@ -22286,3 +22286,15 @@ https://stream2.jlntv.cn/ja/sd/live.m3u8
 http://live.schstv.com:90/live/xwzh.m3u8
 #EXTINF:-1 tvg-name="龙井" group-title="中国/综合",龙井
 http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="武进新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/武进新闻.png" group-title="中国/综合",武进新闻
+https://live.wjyanghu.com/live/CH1.m3u8
+#EXTINF:-1 tvg-name="邯郸公共频道" group-title="中国/综合",邯郸公共频道
+https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="乐至综合频道" group-title="中国/综合",乐至综合频道
+http://175.155.106.72:89/live1/live1.m3u8
+#EXTINF:-1 tvg-name="固镇新闻频道" group-title="中国/综合",固镇新闻频道
+http://www.guzhenm.com:7001/hls/hd-live.m3u8
+#EXTINF:-1 tvg-name="荣昌综合频道" group-title="中国/综合",荣昌综合频道
+http://183.64.181.25:40023/rongchang01.m3u8
+#EXTINF:-1 tvg-name="金川乡村频道" group-title="中国/综合",金川乡村频道
+http://139.203.180.9:90/live/jcxc.m3u8
