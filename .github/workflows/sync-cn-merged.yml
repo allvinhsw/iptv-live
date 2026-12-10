@@ -1,4 +1,4 @@
-# v13 港澳 RTHK/澳门官方源挂入（未本地验证）2026-12-11 05:50 (17856台/17468线)
+# v14 港澳 TDM/HOY/mytv 全套挂入 2026-12-11 05:44 (17856台/17488线)
 name: sync-cn-merged
 
 on:
@@ -22,7 +22,7 @@ jobs:
       - name: 下载大陆合并源
         run: |
           mkdir -p cn-merged
-          URL="https://aka.doubaocdn.com/s/OJaWsITOR7"
+          URL="https://aka.doubaocdn.com/s/U9UT21CQoa"
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 "$URL" -o cn-merged/cn-merged.m3u
           test -s cn-merged/cn-merged.m3u
           N=$(grep -c '#EXTINF' cn-merged/cn-merged.m3u)
