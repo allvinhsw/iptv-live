@@ -1,4 +1,4 @@
-# all_logo v10 2026-12-11 02:45 中天 166+210
+# all_logo v11 2026-12-11 03:25 与 myTV 同版 17860 台/17396 线
 name: sync-all-logo
 
 on:
@@ -25,11 +25,13 @@ jobs:
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" \
             -H "Referer: https://www.doubao.com/" \
             --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 \
-            "https://aka.doubaocdn.com/s/ioqPKTzB3r" -o verified/all_logo.m3u
+            "https://aka.doubaocdn.com/s/UKFyV8eBCU" -o verified/all_logo.m3u
           test -s verified/all_logo.m3u
           N=$(grep -c '#EXTINF' verified/all_logo.m3u)
-          echo "EXTINF=$N"
+          L=$(grep -c '^http' verified/all_logo.m3u)
+          echo "EXTINF=$N LINES=$L"
           test "$N" -gt 5000
+          test "$L" -gt 10000
 
       - name: 提交
         run: |
