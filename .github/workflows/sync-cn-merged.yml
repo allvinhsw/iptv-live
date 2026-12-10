@@ -1,4 +1,4 @@
-# v15 港台31/32 HOY77/78 hidns首条 2026-12-11 05:52 (17856/17489)
+# v16 港溴台全套补源 2026-12-11 06:00 (17856/17527) 香港空台1 澳门空台2
 name: sync-cn-merged
 
 on:
@@ -22,7 +22,7 @@ jobs:
       - name: 下载大陆合并源
         run: |
           mkdir -p cn-merged
-          URL="https://aka.doubaocdn.com/s/ZPJcNb7SUU"
+          URL="https://aka.doubaocdn.com/s/O6mya4EU94"
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 "$URL" -o cn-merged/cn-merged.m3u
           test -s cn-merged/cn-merged.m3u
           N=$(grep -c '#EXTINF' cn-merged/cn-merged.m3u)
