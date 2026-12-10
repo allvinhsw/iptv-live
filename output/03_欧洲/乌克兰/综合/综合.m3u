@@ -9,8 +9,6 @@ https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
 http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8
 #EXTINF:-1 tvg-name="EWTN Ukraine (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/1920px-EWTN_Logo_and_Wordmark_%282016%29.svg.png" group-title="乌克兰·综合",EWTN Ukraine (1080p)
 https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-name="MEGOGO Sport (1080p)" tvg-logo="https://i.imgur.com/5JmT4mW.png" group-title="乌克兰·综合",MEGOGO Sport (1080p)
-http://5.188.159.128:8070/megogo_sport/index.m3u8
 #EXTINF:-1 tvg-name="Mega (Ukraine) (1080p)" tvg-logo="https://i.imgur.com/Hsr0EvO.png" group-title="乌克兰·综合",Mega (Ukraine) (1080p)
 http://dtv.vol.net.ua/MEGA_HD/index.m3u8
 #EXTINF:-1 tvg-name="NTK TV (1080p) [Not 24/7]" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png" group-title="乌克兰·综合",NTK TV (1080p) [Not 24/7]
@@ -135,6 +133,8 @@ https://streaming.televizor-24-tochka.ru/live/29.m3u8
 http://stream.mcquack.net/218/index.m3u8
 #EXTINF:-1 tvg-name="M2" tvg-logo="https://i.imgur.com/AfcBWCg.png" group-title="乌克兰·综合",M2
 http://stream.mcquack.net/330/index.m3u8
+#EXTINF:-1 tvg-name="MEGOGO Sport" tvg-logo="https://i.imgur.com/5JmT4mW.png" group-title="乌克兰·综合",MEGOGO Sport
+http://194.213.121.1:4321/udp/228.0.0.19:1234
 #EXTINF:-1 tvg-name="Mega" tvg-logo="https://i.imgur.com/F1v69tn.png" group-title="乌克兰·综合",Mega
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
 #EXTINF:-1 tvg-name="Misto+ (360p)" tvg-logo="https://i.imgur.com/NHjg1Jm.png" group-title="乌克兰·综合",Misto+ (360p)

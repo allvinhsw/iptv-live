@@ -19,6 +19,8 @@ https://movil.ejeserver.com/live/lamoradatv.m3u8
 https://movil.ejeserver.com/live/masmusica.m3u8
 #EXTINF:-1 tvg-name="Parranda Vallenata (720p)" tvg-logo="https://i.imgur.com/BzBX7Qx.jpeg" group-title="哥伦比亚·音乐",Parranda Vallenata (720p)
 https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
+#EXTINF:-1 tvg-name="Salsa Latina FM (720p)" tvg-logo="https://i.imgur.com/uDJPCju.png" group-title="哥伦比亚·音乐",Salsa Latina FM (720p)
+https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8
 #EXTINF:-1 tvg-name="Supermusica TV (720p)" tvg-logo="https://i.imgur.com/MiVs42N.jpeg" group-title="哥伦比亚·音乐",Supermusica TV (720p)
 https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
 #EXTINF:-1 tvg-name="Buenisima Radio TV" tvg-logo="https://i.imgur.com/URKDlOZ.png" group-title="哥伦比亚·音乐",Buenisima Radio TV

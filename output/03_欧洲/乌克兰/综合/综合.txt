@@ -4,7 +4,6 @@
 Dacha (1080p),https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
 Dnipro TV (1080p),http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8
 EWTN Ukraine (1080p),https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
-MEGOGO Sport (1080p),http://5.188.159.128:8070/megogo_sport/index.m3u8
 Mega (Ukraine) (1080p),http://dtv.vol.net.ua/MEGA_HD/index.m3u8
 NTK TV (1080p) [Not 24/7],https://stream.ntktv.ua/s/ntk/ntk.m3u8
 NTN (Ukraine) (1080i),https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
@@ -61,6 +60,7 @@ Lale,https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
 Lugansk 24 (576p),https://streaming.televizor-24-tochka.ru/live/29.m3u8
 M1,http://stream.mcquack.net/218/index.m3u8
 M2,http://stream.mcquack.net/330/index.m3u8
+MEGOGO Sport,http://194.213.121.1:4321/udp/228.0.0.19:1234
 Mega,https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
 Misto+ (360p),http://93.78.206.172:8080/stream3/stream.m3u8
 NTK TV,http://stream.ntktv.ua/s/ntk/ntk.m3u8

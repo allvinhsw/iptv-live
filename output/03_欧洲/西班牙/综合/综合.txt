@@ -9,7 +9,6 @@ BCN Gospel TV HD (720p),https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u
 Beteve (1080p),https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
 Bon Dia TV (1080p),https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
 BurrianaTeVe (1080p),https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8
-CMM TV HD (1080p),https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/flavorIds/1_a9gxgxzy,1_v71ryg4b,1_vbfvtjw6,1_obo1bqsx,1_3shk3s5d/a.m3u8
 Canal 25 TV (1080p),https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8
 Canal Extremadura (1080p),https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
 Canal San Roque (1080p) [Not 24/7],https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8
@@ -27,6 +26,7 @@ ETB 2 (1080p) [Geo-blocked],https://cdn1.etbon.eus/etb2/index.m3u8
 ETB Events 1 (1080p),https://cdn1.etbon.eus/oc1/index.m3u8
 Emporda TV (1080p),https://video3.lhdserver.es/empordatv2/live.m3u8
 Fuerteventura TV (1080p),https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8
+Huelva TV (1080p),https://directo.huelvatv.com/memfs/0dec2061-5983-4369-95c7-3636aa08975b.m3u8
 Imas TV (1080p) [Not 24/7],https://secure3.todostreaming.es/live/imastv-livestream.m3u8
 Interalmeria TV (1080p),https://interalmeria.tv/directo/live.m3u8
 La 1 (1080p) [Geo-blocked],https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
@@ -48,8 +48,6 @@ TV3CAT (1080p) [Geo-blocked],https://directes3-tv-es.3catdirectes.cat/live-conte
 TV4 La Vall (1080p),https://valldeuxo.gestec-video.com/hls/lavall.m3u8
 TV Almassora (1080p),https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8
 TV BRICS Spanish (1080p),https://espbrics.mediacdn.ru/cdn/brics/spanish/playlist.m3u8
-TV Girona (1080p),http://ventdelnord.tv:8080/girona/directe.m3u8
-TV Hellin (1080p),https://5940924978228.streamlock.net/directohellin/directohellin/playlist.m3u8
 TVE Internacional America HD (1080p) [Geo-blocked],https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 TVE Internacional Asia-Oceania HD (1080p) [Geo-blocked],https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_1080.m3u8
 TVE Internacional Europe HD (1080p) [Geo-blocked],https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8
@@ -83,9 +81,9 @@ Canal 4 Mancha Centro (720p) [Not 24/7],https://5924d3ad0efcf.streamlock.net/can
 Canal 33 Madrid (720p),https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
 Canal 2000 (720p) [Not 24/7],http://canal2000.berkano-systems.net/streaming/streams/canal2000.m3u8
 Canal Donana (720p) [Not 24/7],https://secure5.todostreaming.es/live/division-alm.m3u8
-Canal Luz Television (720p),https://5f71743aa95e4.streamlock.net:1936/CanalLuz/enDirecto/playlist.m3u8
 Canal Malaga RTV (720p) [Not 24/7],https://canalmalaga-tv-live.flumotion.com/playlist.m3u8
 Canal Sur 2 (720p),https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8
+El Mueble (720p),https://jmp2.uk/plu-690dd10a37b131228d76d5b1.m3u8
 El Toro TV (720p),https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
 EsTuTele (720p),https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8
 Estepona Television (720p),https://cloudvideo.servers10.com:8081/8022/index.m3u8
@@ -105,7 +103,6 @@ PTV Linares (720p),https://streamer.zapitv.com/ptv-linarez/index.m3u8
 Piera TV (720p) [Not 24/7],http://51.254.47.72:1935/piera/smil:piera.smil/master.m3u8
 RNE para todos (720p),https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
 Radio Television Marbella (720p),https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8
-Solidaria TV (720p),https://canadaremar2.todostreaming.es/live/solidariatv-webhd.m3u8
 TVE Internacional America (720p),https://barinaslive1.boldmss.com/TVE/TVE.isml/index.m3u8
 TVG2 (720p) [Geo-blocked],https://crtvg-tvg2.flumotion.cloud/playlist.m3u8
 TVO Jesus (720p),https://cloud.tvomix.com/TVOJESUS/index.m3u8
@@ -116,6 +113,7 @@ Teleganes (720p),https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/maste
 Television Aranda (720p),https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8
 Tito TV (720p),https://cloud.tvomix.com/TITOTV/index.m3u8
 Tuya La Janda Television (720p),https://nimble.tuyapro.es/app/tv/playlist.m3u8
+Voyages & Saveurs (720p),https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
 XPTV US (720p),https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
 like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="General",Tele 7 (720p),https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8
 like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="General",101tv Antequera (720p) [Geo-blocked],https://liveingesta318.cdnmedia.tv/101weblive/smil:antequera.smil/playlist.m3u8
@@ -177,7 +175,6 @@ Este Canal TV (576p),http://synclosdragos1.syncsolutions.es:8008/live3/emision/i
 FDF,https://mdslivehls-i.akamaihd.net/hls/live/571650/fdf/bitrate_1.m3u8
 Galicia TV America (480p),http://200.59.191.177:8000/play/a0p7/index.m3u8
 Goierri Irrati Telebista,https://streaming.gitb.eus/hls/z.m3u8
-Huelva Conecta TV,https://servidor.islahostingla.com:3542/live/huelvaconecta3live.m3u8
 IB3 Global Ⓨ,https://www.youtube.com/c/ib3/live
 Intercomarcal TV (576p) [Not 24/7],https://streamingtvi.gestec-video.com/hls/tvixa.m3u8
 La 1,https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
@@ -195,12 +192,12 @@ Negocios,https://streaming013.gestec-video.com/hls/negociostv.m3u8
 Neox Ⓢ,http://a3live-lh.akamaihd.net/i/nxhds/geoneox_1@35261/master.m3u8
 Onda Algeciras (576p),https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8
 Paramount Network,https://jmp2.uk/plu-68d566603d3a9580eb461251.m3u8
+Pirineus TV,https://s121.ipcamlive.com/streams/79kaqwjr2vmz4enfw/stream.m3u8
 Popular TV Cantabria,https://limited12.todostreaming.es/live/ptvcantabria-livestream.m3u8
 RNE para todos,https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
 Ribera TV (576p),https://common01.todostreaming.es/live/ribera-livestream.m3u8
 SX3 Ⓖ,https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8
 Sal Television,https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
-Sevilla FC TV (360p) [Not 24/7],https://open.http.mp.streamamg.com/p/3001314/sp/300131400/playManifest/entryId/0_ye0b8tc0/format/applehttp/protocol/https/uiConfId/30026292/a.m3u8
 Squirrel,https://tsw.streamingwebtv24.it:1936/inteccdn1/inteccdn1/playlist.m3u8
 Squirrel 2 (576p),https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 TEF,https://tef.servertv.online:3268/live/teflive.m3u8
@@ -219,9 +216,10 @@ Tenerife Plus TV,https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
 Torrevision,https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8
 Une Vinalopo (576p) [Not 24/7],https://streamingtvi.gestec-video.com/hls/unesd.m3u8
 Urola Telebista (416p),https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8
-Ventdelnord TV (404p),http://ventdelnord.tv:8080/hls/directe.m3u8
+Ventdelnord TV (480p),https://ventdelnord.tv:8080/hls/directe.m3u8
 clan,https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8
 euronews,https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8
 like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="General",TeleBilbao (384p),https://tbilbo.dyndns.org/hls/stream.m3u8
+like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Lifestyle",DMAX (Spain),http://90.163.85.113:8093/stream/51/index.m3u8
 tdp,https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
 À Punt TV,https://bcovlive-a.akamaihd.net/8499d938ef904e39b58a4adec2ddeada/eu-west-1/6057955885001/playlist_dvr.m3u8

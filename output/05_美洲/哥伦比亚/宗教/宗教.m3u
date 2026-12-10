@@ -15,6 +15,8 @@ http://200.122.223.13:55000/play/a01n/index.m3u8
 https://s.emisoras.tv:8081/bendicionchannel/index.m3u8
 #EXTINF:-1 tvg-name="Bethel Colombia (720p)" tvg-logo="https://i.imgur.com/BYdMsLL.png" group-title="哥伦比亚·宗教",Bethel Colombia (720p)
 http://138.121.15.230:9002/BETHEL/index.m3u8
+#EXTINF:-1 tvg-name="Cristiaccion Plus (720p)" tvg-logo="https://i.imgur.com/bfVfNsw.png" group-title="哥伦比亚·宗教",Cristiaccion Plus (720p)
+https://edge.teveo.net/live/AeABXf-PqpGyr88FNcEJ8K1kRJ7q9_7ogXmjYN1fPNUHaVjK5j7lvpclUoaWvsvbir0EDXPiv-kOY3XcB1isVvsBzDRsRpVm3bV86-K9A6mmpw2RsQ/playlist.m3u8
 #EXTINF:-1 tvg-name="Cristovision (720p)" tvg-logo="https://i.imgur.com/XIhCUY9.png" group-title="哥伦比亚·宗教",Cristovision (720p)
 https://5fc584f3f19c9.streamlock.net/cristovision/videocristovision/playlist.m3u8
 #EXTINF:-1 tvg-name="Oasis TV (Colombia) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/VKYzFpZ.png" group-title="哥伦比亚·宗教",Oasis TV (Colombia) (720p) [Not 24/7]

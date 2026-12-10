@@ -1,22 +1,13 @@
 俄罗斯·影视,#genre#
 Bollywood HD (1080p),http://185.121.1.163:8083/Bollywood/index.m3u8
-Cinema (Russia) (1080p),https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
-Dom kino (1080p),https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
 Dom kino Premium (1080p),http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8
 Dom kino Premium HD (1080p),https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv
-Dorama (1080p),https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8
 FAN (1080p),http://31.148.48.15/Fan/index.m3u8
 Hollywood (1080p),http://31.148.48.15/MGM_HD/index.m3u8
-Indiyskoye Kino (1080p),https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
 Kineko (1080p),http://31.148.48.15/Kineko_HD/index.m3u8
 Kino TV HD (1080p),http://176.118.197.101/KinoTvHD/playlist.m3u8
-KinoHit (1080p),https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
-Kinopokaz (1080p),https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
 Kinopremyera (1080p),https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv
-Kinosvidanie (1080p),https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
 Muzhskoy HD (1080p),https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
-Nashe Novoe Kino (1080p),https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8
-Rodnoe Kino (1080p),https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
 Russkiy roman (1080p),http://31.148.48.15/Russkiy_Roman_HD/index.m3u8
 START Air (1080p),http://176.118.197.101/START_AIR/index.m3u8
 Smotrim 100% Gorkogo (1080p),https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
@@ -27,8 +18,6 @@ Velvet. Golden Collection (1080p),https://cdn.rostelekom-tv.xyz/live/v804qFZr0QV
 Velvet. Scary (1080p),https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8
 Velvet. Sovetskoe Kino (1080p),https://cdn.rostelekom-tv.xyz/live/nF4sFCa49nFPHSF_.m3u8
 alpha Cinema (1080p),https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8
-viju TV1000 action (1080p),https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
-viju TV1000 russkoe (1080p),https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
 Amedia Hit (720p),http://31.148.48.15/Amedia_HIT_HD/index.m3u8
 Amedia Premium (720p),http://31.148.48.15/Amedia_Premium_HD/index.m3u8
 Horoshee Kino (720p),https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
@@ -54,6 +43,7 @@ ANTENNA Monsters & Zombies,https://live.antenna-tv.com/monstry/index.m3u8
 ANTENNA New Releases,https://live.antenna-tv.com/novinki/index.m3u8
 ANTENNA War,https://live.antenna-tv.com/voennye/index.m3u8
 ANTENNA Westerns,https://live.antenna-tv.com/vesterny/index.m3u8
+Cinema (Russia) (576p),http://flussonic.linkintel.ru/cinema/index.m3u8
 City Eden KinoAction [Not 24/7],https://cityeden.catcast.tv/content/41333/index.m3u8
 City Eden KinoArt [Not 24/7],https://cityeden.catcast.tv/content/38398/index.m3u8
 City Eden KinoAsia [Not 24/7],https://cityeden.catcast.tv/content/34393/index.m3u8
@@ -64,20 +54,27 @@ City Eden KinoKlassika [Not 24/7],https://cityeden.catcast.tv/content/34185/inde
 City Eden KinoKomediya [Not 24/7],https://cityeden.catcast.tv/content/41331/index.m3u8
 City Eden KinoMistika [Not 24/7],https://cityeden.catcast.tv/content/40783/index.m3u8
 City Eden KinoSemya [Not 24/7],https://v2.catcast.tv/content/38128/index.m3u8
-Detskoe kino [Not 24/7],https://autopilot.catcast.tv/content/38720/index.m3u8
+Dom kino (576p),http://88.212.15.50/live/test_dom_kino/playlist.m3u8
 Dom kino International (576p),https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv
+Dorama (576p),https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
 Evrokino (576p),http://176.118.197.101/Evrokino/index.m3u8
 Feniks plus Kino (576p),http://31.148.48.15/Feniks_plus_kino/index.m3u8
 Illusion+ (576p),http://176.118.197.101/Illuzion+/index.m3u8
+Indiyskoye Kino (576p),http://188.113.190.12/329/index.m3u8
 Kino 1 [Not 24/7],http://kino-1.catcast.tv/content/38617/index.m3u8
+KinoHit (576p),https://fs.uplink.kz/kinohit/mono.m3u8?token=onlinetv
 KinoSat (576p),http://31.148.48.15/Kineko/index.m3u8
 Kinoman (576p),http://185.121.1.163:8083/Kinoman/index.m3u8
 Kinomix (576p),http://93.170.254.17/Kinomiks/index.m3u8
+Kinopokaz (576p),http://31.148.48.15/Kinopokaz/index.m3u8
 Kinosemja (576p),https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv
 Kinoseriya (576p),https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+Kinosvidanie (576p),https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv
 Kinouzhas (576p),https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv
 Mosfilm Gold Collection (576p),http://31.222.235.15/mosfilm/index.m3u8
 Muzhskoe kino (576p),https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv
+Nashe Novoe Kino (576p),http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+Rodnoe Kino (576p),http://31.148.48.15/Rodnoe_kino/index.m3u8
 Russkiy Bestseller (576p),http://31.148.48.15/Russkiy_Bestseller/index.m3u8
 Russkiy Detektiv (576p),http://31.148.48.15/Russkiy_Detektiv/index.m3u8
 Russkiy Illusion (576p),http://31.148.48.15/Russkiy_illusion/index.m3u8
@@ -86,3 +83,5 @@ Star Cinema,https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 TV1000 Russian Kino Global,http://213.91.179.28:8000/play/a0bx
 TV 21 (576p),http://178.134.1.158:8081/TVXXI/index.m3u8
 viju TV1000 (576p),https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv
+viju TV1000 action (576p),https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv
+viju TV1000 russkoe (576p),https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv

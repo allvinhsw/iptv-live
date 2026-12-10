@@ -4,6 +4,7 @@ Alba Carolina TV (1080p),https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
 Antena 1 (Romania) HD (1440p),https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 Chefi.ro (1080p),https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8
 Chefi.ro HD (1080i),https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8
+Food Network (Romania) HD (1080i),http://92.83.151.161:8808/play/a050/index.m3u8
 IasiTV Life (1080p) [Not 24/7],https://tv.streambox.ro/hls/itv/index.m3u8
 Info HD (576i),https://netstreaming.eu/InfoHd.m3u8
 JOB TV (1080p),https://jobtvserver.eu/hls/stream.m3u8
@@ -12,7 +13,11 @@ Metropola TV (1080p) [Not 24/7],https://www.livemetropolatv.ro/MetropolaTV/Metro
 National TV2 (1080i),http://91.235.165.117:8002/play/a098/index.m3u8
 PRO TV HD (1080p),http://91.235.165.117:8001/play/a08s/index.m3u8
 Pro Arena HD (1080p),http://91.235.165.117:8001/play/a082/index.m3u8
+TVR 1 HD (1080i),https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8
+TVR 2 HD (1080i),https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8
+TVR 3 HD (1080i),https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8
 Tele7ABC HD (720p),https://live.tele7abc.ro/hls/stream/index.m3u8
+UTV (Romania) HD (1080i),http://92.83.151.161:8808/play/a054/index.m3u8
 Arges TV (720p),https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8
 Columna TV (720p),https://cdn.streamnet.pro/columnatv/live/playlist.m3u8
 Gorj TV (720p),https://kick.n4ri.xyz/gorjtvlive247/index.m3u8
@@ -34,7 +39,6 @@ Banat TV,https://www.btv.ro/hls/banat-tv.m3u8
 Bihor TV (576p),https://bihor-tv.ro/hls/bihortv.m3u8
 Bucovina TV (576i),https://www.bucovinatv.ro/proxy/video/playlist.m3u8
 Chefi la cutite (576p),https://live77cdn2.antenaplay.ro/live2_sport05/live2_sport05.m3u8
-Comedy Central (Romania) (576i),https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/comedi/usergenrx7zo1kr.m3u8
 Comedy Play (576i),https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8
 Etno TV,https://hls02ns.antenaplay.ro/hls/etno-tv-sd/index.m3u8
 Euronews România Ⓨ,https://www.youtube.com/euronewsro/live

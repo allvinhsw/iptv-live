@@ -5,6 +5,10 @@ http://190.93.224.42/ATV/index.m3u8
 http://190.93.224.42/ATV-SUR/index.m3u8
 #EXTINF:-1 tvg-name="America Television (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Am%C3%A9rica_HD.svg/960px-Am%C3%A9rica_HD.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="秘鲁·综合",America Television (1080p)
 http://190.93.224.42/AMERICA-TV/index.m3u8
+#EXTINF:-1 tvg-name="CNC Cajamarca (1080p)" tvg-logo="https://i.imgur.com/l9OJjoT.png" group-title="秘鲁·综合",CNC Cajamarca (1080p)
+https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8
+#EXTINF:-1 tvg-name="Casma TV (1080p)" tvg-logo="https://i.imgur.com/42aE0nm.jpeg" group-title="秘鲁·综合",Casma TV (1080p)
+https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8
 #EXTINF:-1 tvg-name="Chikitoonz (1080p)" tvg-logo="https://chikitoonz.com/site/wp-content/uploads/2024/08/logochikitoonz2.png" group-title="秘鲁·综合",Chikitoonz (1080p)
 http://45.70.201.81:8000/play/a00p/index.m3u8
 #EXTINF:-1 tvg-name="Genios TV (1080p)" tvg-logo="https://i.imgur.com/iH2Lx6E.png" group-title="秘鲁·综合",Genios TV (1080p)
@@ -106,8 +110,6 @@ https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8
 http://187.102.210.46/IPE/index.m3u8
 #EXTINF:-1 tvg-name="Canal Mas TV (720p)" tvg-logo="https://i.imgur.com/rdHygJ1.png" group-title="秘鲁·综合",Canal Mas TV (720p)
 https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8
-#EXTINF:-1 tvg-name="Casma TV (720p)" tvg-logo="https://i.imgur.com/42aE0nm.jpeg" group-title="秘鲁·综合",Casma TV (720p)
-https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8
 #EXTINF:-1 tvg-name="Charapa TV (720p)" tvg-logo="https://i.imgur.com/tFRmMkf.png" group-title="秘鲁·综合",Charapa TV (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/charapatvSRT/playlist.m3u8
 #EXTINF:-1 tvg-name="Controversia TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/X7cPyP2.png" group-title="秘鲁·综合",Controversia TV (720p) [Not 24/7]

@@ -3,8 +3,6 @@
 15+ Music (1080p),https://live.15plusmg.ru/memfs/ce3366b1-bf25-4e24-96bb-1adf0d44bd3d.m3u8
 BRIDGE Deluxe (1080p),http://31.148.48.15/Bridge_TV_HD/index.m3u8
 Europa Plus TV (1080p),http://31.148.48.15/Europa_Plus_HD/index.m3u8
-Muz-TV (1080p),https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8
-Muzyka Pervogo (1080p),https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8
 RU.TV (1080p),https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 VIVA Russia (1080p),https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
 BRIDGE Dance (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
@@ -21,18 +19,20 @@ Verba (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f
 o2tv (720p),http://31.148.48.15/O2_HD/index.m3u8
 A1 (576p),http://58.147.140.106:8000/play/a0ji/index.m3u8
 BRIDGE (576p),http://178.134.1.158:8081/BRIDGE/index.m3u8
-BRIDGE Classic (576p),http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8
-BRIDGE Hits (576p),http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
+BRIDGE Classic (576p),https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
+BRIDGE Hits (576p),http://31.148.48.15/Bridge_TV_Dance/index.m3u8
 BRIDGE Rock (576p),http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
 City Eden Birma Play [Not 24/7],https://cityeden.catcast.tv/content/34364/index.m3u8
 City Eden Classic Music [Not 24/7],https://cityeden.catcast.tv/content/47400/index.m3u8
 City Eden Play [Not 24/7],https://cityeden.catcast.tv/content/34100/index.m3u8
 City Eden Sirtaki TV [Not 24/7],https://cityeden.catcast.tv/content/46421/index.m3u8
 DanceHits80,http://dancehits80.denvs.ru:8080/index.m3u8
-FON Music (576p),https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8
+FON Music (576p),http://185.121.1.163:8083/THTMusic/index.m3u8
 MCM Top (Russia) (576p),http://46.32.176.50/mcmtop/index.m3u8
 Muz Soyuz (576p),https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
+Muz-TV (576p),http://31.148.5.241/kanal_20/index.m3u8
 Muzyka 1 [Not 24/7],https://kino-1.catcast.tv/content/37745/index.m3u8
 Muzyka Kino [Not 24/7],https://kino-1.catcast.tv/content/37739/index.m3u8
+Muzyka Pervogo (576p),http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8
 SONGTV Russia,https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
 Shanson TV SD (576p),http://catchup.videoline.ru/shanson/index.m3u8

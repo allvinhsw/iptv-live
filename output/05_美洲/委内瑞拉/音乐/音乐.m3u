@@ -3,6 +3,8 @@
 https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
 #EXTINF:-1 tvg-name="BTA TV (720p)" tvg-logo="https://i.imgur.com/vygOosC.png" group-title="委内瑞拉·音乐",BTA TV (720p)
 https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
+#EXTINF:-1 tvg-name="Mas Network Television (720p)" tvg-logo="https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg" group-title="委内瑞拉·音乐",Mas Network Television (720p)
+https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8
 #EXTINF:-1 tvg-name="ShowVen TV (720p)" tvg-logo="https://i.imgur.com/AJIN8Dc.png" group-title="委内瑞拉·音乐",ShowVen TV (720p)
 https://cdnbarinas.tvzamora.com/showven/index.m3u8
 #EXTINF:-1 tvg-name="Italianissimo (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/JCpbUZB.png" group-title="委内瑞拉·音乐",Italianissimo (360p) [Not 24/7]

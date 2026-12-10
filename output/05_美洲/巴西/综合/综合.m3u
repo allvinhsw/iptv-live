@@ -12,6 +12,8 @@ http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
 https://video24.mais.uol.com.br/live/6146.m3u8
 #EXTINF:-1 tvg-name="Canal do Criador (1080p)" tvg-logo="https://i.imgur.com/k29So6X.png" group-title="巴西·综合",Canal do Criador (1080p)
 https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="EUTV (1080p)" tvg-logo="https://i.imgur.com/8PxpamC.png" group-title="巴西·综合",EUTV (1080p)
+https://srt01.logicahost.com.br/kc_eutv/index.m3u8
 #EXTINF:-1 tvg-name="Fish TV (1080p)" tvg-logo="https://www.fishtv.com/public/site/images/logos/fishtv.svg" group-title="巴西·综合",Fish TV (1080p)
 http://190.128.214.97:64333/play/a006/index.m3u8
 #EXTINF:-1 tvg-name="Globoplay Novelas (1080p)" tvg-logo="https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png" group-title="巴西·综合",Globoplay Novelas (1080p)
@@ -97,8 +99,6 @@ https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a7
 http://170.84.165.204/CANAL_21_HD/index.m3u8
 #EXTINF:-1 tvg-name="Demais TV (720p)" tvg-logo="https://i.imgur.com/Md3xibE.png" group-title="巴西·综合",Demais TV (720p)
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
-#EXTINF:-1 tvg-name="EUTV (720p)" tvg-logo="https://i.imgur.com/8PxpamC.png" group-title="巴西·综合",EUTV (720p)
-https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 #EXTINF:-1 tvg-name="Fora Tedio TV (720p)" tvg-logo="https://i.imgur.com/R9ul4T1.png" group-title="巴西·综合",Fora Tedio TV (720p)
 #EXTVLCOPT:http-referrer=https://www.foratedio.com
 https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8

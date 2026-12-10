@@ -3,6 +3,8 @@
 https://goliveafrica.media:9998/live/644e07abdc1d3/index.m3u8
 #EXTINF:-1 tvg-name="K24 (1080p)" tvg-logo="https://i.imgur.com/SUjo6Bm.png" group-title="肯尼亚·综合",K24 (1080p)
 https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8
+#EXTINF:-1 tvg-name="Kameme TV (1080p)" tvg-logo="https://i.imgur.com/z0yttDX.png" group-title="肯尼亚·综合",Kameme TV (1080p)
+https://kamemetv.co.ke/hls/ktv.m3u8
 #EXTINF:-1 tvg-name="PPP TV (1080p)" tvg-logo="https://i.imgur.com/m0Qdisc.png" group-title="肯尼亚·综合",PPP TV (1080p)
 https://video.pppfan.com/hls/master.m3u8
 #EXTINF:-1 tvg-name="Akili Kids! (720p)" tvg-logo="https://i.imgur.com/xFm2co6.png" group-title="肯尼亚·综合",Akili Kids! (720p)
