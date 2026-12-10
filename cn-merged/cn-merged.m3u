@@ -5162,6 +5162,7 @@ http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv
 http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 http://zby.lskk.top/cdnlive.php?mode=play&id=3ea54960d444c5950872b58000eeef4b&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 #EXTINF:-1 tvg-id="368551" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/RTHK32.png" group-title="香港",港台電視 32
+https://fast.hidns.vip/163189/rthk32
 https://cdn5.163189.xyz/live/rthk32/stream.m3u8
 https://cdn5.163189.xyz/163189/rthk32
 https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
@@ -5183,8 +5184,8 @@ http://cc.123.rr.kg/163189/tvbxh
 https://cc.123.rr.kg/163189/tvbxh
 http://cdn3.123.rr.kg/stream/live/tvbxh/
 #EXTINF:-1 tvg-id="368550" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/RTHK31.png" group-title="香港",港台電視 31
-https://cdn5.163189.xyz/live/rthk31/stream.m3u8
 https://fast.hidns.vip/163189/rthk31
+https://cdn5.163189.xyz/live/rthk31/stream.m3u8
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
 #EXTINF:-1 tvg-name="凤凰中文" tvg-id="410378" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E4%B8%AD%E6%96%87%E5%8F%B0.png" group-title="香港",凤凰卫视中文台
@@ -5237,8 +5238,8 @@ http://50.7.38.210:8072/viusix_twn/playlist.m3u8
 https://fast.hidns.vip/163189/hoy
 https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/HOY1.png" group-title="香港",HOY 資訊台 78
-https://cdn5.163189.xyz/163189/hoy78
 https://fast.hidns.vip/163189/hoy78
+https://cdn5.163189.xyz/163189/hoy78
 https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/TVB%20%E7%BB%8F%E5%85%B8%E5%8F%B0.png" group-title="香港",TVB经典台
 https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
