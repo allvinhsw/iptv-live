@@ -4652,8 +4652,10 @@ http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230455/index.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8
 #EXTINF:-1 tvg-name="HBLTV1台" group-title="卫视频道",HBLTV1台
 https://hami.gxdx.org/hami/1981.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
+https://hami.gxdx.org/hami/1981.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="HBLTV2台" group-title="卫视频道",HBLTV2台
 https://hami.gxdx.org/hami/1982.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
+https://hami.gxdx.org/hami/1982.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="Asian Food Network" group-title="卫视频道",Asian Food Network
 https://hami.gxdx.org/hami/2039.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="Discovery EVE" group-title="卫视频道",Discovery EVE
@@ -4725,15 +4727,18 @@ http://50.7.38.210:8072/ettvmovie/playlist.m3u8?tid=mcf8bbea8e5a04&ct=1172057027
 https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
 http://183.239.108.37:1698/hls/133/index.m3u8
 http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8
+https://hami.gxdx.org/hami/1534.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="456568" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917032827405129_96.jpg" group-title="台湾",東森洋片台
 https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
 https://live.catvod.com/live.php?id=ettvwestern
 #EXTINF:-1 tvg-id="370227" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111450185133_40.png" group-title="台湾",民視影劇台
 https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
+https://hami.gxdx.org/hami/1551.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="370141" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E8%A7%86.png" group-title="台湾",中視
 http://50.7.38.210:8072/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e
 https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
 https://cc.qquu.bid/nas2-hotel/stream/live1048.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+https://hami.gxdx.org/hami/1568.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="456565" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917032743418857_37.png" group-title="台湾",緯來電影台
 https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
 http://zby.lskk.top/cdnlive.php?mode=play&id=79c7f8374ac31ebe8db8767247903099&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
@@ -4744,6 +4749,7 @@ https://smt.1678520.xyz/163189/wldy
 https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
 http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=5da2149d2e402b68b184766dd4402a21
 https://cc.qquu.bid/nas2-hotel/stream/live1047.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+https://hami.gxdx.org/hami/1519.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="370214" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B0%91%E8%A7%86%E6%97%85%E6%B8%B8%E5%8F%B0.png" group-title="台湾",民視旅遊台
 https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
 #EXTINF:-1 tvg-id="370143" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8D%8E%E8%A7%86.png" group-title="台湾",華視
@@ -4752,6 +4758,7 @@ http://50.7.38.210:8072/ctshd_twn/playlist.m3u8?tid=m760743cf1f5e&ct=18335&tsum=
 #EXTINF:-1 tvg-id="370185" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B0%91%E8%A7%86%E7%BB%BC%E8%89%BA%E5%8F%B0.png" group-title="台湾",民視綜藝台
 https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
 http://45.192.97.170:8880/play/1321.m3u8
+https://hami.gxdx.org/hami/1550.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="370138" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="台湾",民視台灣台
 https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
 http://50.7.38.210:8072/ftvtaiwan_twn/playlist.m3u8
@@ -4792,6 +4799,7 @@ https://cc.qquu.bid/nas2-hotel/stream/live1192.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvl
 #EXTINF:-1 tvg-id="456647" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8F%B0%E8%A7%86%E7%BB%BC%E5%90%88.png" group-title="台湾",台視綜合台
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1109.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 http://50.7.38.210:8072/ttvzhonghe/playlist.m3u8
+https://hami.gxdx.org/hami/1790.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="457247" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919170040882700_49.png" group-title="台湾",博斯高球一台
 http://sg.jjg.ccwu.cc/alt-stream/live1117.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 https://hami.gxdx.org/hami/1846.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
@@ -4808,10 +4816,12 @@ https://hami.gxdx.org/hami/1791.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 #EXTINF:-1 tvg-id="" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="台湾",中天新聞台
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 http://50.7.38.210:8072/ctinews/playlist.m3u8
+https://hami.gxdx.org/hami/1562.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="456560" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917032621409180_62.jpg" group-title="台湾",非凡新聞台
 http://50.7.38.210:8072/feifannews_twn/playlist.m3u8
 https://cc.qquu.bid/nas2-hotel/stream/live1013.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
+https://hami.gxdx.org/hami/1650.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="408106" tvg-logo="https://epg.pw/media/images/epg/2025/01/01/20250101050108579661_22.png" group-title="台湾",亞洲旅遊台
 http://50.7.38.210:8072/asiatravel_twn/playlist.m3u8
 https://cc.qquu.bid/nas2-hotel/stream/live1219.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
@@ -4820,6 +4830,7 @@ https://hami.gxdx.org/hami/2070.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 #EXTINF:-1 tvg-id="456555" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917032453282910_33.png" group-title="台湾",三立新聞台
 https://cc.qquu.bid/nas2-hotel/stream/live1016.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 https://d2jc41c1shgcol.cloudfront.net/live/setnewsqt/playlist.m3u8
+https://hami.gxdx.org/hami/1516.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="456525" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917031636959877_14.jpg" group-title="台湾",東森幼幼台
 http://50.7.38.210:8072/yoyo_twn/playlist.m3u8
 https://cc.qquu.bid/nas2-hotel/stream/live1008.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
@@ -4843,12 +4854,14 @@ http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1115.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
+https://hami.gxdx.org/hami/1567.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="456533" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917031857898940_26.jpg" group-title="台湾",東森超視
 http://38.64.72.148:80/hls/modn/list/2013/chunklist0.m3u8
 http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 #EXTINF:-1 tvg-id="370170" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110823075876_77.png" group-title="台湾",東森新聞台
 http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=a0596cb1ee5d7e49fc660ba5983f8cef
 https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
+https://hami.gxdx.org/hami/1564.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="370172" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="台湾",民視新聞台
 http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
 http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8
@@ -4860,6 +4873,7 @@ https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
 http://45.192.97.170:8880/play/1312.m3u8
 http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
 http://38.64.72.148:80/hls/modn/list/4012/playlist.m3u8
+https://hami.gxdx.org/hami/1533.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="台湾",东森美洲卫视
 http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
 http://38.64.72.148/hls/modn/list/2015/playlist.m3u8
@@ -4888,6 +4902,7 @@ http://50.7.38.210:8072/badadrama/playlist.m3u8
 https://cc.qquu.bid/nas2-hotel/stream/live1057.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-id="370148" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/TVBS%E7%B2%BE%E9%87%87.png" group-title="台湾",TVBS精采台
 http://50.7.38.210:8072/jingtianintl_twn/playlist.m3u8?tid=MC7C4153806141538061&ct=19254&tsum=79854f3ccdc23693ea39da52af54d35b
+https://hami.gxdx.org/hami/1789.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="456528" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917031731075548_84.jpg" group-title="台湾",八大綜合台
 http://50.7.38.210:8072/badazhonghe/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=658e11d4816deae0611ac7f69bc772bc&st2=1607355381&ss=352740687ca035766595d9e73c245d13
 https://cc.qquu.bid/nas2-hotel/stream/live1019.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
@@ -4908,6 +4923,7 @@ https://cc.qquu.bid/nas2-hotel/stream/live1021.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvl
 http://50.7.38.210:8072/Celestial/playlist.m3u8
 #EXTINF:-1 tvg-name="三立iNEWS" tvg-id="370173" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110842913601_69.png" group-title="台湾",三立新聞iNEWS
 http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8
+https://hami.gxdx.org/hami/1690.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="456813" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917052057930545_19.jpg" group-title="台湾",博斯網球台
 http://50.7.38.210:8072/bositennis_twn/playlist.m3u8?tid=11171012&ct=18052&tsum=60e34d4c4a30c521cd539b83697dfb0f
 https://hami.gxdx.org/hami/1903.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
@@ -4923,6 +4939,7 @@ https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
 https://cc.qquu.bid/nas2-hotel/stream/live1051.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
+https://hami.gxdx.org/hami/1560.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="東森財經HD" tvg-id="370175" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110856176677_36.png" group-title="台湾",東森財經新聞台
 http://50.7.38.210:8072/ettvcaijing_twn/playlist.m3u8
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8
@@ -4967,6 +4984,7 @@ https://hami.gxdx.org/hami/1566.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
 #EXTINF:-1 tvg-id="370231" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612111517057071_67.png" group-title="台湾",八大精彩台
 http://45.192.97.170:8880/play/1329.m3u8
+https://hami.gxdx.org/hami/1528.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="370146" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110237815701_88.png" group-title="台湾",八大綜藝台
 https://hami.gxdx.org/hami/1549.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="456513" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917031235354496_59.jpg" group-title="台湾",公視台語台
@@ -5012,6 +5030,7 @@ http://cdn5.163189.xyz/163189/lhox
 https://8.fast.hidns.vip/163189/lhox
 http://8.fast.hidns.vip/163189/lhox
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708930.m3u8
+https://hami.gxdx.org/hami/1904.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="457315" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BE%99%E5%8D%8E%E5%BD%B1%E5%89%A7.png" group-title="台湾",龍華影劇台
 https://hami.gxdx.org/hami/1542.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BE%99%E5%8D%8E%E6%97%A5%E9%9F%A9%E5%8F%B0.png" group-title="台湾",龍華日韓台
@@ -5026,6 +5045,7 @@ http://8.fast.hidns.vip/163189/lhdy
 http://cdn5.163189.xyz/163189/lhdy
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476300.m3u8
 https://8.fast.hidns.vip/163189/lhdy
+https://hami.gxdx.org/hami/1840.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="457370" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BE%99%E5%8D%8E%E7%BB%8F%E5%85%B8.png" group-title="台湾",龍華經典台
 https://8.fast.hidns.vip/163189/lhjd
 http://8.fast.hidns.vip/163189/lhjd
@@ -5044,6 +5064,7 @@ https://hami.gxdx.org/hami/1973.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 #EXTINF:-1 tvg-id="456812" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917052043951323_23.jpg" group-title="台湾",博斯運動二台
 https://hami.gxdx.org/hami/2110.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
 http://sg.jjg.ccwu.cc/stream/live1225.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+https://hami.gxdx.org/hami/2110.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="456818" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917052204800349_50.jpg" group-title="台湾",博斯運動一台
 https://sg.jjg.ccwu.cc/ovo-stream/live1261.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 https://hami.gxdx.org/hami/1845.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
@@ -5056,10 +5077,13 @@ https://hami.gxdx.org/hami/1689.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 https://hami.gxdx.org/hami/2113.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="457244" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919170004562118_16.png" group-title="台湾",愛爾達體育2台
 https://hami.gxdx.org/hami/1743.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
+https://hami.gxdx.org/hami/1743.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="457245" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919170017338225_42.png" group-title="台湾",愛爾達體育3台
 https://hami.gxdx.org/hami/1745.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
+https://hami.gxdx.org/hami/1745.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="457246" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919170029589080_71.png" group-title="台湾",愛爾達體育4台
 https://hami.gxdx.org/hami/2055.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
+https://hami.gxdx.org/hami/2055.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="台湾",愛爾達體育MAX1台
 https://hami.gxdx.org/hami/1853.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="台湾",愛爾達體育MAX2台
@@ -5119,6 +5143,7 @@ https://hami.gxdx.org/hami/2133.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 #EXTINF:-1 tvg-id="370145" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110230969148_39.png" group-title="台湾",客家電視台
 #EXTINF:-1 tvg-id="457301" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919171330796273_29.png" group-title="台湾",緯來精采台
 #EXTINF:-1 tvg-id="456590" tvg-logo="https://epg.pw/media/images/epg/2025/09/17/20250917033430816131_51.jpg" group-title="台湾",非凡商業台
+https://hami.gxdx.org/hami/1649.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="457225" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919165356446221_23.png" group-title="台湾",龍華動畫台
 #EXTINF:-1 tvg-id="457248" tvg-logo="https://epg.pw/media/images/epg/2025/09/19/20250919170052267212_87.png" group-title="台湾",博斯高球二台
 #EXTINF:-1 tvg-id="544778" tvg-logo="https://epg.pw/media/images/epg/2026/05/12/20260512050041730740_19.png" group-title="台湾",博斯高球台
@@ -14369,6 +14394,7 @@ http://88.212.7.14/live/film_cafe/index.m3u8
 http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8
 http://92.114.85.87:8011/play/a00d/index.m3u8
 http://88.212.7.14/live/travel_hun/index.m3u8
+https://hami.gxdx.org/hami/1756.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="TV Paprika" group-title="欧洲",TV Paprika
 http://88.212.7.14/live/parpika_hun/index.m3u8
 http://88.212.15.50/live/test_parpika_tv_sd_hevc/playlist.m3u8
@@ -14436,6 +14462,7 @@ http://88.212.15.50/live/test_ct24_hevc/playlist.m3u8
 #EXTINF:-1 tvg-name="Warner TV" group-title="欧洲",Warner TV
 http://88.212.15.50/live/warner_tv/index.m3u8
 http://91.235.165.117:8001/play/a08h/index.m3u8
+https://hami.gxdx.org/hami/1888.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="Viasat 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ad/Viasat3_%281%29.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" group-title="欧洲",Viasat 3
 http://88.212.7.14/live/viasat3/index.m3u8
 #EXTINF:-1 tvg-name="Prima" group-title="欧洲",Prima
@@ -14823,6 +14850,7 @@ http://88.212.7.14/live/nick_junior_hun/index.m3u8
 http://102.129.186.182:81/nick/index.m3u8
 http://92.114.85.87:8013/play/a004/index.m3u8
 http://91.235.165.117:8001/play/a038/index.m3u8
+https://hami.gxdx.org/hami/1939.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 group-title="欧洲",西班牙 · Elche 7 TV
 https://elche7tv.gestec-video.com/hls/canal2.m3u8
 #EXTINF:-1 tvg-name="Elche 7 TV" tvg-logo="https://i.imgur.com/tjI0dLx.png" group-title="欧洲",Elche 7 TV
@@ -14971,6 +14999,7 @@ http://88.212.15.50/live/test_history/playlist.m3u8
 http://88.212.7.14/live/history_hun/index.m3u8
 http://92.114.85.87:8015/play/a00c/index.m3u8
 http://91.235.165.117:8001/play/a08t/index.m3u8
+https://hami.gxdx.org/hami/1859.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-id="422878" tvg-logo="https://epg.pw/media/images/epg/2025/04/08/20250408021508001642_78.png" group-title="欧洲",俄罗斯 · NTV
 https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
 https://cdn.ntv.ru/ntv7/playlist.m3u8
@@ -16742,6 +16771,7 @@ https://channels.trace.plus/Traceprod/TOCA_hd/index.m3u8
 #EXTINF:-1 tvg-name="Trace Urban" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/traceurban.png" group-title="欧洲",Trace Urban
 https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+https://hami.gxdx.org/hami/1758.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="Trace Urban Africa Franco" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="欧洲",Trace Urban Africa Franco
 https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8
 #EXTINF:-1 tvg-name="Trace Urban Caribbean And Indian Ocean" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="欧洲",Trace Urban Caribbean And Indian Ocean
@@ -17897,6 +17927,7 @@ https://stream.paroledivita.org/bejoy.m3u8
 https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
 #EXTINF:-1 tvg-name="Cartoonito" tvg-logo="https://i.imgur.com/6vYWCD0.png" group-title="欧洲",Cartoonito
 https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
+https://hami.gxdx.org/hami/1889.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="51 Radio TV" tvg-logo="https://www.51news.it/images/loghi/logo_tv_radio_51news.png" group-title="欧洲",51 Radio TV
 http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8
 #EXTINF:-1 tvg-name="7080 TV" tvg-logo="https://i.imgur.com/y4kNV3Q.png" group-title="欧洲",7080 TV
@@ -19326,6 +19357,7 @@ http://92.114.85.87:8019/play/a009/index.m3u8
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883095
 #EXTINF:-1 tvg-name="CBeebies" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png" group-title="欧洲",CBeebies
 http://92.114.85.87:8017/play/a004/index.m3u8
+https://hami.gxdx.org/hami/1711.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="Crime + Investigation Polsat" tvg-logo="https://i.imgur.com/kSZCvah.png" group-title="欧洲",Crime + Investigation Polsat
 http://185.227.34.179:8080/ci_polsat_hd/index.m3u8
 http://92.114.85.87:8015/play/a00d/index.m3u8
@@ -22880,6 +22912,7 @@ http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
 https://pb-vt93jy06rfty1.akamaized.net/SONOS45.m3u8
 #EXTINF:-1 tvg-name="Love Nature 4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/LoveNature.png" group-title="北美洲",Love Nature 4K
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
+https://hami.gxdx.org/hami/1867.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="壁炉氛围 4K" group-title="北美洲",壁炉氛围 4K
 https://pb-rhq7yj8tne4rm.akamaized.net/Fireplace_4K_SONO20.m3u8
 https://d21izs34d0y5tl.cloudfront.net/Fireplace_4K_SONO20.m3u8
@@ -35250,8 +35283,10 @@ http://gslbmgsplive.miguvideo.com/migu/kailu/sxylpd/51/20250804/index.m3u8?msisd
 #EXTINF:-1 group-title="陕西",横山综合频道
 #EXTINF:-1 group-title="陕西",黄龙
 #EXTINF:-1 group-title="陕西",西部电影
-#EXTINF:-1 group-title="青海",爱尔达日韩台
+#EXTINF:-1 group-title="台湾",爱尔达日韩台
 https://hami.gxdx.org/hami/2079.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="台湾",TVBS欢乐台
+https://hami.gxdx.org/hami/1559.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 group-title="青海",青海电视台
 #EXTINF:-1 tvg-id="544382" tvg-logo="https://simlive.github.io/tvlogo/img/Qinghai2.png" group-title="青海",青海都市频道
 #EXTINF:-1 group-title="青海",西宁新闻综合
