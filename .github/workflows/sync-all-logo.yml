@@ -1,4 +1,4 @@
-# all_logo v19 2026-12-11 06:00 与 myTV v16 同版 17856/17527
+# all_logo v20 2026-12-11 06:35 与 myTV v17 同版 17856/17517
 name: sync-all-logo
 
 on:
@@ -22,7 +22,7 @@ jobs:
       - name: 下载影视仓合并源
         run: |
           mkdir -p verified
-          URL="https://aka.doubaocdn.com/s/O6mya4EU94"
+          URL="https://aka.doubaocdn.com/s/8UqIWn4pK4"
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 "$URL" -o verified/all_logo.m3u
           test -s verified/all_logo.m3u
           N=$(grep -c '#EXTINF' verified/all_logo.m3u)
