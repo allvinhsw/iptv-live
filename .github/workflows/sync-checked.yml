@@ -1,4 +1,4 @@
-# checked_all sync 2026-12-10 23:40
+# checked_all v2 2026-12-11 00:25 删三台
 name: sync-checked-all
 
 on:
@@ -22,7 +22,7 @@ jobs:
       - name: 下载 five-file checked 清单
         run: |
           mkdir -p verified
-          curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 "https://aka.doubaocdn.com/s/sIgPLkJ74l" -o verified/checked_all.m3u
+          curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 "https://aka.doubaocdn.com/s/bWFDlTd45X" -o verified/checked_all.m3u
           test -s verified/checked_all.m3u
           N=$(grep -c '#EXTINF' verified/checked_all.m3u)
           echo "EXTINF=$N"
