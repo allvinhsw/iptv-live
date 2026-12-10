@@ -1,4 +1,4 @@
-# v14 港澳 TDM/HOY/mytv 全套挂入 2026-12-11 05:44 (17856台/17488线)
+# v15 港台31/32 HOY77/78 hidns首条 2026-12-11 05:52 (17856/17489)
 name: sync-cn-merged
 
 on:
@@ -22,7 +22,7 @@ jobs:
       - name: 下载大陆合并源
         run: |
           mkdir -p cn-merged
-          URL="https://aka.doubaocdn.com/s/U9UT21CQoa"
+          URL="https://aka.doubaocdn.com/s/ZPJcNb7SUU"
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 "$URL" -o cn-merged/cn-merged.m3u
           test -s cn-merged/cn-merged.m3u
           N=$(grep -c '#EXTINF' cn-merged/cn-merged.m3u)
