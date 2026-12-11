@@ -1,4 +1,4 @@
-# all_logo v39 与 myTV v39 同版 11299台/23219线 台标换可达源
+# all_logo v41 与 myTV v41 同版 11290台/23217线
 name: sync-all-logo
 
 on:
@@ -22,7 +22,7 @@ jobs:
       - name: 下载影视仓合并源
         run: |
           mkdir -p verified
-          URL="https://aka.doubaocdn.com/s/iCHr6KeYj5"
+          URL="https://aka.doubaocdn.com/s/0sEaxVFGYS"
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 600 "$URL" -o verified/all_logo.m3u
           test -s verified/all_logo.m3u
           N=$(grep -c '#EXTINF' verified/all_logo.m3u)
