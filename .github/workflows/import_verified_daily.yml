@@ -1,5 +1,5 @@
 name: import-verified-daily
-# run 2026-12-12
+# run 2026-12-12（最小化：仅导入当日重建产物，缺口/org 合并由 cn-merged 同步流水线负责）
 
 on:
   push:
@@ -22,21 +22,7 @@ jobs:
           unzip -q /tmp/overlay.zip -d /tmp/overlay
           cp -rv /tmp/overlay/verified/. verified/
           grep -c '#EXTINF' verified/all_logo.m3u
-      - name: 缺口探活台并入
-        run: |
-          curl -sL --retry 3 "https://aka.doubaocdn.com/s/klRKkUBx53" -o /tmp/gap.m3u
-          head -1 /tmp/gap.m3u
-          python3 tools/merge_gap.py /tmp/gap.m3u
-      - name: iptv-org 补充源并入
-        run: |
-          curl -sL --retry 3 "https://aka.doubaocdn.com/s/IWPdcTRfFh" -o /tmp/org_add.m3u
-          head -1 /tmp/org_add.m3u
-          python3 tools/merge_gap.py /tmp/org_add.m3u
-      - name: 国际桶细分归位
-        run: |
-          curl -sL --retry 3 "https://aka.doubaocdn.com/s/HqgrCyDaI6" -o /tmp/split_intl.py
-          python3 /tmp/split_intl.py verified/all_logo.m3u
-          python3 /tmp/split_intl.py verified/all_logo.m3u 其它频道
+          grep -c '#EXTINF' verified/all.m3u
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
