@@ -1,4 +1,4 @@
-# v25 全量还原：台17856/线17511，8K前6源已删，台标还原原库 (2026-12-12 09:20)
+# v28 每台源扩充至38170线+轮播移洲前+省移洲后+国内去重 (17815台) 2026-12-12 10:45
 name: sync-cn-merged
 
 on:
@@ -15,21 +15,21 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
       - name: 下载大陆合并源
         run: |
           mkdir -p cn-merged
-          URL="https://aka.doubaocdn.com/s/wX1sELOEbz"
-          curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 "$URL" -o cn-merged/cn-merged.m3u
+          URL="https://aka.doubaocdn.com/s/VqmjRKQ5dG"
+          curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 600 "$URL" -o cn-merged/cn-merged.m3u
           test -s cn-merged/cn-merged.m3u
           N=$(grep -c '#EXTINF' cn-merged/cn-merged.m3u)
           L=$(grep -c '^http' cn-merged/cn-merged.m3u)
           echo "EXTINF=$N LINES=$L"
           test "$N" -gt 17000
-          test "$L" -gt 17000
+          test "$L" -gt 35000
 
       - name: 提交
         run: |
