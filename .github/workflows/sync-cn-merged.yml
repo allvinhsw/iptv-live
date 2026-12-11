@@ -1,4 +1,4 @@
-# 源新地址见 CN_URL 变量（v45 11278台/23190线 央视串台修复）
+# 源地址见 CN_URL（v48 11278台/23190线 CETV独立教育频道+中天置顶+洲组补国名+CGNTV归韩）
 name: sync-cn-merged
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/h6ZchDSneE
+  CN_URL: https://aka.doubaocdn.com/s/k9pHZlsHXs
 
 jobs:
   sync:
