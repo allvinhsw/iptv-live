@@ -11005,6 +11005,7 @@ http://stream.mastvnet.com/MASTV/sd/live.m3u8
 http://live-hls.macaulotustv.com/lotustv/macaulotustv.m3u8
 http://149.129.100.78/lotus.php?id=1
 #EXTINF:-1 tvg-name="亞洲衛視" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/亞洲衛視.png" group-title="澳门",亞洲衛視
+https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 #EXTINF:-1 tvg-name="4K 旅行台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/4K旅行台.png" group-title="影视轮播",4K 旅行台
 #EXTINF:-1 tvg-name="公共 4K 台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/公共4K台.png" group-title="影视轮播",公共 4K 台
 #EXTINF:-1 tvg-name="1905电影网" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/1905电影网.png" group-title="影视轮播",1905电影网
@@ -12635,7 +12636,6 @@ http://121.199.48.54/live1/fjtv.m3u8?id=fjse&usign=wHmksju9hIEDgIVD22NMEQ
 https://stream1.freetv.fun/fu-jian-shao-er-4.m3u8
 http://8.138.7.223/tv/fjtv1.php?id=fjse
 #EXTINF:-1 tvg-name="中国 · Hunan Economy Channel" tvg-logo="https://wsrv.nl/?url=https://www.tvchinese.net/uploads/tv/hnjs.jpg" group-title="湖南", 湖南经视
-https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 http://218.77.84.102:85/tsfile/live/146/2002_1.m3u8?key=txiptv
 http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 http://124.228.160.3:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0
