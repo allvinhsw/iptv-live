@@ -1,4 +1,4 @@
-# all_logo 直接同步仓库里的 cn-merged，保证两端永远同版
+# all_logo 直接同步仓库里的 cn-merged，保证两端永远同版（触发一次以对齐 v55）
 name: sync-all-logo
 
 on:
