@@ -2756,6 +2756,7 @@ https://epg.pw/stream/aa65dd411565991ace44f9e5934bd018fdd52122e052d471a363b6ee83
 http://8.138.7.223/tv/fjtv1.php?id=xmws
 http://dsj.motem.top:8880/bptv/10000100000000050000000003887454.m3u8
 http://192.151.150.154/live/xmws.m3u8
+http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 #EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",海峡卫视
 http://183.250.156.180:9999/newlive/live/hls/27/live.m3u8
 http://175.24.134.198:1234/849119120
@@ -2781,14 +2782,13 @@ https://iptv.raind.fun/849119120
 http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269806.ts
 http://ysift55.xyz/live/Papis0605/4ZVG7R5/269806.ts
 http://t.061899.xyz/tl/tl.php?id=hxws
-#EXTINF:-1 tvg-name="福建东南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/福建东南卫视.png" group-title="卫视频道",福建东南卫视
-#EXTINF:-1 tvg-name="福建海峡卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",福建海峡卫视
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 http://38.64.72.148:80/hls/modn/list/4009/playlist.m3u8
 https://stream1.freetv.fun/ba0cb96ba000eebc5a91bd4ffcaed72334b786255d15f293d5f09f19c344cc0f.ctv
 http://38.64.72.148/hls/modn/list/4009/playlist.m3u8
 http://38.64.72.148:80/hls/modn/list/4009/chunklist0.m3u8
 https://m.italkbbtv.com/live/6a30f74820a80832dc74e2c7
+#EXTINF:-1 tvg-name="福建东南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/福建东南卫视.png" group-title="卫视频道",福建东南卫视
 #EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://simlive.github.io/tvlogo/img/Jiangxi.png" group-title="卫视频道",江西卫视
 http://120.76.248.139/live/bfgd/4200000098.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
@@ -4481,6 +4481,7 @@ https://hami.gxdx.org/hami/1635.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 #EXTINF:-1 tvg-name="CATCHPLAY電影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/jamsluuuuu/iptv/main/logos/CATCHPLAY%E9%9B%BB%E5%BD%B1.png" group-title="台湾",CATCHPLAY電影
 http://50.7.38.210:8072/catchplay_twn/playlist.m3u8?tid=ma51023a5bb5c15986498&ct=17874&tsum=2de38c0bcaece3cb5c50d0d600357cb0
 #EXTINF:-1 tvg-name="CGNTV中文" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CGNTVChinese().png" group-title="台湾", CGNTV中文台
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 #EXTINF:-1 tvg-name="寵物頻道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/jamsluuuuu/iptv/main/logos/%E5%AF%B5%E7%89%A9%E9%A0%BB%E9%81%93HD.png" group-title="台湾",寵物頻道
 http://sg.jjg.ccwu.cc/stream/live1040.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="CN卡通频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CN卡通频道.png" group-title="台湾",CN卡通频道
@@ -5284,8 +5285,6 @@ http://31.43.191.125:8080/restream/restream/34898
 https://hami.gxdx.org/hami/1508.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="猪哥亮歌厅秀" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/猪哥亮歌厅秀.png" group-title="台湾",猪哥亮歌厅秀
 https://hami.gxdx.org/hami/1548.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-#EXTINF:-1 tvg-name="CGNTV 中文台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CGNTV中文台.png" group-title="香港", CGNTV中文台
-https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 #EXTINF:-1 tvg-name="凤凰卫视电影台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E7%94%B5%E5%BD%B1%E5%8F%B0.png" group-title="香港",凤凰卫视电影台
 http://iot-mqqt.111yao.cn:8080/live/diyp_fhdy.m3u8
 #EXTINF:-1 tvg-name="凤凰卫视香港台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E9%A6%99%E6%B8%AF%E5%8F%B0.png" group-title="香港",凤凰卫视香港台
@@ -12703,14 +12702,70 @@ https://dethich.pw/vtv9/index.m3u8
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
 #EXTINF:-1 tvg-name="越南 · YouTV" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/越南YouTV.png" group-title="亚洲",越南 · YouTV
 https://freem3u.xyz/api/live/play.m3u8?vid=31
-#EXTINF:-1 tvg-name="中国 · CCTV 16超" tvg-id="545948" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png" group-title="亚洲",中国 · CCTV 16超
-#EXTINF:-1 tvg-name="中国 · Fujian Children's Channel" tvg-logo="https://i.imgur.com/0lhiBNa.png" group-title="亚洲",中国 · Fujian Children's Channel
+#EXTINF:-1 tvg-name="中国 · Fujian Children's Channel" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="福建", 福建少儿频道
 http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
-#EXTINF:-1 tvg-name="中国 · Fujian Straits TV" tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="亚洲",中国 · Fujian Straits TV
-#EXTINF:-1 tvg-name="中国 · Hunan Economy Channel" tvg-logo="https://wsrv.nl/?url=https://www.tvchinese.net/uploads/tv/hnjs.jpg" group-title="亚洲",中国 · Hunan Economy Channel
+http://183.250.156.180:9999/newlive/live/hls/26/live.m3u8
+http://198.204.228.26/live/fjse.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjse
+https://stream1.freetv.fun/fu-jian-shao-er-2.m3u8
+https://live.264788.xyz/channel/fujianshaoer?streamid=98ccc174671e43f0e307e3445e59e2b5&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+http://204.12.221.218:8181/3m1080p/fjse.m3u8
+https://stream1.freetv.fun/fu-jian-shao-er-3.m3u8
+https://stream1.freetv.fun/fu-jian-shao-er-7.m3u8
+http://107.150.60.122/live/fjse.m3u8
+http://173.208.212.130:8181/720p/fjse.m3u8
+http://192.151.150.154/live/fjse.m3u8
+http://121.199.48.54/live1/jsbv2b.m3u8?id=fjse&usign=iAC6PpvqWaMuHJ-udIHnjw
+http://121.199.48.54/live1/jsbv1.m3u8?id=fjse&usign=iAC6PpvqWaMuHJ-udIHnjw
+http://121.199.48.54/live1/fjtv.m3u8?id=fjse&usign=iAC6PpvqWaMuHJ-udIHnjw
+http://sagrad.org:8181/3m1080p/fjse.m3u8
+http://38.75.136.137:98/gslb/dsdqpub/fjse.m3u8?auth=testpub
+http://121.199.48.54/live1/jsbv1.m3u8?id=fjse&usign=wHmksju9hIEDgIVD22NMEQ
+http://173.208.212.130:8181/1080p/fjse.m3u8
+http://121.199.48.54/live1/jsbv2b.m3u8?id=fjse&usign=wHmksju9hIEDgIVD22NMEQ
+https://stream1.freetv.fun/fu-jian-shao-er-1.m3u8
+https://stream1.freetv.fun/fu-jian-shao-er-6.m3u8
+https://live.264788.xyz/channel/fujianshaoer?streamid=e835a9456b847a72e1a0b8d64b585300&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+http://38.75.136.137:98/gslb/dsdqbv/fjse.m3u8?auth=test20251009
+http://121.199.48.54/live1/fjtv.m3u8?id=fjse&usign=wHmksju9hIEDgIVD22NMEQ
+https://stream1.freetv.fun/fu-jian-shao-er-4.m3u8
+http://8.138.7.223/tv/fjtv1.php?id=fjse
+#EXTINF:-1 tvg-name="中国 · Hunan Economy Channel" tvg-logo="https://wsrv.nl/?url=https://www.tvchinese.net/uploads/tv/hnjs.jpg" group-title="湖南", 湖南经视
 https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
-#EXTINF:-1 tvg-name="中国 · VOA" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/中国VOA.png" group-title="亚洲",中国 · VOA
-#EXTINF:-1 tvg-name="中国 · Xiamen Star TV China" tvg-logo="https://i.imgur.com/vDwOXvz.png" group-title="亚洲",中国 · Xiamen Star TV China
+http://218.77.84.102:85/tsfile/live/146/2002_1.m3u8?key=txiptv
+http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+http://124.228.160.3:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0
+http://173.208.212.130:8181/720p/hnjs.m3u8
+http://107.150.60.122/live/hnjsa.m3u8
+https://stream1.freetv.fun/hu-nan-jing-shi-14.m3u8
+https://stream1.freetv.fun/hu-nan-jing-shi-9.m3u8
+https://stream1.freetv.fun/hu-nan-jing-shi-15.ctv
+https://stream1.freetv.fun/hu-nan-jing-shi-12.m3u8
+http://121.199.48.54/live1/jsbv2b.m3u8?id=hnjsa&usign=iAC6PpvqWaMuHJ-udIHnjw
+http://sagrad.org:8181/3m1080p/hnjs.m3u8
+http://121.199.48.54/live1/jsbv2b.m3u8?id=hnjs&usign=iAC6PpvqWaMuHJ-udIHnjw
+http://192.151.150.154/live/hnjsa.m3u8
+https://stream1.freetv.fun/hu-nan-jing-shi-2.m3u8
+http://204.12.221.218:8181/3m1080p/hnjsa.m3u8
+http://121.199.48.54/live1/jsbv1.m3u8?id=hnjs&usign=iAC6PpvqWaMuHJ-udIHnjw
+https://stream1.freetv.fun/hu-nan-jing-shi-13.m3u8
+https://stream1.freetv.fun/hu-nan-jing-shi-10.ctv
+http://121.199.48.54/live1/jsbv1.m3u8?id=hnjsa&usign=iAC6PpvqWaMuHJ-udIHnjw
+https://stream1.freetv.fun/hu-nan-jing-shi-1.m3u8
+http://38.75.136.137:98/gslb/dsdqbv/hnjsa.m3u8?auth=test20251009
+https://stream1.freetv.fun/hu-nan-jing-shi-5.m3u8
+http://ls.qingting.fm/live/1207.m3u8
+https://stream1.freetv.fun/hu-nan-jing-shi-gao-qing-2.m3u8
+https://stream1.freetv.fun/hu-nan-jing-shi-4.m3u8
+https://stream1.freetv.fun/hu-nan-jing-shi-6.m3u8
+http://198.204.228.26/live/hnjsa.m3u8
+http://121.199.48.54/live1/hntv.m3u8?id=hnjs&usign=iAC6PpvqWaMuHJ-udIHnjw
+http://204.12.221.218:8181/3m1080p/hnjs.m3u8
+http://38.75.136.137:98/gslb/dsdqpub/hnjs.m3u8?auth=testpub
+https://stream1.freetv.fun/hu-nan-jing-shi-10.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnjsa
+http://173.208.212.130:8181/1080p/hnjsa.m3u8
+#EXTINF:-1 tvg-name="中国 · VOA" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/中国VOA.png" group-title="北美洲", 美国 · VOA
 #EXTINF:-1 tvg-name="Ch4Teen纪录" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/Ch4TeenDocumentary.png" group-title="亚洲",Ch4Teen纪录
 #EXTINF:-1 tvg-name="亚洲新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%9A%E6%B4%B2%E6%96%B0%E9%97%BB.png" group-title="亚洲",亚洲新闻
 http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
@@ -24472,7 +24527,6 @@ https://tgn.bozztv.com/betterlife/bettervida/bettervida/index.m3u8
 https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
 #EXTINF:-1 tvg-name="美国 · Vision Latina Network" tvg-logo="https://i.imgur.com/VgYCskX.png" group-title="北美洲",美国 · Vision Latina Network
 https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/c1804a4c-ccbf-46e5-87c3-0f8d4a94d9e3/master.m3u8
-#EXTINF:-1 tvg-name="美国 · VOA" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/美国VOA.png" group-title="北美洲",美国 · VOA
 #EXTINF:-1 tvg-name="美国 · VoA TV" tvg-logo="https://i.imgur.com/rtRnlqN.png" group-title="北美洲",美国 · VoA TV
 https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8
 #EXTINF:-1 tvg-name="美国 · VoA TV Persian" tvg-logo="https://i.imgur.com/TmqComb.png" group-title="北美洲",美国 · VoA TV Persian
@@ -31016,33 +31070,6 @@ https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b775
 https://live.264788.xyz/channel/fujianlvyou?streamid=221239fcf3c7edb274f2f0760fe47f96&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 https://live.264788.xyz/channel/fujianlvyou?streamid=fc58882de71ce4575b66002f2475226b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 http://aa3.kkwk111.top/fj.php?id=8
-#EXTINF:-1 tvg-name="福建少儿" tvg-id="586897" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="福建",福建少儿
-http://183.250.156.180:9999/newlive/live/hls/26/live.m3u8
-http://198.204.228.26/live/fjse.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjse
-https://stream1.freetv.fun/fu-jian-shao-er-2.m3u8
-https://live.264788.xyz/channel/fujianshaoer?streamid=98ccc174671e43f0e307e3445e59e2b5&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-http://204.12.221.218:8181/3m1080p/fjse.m3u8
-https://stream1.freetv.fun/fu-jian-shao-er-3.m3u8
-https://stream1.freetv.fun/fu-jian-shao-er-7.m3u8
-http://107.150.60.122/live/fjse.m3u8
-http://173.208.212.130:8181/720p/fjse.m3u8
-http://192.151.150.154/live/fjse.m3u8
-http://121.199.48.54/live1/jsbv2b.m3u8?id=fjse&usign=iAC6PpvqWaMuHJ-udIHnjw
-http://121.199.48.54/live1/jsbv1.m3u8?id=fjse&usign=iAC6PpvqWaMuHJ-udIHnjw
-http://121.199.48.54/live1/fjtv.m3u8?id=fjse&usign=iAC6PpvqWaMuHJ-udIHnjw
-http://sagrad.org:8181/3m1080p/fjse.m3u8
-http://38.75.136.137:98/gslb/dsdqpub/fjse.m3u8?auth=testpub
-http://121.199.48.54/live1/jsbv1.m3u8?id=fjse&usign=wHmksju9hIEDgIVD22NMEQ
-http://173.208.212.130:8181/1080p/fjse.m3u8
-http://121.199.48.54/live1/jsbv2b.m3u8?id=fjse&usign=wHmksju9hIEDgIVD22NMEQ
-https://stream1.freetv.fun/fu-jian-shao-er-1.m3u8
-https://stream1.freetv.fun/fu-jian-shao-er-6.m3u8
-https://live.264788.xyz/channel/fujianshaoer?streamid=e835a9456b847a72e1a0b8d64b585300&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-http://38.75.136.137:98/gslb/dsdqbv/fjse.m3u8?auth=test20251009
-http://121.199.48.54/live1/fjtv.m3u8?id=fjse&usign=wHmksju9hIEDgIVD22NMEQ
-https://stream1.freetv.fun/fu-jian-shao-er-4.m3u8
-http://8.138.7.223/tv/fjtv1.php?id=fjse
 #EXTINF:-1 tvg-name="福建文体" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/福建文体.png" group-title="福建",福建文体
 http://8.138.7.223/tv/fjtv1.php?id=fjwt
 https://live.264788.xyz/channel/fujianwenti?streamid=6374cbc5f2d95cc57cd0e9ef03792b12&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
@@ -31200,8 +31227,6 @@ http://cstvpull.live.wscdns.com/live/xiamen3.flv
 http://cstv.live.wscdns.com/live/xiamen4/playlist.m3u8
 http://audiolive.rbc.cn:1935/live/fm1039/96K/tzwj_video.m3u8
 http://cstvpull.live.wscdns.com/live/xiamen4.flv
-#EXTINF:-1 tvg-name="厦门Star电视台China" tvg-logo="https://simlive.github.io/tvlogo/img/Xiamen.png" group-title="福建", 厦门卫视
-http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 #EXTINF:-1 tvg-name="厦门移动电视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/厦门移动电视.png" group-title="福建",厦门移动电视
 http://cstvpull.live.wscdns.com/live/xiamenyidong.flv
 http://cstv.live.wscdns.com/live/xiamenyidong/playlist.m3u8
@@ -31225,9 +31250,7 @@ https://stream1.freetv.fun/zhang-zhou-xin-wen-zong-he-1.m3u8
 http://121.199.48.54/live1/ady.m3u8?id=fjzztv1&usign=iAC6PpvqWaMuHJ-udIHnjw
 http://121.199.48.54/live1/ady.m3u8?id=fjzztv1&usign=wHmksju9hIEDgIVD22NMEQ
 http://31182.hlsplay.aodianyun.com/lms_31182/tv_channel_175.m3u8
-#EXTINF:-1 tvg-name="福建海峡卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" group-title="福建",福建海峡卫视
 #EXTINF:-1 tvg-name="福建经视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/福建经视.png" group-title="福建",福建经视
-#EXTINF:-1 tvg-name="福建少儿频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF%E9%A2%91%E9%81%93.png" group-title="福建",福建少儿频道
 #EXTINF:-1 tvg-name="福州广播电视台都市生活频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/福州广播电视台都市生活频道.png" group-title="福建",福州广播电视台都市生活频道
 #EXTINF:-1 tvg-name="福州广播电视台新闻综合频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/福州广播电视台新闻综合频道.png" group-title="福建",福州广播电视台新闻综合频道
 #EXTINF:-1 tvg-name="FZTV-1 News 新闻综合频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/福州新闻.png" group-title="福建", 福州新闻综合频道
@@ -32546,40 +32569,6 @@ http://222.241.154.37:9901/tsfile/live/23027_1.m3u8
 https://stream1.freetv.fun/hu-nan-jiao-yu-5.m3u8
 https://stream1.freetv.fun/354283335738ca823e457e68ba3f4cd00437a1ea7d1ab361f38b38fdde7423b6.m3u8
 http://204.12.221.218:8181/3m1080p/hnjy.m3u8
-#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://simlive.github.io/tvlogo/img/Hunan1.png" group-title="湖南",湖南经视
-http://218.77.84.102:85/tsfile/live/146/2002_1.m3u8?key=txiptv
-http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-http://124.228.160.3:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0
-http://173.208.212.130:8181/720p/hnjs.m3u8
-http://107.150.60.122/live/hnjsa.m3u8
-https://stream1.freetv.fun/hu-nan-jing-shi-14.m3u8
-https://stream1.freetv.fun/hu-nan-jing-shi-9.m3u8
-https://stream1.freetv.fun/hu-nan-jing-shi-15.ctv
-https://stream1.freetv.fun/hu-nan-jing-shi-12.m3u8
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hnjsa&usign=iAC6PpvqWaMuHJ-udIHnjw
-http://sagrad.org:8181/3m1080p/hnjs.m3u8
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hnjs&usign=iAC6PpvqWaMuHJ-udIHnjw
-http://192.151.150.154/live/hnjsa.m3u8
-https://stream1.freetv.fun/hu-nan-jing-shi-2.m3u8
-http://204.12.221.218:8181/3m1080p/hnjsa.m3u8
-http://121.199.48.54/live1/jsbv1.m3u8?id=hnjs&usign=iAC6PpvqWaMuHJ-udIHnjw
-https://stream1.freetv.fun/hu-nan-jing-shi-13.m3u8
-https://stream1.freetv.fun/hu-nan-jing-shi-10.ctv
-http://121.199.48.54/live1/jsbv1.m3u8?id=hnjsa&usign=iAC6PpvqWaMuHJ-udIHnjw
-https://stream1.freetv.fun/hu-nan-jing-shi-1.m3u8
-http://38.75.136.137:98/gslb/dsdqbv/hnjsa.m3u8?auth=test20251009
-https://stream1.freetv.fun/hu-nan-jing-shi-5.m3u8
-http://ls.qingting.fm/live/1207.m3u8
-https://stream1.freetv.fun/hu-nan-jing-shi-gao-qing-2.m3u8
-https://stream1.freetv.fun/hu-nan-jing-shi-4.m3u8
-https://stream1.freetv.fun/hu-nan-jing-shi-6.m3u8
-http://198.204.228.26/live/hnjsa.m3u8
-http://121.199.48.54/live1/hntv.m3u8?id=hnjs&usign=iAC6PpvqWaMuHJ-udIHnjw
-http://204.12.221.218:8181/3m1080p/hnjs.m3u8
-http://38.75.136.137:98/gslb/dsdqpub/hnjs.m3u8?auth=testpub
-https://stream1.freetv.fun/hu-nan-jing-shi-10.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnjsa
-http://173.208.212.130:8181/1080p/hnjsa.m3u8
 #EXTINF:-1 tvg-name="湖南金鹰纪实" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/湖南金鹰纪实.png" group-title="湖南",湖南金鹰纪实
 http://114.254.36.150:8888/rtp/239.3.1.58:8156
 http://1.192.242.60:8188/rtp/239.16.20.153:11530
@@ -33971,7 +33960,6 @@ http://cnpull.sccnfb.com:80/live/123456.m3u8
 http://live.zhgbtv.cn:3100/hls/kwqtkbbi/index.m3u8
 #EXTINF:-1 tvg-name="梓潼新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/梓潼新闻综合.png" group-title="四川",梓潼新闻综合
 http://121.199.48.54/live1/scy.m3u8?id=scmyzt1&usign=wHmksju9hIEDgIVD22NMEQ
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="四川",康巴卫视
 #EXTINF:-1 tvg-name="石棉综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/石棉综合.png" group-title="四川",石棉综合
 #EXTINF:-1 tvg-name="贵州电视台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/贵州电视台.png" group-title="贵州",贵州电视台
 http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU
