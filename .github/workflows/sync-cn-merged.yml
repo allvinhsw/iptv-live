@@ -1,4 +1,4 @@
-# CN_URL 指向构建产物（v55 11227台/23181线 含国外未分组）
+# CN_URL 指向构建产物（v56 11227台/23181线 亚洲卫视错挂源归位湖南经视）
 name: sync-cn-merged
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/DMigGqpXdb
+  CN_URL: https://aka.doubaocdn.com/s/RHEa9AEgo3
 
 jobs:
   sync:
