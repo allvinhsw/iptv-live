@@ -1,4 +1,4 @@
-# v20 频道重排 卫视4K随主台 TV5前于5+ 中天置顶 2026-12-11 22:0x (11336/15249)
+# v21 删国内全挂源（港澳台/国外保留）2026-12-11 22:05 (11336/13705)
 name: sync-cn-merged
 
 on:
@@ -22,14 +22,14 @@ jobs:
       - name: 下载大陆合并源
         run: |
           mkdir -p cn-merged
-          URL="https://aka.doubaocdn.com/s/2Zc3izC8q9"
+          URL="https://aka.doubaocdn.com/s/i22uH1mI6p"
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 "$URL" -o cn-merged/cn-merged.m3u
           test -s cn-merged/cn-merged.m3u
           N=$(grep -c '#EXTINF' cn-merged/cn-merged.m3u)
           L=$(grep -c '^http' cn-merged/cn-merged.m3u)
           echo "EXTINF=$N LINES=$L"
           test "$N" -gt 800
-          test "$L" -gt 10000
+          test "$L" -gt 8000
 
       - name: 提交
         run: |
