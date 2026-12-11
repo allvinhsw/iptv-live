@@ -398,19 +398,19 @@ http://222.90.21.30:9901/hls/66/index.m3u8#http://gxlive.snrtv.com/nlws-SD.m3u8
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png" group-title="中国·卫视",农林卫视
 http://82.157.146.229:8900/play/956904896
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png" group-title="中国·卫视",农林卫视
-http://47.103.64.145:8014/956904896
-#EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png" group-title="中国·卫视",农林卫视
 http://8.137.121.66:20241/956904896
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png" group-title="中国·卫视",农林卫视
-http://117.146.74.202:1234/956904896
+http://47.103.64.145:8014/956904896
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png" group-title="中国·卫视",农林卫视
-http://mg.cttv.vip/migu.php?pid=956904896
+http://173.208.212.130:8181/720p/snnl.m3u8
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png" group-title="中国·卫视",农林卫视
-http://192.151.150.154/live/snnl.m3u8
+http://173.208.212.130:8181/1080p/snnl.m3u8
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png" group-title="中国·卫视",农林卫视
 http://38.75.136.137:98/gslb/dsdqpub/snnl.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png" group-title="中国·卫视",农林卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snnl
+http://192.151.150.154/live/snnl.m3u8
+#EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/农林卫视.png" group-title="中国·卫视",农林卫视
+http://198.204.228.26/live/snnl.m3u8
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/凤凰卫视.png" group-title="中国·卫视",凤凰卫视
 http://cdn.132.us.kg/live/fhzw/stream.m3u8
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/凤凰卫视.png" group-title="中国·卫视",凤凰卫视
@@ -862,13 +862,15 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANDUO/G_ANDUO.m3u8
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安多卫视.png" group-title="中国·卫视",安多卫视
 http://121.199.48.54/live1/qhtv.m3u8?id=qhzy&usign=iAC6PpvqWaMuHJ-udIHnjw
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安多卫视.png" group-title="中国·卫视",安多卫视
+http://110.72.84.44:808/hls/4/index.m3u8
+#EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安多卫视.png" group-title="中国·卫视",安多卫视
 https://liveout.xntv.tv/a65jur/90p2i1.m3u8?zqinghd#https://liveout.xntv.tv/a65jur/96iln2.m3u8#https://liveout.xntv.tv/a65jur/90p2i1.m3u8?zqing
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安多卫视.png" group-title="中国·卫视",安多卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=qhzy&usign=eg42dLSD0GGvD09yCQbaww
+http://121.199.48.54/live1/xuexi1.m3u8?id=qhzy&usign=FW9rmI3xMikxHxFuRXWoNA
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安多卫视.png" group-title="中国·卫视",安多卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=qhzy&usign=eg42dLSD0GGvD09yCQbaww
+http://121.199.48.54/live1/xuexi.m3u8?id=qhzy&usign=FW9rmI3xMikxHxFuRXWoNA
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安多卫视.png" group-title="中国·卫视",安多卫视
-http://121.199.48.54/live1/qhtv.m3u8?id=qhzy&usign=eg42dLSD0GGvD09yCQbaww
+http://121.199.48.54/live1/qhtv.m3u8?id=qhzy&usign=FW9rmI3xMikxHxFuRXWoNA
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/安多卫视.png" group-title="中国·卫视",安多卫视
 http://php.jdshipin.com/TVOD/hljyd.php?id=3221225659
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/安多卫视.png" group-title="中国·卫视",安多卫视
@@ -1228,11 +1230,11 @@ http://121.199.48.54/live1/kbws.m3u8?id=kbws&usign=iAC6PpvqWaMuHJ-udIHnjw@@refer
 #EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/康巴卫视.png" group-title="中国·卫视",康巴卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_KANGBA/G_KANGBA.m3u8
 #EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/康巴卫视.png" group-title="中国·卫视",康巴卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=kbws&usign=eg42dLSD0GGvD09yCQbaww
+http://121.199.48.54/live1/xuexi.m3u8?id=kbws&usign=FW9rmI3xMikxHxFuRXWoNA
 #EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/康巴卫视.png" group-title="中国·卫视",康巴卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=kbws&usign=eg42dLSD0GGvD09yCQbaww
+http://121.199.48.54/live1/xuexi1.m3u8?id=kbws&usign=FW9rmI3xMikxHxFuRXWoNA
 #EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/康巴卫视.png" group-title="中国·卫视",康巴卫视
-http://121.199.48.54/live1/kbws.m3u8?id=kbws&usign=eg42dLSD0GGvD09yCQbaww@@referer=https://www.kangbatv.com/@@
+http://121.199.48.54/live1/kbws.m3u8?id=kbws&usign=FW9rmI3xMikxHxFuRXWoNA@@referer=https://www.kangbatv.com/@@
 #EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/康巴卫视.png" group-title="中国·卫视",康巴卫视
 http://php.jdshipin.com/TVOD/hljyd.php?id=3221225660
 #EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/康巴卫视.png" group-title="中国·卫视",康巴卫视
@@ -1786,7 +1788,7 @@ http://xch819.cn:7788/849119120
 #EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海峡卫视.png" group-title="中国·卫视",海峡卫视
 https://iptv.raind.fun/849119120
 #EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海峡卫视.png" group-title="中国·卫视",海峡卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/haixiaws/50/20230724/index.m3u8?msisdn=20261209120247d3fde18126bd43138cd9e9d5c556f885&mdspid=&spid=600717&netType=0&sid=5910022183&pid=2028597139&timestamp=20261209120247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=849119120&ParentNodeID=-99&assertID=5910022183&client_ip=171.8.79.254&SecurityKey=20261209120247&promotionId=&mvid=5900006231&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9803ef64a1b9a40068176f8be4cdd842
+http://ysift55.xyz/live/Papis0605/4ZVG7R5/269806.ts
 #EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.com/tv/深圳卫视.png" group-title="中国·卫视",深圳卫视
 http://58.248.112.205:8006/GD_CUCC/G_SHENZHEN-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHdBPUZJQRNJB5bOiIhhUc3d4NHMHVaPey3ntJx7niV8g&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
 #EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.com/tv/深圳卫视.png" group-title="中国·卫视",深圳卫视

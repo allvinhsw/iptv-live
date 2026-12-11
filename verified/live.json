@@ -25,6 +25,10 @@
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/cctv.m3u"
     },
     {
+      "name": "checked_all",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/checked_all.m3u"
+    },
+    {
       "name": "hotel",
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/hotel.m3u"
     },
