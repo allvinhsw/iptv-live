@@ -1,4 +1,4 @@
-# v19 频道重排 央视>卫视>台湾>香港>澳门>省>轮播>洲 2026-12-11 21:55 (11336/15249)
+# v20 频道重排 卫视4K随主台 TV5前于5+ 中天置顶 2026-12-11 22:0x (11336/15249)
 name: sync-cn-merged
 
 on:
@@ -22,7 +22,7 @@ jobs:
       - name: 下载大陆合并源
         run: |
           mkdir -p cn-merged
-          URL="https://aka.doubaocdn.com/s/zkSZaJ5PlC"
+          URL="https://aka.doubaocdn.com/s/2Zc3izC8q9"
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 "$URL" -o cn-merged/cn-merged.m3u
           test -s cn-merged/cn-merged.m3u
           N=$(grep -c '#EXTINF' cn-merged/cn-merged.m3u)
