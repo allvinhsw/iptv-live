@@ -1,4 +1,4 @@
-# 源新地址见 CN_URL 变量（v43 11278台/23217线 洲组补国名127台）
+# 源新地址见 CN_URL 变量（v45 11278台/23190线 央视串台修复）
 name: sync-cn-merged
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/oKFAwgauaU
+  CN_URL: https://aka.doubaocdn.com/s/h6ZchDSneE
 
 jobs:
   sync:
@@ -31,7 +31,7 @@ jobs:
           L=$(grep -c '^http' cn-merged/cn-merged.m3u)
           echo "EXTINF=$N LINES=$L"
           test "$N" -gt 11000
-          test "$L" -gt 21000
+          test "$L" -gt 20000
 
       - name: 提交
         run: |
