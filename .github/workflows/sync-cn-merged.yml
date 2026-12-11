@@ -1,4 +1,4 @@
-# 源地址见 CN_URL（v52 11229台/23190线 台湾HBO三台归并）
+# 源地址见 CN_URL（v53 11227台/23181线）
 name: sync-cn-merged
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/7tKGbxcUTe
+  CN_URL: https://aka.doubaocdn.com/s/EzO7BUemHk
 
 jobs:
   sync:
