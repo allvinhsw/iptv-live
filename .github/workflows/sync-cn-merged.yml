@@ -1,4 +1,4 @@
-# v23 错台错源清理：删7组错线+3台无真源 (11250/14950) 2026-12-11 23:40
+# v24 台标属性回填(7732历史logo)+8K台与源恢复+错源降级不删 (11253/15007) 2026-12-12 00:20
 name: sync-cn-merged
 
 on:
@@ -22,14 +22,14 @@ jobs:
       - name: 下载大陆合并源
         run: |
           mkdir -p cn-merged
-          URL="https://aka.doubaocdn.com/s/K9iDi6xtJi"
+          URL="https://aka.doubaocdn.com/s/6sRyCNenfy"
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 "$URL" -o cn-merged/cn-merged.m3u
           test -s cn-merged/cn-merged.m3u
           N=$(grep -c '#EXTINF' cn-merged/cn-merged.m3u)
           L=$(grep -c '^http' cn-merged/cn-merged.m3u)
           echo "EXTINF=$N LINES=$L"
-          test "$N" -gt 8000
-          test "$L" -gt 8000
+          test "$N" -gt 11000
+          test "$L" -gt 14000
 
       - name: 提交
         run: |
