@@ -1,4 +1,4 @@
-# 源新地址见 CN_URL 变量（v42 11278台/23217线）
+# 源新地址见 CN_URL 变量（v43 11278台/23217线 洲组补国名127台）
 name: sync-cn-merged
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/HyK4rI4IkH
+  CN_URL: https://aka.doubaocdn.com/s/oKFAwgauaU
 
 jobs:
   sync:
