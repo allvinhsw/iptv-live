@@ -1,4 +1,4 @@
-# CN_URL 指向构建产物（v58 CETV 并入央视频道）
+# CN_URL = v59（卫视组只留卫视、卡酷合并、CETV并入央视）
 name: sync-cn-merged
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/S2YpANX7yp
+  CN_URL: https://aka.doubaocdn.com/s/yKftLhA2os
 
 jobs:
   sync:
