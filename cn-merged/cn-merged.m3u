@@ -11005,10 +11005,6 @@ http://stream.mastvnet.com/MASTV/sd/live.m3u8
 http://live-hls.macaulotustv.com/lotustv/macaulotustv.m3u8
 http://149.129.100.78/lotus.php?id=1
 #EXTINF:-1 tvg-name="亞洲衛視" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/亞洲衛視.png" group-title="澳门",亞洲衛視
-https://ysp.lml1971.ccwu.cc/mg_hnjs/playlist.m3u8
-http://tvbox6.icu/tv/mgtv.php?id=280
-http://php.jdshipin.com:8880/iptv.php?id=hnjs
-http://149.129.100.78/hunan.php?id=280
 #EXTINF:-1 tvg-name="4K 旅行台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/4K旅行台.png" group-title="影视轮播",4K 旅行台
 #EXTINF:-1 tvg-name="公共 4K 台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/公共4K台.png" group-title="影视轮播",公共 4K 台
 #EXTINF:-1 tvg-name="1905电影网" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/1905电影网.png" group-title="影视轮播",1905电影网
@@ -12673,6 +12669,10 @@ http://38.75.136.137:98/gslb/dsdqpub/hnjs.m3u8?auth=testpub
 https://stream1.freetv.fun/hu-nan-jing-shi-10.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnjsa
 http://173.208.212.130:8181/1080p/hnjsa.m3u8
+https://ysp.lml1971.ccwu.cc/mg_hnjs/playlist.m3u8
+http://tvbox6.icu/tv/mgtv.php?id=280
+http://php.jdshipin.com:8880/iptv.php?id=hnjs
+http://149.129.100.78/hunan.php?id=280
 #EXTINF:-1 tvg-name="中国 · VOA" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/中国VOA.png" group-title="北美洲", 美国 · VOA
 #EXTINF:-1 tvg-name="阿尔巴尼亚 · A2 CNN" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/阿尔巴尼亚A2CNN.png" group-title="欧洲",阿尔巴尼亚 · A2 CNN
 https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
