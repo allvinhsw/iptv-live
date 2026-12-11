@@ -1,10 +1,11 @@
-# all_logo 与 myTV 同版（v54 11227台/23181线）
+# all_logo 直接同步仓库里的 cn-merged，保证两端永远同版
 name: sync-all-logo
 
 on:
   push:
     paths:
       - .github/workflows/sync-all-logo.yml
+      - cn-merged/cn-merged.m3u
   schedule:
     - cron: "45 19 * * *"
   workflow_dispatch:
@@ -13,7 +14,7 @@ permissions:
   contents: write
 
 env:
-  VER_URL: https://aka.doubaocdn.com/s/LaCbJ8Hj7A
+  UP_URL: https://raw.githubusercontent.com/allvinhsw/iptv-live/main/cn-merged/cn-merged.m3u
 
 jobs:
   sync:
@@ -22,10 +23,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: 下载影视仓合并源
+      - name: 同步 cn-merged
         run: |
           mkdir -p verified
-          curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 600 "$VER_URL" -o verified/all_logo.m3u
+          if [ -s cn-merged/cn-merged.m3u ]; then
+            cp cn-merged/cn-merged.m3u verified/all_logo.m3u
+          else
+            curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Cache-Control: no-cache" --retry 5 --retry-delay 3 --retry-all-errors --max-time 600 "$UP_URL" -o verified/all_logo.m3u
+          fi
           test -s verified/all_logo.m3u
           N=$(grep -c '#EXTINF' verified/all_logo.m3u)
           L=$(grep -c '^http' verified/all_logo.m3u)
