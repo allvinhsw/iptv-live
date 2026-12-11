@@ -1,4 +1,4 @@
-# 源地址见 CN_URL（v54 11227台/23181线 国外未分组）
+# CN_URL 指向构建产物（v55 11227台/23181线 含国外未分组）
 name: sync-cn-merged
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/LaCbJ8Hj7A
+  CN_URL: https://aka.doubaocdn.com/s/DMigGqpXdb
 
 jobs:
   sync:
@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: download
+      - name: 下载合并源
         run: |
           mkdir -p cn-merged
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 600 "$CN_URL" -o cn-merged/cn-merged.m3u
@@ -33,7 +33,7 @@ jobs:
           test "$N" -gt 11000
           test "$L" -gt 20000
 
-      - name: commit
+      - name: 提交
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
