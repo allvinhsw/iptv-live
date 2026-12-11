@@ -1,4 +1,4 @@
-# all_logo v25 与 myTV v25 同版 17856台/17511线 台标还原
+# all_logo v28 与 myTV v28 同版 17815台/38170线
 name: sync-all-logo
 
 on:
@@ -15,21 +15,21 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
       - name: 下载影视仓合并源
         run: |
           mkdir -p verified
-          URL="https://aka.doubaocdn.com/s/wX1sELOEbz"
-          curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 "$URL" -o verified/all_logo.m3u
+          URL="https://aka.doubaocdn.com/s/VqmjRKQ5dG"
+          curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 600 "$URL" -o verified/all_logo.m3u
           test -s verified/all_logo.m3u
           N=$(grep -c '#EXTINF' verified/all_logo.m3u)
           L=$(grep -c '^http' verified/all_logo.m3u)
           echo "EXTINF=$N LINES=$L"
           test "$N" -gt 17000
-          test "$L" -gt 17000
+          test "$L" -gt 35000
 
       - name: 提交
         run: |
