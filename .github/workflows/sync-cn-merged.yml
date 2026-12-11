@@ -1,4 +1,4 @@
-# v22 国内英文台名中文化 + 国外补国家前缀 2026-12-11 22:45 (11253/13614)
+# v23 错台错源清理：删7组错线+3台无真源 (11250/14950) 2026-12-11 23:40
 name: sync-cn-merged
 
 on:
@@ -22,7 +22,7 @@ jobs:
       - name: 下载大陆合并源
         run: |
           mkdir -p cn-merged
-          URL="https://aka.doubaocdn.com/s/EOyYBsp6JI"
+          URL="https://aka.doubaocdn.com/s/K9iDi6xtJi"
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 "$URL" -o cn-merged/cn-merged.m3u
           test -s cn-merged/cn-merged.m3u
           N=$(grep -c '#EXTINF' cn-merged/cn-merged.m3u)
