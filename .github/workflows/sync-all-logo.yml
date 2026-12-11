@@ -1,4 +1,4 @@
-# all_logo v23 与 myTV v20 同版 11336/15249 卫视4K随主台
+# all_logo v24 与 myTV v21 同版 11336/13705 已删国内全挂源
 name: sync-all-logo
 
 on:
@@ -22,14 +22,14 @@ jobs:
       - name: 下载影视仓合并源
         run: |
           mkdir -p verified
-          URL="https://aka.doubaocdn.com/s/2Zc3izC8q9"
+          URL="https://aka.doubaocdn.com/s/i22uH1mI6p"
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 300 "$URL" -o verified/all_logo.m3u
           test -s verified/all_logo.m3u
           N=$(grep -c '#EXTINF' verified/all_logo.m3u)
           L=$(grep -c '^http' verified/all_logo.m3u)
           echo "EXTINF=$N LINES=$L"
           test "$N" -gt 5000
-          test "$L" -gt 10000
+          test "$L" -gt 8000
 
       - name: 提交
         run: |
