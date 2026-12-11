@@ -1,4 +1,4 @@
-# all_logo 与 myTV 同版（v42 11278台/23217线）
+# all_logo 与 myTV 同版（v43 11278台/23217线）
 name: sync-all-logo
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  VER_URL: https://aka.doubaocdn.com/s/HyK4rI4IkH
+  VER_URL: https://aka.doubaocdn.com/s/oKFAwgauaU
 
 jobs:
   sync:
