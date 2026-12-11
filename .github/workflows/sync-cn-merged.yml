@@ -1,4 +1,4 @@
-# v39 台标换可达源(国内组2164个走gh-proxy/镜像库)+CCTV-4欧洲/美洲与CGTN地区台 (11299台/23219线)
+# v41 台名中文化+国内台标换可达彩色源+轮播杂台归位 (11290台/23217线)
 name: sync-cn-merged
 
 on:
@@ -22,7 +22,7 @@ jobs:
       - name: 下载大陆合并源
         run: |
           mkdir -p cn-merged
-          URL="https://aka.doubaocdn.com/s/iCHr6KeYj5"
+          URL="https://aka.doubaocdn.com/s/0sEaxVFGYS"
           curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" -H "Referer: https://www.doubao.com/" --retry 5 --retry-delay 3 --retry-all-errors --max-time 600 "$URL" -o cn-merged/cn-merged.m3u
           test -s cn-merged/cn-merged.m3u
           N=$(grep -c '#EXTINF' cn-merged/cn-merged.m3u)
