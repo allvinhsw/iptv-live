@@ -1,4 +1,4 @@
-# CN_URL = v64（湖南电视台/安徽电视台旧称并入卫视）
+# CN_URL = v64（13 个省级旧称 XX电视台 全部并入对应卫视/综合频道）
 name: sync-cn-merged
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/z7KNogvoYd
+  CN_URL: https://aka.doubaocdn.com/s/0G2we8DwQ5
 
 jobs:
   sync:
