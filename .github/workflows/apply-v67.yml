@@ -1,0 +1,38 @@
+name: apply-v67
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/apply-v67.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download v67
+        run: |
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/27VdRpfaWK" -o /tmp/v67.m3u
+          echo "lines: $(grep -c EXTINF /tmp/v67.m3u)"
+
+      - name: Verify sanity
+        run: |
+          test "$(grep -c EXTINF /tmp/v67.m3u)" -gt 11000 || exit 1
+          ! grep -q '://\[' /tmp/v67.m3u
+
+      - name: Apply to both endpoints
+        run: |
+          cp /tmp/v67.m3u cn-merged/cn-merged.m3u
+          cp /tmp/v67.m3u verified/all_logo.m3u
+          git config user.name "tv-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add cn-merged/cn-merged.m3u verified/all_logo.m3u
+          git commit -m "v67: 全量三轮复核后重建（新增11线/删彩条2条/2450台按活线优先重排）" || echo "no change"
+          git push
