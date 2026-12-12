@@ -1,0 +1,32 @@
+name: apply-v70
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/apply-v70.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download
+        run: |
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/xICHcTymLh" -o /tmp/v70.m3u
+          test "$(grep -c EXTINF /tmp/v70.m3u)" -gt 11000
+          test "$(grep -c '^http' /tmp/v70.m3u)" -gt 22000
+      - name: Apply
+        run: |
+          cp /tmp/v70.m3u cn-merged/cn-merged.m3u
+          cp /tmp/v70.m3u verified/all_logo.m3u
+          git config user.name "tv-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add cn-merged/cn-merged.m3u verified/all_logo.m3u
+          git commit -m "v70: 境外台标补库(tv-logos 388+simlive 34)、9901号段扩源143条" || echo "no change"
+          git push
