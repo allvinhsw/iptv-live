@@ -1,4 +1,4 @@
-# CN_URL = v64（13 个省级旧称 XX电视台 全部并入对应卫视/综合频道）
+# CN_URL = v66（上海卫视旧称并入东方卫视；删东方卫视串源2条+全库 IPv6 源374条）
 name: sync-cn-merged
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/0G2we8DwQ5
+  CN_URL: https://aka.doubaocdn.com/s/uyUsbwINox
 
 jobs:
   sync:
