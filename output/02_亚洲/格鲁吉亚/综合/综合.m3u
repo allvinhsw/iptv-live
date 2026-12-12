@@ -7,6 +7,8 @@ https://tv.nucast.tv/lb/ge/bmg/index.m3u8
 https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
 #EXTINF:-1 tvg-name="Imedi TV (1080p)" tvg-logo="https://i.imgur.com/94hNyxZ.png" group-title="格鲁吉亚·综合",Imedi TV (1080p)
 https://tv.cdn.xsg.ge/imedihd/index.m3u8
+#EXTINF:-1 tvg-name="Rioni TV 2 (1080p)" tvg-logo="https://i.imgur.com/ogMqmth.png" group-title="格鲁吉亚·综合",Rioni TV 2 (1080p)
+https://video.rionitv.com/hls/live2/rioni2.m3u8
 #EXTINF:-1 tvg-name="Setanta Sports 3 (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013" group-title="格鲁吉亚·综合",Setanta Sports 3 (1080p)
 http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 tvg-name="Setanta Sports+ Georgia (1080p)" tvg-logo="https://i.imgur.com/ZtoZQUV.png" group-title="格鲁吉亚·综合",Setanta Sports+ Georgia (1080p)

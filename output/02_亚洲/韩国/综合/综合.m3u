@@ -111,8 +111,8 @@ https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
 https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
 #EXTINF:-1 tvg-name="HLAW-DTV (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/nqRWpUu.png" group-title="韩国·综合",HLAW-DTV (360p) [Not 24/7]
 http://andong.webcasting.co.kr/live/mbc/playlist.m3u8
-#EXTINF:-1 tvg-name="HLCG-DTV (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/ABdmZMc.png" group-title="韩国·综合",HLCG-DTV (360p) [Not 24/7]
-http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="HLCG-DTV" tvg-logo="https://i.imgur.com/ABdmZMc.png" group-title="韩国·综合",HLCG-DTV
+https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="HLCT-DTV (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/LlYQR8m.png" group-title="韩国·综合",HLCT-DTV (480p) [Not 24/7]
 https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
 #EXTINF:-1 tvg-name="HLCX-DTV (450p)" tvg-logo="https://i.imgur.com/3C57SwN.png" group-title="韩国·综合",HLCX-DTV (450p)

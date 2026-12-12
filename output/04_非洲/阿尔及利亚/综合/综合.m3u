@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Echorouk News (1080p)" tvg-logo="https://i.imgur.com/TNtjYcw.png" group-title="阿尔及利亚·综合",Echorouk News (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 #EXTINF:-1 tvg-name="Echorouk TV (1080p)" tvg-logo="https://i.imgur.com/33rf7KV.png" group-title="阿尔及利亚·综合",Echorouk TV (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 #EXTINF:-1 tvg-name="El Bilad TV (1080p)" tvg-logo="https://i.imgur.com/7c1JjCd.png" group-title="阿尔及利亚·综合",El Bilad TV (1080p)

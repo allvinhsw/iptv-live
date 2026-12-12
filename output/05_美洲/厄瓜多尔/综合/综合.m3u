@@ -1,8 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="America Estereo Quito (1080p)" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="厄瓜多尔·综合",America Estereo Quito (1080p)
-https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal Sur (1080p)" tvg-logo="https://i.imgur.com/LMoIpU2.jpg" group-title="厄瓜多尔·综合",Canal Sur (1080p)
 https://canalsur.streamseguro.com/hls/canalsur-master.m3u8
+#EXTINF:-1 tvg-name="Curiquingue TV (1080p)" tvg-logo="https://i.imgur.com/oukGx28.png" group-title="厄瓜多尔·综合",Curiquingue TV (1080p)
+https://live.teve.pro/live/oscar-martinez/index.m3u8
 #EXTINF:-1 tvg-name="Ecuador TV (1080p)" tvg-logo="https://i.imgur.com/hj6EYwe.png" group-title="厄瓜多尔·综合",Ecuador TV (1080p)
 https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 #EXTINF:-1 tvg-name="Ecuavisa (1080p)" tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="厄瓜多尔·综合",Ecuavisa (1080p)
@@ -13,12 +13,12 @@ https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
 http://181.78.211.244:8000/play/a0a2/index.m3u8
 #EXTINF:-1 tvg-name="Hechos Ecuador (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/koMQZNX.png" group-title="厄瓜多尔·综合",Hechos Ecuador (1080p) [Not 24/7]
 https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
-#EXTINF:-1 tvg-name="Inti TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/2WirGqb.png" group-title="厄瓜多尔·综合",Inti TV (1080p) [Not 24/7]
-https://5e2f36bc1c433.streamlock.net/inti/inti-network.stream/.m3u8
 #EXTINF:-1 tvg-name="Marca TV (1080p)" tvg-logo="https://i.imgur.com/ez1NxwJ.jpg" group-title="厄瓜多尔·综合",Marca TV (1080p)
 http://200.7.219.221:8088/live/livetv/index.m3u8
 #EXTINF:-1 tvg-name="Maxivision Canal 8 (1080p)" tvg-logo="https://i.imgur.com/rlFAtnO.jpeg" group-title="厄瓜多尔·综合",Maxivision Canal 8 (1080p)
 http://181.119.97.124:8080/play/a00w/index.m3u8
+#EXTINF:-1 tvg-name="Milenium Tvi (1080p)" tvg-logo="https://i.imgur.com/5aj9LXp.jpeg" group-title="厄瓜多尔·综合",Milenium Tvi (1080p)
+https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8
 #EXTINF:-1 tvg-name="Puruwa TV (1080p)" tvg-logo="https://i.imgur.com/CYldC2R.png" group-title="厄瓜多尔·综合",Puruwa TV (1080p)
 https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8
 #EXTINF:-1 tvg-name="RTRTV (1080p)" tvg-logo="https://i.imgur.com/dvP2yqB.png" group-title="厄瓜多尔·综合",RTRTV (1080p)
@@ -43,22 +43,18 @@ http://45.187.0.19:9090/tvusa/index.m3u8
 http://provedores.unsion.tv:8081/srt/1/playlist.m3u8
 #EXTINF:-1 tvg-name="Zaracay TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/6q0Gp9R.png" group-title="厄瓜多尔·综合",Zaracay TV (1080p) [Not 24/7]
 https://video2.makrodigital.com/zaracay/zaracay/playlist.m3u8
-#EXTINF:-1 tvg-name="America Estereo Ibarra (720p)" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="厄瓜多尔·综合",America Estereo Ibarra (720p)
-https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8
-#EXTINF:-1 tvg-name="Capricho TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/eUoj9bG.png" group-title="厄瓜多尔·综合",Capricho TV (720p) [Not 24/7]
-https://video.compuwebecuador.com:3783/live/caprichotvlive.m3u8
 #EXTINF:-1 tvg-name="Ciracu TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/mkf2TJ6.png" group-title="厄瓜多尔·综合",Ciracu TV (720p) [Not 24/7]
 https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8
 #EXTINF:-1 tvg-name="Duende Tv (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/6125FPV.jpg" group-title="厄瓜多尔·综合",Duende Tv (720p) [Not 24/7]
 https://live.fansplay.tv/livestreams/21.GdPGZIRcwzZ9vgE5.m3u8
 #EXTINF:-1 tvg-name="Ecotel TV (720p)" tvg-logo="https://i.imgur.com/pVlZUSV.png" group-title="厄瓜多尔·综合",Ecotel TV (720p)
 https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
-#EXTINF:-1 tvg-name="Educa TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/nDRVsIc.png" group-title="厄瓜多尔·综合",Educa TV (720p) [Not 24/7]
-https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 #EXTINF:-1 tvg-name="IeanJesus Ecuador (720p)" tvg-logo="https://i.imgur.com/TyckDSV.png" group-title="厄瓜多尔·综合",IeanJesus Ecuador (720p)
 https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8
 #EXTINF:-1 tvg-name="Loreto TV (720p)" tvg-logo="https://i.imgur.com/3qGSAT3.png" group-title="厄瓜多尔·综合",Loreto TV (720p)
 https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8
+#EXTINF:-1 tvg-name="Majestad Television (720p)" tvg-logo="https://i.imgur.com/d1GWRnm.png" group-title="厄瓜多尔·综合",Majestad Television (720p)
+https://revo2.discovr.now/majestadtv.m3u8
 #EXTINF:-1 tvg-name="Mario Pinto TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/9rU6yWo.jpg" group-title="厄瓜多尔·综合",Mario Pinto TV (720p) [Not 24/7]
 https://eu1.servers10.com:8081/8028/index.m3u8
 #EXTINF:-1 tvg-name="Multicanal Catamayo (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/IHKBGmu.png" group-title="厄瓜多尔·综合",Multicanal Catamayo (720p) [Not 24/7]
@@ -67,8 +63,6 @@ https://multicanal.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 https://server.asilivehd.com/live/nortvisi.m3u8
 #EXTINF:-1 tvg-name="Nuka TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/4r2Ycju.png" group-title="厄瓜多尔·综合",Nuka TV (720p) [Not 24/7]
 https://cloudvideo.servers10.com:8081/8118/index.m3u8
-#EXTINF:-1 tvg-name="Ondas Quevedenas TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/K9pW0LA.jpeg" group-title="厄瓜多尔·综合",Ondas Quevedenas TV (720p) [Not 24/7]
-https://stmv6.voxtvhd.com.br/radiosuprema/radiosuprema/playlist.m3u8
 #EXTINF:-1 tvg-name="Oromar TV (720p)" tvg-logo="https://oromartv.com/images/OTV400.png" group-title="厄瓜多尔·综合",Oromar TV (720p)
 https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 #EXTINF:-1 tvg-name="Oromar TV+ (720p)" tvg-logo="https://oromartv.com/images/OTV400.png" group-title="厄瓜多尔·综合",Oromar TV+ (720p)
@@ -88,16 +82,6 @@ https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
 #EXTINF:-1 tvg-name="Telesucesos (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/D1BBTv8.png" group-title="厄瓜多尔·综合",Telesucesos (720p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/play.html?name=UIO-HD
 https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/streams/UIO-HD_adaptive.m3u8
-#EXTINF:-1 tvg-name="UEBI TV Online (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Tf0BF2q.jpg" group-title="厄瓜多尔·综合",UEBI TV Online (720p) [Not 24/7]
-https://ventaxtv.com:3575/live/uebilive.m3u8
-#EXTINF:-1 tvg-name="UNIANDES TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/1rluyB7.png" group-title="厄瓜多尔·综合",UNIANDES TV (720p) [Not 24/7]
-https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8
-#EXTINF:-1 tvg-name="America Estereo Guayaquil (360p)" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="厄瓜多尔·综合",America Estereo Guayaquil (360p)
-https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8
-#EXTINF:-1 tvg-name="America Estereo Tulcan (614p)" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="厄瓜多尔·综合",America Estereo Tulcan (614p)
-https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8
-#EXTINF:-1 tvg-name="Antena Uno Radiovideo (360p)" tvg-logo="https://i.imgur.com/PCN6iZJ.png" group-title="厄瓜多尔·综合",Antena Uno Radiovideo (360p)
-https://tvdatta.com:3578/live/antenaunolive.m3u8
 #EXTINF:-1 tvg-name="Asomavision (614p)" tvg-logo="https://i.imgur.com/VqwyCV1.png" group-title="厄瓜多尔·综合",Asomavision (614p)
 https://asomatv.cloud-ip.cc/livestream/stream.m3u8
 #EXTINF:-1 tvg-name="Duran TV (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/8k8DsBL.png" group-title="厄瓜多尔·综合",Duran TV (480p) [Not 24/7]
@@ -108,14 +92,12 @@ http://186.33.57.100:8000/play/a2bk/index.m3u8
 https://s2.tvdatta.com:3858/live/gm7digitallive.m3u8
 #EXTINF:-1 tvg-name="Manavision (480p)" tvg-logo="https://i.imgur.com/mZkW342.png" group-title="厄瓜多尔·综合",Manavision (480p)
 https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8
-#EXTINF:-1 tvg-name="Pantalla Clasica EC (512p) [Not 24/7]" tvg-logo="https://i.imgur.com/mhbERF9.jpg" group-title="厄瓜多尔·综合",Pantalla Clasica EC (512p) [Not 24/7]
-https://live21.bozztv.com/akamaissh101/ssh101/pantallaclasics/playlist.m3u8
 #EXTINF:-1 tvg-name="Planeta Channel [Not 24/7]" tvg-logo="https://i.imgur.com/XyBKaXI.png" group-title="厄瓜多尔·综合",Planeta Channel [Not 24/7]
 https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8
-#EXTINF:-1 tvg-name="Radio Impacto 2 (288p) [Not 24/7]" tvg-logo="https://i.imgur.com/YvK1hm7.png" group-title="厄瓜多尔·综合",Radio Impacto 2 (288p) [Not 24/7]
-https://panel.streamingtv-mediacp.online:1936/jawepvrvyz/jawepvrvyz/playlist.m3u8
 #EXTINF:-1 tvg-name="Red TVE Ventanas (432p)" tvg-logo="https://i.imgur.com/Pzf2ZAW.png" group-title="厄瓜多尔·综合",Red TVE Ventanas (432p)
 https://s2.tvdatta.com:3825/live/redtvelive.m3u8
+#EXTINF:-1 tvg-name="Sonovision (614p)" tvg-logo="https://i.imgur.com/W5eOKif.png" group-title="厄瓜多尔·综合",Sonovision (614p)
+https://tv.miasonovision.ec/sonovision/index.m3u8
 #EXTINF:-1 tvg-name="Telerama (240p) [Not 24/7]" tvg-logo="https://i.imgur.com/whIRrjo.png" group-title="厄瓜多尔·综合",Telerama (240p) [Not 24/7]
 https://play.once.net.ec/telerama/live.tv/538.m3u8
 #EXTINF:-1 tvg-name="Wuan+" tvg-logo="https://i.imgur.com/pJNx1za.png" group-title="厄瓜多尔·综合",Wuan+

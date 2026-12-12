@@ -54,7 +54,7 @@ G1 TV,http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
 HLAJ-DTV (352p) [Not 24/7],https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
 HLAN-DTV (480p) [Not 24/7],https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
 HLAW-DTV (360p) [Not 24/7],http://andong.webcasting.co.kr/live/mbc/playlist.m3u8
-HLCG-DTV (360p) [Not 24/7],http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+HLCG-DTV,https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
 HLCT-DTV (480p) [Not 24/7],https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
 HLCX-DTV (450p),https://5ee9633b25727.streamlock.net/jmbc_tv/_definst_/jmbc_tv.stream/playlist.m3u8
 HLDE-DTV (540p),http://203.251.91.122:1935/on-air-Backup/tv/playlist.m3u8

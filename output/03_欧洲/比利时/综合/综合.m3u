@@ -13,16 +13,10 @@ https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 https://foxkidstv.be:3369/stream/play.m3u8
 #EXTINF:-1 tvg-name="Kanaal Z (1080p)" tvg-logo="https://i.imgur.com/YzgYJxM.png" group-title="比利时·综合",Kanaal Z (1080p)
 https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8
-#EXTINF:-1 tvg-name="La Une (1080p)" tvg-logo="https://i.imgur.com/jMwZp7z.png" group-title="比利时·综合",La Une (1080p)
-http://41.205.93.154/LA-UNE/index.m3u8
 #EXTINF:-1 tvg-name="Matele (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/rw72POr.png" group-title="比利时·综合",Matele (1080p) [Not 24/7]
 https://live.matele.be/hls/live.m3u8
-#EXTINF:-1 tvg-name="Play Crime (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/hPh8tRq.png" group-title="比利时·综合",Play Crime (1080p) [Geo-blocked]
-https://playmedia-playcrime-goplay-dash.amagi.tv/master.mpd
 #EXTINF:-1 tvg-name="QU4TRE Liege Media (1080p)" tvg-logo="https://i.imgur.com/GHFuvmZ.png" group-title="比利时·综合",QU4TRE Liege Media (1080p)
 https://tvlocales-live.freecaster.com/rtc/95d2f6ec-22f7-4027-b23d-d5372116b2ad/95d2f6ec-22f7-4027-b23d-d5372116b2ad.isml/master.m3u8
-#EXTINF:-1 tvg-name="RTL-TVI (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/2CimAAN.png" group-title="比利时·综合",RTL-TVI (1080p) [Not 24/7]
-https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8
 #EXTINF:-1 tvg-name="Sterk TV (1080p)" tvg-logo="https://i.imgur.com/bIheNAI.png" group-title="比利时·综合",Sterk TV (1080p)
 https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
 #EXTINF:-1 tvg-name="TV Lux (Belgium) (1080p)" tvg-logo="https://i.imgur.com/ljbdWkC.png" group-title="比利时·综合",TV Lux (Belgium) (1080p)
@@ -33,8 +27,6 @@ https://tvlocales-live.freecaster.com/tvcom/95d2f656-ba85-4e13-affc-f1936be1a86d
 https://tvlocales-live.freecaster.com/telemb/95d2f6ca-817a-48c0-aba5-6323a621c2d6/95d2f6ca-817a-48c0-aba5-6323a621c2d6.isml/master.m3u8
 #EXTINF:-1 tvg-name="Vedia (1080p)" tvg-logo="https://i.imgur.com/7LnH6yu.png" group-title="比利时·综合",Vedia (1080p)
 https://tvlocales-live.freecaster.com/vedia/95d2f480-b0b0-4027-9f4a-057183312305/95d2f480-b0b0-4027-9f4a-057183312305.isml/master.m3u8
-#EXTINF:-1 tvg-name="WTV (1080p)" tvg-logo="https://i.imgur.com/wvKe8mi.png" group-title="比利时·综合",WTV (1080p)
-https://wtvlive.b-cdn.net/playlist.m3u8
 #EXTINF:-1 tvg-name="Bruzz (720p)" tvg-logo="https://i.imgur.com/OYlYidF.png" group-title="比利时·综合",Bruzz (720p)
 https://hls-origin01-bruzz.cdn02.rambla.be/main/adliveorigin-bruzz/_definst_/V3n5YY.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="HLN Live (720p)" tvg-logo="https://i.ibb.co/zbCrZG9/hq-hln.png" group-title="比利时·综合",HLN Live (720p)

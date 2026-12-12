@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Inti TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/2WirGqb.png" group-title="厄瓜多尔·教育",Inti TV (1080p) [Not 24/7]
+https://5e2f36bc1c433.streamlock.net/inti/inti-network.stream/.m3u8
+#EXTINF:-1 tvg-name="UCSG TV (1080p)" tvg-logo="https://i.imgur.com/ligysaM.jpg" group-title="厄瓜多尔·教育",UCSG TV (1080p)
+https://webcato.laouy.win/canal/index.m3u8
+#EXTINF:-1 tvg-name="UTV (Ecuador) (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/KcdrOFh.jpg" group-title="厄瓜多尔·教育",UTV (Ecuador) (1080p) [Geo-blocked]
+https://streaming.utn.edu.ec/hls/canal1.m3u8
+#EXTINF:-1 tvg-name="Educa TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/nDRVsIc.png" group-title="厄瓜多尔·教育",Educa TV (720p) [Not 24/7]
+https://avm.ecuamedia.net/educatv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="UEBI TV Online (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Tf0BF2q.jpg" group-title="厄瓜多尔·教育",UEBI TV Online (720p) [Not 24/7]
+https://ventaxtv.com:3575/live/uebilive.m3u8
+#EXTINF:-1 tvg-name="UNIANDES TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/1rluyB7.png" group-title="厄瓜多尔·教育",UNIANDES TV (720p) [Not 24/7]
+https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8

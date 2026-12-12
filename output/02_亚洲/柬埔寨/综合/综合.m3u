@@ -1,6 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="ARDB TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/yOncWla.png" group-title="柬埔寨·综合",ARDB TV (1080p) [Not 24/7]
 https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
+#EXTINF:-1 tvg-name="BTV News (1080p)" tvg-logo="https://i.imgur.com/sUHiRj3.png" group-title="柬埔寨·综合",BTV News (1080p)
+https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Bayon TV (1080p)" tvg-logo="https://i.imgur.com/Gry2KEN.jpg" group-title="柬埔寨·综合",Bayon TV (1080p)
+https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="CTV8 HD" tvg-logo="https://i.imgur.com/yrdr4Po.png" group-title="柬埔寨·综合",CTV8 HD
 https://ip.pdtvhd.com/Khmer/streams/CTV8HD.m3u8
 #EXTINF:-1 tvg-name="CTV 9 (1080p)" tvg-logo="https://i.imgur.com/jgVJt2G.png" group-title="柬埔寨·综合",CTV 9 (1080p)
@@ -14,10 +18,6 @@ https://seatv.netlinkbroadcaster.com/hls/test.m3u8
 https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8
 #EXTINF:-1 tvg-name="Apsara TV11 (720p)" tvg-logo="https://i.imgur.com/9wJe71I.png" group-title="柬埔寨·综合",Apsara TV11 (720p)
 https://live.ams.com.kh/app/stream/playlist.m3u8
-#EXTINF:-1 tvg-name="BTV News (720p)" tvg-logo="https://i.imgur.com/sUHiRj3.png" group-title="柬埔寨·综合",BTV News (720p)
-https://live-evg2.tv360.metfone.com.kh/livetest/bayontest.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Bayon TV (720p)" tvg-logo="https://i.imgur.com/Gry2KEN.jpg" group-title="柬埔寨·综合",Bayon TV (720p)
-https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Fresh News (720p)" tvg-logo="https://i.imgur.com/bV6sawt.png" group-title="柬埔寨·综合",Fresh News (720p)
 http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m3u8
 #EXTINF:-1 tvg-name="TVK (Cambodia) (720p)" tvg-logo="https://i.imgur.com/5hPxjcl.png" group-title="柬埔寨·综合",TVK (Cambodia) (720p)

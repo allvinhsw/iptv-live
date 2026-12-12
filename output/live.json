@@ -21,6 +21,10 @@
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/02_%E4%BA%9A%E6%B4%B2/%E4%BB%A5%E8%89%B2%E5%88%97/%E4%BD%93%E8%82%B2/%E4%BD%93%E8%82%B2.m3u"
     },
     {
+      "name": "亚洲/以色列/少儿",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/02_%E4%BA%9A%E6%B4%B2/%E4%BB%A5%E8%89%B2%E5%88%97/%E5%B0%91%E5%84%BF/%E5%B0%91%E5%84%BF.m3u"
+    },
+    {
       "name": "亚洲/以色列/新闻",
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/02_%E4%BA%9A%E6%B4%B2/%E4%BB%A5%E8%89%B2%E5%88%97/%E6%96%B0%E9%97%BB/%E6%96%B0%E9%97%BB.m3u"
     },
@@ -1263,6 +1267,10 @@
     {
       "name": "美洲/厄瓜多尔/娱乐",
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/05_%E7%BE%8E%E6%B4%B2/%E5%8E%84%E7%93%9C%E5%A4%9A%E5%B0%94/%E5%A8%B1%E4%B9%90/%E5%A8%B1%E4%B9%90.m3u"
+    },
+    {
+      "name": "美洲/厄瓜多尔/教育",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/05_%E7%BE%8E%E6%B4%B2/%E5%8E%84%E7%93%9C%E5%A4%9A%E5%B0%94/%E6%95%99%E8%82%B2/%E6%95%99%E8%82%B2.m3u"
     },
     {
       "name": "美洲/厄瓜多尔/综合",

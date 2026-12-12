@@ -395,7 +395,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m
 https://wer.hopslan.com/2/index.m3u8
 #EXTINF:-1 tvg-name="Radio Bremen Ⓖ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Logo_Radio_Bremen.svg/500px-Logo_Radio_Bremen.svg.png" group-title="德国·综合",Radio Bremen Ⓖ
 https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
-#EXTINF:-1 tvg-name="RiC.today" group-title="德国·综合",RiC.today
+#EXTINF:-1 tvg-name="RiC.today" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/d/d8/RiC.today_%282021-.n.v.%29.png/revision/latest?cb=20250526154046" group-title="德国·综合",RiC.today
 http://88.212.7.14/live/test_ric_international_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="Rock Antenne [Not 24/7]" tvg-logo="https://i.imgur.com/nvFXRjH.png" group-title="德国·综合",Rock Antenne [Not 24/7]
 https://stream.rockantenne.de/rockantenne/stream/mp3

@@ -201,7 +201,7 @@ https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8
 http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8
 #EXTINF:-1 tvg-name="Telestar1" tvg-logo="https://i.imgur.com/UZQjEsd.png" group-title="罗马尼亚·综合",Telestar1
 https://dvb.tennet.ro/mobile_tv/telestar.m3u8
-#EXTINF:-1 tvg-name="Timeless Dizi Channel (576i)" tvg-logo="https://i.imgur.com/s3Sqd4L.png" group-title="罗马尼亚·综合",Timeless Dizi Channel (576i)
+#EXTINF:-1 tvg-name="Timeless Dizi Channel (Romania) (576i)" tvg-logo="https://i.imgur.com/s3Sqd4L.png" group-title="罗马尼亚·综合",Timeless Dizi Channel (Romania) (576i)
 https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
 #EXTINF:-1 tvg-name="Trinitas TV (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/91/Trinitas_TV_%282018%29.svg/revision/latest?cb=20210506192259" group-title="罗马尼亚·综合",Trinitas TV (576i)
 https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8
@@ -213,17 +213,5 @@ https://zecetv.ilink.ro:8088/hls/live.m3u8
 https://live77cdn2.antenaplay.ro/live2_fast/ch3/stream.m3u8
 #EXTINF:-1 tvg-name="iUmor (576p)" tvg-logo="https://assets.antenaplay.ro/2026/05/07/pB32HtJzC1i0xlH75Rb0.png" group-title="罗马尼亚·综合",iUmor (576p)
 https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36" group-title="Outdoor",Digi Animal World" tvg-logo="https://i.imgur.com/LUvGjAz.png" group-title="罗马尼亚·综合",like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36" group-title="Outdoor",Digi Animal World
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36
-https://dokagents.site/live/digianimalw/mono.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36" group-title="Undefined",Digi Life" tvg-logo="https://i.imgur.com/YhKpUkd.png" group-title="罗马尼亚·综合",like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36" group-title="Undefined",Digi Life
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36
-https://dokagents.site/live/digilife/mono.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Comedy",Prima Comedy" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/c/c6/Prima_Comedy_%282022-.n.v.%29.png" group-title="罗马尼亚·综合",like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Comedy",Prima Comedy
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-https://dokagents.site/live/primacomedy/mono.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="General",Digi World (576i)" tvg-logo="https://i.imgur.com/pGICS9K.png" group-title="罗马尼亚·综合",like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="General",Digi World (576i)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-https://dokagents.site/live/digiworld/mono.m3u8
 #EXTINF:-1 tvg-name="mditv (576i) [Not 24/7]" tvg-logo="https://mditv.ro/wp-content/uploads/2025/02/LOGO_MDITV-3.png" group-title="罗马尼亚·综合",mditv (576i) [Not 24/7]
 http://91.235.165.117:8001/play/a01p/index.m3u8

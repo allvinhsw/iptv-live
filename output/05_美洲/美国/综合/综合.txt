@@ -32,6 +32,7 @@ AMG TV (1080p),https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/playlist
 ARTN TV (1080p) [Not 24/7],https://streamer1.connectto.com/ARTN_mobile/index.m3u8
 ATXN1 (1080p),https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/index.m3u8
 ATXN2 (1080p),https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/index.m3u8
+AVI (1080p),http://190.60.41.52:25000/play/a05j/index.m3u8
 Access 19 (1080p),https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8
 Access Humboldt (1080p),https://rtmp-live-ingest-ap-northeast-2-universe-dacast-com.akamaized.net/transmuxv1/streams/f08fcd45-1d04-9a8c-39ca-f56091820e5c.m3u8
 AccuWeather NOW (1080p),https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
@@ -590,7 +591,6 @@ Alerte a Malibu,https://jmp2.uk/plu-60afaa535580be0007ac9ee4.m3u8
 America TeVe,https://live.gideo.video/americateve2/master.m3u8
 America's Voice,https://d2jiqiw4g5lj5k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/AmericasVoiceChannel-prod/AVSamsung/AVSamsung.m3u8
 Ana y los 7,https://jmp2.uk/plu-5f1acce7f17797000718f9be.m3u8
-Andromeda,https://jmp2.uk/plu-6850335b5965a2fd49f7e36d.m3u8
 Andromeda UK,https://jmp2.uk/plu-5e8db96bccae160007c71eec.m3u8
 Anthony Bourdain: Parts Unknown,https://jmp2.uk/plu-69173ce8abd4703b27f71d44.m3u8
 BATV (480p),https://reflect-batv.cablecast.tv/live-5/live/live.m3u8
@@ -791,7 +791,7 @@ Pluto TV Hometown Drama,https://jmp2.uk/plu-69d6c7befde57cd5ba0160c3.m3u8
 Pluto TV Humor,https://jmp2.uk/plu-5e8397936791b30007ebb5a7.m3u8
 Pluto TV Lives,https://jmp2.uk/plu-5d8beeb39b5d5d5f8c672530.m3u8
 Pluto TV Los nuevos detectives,https://jmp2.uk/plu-5f1acba0d1f6340007db8843.m3u8
-Pluto TV Melrose Place,https://jmp2.uk/plu-64be745340962900080b55e7.m3u8
+Pluto TV Melrose Place,https://jmp2.uk/plu-6245c03922d9d4000760d205.m3u8
 Pluto TV Military,https://jmp2.uk/plu-5bb3fea0f711fd76340eebff.m3u8
 Pluto TV Minuto Para Ganar,https://jmp2.uk/plu-5e46e64dc73db400094b5f0b.m3u8
 Pluto TV Misterios Medicos,https://jmp2.uk/plu-5f230e416b68ff00075b0139.m3u8
@@ -838,7 +838,6 @@ SF Commons 76 (480p),https://reflect-bayarea.cablecast.tv/live-6/live/live.m3u8
 SLO County Channel 21 (360p),https://agp-nimble.streamguys1.com/SLOC/SLOC/playlist.m3u8
 SPTV (360p),https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/stpete/G0187_003/playlist.m3u8
 Scottsdale Channel 11,https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/scottsdale/G0040_007/chunklist.m3u8
-Sin tetas no hay paraiso,https://jmp2.uk/plu-604bdf4e6d0abc0007ba77ad.m3u8
 Sitcom Legends,https://jmp2.uk/plu-633354b63df9700007f6a1b7.m3u8
 Sketchy AF,https://jmp2.uk/plu-67882c1c7b11714b795c2008.m3u8
 Smithsonian Channel Selects,https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8

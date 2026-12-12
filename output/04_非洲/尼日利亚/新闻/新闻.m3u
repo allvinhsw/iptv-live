@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Galaxy TV (Nigeria) (1080p)" tvg-logo="https://i.imgur.com/BV0JuyX.png" group-title="尼日利亚·新闻",Galaxy TV (Nigeria) (1080p)
+https://www.galaxytvonline.com/hls/flip/master.m3u8
 #EXTINF:-1 tvg-name="LN247 (1080p)" tvg-logo="https://i.imgur.com/s6PUehQ.jpg" group-title="尼日利亚·新闻",LN247 (1080p)
 https://go5lmb6oyawb-hls-live.5centscdn.com/station/3dfd3752af3d7aec5c53992c2da3a316.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="Silverbird News 24 (1080p)" tvg-logo="https://i.imgur.com/9jcV9oG.png" group-title="尼日利亚·新闻",Silverbird News 24 (1080p)
