@@ -1,4 +1,4 @@
-# CN_URL = v61（711 台台标换成 tv-logos 彩色图）
+# CN_URL = v62（删猪哥亮、凤凰香港源归位、543个灰台标补彩色）
 name: sync-cn-merged
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/eZ8j3cVMJx
+  CN_URL: https://aka.doubaocdn.com/s/VfVVVTEVHW
 
 jobs:
   sync:
