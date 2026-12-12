@@ -1,4 +1,4 @@
-# CN_URL = v63（合并凤凰资讯/凤凰香港/凤凰电影/东森美洲/天映 重复台）
+# CN_URL = v64（湖南电视台/安徽电视台旧称并入卫视）
 name: sync-cn-merged
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/JwDV2l9kjh
+  CN_URL: https://aka.doubaocdn.com/s/z7KNogvoYd
 
 jobs:
   sync:
