@@ -3189,6 +3189,7 @@ http://t.061899.xyz/tl/tl.php?id=hunws
 http://112.27.235.94:8000/hls/31/index.m3u8
 http://101.35.240.114:88/live.php?id=湖南卫视
 https://zby.130519.xyz/PLTV/11/224/3221225726/index.m3u8
+http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8
 #EXTINF:-1 tvg-name="广东卫视" tvg-id="539712" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",广东卫视
 http://218.104.239.114:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 http://219.147.245.238:25480/newlive/live/hls/98/live.m3u8
@@ -27330,7 +27331,6 @@ http://158.172.155.130:8000/play/a0dp/index.m3u8
 #EXTINF:-1 tvg-name="安徽导视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E5%AF%BC%E8%A7%86.png" group-title="安徽",安徽导视
 http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
 https://livehls1.appcoo.com/liveshopping/949E0A98C9D0C311/6D925141BC1F8C28/index.m3u8
-#EXTINF:-1 tvg-name="安徽电视台" tvg-logo="https://simlive.github.io/tvlogo/img/Anhui.png" group-title="安徽",安徽电视台
 #EXTINF:-1 tvg-name="安徽公共频道" tvg-logo="https://simlive.github.io/tvlogo/img/Anhui3.png" group-title="安徽",安徽公共频道
 http://live.cjyun.org/video/s10008-ls2018s/index.m3u8
 #EXTINF:-1 tvg-name="安徽国际频道" tvg-logo="https://simlive.github.io/tvlogo/img/Anhui6.png" group-title="安徽",安徽国际频道
@@ -31999,8 +31999,6 @@ http://121.199.48.54/live1/jsbv2b.m3u8?id=hndsja&usign=iAC6PpvqWaMuHJ-udIHnjw
 https://stream1.freetv.fun/hu-nan-dian-shi-ju-2.m3u8
 http://121.199.48.54/live1/hntv.m3u8?id=hndsj&usign=iAC6PpvqWaMuHJ-udIHnjw
 https://ysp.lml1971.ccwu.cc/mg_hndsj/playlist.m3u8
-#EXTINF:-1 tvg-name="湖南电视台" tvg-logo="https://simlive.github.io/tvlogo/img/Hunan.png" group-title="湖南",湖南电视台
-http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8
 #EXTINF:-1 tvg-name="湖南电影" tvg-logo="https://simlive.github.io/tvlogo/img/Hunan6.png" group-title="湖南",湖南电影
 http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv
 http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
