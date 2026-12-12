@@ -1,4 +1,4 @@
-# CN_URL = v62（删猪哥亮、凤凰香港源归位、543个灰台标补彩色）
+# CN_URL = v63（合并凤凰资讯/凤凰香港/凤凰电影/东森美洲/天映 重复台）
 name: sync-cn-merged
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/VfVVVTEVHW
+  CN_URL: https://aka.doubaocdn.com/s/JwDV2l9kjh
 
 jobs:
   sync:
