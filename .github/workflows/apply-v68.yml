@@ -1,0 +1,38 @@
+name: apply-v68
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/apply-v68.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download v68
+        run: |
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/VZdYeKRip7" -o /tmp/v68.m3u
+          echo "teams: $(grep -c EXTINF /tmp/v68.m3u)"
+
+      - name: Verify sanity
+        run: |
+          test "$(grep -c EXTINF /tmp/v68.m3u)" -gt 11000 || exit 1
+          test "$(grep -c '^http' /tmp/v68.m3u)" -gt 22000 || exit 1
+
+      - name: Apply to both endpoints
+        run: |
+          cp /tmp/v68.m3u cn-merged/cn-merged.m3u
+          cp /tmp/v68.m3u verified/all_logo.m3u
+          git config user.name "tv-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add cn-merged/cn-merged.m3u verified/all_logo.m3u
+          git commit -m "v68: 清空321台结构性死线(删354线)、台标全库验活(10262验/6526死链置空/315换新)、海峡卫视补0150" || echo "no change"
+          git push
