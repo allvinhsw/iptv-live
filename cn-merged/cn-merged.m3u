@@ -1,3 +1,4 @@
+#EXTM3U
 #EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://simlive.github.io/tvlogo/img/CCTV1.png" group-title="央视频道",CCTV-1 综合
 http://112.123.243.37:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
@@ -1787,6 +1788,7 @@ http://sagrad.org:8181/3m1080p/ahws.m3u8
 http://101.35.240.114:88/live.php?id=安徽卫视
 http://112.27.235.94:8000/hls/26/index.m3u8
 https://zby.130519.xyz/PLTV/11/224/3221225739/index.m3u8
+http://118.122.144.115:8888/newlive/live/hls/29/live.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://simlive.github.io/tvlogo/img/Jiangsu.png" group-title="卫视频道",江苏卫视
 http://221.7.175.154:8445/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
 http://219.147.245.238:25480/newlive/live/hls/101/live.m3u8
@@ -1947,6 +1949,7 @@ http://116.237.170.51:7788/651632648
 http://61.136.172.236:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 http://113.98.11.46:3000/651632648
 http://61.136.172.236:9901/tsfile/live/0107_1.m3u8
+https://iptv.catvod.com/catvod.php?id=dfws
 http://121.19.134.70:808/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
 http://175.24.134.198:1234/651632648
 http://121.19.134.220:808/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
