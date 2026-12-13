@@ -1,4 +1,4 @@
-# all_logo 直接同步仓库里的 cn-merged，保证两端永远同版（v75 11200台/22887线）
+# all_logo 直接同步仓库里的 cn-merged，保证两端永远同版（v76 11200台/22886线）
 name: sync-all-logo
 
 on:
@@ -22,6 +22,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: 同步 cn-merged
         run: |
