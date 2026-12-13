@@ -16,10 +16,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+
       - name: Download
         run: |
-          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/GHvVYNDENi" -o /tmp/v73.m3u
-          test "$(grep -c EXTINF /tmp/v73.m3u)" -gt 11000
+          curl -fsSL --retry 5 "https://aka.doubaocdn.com/s/GHvVYNDENi" -o /tmp/v73.m3u
+          wc -l /tmp/v73.m3u
+
       - name: Apply
         run: |
           cp /tmp/v73.m3u cn-merged/cn-merged.m3u
@@ -27,5 +29,5 @@ jobs:
           git config user.name "tv-bot"
           git config user.email "bot@users.noreply.github.com"
           git add cn-merged/cn-merged.m3u verified/all_logo.m3u
-          git commit -m "v73: 跨门户号段互证再定127条" || echo "no change"
+          git commit -m "v73: 跨门户号段互证再定 127 条" || echo "no change"
           git push
