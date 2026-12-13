@@ -1,4 +1,4 @@
-# CN_URL = v76（改正 4 条串台、删 1 条绿屏坏线，CCTV-2 首条换 1080p）
+# CN_URL = v77（组并段+按既定序重排，11200→11199 台（合并 1 组重名台）/22886 线）
 name: sync-cn-merged
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/s6VTbOuMpO
+  CN_URL: https://aka.doubaocdn.com/s/KDUIQpG1LZ
 
 jobs:
   sync:
