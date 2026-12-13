@@ -1,0 +1,31 @@
+name: apply-v72
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/apply-v72.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download
+        run: |
+          curl -fsSL --retry 3 "https://aka.doubaocdn.com/s/bazaw3JQtt" -o /tmp/v72.m3u
+          test "$(grep -c EXTINF /tmp/v72.m3u)" -gt 11000
+      - name: Apply
+        run: |
+          cp /tmp/v72.m3u cn-merged/cn-merged.m3u
+          cp /tmp/v72.m3u verified/all_logo.m3u
+          git config user.name "tv-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add cn-merged/cn-merged.m3u verified/all_logo.m3u
+          git commit -m "v72: 画面识别定名的卫视线补位（山东/陕西/江西/河南/四川/浙江等）" || echo "no change"
+          git push
