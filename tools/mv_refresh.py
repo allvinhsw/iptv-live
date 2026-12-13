@@ -3,7 +3,6 @@
 # 由 .github/workflows/mv-refresh.yml 每 2 小时调用一次
 import json, subprocess, time, sys, re, hashlib
 import urllib.parse as up
-from concurrent.futures import ThreadPoolExecutor
 
 MIXIN = [46,47,18,2,53,8,23,32,15,50,10,31,58,3,45,35,27,43,5,49,33,9,42,19,29,28,14,39,12,38,41,13,37,48,7,16,24,55,40,61,26,17,0,1,60,51,30,4,22,25,54,21,56,59,6,63,57,62,11,36,20,34,44,52]
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36"
@@ -21,6 +20,7 @@ ARTISTS = {
            "滨崎步 MV","ももいろクローバーZ","BABYMETAL MV","XG MV","MISAMO MV","HKT48","NMB48","日系MV"],
 }
 BAD = re.compile(r'(翻跳|翻唱|教程|教学|reaction|解说|合集|串烧|混剪|剪辑|盘点|排行|预告|花絮|vlog|cos|宅舞|分解|慢速)')
+CAP = 65
 
 def raw(url, ref=REF):
     try:
@@ -86,39 +86,51 @@ def main():
     if not mk:
         print("wbi failed")
         return 1
-    groups = {}
-    for grp, kws in ARTISTS.items():
-        cands, seen = [], set()
-        for kw in kws:
-            try:
-                items = search(kw, mk, ck)
-            except Exception:
-                items = []
-            for it in items:
-                bv = it.get("bvid"); t = re.sub(r'<[^>]+>', '', it.get("title",""))
-                s = dur2s(it.get("duration",""))
-                if not bv or bv in seen or not (100 <= s <= 420) or BAD.search(t):
-                    continue
-                seen.add(bv)
-                cands.append({"bvid": bv, "title": t, "play": it.get("play") or 0})
-            time.sleep(0.8)
-        cands.sort(key=lambda x: -x["play"])
-        out = []
-        for c in cands[:70]:
-            r = resolve(c)
-            if r:
-                out.append(r)
-            time.sleep(0.1)
-        groups[grp] = out
-        print(grp, len(out), flush=True)
+    # 关键字交错排列，避免限流时后面的分组全空
+    queues = {g: list(v) for g, v in ARTISTS.items()}
+    order = []
+    while any(queues.values()):
+        for g in queues:
+            if queues[g]:
+                order.append((g, queues[g].pop(0)))
+    cands = {g: [] for g in ARTISTS}
+    seen = set()
+    fail_streak = 0
+    for grp, kw in order:
+        items = search(kw, mk, ck)
+        if not items:
+            fail_streak += 1
+            time.sleep(4 if fail_streak < 4 else 15)
+            if fail_streak >= 6:
+                mk, ck = wbi() or (mk, ck)
+                fail_streak = 0
+            items = search(kw, mk, ck)
+        else:
+            fail_streak = 0
+        for it in items:
+            bv = it.get("bvid"); t = re.sub(r'<[^>]+>', '', it.get("title",""))
+            s = dur2s(it.get("duration",""))
+            if not bv or bv in seen or not (100 <= s <= 420) or BAD.search(t):
+                continue
+            seen.add(bv)
+            cands[grp].append({"bvid": bv, "title": t, "play": it.get("play") or 0})
+        time.sleep(0.9)
     lines = ["#EXTM3U"]
     total = 0
-    for grp, arr in groups.items():
+    for grp in ARTISTS:
+        arr = sorted(cands[grp], key=lambda x: -x["play"])[:CAP]
+        ok = 0
         for c in arr:
-            lines += ['#EXTINF:-1 group-title="%s",%s' % (grp, clean(c["title"])),
+            r = resolve(c)
+            if not r:
+                continue
+            lines += ['#EXTINF:-1 group-title="%s",%s' % (grp, clean(r["title"])),
                       '#EXTVLCOPT:http-referrer=https://www.bilibili.com/',
-                      c["url"]]
+                      r["url"]]
+            ok += 1
             total += 1
+            time.sleep(0.08)
+        print(grp, len(cands[grp]), "->", ok, flush=True)
     if total < 30:
         print("too few:", total)
         return 1
