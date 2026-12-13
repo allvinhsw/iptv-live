@@ -1,5 +1,5 @@
 # 把「华语MV」点播组固定插到央视之前，每日 19:25 UTC（sync-cn-merged 之后）执行
-u # 幂等：先删旧组再插入
+# 幂等：先删旧组再插入
 name: apply-mv-group
 
 on:
@@ -33,12 +33,11 @@ jobs:
       - name: 注入到央视之前
         run: |
           python3 - <<'PY'
-          import os, re, sys
+          import os
           group = os.environ["GROUP"]
           mv = [l.rstrip("\n") for l in open("/tmp/mv.m3u", encoding="utf-8") if l.strip()]
           mv = [l for l in mv if not l.startswith("#EXTM3U")]
-          targets = ["cn-merged/cn-merged.m3u", "verified/all_logo.m3u"]
-          for path in targets:
+          for path in ["cn-merged/cn-merged.m3u", "verified/all_logo.m3u"]:
               if not os.path.exists(path):
                   continue
               lines = [l.rstrip("\n") for l in open(path, encoding="utf-8")]
