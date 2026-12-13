@@ -1,0 +1,31 @@
+name: apply-v74
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/apply-v74.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download
+        run: |
+          curl -fsSL --retry 5 "https://aka.doubaocdn.com/s/8Yo2fSFom4" -o /tmp/v74.m3u
+          wc -l /tmp/v74.m3u
+      - name: Apply
+        run: |
+          cp /tmp/v74.m3u cn-merged/cn-merged.m3u
+          cp /tmp/v74.m3u verified/all_logo.m3u
+          git config user.name "tv-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add cn-merged/cn-merged.m3u verified/all_logo.m3u
+          git commit -m "v74: 台徽目视定名 85 条（实插 49 条）" || echo "no change"
+          git push
