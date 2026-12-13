@@ -4,11 +4,9 @@ http://158.172.155.130:8000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-name="La 100 (1080p)" tvg-logo="https://cloudfront-us-east-1.images.arcpublishing.com/radiomitre/CZJMM4BJVRFANO4VGMMYWSTEVE.png" group-title="阿根廷·音乐",La 100 (1080p)
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 #EXTINF:-1 tvg-name="MusicTop (1080p)" tvg-logo="https://cdn.mitvstatic.com/channels/ar_musictop_m.png" group-title="阿根廷·音乐",MusicTop (1080p)
-http://190.128.214.97:64333/play/a06o/index.m3u8
+https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8
 #EXTINF:-1 tvg-name="Quiero Musica en mi Idioma (1080p)" tvg-logo="https://i.imgur.com/RO9Dz3X.png" group-title="阿根廷·音乐",Quiero Musica en mi Idioma (1080p)
 http://158.172.155.130:8000/play/a00a/index.m3u8
-#EXTINF:-1 tvg-name="Rock & Pop (1080p)" tvg-logo="https://fmrockandpop.com/images/ryp/R&P_Logo_web_207x112px.png" group-title="阿根廷·音乐",Rock & Pop (1080p)
-http://190.128.214.97:64333/play/a032/index.m3u8
 #EXTINF:-1 tvg-name="The Cabbin FM (1080p)" tvg-logo="https://files.catbox.moe/2vlskg.png" group-title="阿根廷·音乐",The Cabbin FM (1080p)
 https://5f700d5b2c46f.streamlock.net/thecabinn/thecabinn/playlist.m3u8
 #EXTINF:-1 tvg-name="Azahares Radiovisual Multimedia (720p)" tvg-logo="https://i.imgur.com/g1BFoSs.png" group-title="阿根廷·音乐",Azahares Radiovisual Multimedia (720p)

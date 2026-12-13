@@ -9,7 +9,8 @@ https://www.desde-paraguay.com/mega.m3u8
 #EXTVLCOPT:http-referrer=https://www.npy.com.py/
 https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 tvg-name="Nanduti (1080p)" tvg-logo="https://i.imgur.com/AsuVsLa.png" group-title="巴拉圭·新闻",Nanduti (1080p)
-http://190.128.214.97:64333/play/a02d/index.m3u8
+#EXTVLCOPT:http-referrer=https://nanduti.com.py/nanduti-tv
+https://nanduti.b-cdn.net/Source.m3u8
 #EXTINF:-1 tvg-name="Suceso TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/BwRNes1.png" group-title="巴拉圭·新闻",Suceso TV (720p) [Not 24/7]
 https://live.enhdtv.com:8081/8060/index.m3u8
 #EXTINF:-1 tvg-name="ABC-TV Paraguay" tvg-logo="https://i.imgur.com/OqfBMGy.png" group-title="巴拉圭·新闻",ABC-TV Paraguay

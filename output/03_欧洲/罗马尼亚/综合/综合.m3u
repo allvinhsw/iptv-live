@@ -81,6 +81,12 @@ https://www.bucovinatv.ro/proxy/video/playlist.m3u8
 https://live77cdn2.antenaplay.ro/live2_sport05/live2_sport05.m3u8
 #EXTINF:-1 tvg-name="Comedy Play (576i)" tvg-logo="https://i.imgur.com/6kAeVOk.png" group-title="罗马尼亚·综合",Comedy Play (576i)
 https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8
+#EXTINF:-1 tvg-name="Digi Animal World (480p)" tvg-logo="https://i.imgur.com/LUvGjAz.png" group-title="罗马尼亚·综合",Digi Animal World (480p)
+https://live.colatvromania.com/digianimalw/manifest
+#EXTINF:-1 tvg-name="Digi Life (480p)" tvg-logo="https://i.imgur.com/YhKpUkd.png" group-title="罗马尼亚·综合",Digi Life (480p)
+https://live.colatvromania.com/digilife/manifest
+#EXTINF:-1 tvg-name="Digi World (480p)" tvg-logo="https://i.imgur.com/pGICS9K.png" group-title="罗马尼亚·综合",Digi World (480p)
+https://live.colatvromania.com/digiworld/manifest
 #EXTINF:-1 tvg-name="Etno TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ec/ETNOTV.svg/revision/latest?cb=20240313112928" group-title="罗马尼亚·综合",Etno TV
 https://hls02ns.antenaplay.ro/hls/etno-tv-sd/index.m3u8
 #EXTINF:-1 tvg-name="Euronews România Ⓨ" tvg-logo="https://i.imgur.com/jUOVUXt.png" group-title="罗马尼亚·综合",Euronews România Ⓨ
@@ -123,6 +129,8 @@ https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8
 http://novapress.ro:2022/live/nova/playlist.m3u8
 #EXTINF:-1 tvg-name="PRO TV International (576p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4f/PRO_TV_Interna%C8%9Bional_%282017%29.svg/revision/latest/scale-to-width-down/1000?cb=20220821114700" group-title="罗马尼亚·综合",PRO TV International (576p)
 http://85.14.32.26:8800/udp/239.100.10.209:5000
+#EXTINF:-1 tvg-name="Prima Comedy (480p)" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/c/c6/Prima_Comedy_%282022-.n.v.%29.png" group-title="罗马尼亚·综合",Prima Comedy (480p)
+https://live.colatvromania.com/primacomedy/manifest
 #EXTINF:-1 tvg-name="Prima TV (Romania)" tvg-logo="https://i.imgur.com/p2umWAT.png" group-title="罗马尼亚·综合",Prima TV (Romania)
 http://89.44.231.73:7000/primatv
 #EXTINF:-1 tvg-name="Pro TV" tvg-logo="https://i.imgur.com/aKAfKtW.png" group-title="罗马尼亚·综合",Pro TV
@@ -201,7 +209,7 @@ https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8
 http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8
 #EXTINF:-1 tvg-name="Telestar1" tvg-logo="https://i.imgur.com/UZQjEsd.png" group-title="罗马尼亚·综合",Telestar1
 https://dvb.tennet.ro/mobile_tv/telestar.m3u8
-#EXTINF:-1 tvg-name="Timeless Dizi Channel (Romania) (576i)" tvg-logo="https://i.imgur.com/s3Sqd4L.png" group-title="罗马尼亚·综合",Timeless Dizi Channel (Romania) (576i)
+#EXTINF:-1 tvg-name="Timeless Dizi Channel (576i)" tvg-logo="https://i.imgur.com/s3Sqd4L.png" group-title="罗马尼亚·综合",Timeless Dizi Channel (576i)
 https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
 #EXTINF:-1 tvg-name="Trinitas TV (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/91/Trinitas_TV_%282018%29.svg/revision/latest?cb=20210506192259" group-title="罗马尼亚·综合",Trinitas TV (576i)
 https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8

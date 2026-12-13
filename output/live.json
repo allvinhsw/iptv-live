@@ -65,6 +65,10 @@
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/02_%E4%BA%9A%E6%B4%B2/%E4%BC%8A%E6%9C%97/%E7%BB%BC%E5%90%88/%E7%BB%BC%E5%90%88.m3u"
     },
     {
+      "name": "亚洲/卡塔尔/体育",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/02_%E4%BA%9A%E6%B4%B2/%E5%8D%A1%E5%A1%94%E5%B0%94/%E4%BD%93%E8%82%B2/%E4%BD%93%E8%82%B2.m3u"
+    },
+    {
       "name": "亚洲/卡塔尔/新闻",
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/02_%E4%BA%9A%E6%B4%B2/%E5%8D%A1%E5%A1%94%E5%B0%94/%E6%96%B0%E9%97%BB/%E6%96%B0%E9%97%BB.m3u"
     },
@@ -707,6 +711,10 @@
     {
       "name": "欧洲/匈牙利/影视",
       "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/03_%E6%AC%A7%E6%B4%B2/%E5%8C%88%E7%89%99%E5%88%A9/%E5%BD%B1%E8%A7%86/%E5%BD%B1%E8%A7%86.m3u"
+    },
+    {
+      "name": "欧洲/匈牙利/生活",
+      "url": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/output/03_%E6%AC%A7%E6%B4%B2/%E5%8C%88%E7%89%99%E5%88%A9/%E7%94%9F%E6%B4%BB/%E7%94%9F%E6%B4%BB.m3u"
     },
     {
       "name": "欧洲/匈牙利/纪录",

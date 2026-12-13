@@ -1,0 +1,12 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Cool TV (Hungary) (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/rXJtthd.png" group-title="匈牙利·生活",Cool TV (Hungary) (1080p) [Geo-blocked]
+http://141.94.193.53/Cool_HD/index.m3u8
+#EXTINF:-1 tvg-name="Hangulat TV (720p)" tvg-logo="https://play-lh.googleusercontent.com/uBasB1USS1zI0tdHUbhUg356TwmworMA5P_7UGnhvg3z6LXX6n1bEk7Qj3cE3-yuToA" group-title="匈牙利·生活",Hangulat TV (720p)
+https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8
+#EXTINF:-1 tvg-name="HGTV (Hungary)" tvg-logo="https://i.imgur.com/KMcR9z9.png" group-title="匈牙利·生活",HGTV (Hungary)
+http://88.212.7.14/live/hgtv_hun/index.m3u8
+#EXTINF:-1 tvg-name="TLC (Hungary)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="匈牙利·生活",TLC (Hungary)
+http://88.212.7.14/live/tlc_hungary/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Lifestyle;Travel",TV Paprika (Hungary)" tvg-logo="https://i.imgur.com/KLpZIS6.png" group-title="匈牙利·生活",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Lifestyle;Travel",TV Paprika (Hungary)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/parpika_hun/index.m3u8

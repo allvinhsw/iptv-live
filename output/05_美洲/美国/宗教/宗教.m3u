@@ -9,6 +9,8 @@ http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8
 https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Al-Mahdi TV (1080p)" tvg-logo="https://i.imgur.com/S1YM83i.png" group-title="美国·宗教",Al-Mahdi TV (1080p)
 https://iptv.almahditv.com/almahditv/playlist.m3u8
+#EXTINF:-1 tvg-name="Alkalema TV (1080p)" tvg-logo="https://i.imgur.com/dtXLXiI.jpg" group-title="美国·宗教",Alkalema TV (1080p)
+https://ca1.buximedia.com/coa/alkalema/index.m3u8
 #EXTINF:-1 tvg-name="Alkarma TV Australia (1080p)" tvg-logo="https://i.imgur.com/90ykspa.png" group-title="美国·宗教",Alkarma TV Australia (1080p)
 https://5a8308add0b31.streamlock.net/alkarmatv.com/alkarmaau.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Alkarma TV Family (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/yUEuQA2.png" group-title="美国·宗教",Alkarma TV Family (1080p) [Not 24/7]
@@ -109,6 +111,8 @@ https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/yfFI83Xz/live.is
 https://tgn.bozztv.com/watc57/watc57-2/watc57-2/index.m3u8
 #EXTINF:-1 tvg-name="The Word Network (1080p)" tvg-logo="https://i.imgur.com/ltFBrrj.png" group-title="美国·宗教",The Word Network (1080p)
 https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8
+#EXTINF:-1 tvg-name="Uncion TV (United States) (1080p)" tvg-logo="https://i.imgur.com/quWwELa.png" group-title="美国·宗教",Uncion TV (United States) (1080p)
+https://edge.enhdtv.com/unciontv/index.m3u8
 #EXTINF:-1 tvg-name="WLMB (1080p)" tvg-logo="https://i.imgur.com/KeELZ1Y.png" group-title="美国·宗教",WLMB (1080p)
 https://rpn.bozztv.com/wlmb/wlmb/wlmb/index.m3u8
 #EXTINF:-1 tvg-name="3ABN English (720p)" tvg-logo="https://i.imgur.com/16DMxP4.png" group-title="美国·宗教",3ABN English (720p)
