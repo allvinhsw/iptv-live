@@ -488,6 +488,7 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=0msREY&tk=FgM0vQMejxvG
 https://mursor.ottiptv.cc/mcp/cctv5p.m3u8?userid=625559087&sign=ad8d08cc99818746dffba5d150c37f1beaf0683c07aeaabfe5c35a1cad4ca31dff7ff99b958b0a19272f25859ecd761cbeeee8f3f1dd17abe67be456a02047a69a1662a020fb9a1ef3671fb991&auth_token=b53cabde7cf057c80eee65d5c77f0978
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=9O5jfh&tk=FgM0vQMejxvG
 #EXTINF:-1 tvg-name="CCTV-6 电影" tvg-logo="https://simlive.github.io/tvlogo/img/CCTV6.png" group-title="央视频道",CCTV-6 电影
+http://112.99.193.34:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 http://101.66.199.46:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
 http://218.104.239.114:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -695,6 +696,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
 http://192.151.150.154/live/cctv8k.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CCTV-9 纪录" tvg-logo="https://simlive.github.io/tvlogo/img/CCTV9.png" group-title="央视频道",CCTV-9 纪录
+http://112.99.193.34:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 http://101.66.194.151:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
 http://153.0.171.163:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 http://101.66.199.46:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -769,6 +771,7 @@ http://t.061899.xyz/tl/tl.php?id=cctv9
 http://175.8.28.207:9999/tsfile/live/0009_1.m3u8
 http://148.135.93.213/live.php?id=CCTV9
 #EXTINF:-1 tvg-name="CCTV-10 科教" tvg-logo="https://simlive.github.io/tvlogo/img/CCTV10.png" group-title="央视频道",CCTV-10 科教
+http://112.99.193.34:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
 http://219.147.245.238:25480/newlive/live/hls/11/live.m3u8
 http://222.223.41.27:8888/hls/10/index.m3u8
 http://221.7.175.154:8445/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -917,6 +920,7 @@ http://101.66.199.201:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=
 http://119.39.9.8:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
 http://112.27.5.218:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-12 社会与法" tvg-logo="https://simlive.github.io/tvlogo/img/CCTV12.png" group-title="央视频道",CCTV-12 社会与法
+http://112.99.193.34:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 http://183.94.146.79:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 http://101.66.199.201:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
 http://221.7.175.154:8445/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1940,6 +1944,7 @@ http://101.35.240.114:88/live.php?id=江苏卫视
 http://t.061899.xyz/tl/tl.php?id=jsws
 https://zby.130519.xyz/PLTV/11/224/3221225720/index.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",浙江卫视
+http://112.99.193.34:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
 http://183.94.146.79:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 http://222.71.55.147:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=0&authid=0
 https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
@@ -3557,6 +3562,7 @@ http://148.135.93.213/live.php?id=重庆卫视
 http://112.27.235.94:8000/hls/36/index.m3u8
 http://t.061899.xyz/tl/tl.php?id=cqws
 #EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://simlive.github.io/tvlogo/img/Sichuan.png" group-title="卫视频道",四川卫视
+http://112.99.193.34:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 http://101.66.194.151:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
 http://112.27.5.218:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 http://222.71.55.147:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -33806,6 +33812,7 @@ http://media.bbrtv.com:1935/live/_definst_/lypl/chunklist_w1542235389.m3u8
 #EXTINF:-1 tvg-name="新疆蒙古语广播" tvg-logo="" group-title="广播电台",新疆蒙古语广播
 #EXTINF:-1 tvg-name="新疆维吾尔语交通文艺广播" tvg-logo="" group-title="广播电台",新疆维吾尔语交通文艺广播
 #EXTINF:-1 tvg-name="新疆维吾尔语综合广播" tvg-logo="" group-title="广播电台",新疆维吾尔语综合广播
+
 
 
 
