@@ -1,4 +1,4 @@
-# CN_URL = v78（未分组与轮播放最后；央视→卫视→台湾→香港→澳门→洲→省→未分组→轮播→广播）
+# CN_URL = v79（首条按实时+最清晰+最快重排，578 台变化；未分组与轮播置尾）
 name: sync-cn-merged
 
 on:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/aX0uOnPgKU
+  CN_URL: https://aka.doubaocdn.com/s/eHZgOVKFba
 
 jobs:
   sync:
