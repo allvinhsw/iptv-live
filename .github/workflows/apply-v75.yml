@@ -1,0 +1,24 @@
+name: apply-v75
+on:
+  push:
+    paths:
+      - '.github/workflows/apply-v75.yml'
+  workflow_dispatch:
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: download
+        run: |
+          curl -sSL 'https://aka.doubaocdn.com/s/wEm4ROc1MM' -o /tmp/a.m3u
+          wc -l /tmp/a.m3u
+          cp /tmp/a.m3u cn-merged/cn-merged.m3u
+          cp /tmp/a.m3u verified/all_logo.m3u
+      - name: commit
+        run: |
+          git config user.name bot
+          git config user.email bot@local
+          git add cn-merged/cn-merged.m3u verified/all_logo.m3u
+          git diff --cached --quiet || git commit -m 'data: v75 (98 new lines)'
+          git push
