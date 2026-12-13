@@ -36,7 +36,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import os
-          groups = ["华语MV", "韩语MV", "日语MV"]
+          groups = ["华语MV", "韩语MV", "日语MV", "音乐MV"]
           mv = [l.rstrip("\n") for l in open("mv/mv_library.m3u", encoding="utf-8") if l.strip()]
           mv = [l for l in mv if not l.startswith("#EXTM3U")]
           for path in ["cn-merged/cn-merged.m3u", "verified/all_logo.m3u"]:
