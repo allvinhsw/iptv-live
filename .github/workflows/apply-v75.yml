@@ -9,16 +9,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: download
         run: |
-          curl -sSL 'https://aka.doubaocdn.com/s/wEm4ROc1MM' -o /tmp/a.m3u
-          wc -l /tmp/a.m3u
+          for i in 1 2 3; do
+            curl -sSL --retry 3 'https://aka.doubaocdn.com/s/wEm4ROc1MM' -o /tmp/a.m3u && break
+            sleep 5
+          done
+          echo "got $(wc -c < /tmp/a.m3u) bytes"
           cp /tmp/a.m3u cn-merged/cn-merged.m3u
           cp /tmp/a.m3u verified/all_logo.m3u
       - name: commit
         run: |
           git config user.name bot
           git config user.email bot@local
-          git add cn-merged/cn-merged.m3u verified/all_logo.m3u
-          git diff --cached --quiet || git commit -m 'data: v75 (98 new lines)'
-          git push
+          git add -A cn-merged/cn-merged.m3u verified/all_logo.m3u
+          git commit -m 'data: v75 (98 new lines)' || echo nothing
+          git push origin HEAD:main
