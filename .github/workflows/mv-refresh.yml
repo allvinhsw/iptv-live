@@ -1,0 +1,79 @@
+# 每 2 小时重建「华语MV / 韩语MV / 日语MV」曲库并注入到央视之前
+# 原因：B站 直链约 2 小时过期，必须定时重生成
+name: mv-refresh
+
+on:
+  schedule:
+    - cron: "5 */2 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - tools/mv_refresh.py
+      - .github/workflows/mv-refresh.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mv-refresh
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 生成曲库
+        run: |
+          mkdir -p mv
+          python3 tools/mv_refresh.py
+          test -s mv/mv_library.m3u
+          test "$(grep -c '#EXTINF' mv/mv_library.m3u)" -ge 30
+
+      - name: 注入到央视之前
+        run: |
+          python3 - <<'PY'
+          import os
+          groups = ["华语MV", "韩语MV", "日语MV"]
+          mv = [l.rstrip("\n") for l in open("mv/mv_library.m3u", encoding="utf-8") if l.strip()]
+          mv = [l for l in mv if not l.startswith("#EXTM3U")]
+          for path in ["cn-merged/cn-merged.m3u", "verified/all_logo.m3u"]:
+              if not os.path.exists(path):
+                  continue
+              lines = [l.rstrip("\n") for l in open(path, encoding="utf-8")]
+              out, i = [], 0
+              while i < len(lines):
+                  l = lines[i]
+                  if l.startswith("#EXTINF") and any(('group-title="%s"' % g) in l for g in groups):
+                      i += 1
+                      while i < len(lines) and not lines[i].startswith("#EXTINF"):
+                          i += 1
+                      continue
+                  out.append(l)
+                  i += 1
+              pos = None
+              for idx, l in enumerate(out):
+                  if l.startswith("#EXTINF") and "央视" in l:
+                      pos = idx
+                      break
+              if pos is None:
+                  pos = 1
+              new = out[:pos] + mv + out[pos:]
+              open(path, "w", encoding="utf-8").write("\n".join(new) + "\n")
+              print(path, "inserted", len(mv))
+          PY
+
+      - name: 提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A mv cn-merged verified 2>/dev/null || true
+          if git diff --staged --quiet; then echo "no change"; exit 0; fi
+          git commit -m "mv: refresh dance mv library $(date -u '+%m-%d %H:%M UTC')"
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            echo "retry $i"; git pull --rebase || true; sleep 5
+          done
+          exit 1
