@@ -1,5 +1,4 @@
-# 1080P MV 轮播组（华语MV/韩流MV）每日注入，固定排在央视频道之前
-# 同时回写 verified/all_logo.m3u（bot 推送不会触发 sync-all-logo）
+# MV 组每日巡检：先扫女团轮播房（实测分辨率），再注入 cn-merged 与 all_logo，固定排在央视频道之前
 name: inject-mv1080
 
 on:
@@ -7,8 +6,10 @@ on:
     paths:
       - .github/workflows/inject-mv1080.yml
       - tools/inject_mv1080.py
+      - tools/hunt_mv_rooms.py
   schedule:
-    - cron: "40 19 * * *"
+    - cron: "10 */6 * * *"   # 每 6 小时刷新在播女团房
+    - cron: "40 19 * * *"    # 接在每日 19:10 UTC 同步之后补回
   workflow_dispatch:
 
 permissions:
@@ -17,9 +18,17 @@ permissions:
 jobs:
   inject:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+
+      - name: 安装 ffprobe
+        run: |
+          if ! command -v ffprobe >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
+          ffprobe -version | head -1
+
+      - name: 扫描在播女团轮播房
+        run: python3 tools/hunt_mv_rooms.py
 
       - name: 注入 MV 组
         run: |
@@ -30,15 +39,15 @@ jobs:
           N=$(grep -c '#EXTINF' verified/all_logo.m3u)
           echo "EXTINF=$N"
           test "$N" -gt 11000
-          head -6 verified/all_logo.m3u
+          head -8 verified/all_logo.m3u
 
       - name: 提交
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A cn-merged verified
+          git add -A cn-merged verified data
           if git diff --staged --quiet; then echo "no change"; exit 0; fi
-          git commit -m "mv1080: inject 华语MV/韩流MV $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git commit -m "mv: refresh MV groups $(date -u '+%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3 4 5; do
             git push && exit 0
             echo "retry $i"; git pull --rebase --autostash || true; sleep 5
