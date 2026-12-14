@@ -1,5 +1,5 @@
-# CN_URL = v79（首条按实时+最清晰+最快重排，578 台变化；未分组与轮播置尾）
-# 2026-12-13 23:10 UTC 重触发：清掉已注入的华语MV组
+# CN_URL = v80（全库 22886 线探满；3003 条无 PDATE 线路双帧实时判定；首条按实时>清晰>速度重排）
+# 2026-12-14 13:40 CST 触发：指向 v80 分发地址
 name: sync-cn-merged
 
 on:
@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/eHZgOVKFba
+  CN_URL: https://aka.doubaocdn.com/s/3a7VTF8I1U
 
 jobs:
   sync:
