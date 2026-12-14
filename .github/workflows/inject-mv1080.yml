@@ -1,5 +1,5 @@
 # 1080P MV 轮播组（华语MV/韩流MV）每日注入，固定排在央视频道之前
-# 依赖 douyu 镜像站，实测 1920x1080
+# 同时回写 verified/all_logo.m3u（bot 推送不会触发 sync-all-logo）
 name: inject-mv1080
 
 on:
@@ -25,16 +25,18 @@ jobs:
         run: |
           test -s cn-merged/cn-merged.m3u
           python3 tools/inject_mv1080.py
-          N=$(grep -c '#EXTINF' cn-merged/cn-merged.m3u)
+          mkdir -p verified
+          cp cn-merged/cn-merged.m3u verified/all_logo.m3u
+          N=$(grep -c '#EXTINF' verified/all_logo.m3u)
           echo "EXTINF=$N"
           test "$N" -gt 11000
-          head -6 cn-merged/cn-merged.m3u
+          head -6 verified/all_logo.m3u
 
       - name: 提交
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A cn-merged
+          git add -A cn-merged verified
           if git diff --staged --quiet; then echo "no change"; exit 0; fi
           git commit -m "mv1080: inject 华语MV/韩流MV $(date -u '+%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3 4 5; do
