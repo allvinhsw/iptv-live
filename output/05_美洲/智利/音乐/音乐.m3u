@@ -29,6 +29,8 @@ https://v2.tustreaming.cl/fmplus/index.m3u8
 https://v1.tustreaming.cl/genialtv/index.m3u8
 #EXTINF:-1 tvg-name="La Clave (720p)" tvg-logo="https://cdn.m3u.cl/logo/1270_La_Clave.png" group-title="智利·音乐",La Clave (720p)
 https://unlimited1-cl-isp.dps.live/laclavetv/laclavetv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="LibelulaChile TV (720p)" tvg-logo="https://libelulachile.cl/logoTV.png" group-title="智利·音乐",LibelulaChile TV (720p)
+https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8
 #EXTINF:-1 tvg-name="Patagonia Radio TV (720p)" tvg-logo="https://i.imgur.com/oFuWBZO.png" group-title="智利·音乐",Patagonia Radio TV (720p)
 https://video01.logicahost.com.br/grupomedia/grupomedia/playlist.m3u8
 #EXTINF:-1 tvg-name="Radio Duna (720p)" tvg-logo="https://cdn.m3u.cl/logo/427_Radio_Duna.png" group-title="智利·音乐",Radio Duna (720p)

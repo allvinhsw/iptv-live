@@ -237,6 +237,8 @@ https://stream2.nmih.hu:4102/live.m3u8
 https://tab.parlament.hu:446/edgelive/smil:mkogytab.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Parlamenti közvetítés" group-title="匈牙利·综合",Parlamenti közvetítés
 https://plenaris.parlament.hu:446/edgelive/smil:mkogyplen.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Pax TV" tvg-logo="https://i.imgur.com/tXcy50t.png" group-title="匈牙利·综合",Pax TV
+http://213.163.13.122:1559/udp/239.1.10.10:2000
 #EXTINF:-1 tvg-name="Petőfi Rádió" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/0/0c/MR2-Pet%C5%91fi.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" group-title="匈牙利·综合",Petőfi Rádió
 https://budapest-cache-1.antik.sk/live/petofi_radio/index.m3u8
 #EXTINF:-1 tvg-name="Putnok Városi TV" tvg-logo="https://i.imgur.com/eKXPBFb.png" group-title="匈牙利·综合",Putnok Városi TV

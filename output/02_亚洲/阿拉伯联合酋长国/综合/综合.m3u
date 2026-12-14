@@ -17,16 +17,14 @@ https://cnbc-live.akamaized.net/cnbc/master.m3u8
 http://185.9.2.18/chid_139/index.m3u8
 #EXTINF:-1 tvg-name="MBC 1 (1080p)" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="阿拉伯联合酋长国·综合",MBC 1 (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
-#EXTINF:-1 tvg-name="MBC 3 (1080p)" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="阿拉伯联合酋长国·综合",MBC 3 (1080p)
-http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
 #EXTINF:-1 tvg-name="MBC 5 (1080p)" tvg-logo="https://i.imgur.com/fRWaDyF.png" group-title="阿拉伯联合酋长国·综合",MBC 5 (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
 #EXTINF:-1 tvg-name="MBC Bollywood (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="阿拉伯联合酋长国·综合",MBC Bollywood (1080p) [Geo-blocked]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 #EXTINF:-1 tvg-name="MBC FM (1080p)" tvg-logo="https://i.imgur.com/lF8UxvR.png" group-title="阿拉伯联合酋长国·综合",MBC FM (1080p)
 https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
-#EXTINF:-1 tvg-name="Nickelodeon Arabia (1080i)" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="阿拉伯联合酋长国·综合",Nickelodeon Arabia (1080i)
-http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-name="MBC+ Power (1080p)" tvg-logo="https://i.imgur.com/SWa6PX4.png" group-title="阿拉伯联合酋长国·综合",MBC+ Power (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
 #EXTINF:-1 tvg-name="OSN Movies Action (1080p)" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="阿拉伯联合酋长国·综合",OSN Movies Action (1080p)
 http://116.90.120.151:8000/play/a0ax/index.m3u8
 #EXTINF:-1 tvg-name="PMC Royale (1080p)" group-title="阿拉伯联合酋长国·综合",PMC Royale (1080p)
@@ -61,8 +59,6 @@ https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 https://vo-live.cdb.cdn.orange.com/Content/Channel/Baynounah/HLS/index.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Cartoon_Network_Arabic_logo.png" group-title="阿拉伯联合酋长国·综合",Cartoon Network Arabic
 https://shls-cartoon-net-prod-dub.shahid.net/out/v1/dc4aa87372374325a66be458f29eab0f/index.m3u8
-#EXTINF:-1 tvg-name="Cartoon Network Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png" group-title="阿拉伯联合酋长国·综合",Cartoon Network Arabic
-http://149.100.11.252:8000/play/a056/index.m3u8
 #EXTINF:-1 tvg-name="Dubai One" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Dubaione-logo.png" group-title="阿拉伯联合酋长国·综合",Dubai One
 https://dminnvll.cdn.mangomolo.com/dubaione/smil:dubaione.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Dubai Racing 1" tvg-logo="https://www.lyngsat.com/logo/tv/dd/dubai-racing-ae.png" group-title="阿拉伯联合酋长国·综合",Dubai Racing 1
@@ -115,8 +111,5 @@ https://svs.itworkscdn.net/smc4sportslive/smc4.smil/playlist.m3u8
 https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Sky News Arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="阿拉伯联合酋长国·综合",Sky News Arabia
 https://stream.skynewsarabia.com/hls/sna.m3u8
-#EXTINF:-1 tvg-name="Spacetoon Arabic (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png" group-title="阿拉伯联合酋长国·综合",Spacetoon Arabic (576p)
-#EXTVLCOPT:http-referrer=https://spacetoon.com
-https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 #EXTINF:-1 tvg-name="Wanasah" tvg-logo="https://i.imgur.com/nLtiXNf.png" group-title="阿拉伯联合酋长国·综合",Wanasah
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8
