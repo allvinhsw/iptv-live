@@ -1,8 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="阿七点歌台" tvg-logo="" group-title="华语MV",阿七点歌台
 https://douyu.445569.xyz/live/3186217
-#EXTINF:-1 tvg-name="Kpop女团点播" tvg-logo="" group-title="韩流MV",Kpop女团点播
-https://douyu.445569.xyz/live/329667
+#EXTINF:-1 tvg-name="NEW K-POP" tvg-logo="" group-title="韩流MV",NEW K-POP
+https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus
+#EXTINF:-1 tvg-name="Stingray Today's K-Pop" tvg-logo="" group-title="韩流MV",Stingray Today's K-Pop
+https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/7f580049-e104-34da-bf75-65c1708e6c1f/1790800/manifest.m3u8
 #EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://simlive.github.io/tvlogo/img/CCTV1.png" group-title="央视频道",CCTV-1 综合
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 http://112.123.243.37:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
