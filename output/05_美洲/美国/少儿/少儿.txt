@@ -14,7 +14,6 @@ Christian Youth Channel CYC (1080p),http://media3.smc-host.com:1935/cycnow.com/s
 Discovery Kids Latin America (1080p),http://181.224.200.5:2277/play/a00o/index.m3u8
 Discovery Kids Latin America Chile (1080p),http://38.224.231.176:8000/play/a01j/index.m3u8
 Discovery Kids Latin America Colombia (1080p),http://38.134.250.110:8000/play/a003/index.m3u8
-Disney XD (United States) (1080p),https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9
 DreamWorks Channel Asia (1080p),https://cdn12.178.indevs.in/163189/dreamworks
 HappyKids (1080p),https://dil9xdvretp0f.cloudfront.net/index.m3u8
 Hasbro Legends (1080p) [Geo-blocked],https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg02713-amg02713c11-amgplt0852/playlist.m3u8
@@ -35,6 +34,7 @@ Placid (1080p) [Not 24/7],https://toy.vcdn.fyi/placid/index.m3u8
 RetroCrush (1080p),https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
 Ryan and Friends (1080p),https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8
 Skwad Play (1080p),https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
+Smurf TV (1080p),https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8
 Starz Kids & Family (1080p),http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
 Super Simple Songs (1080p),https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
 Tooncast (1080p),http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
@@ -49,10 +49,12 @@ Bob Esponja Pantalones Cuadrados (720p),https://jmp2.uk/plu-6254598f5083f800076d
 Bob l'eponge (720p),https://jmp2.uk/plu-66588931a3865300085ca800.m3u8
 Boomerang (United States) (720p),http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 Cartoon Cartoons (720p),https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
+Cartoon Network Latin America Brazil (720p),https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8
+Cartoonito Latin America Brazil (720p),https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8
 Crunchyroll (720p),https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
 Detective Conan France (720p),https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
-Discovery Kids Latin America Brazil (720p) [Geo-blocked],http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
-Disney Channel (United States) (720p),http://4.30.180.36:8420/disneychannel/index.m3u8?token=test
+Discovery Kids Latin America Brazil (720p),https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8
+Disney XD (United States) (720p),https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9
 FMH Kids (720p),http://38.87.224.19:2220/play/a03u/index.m3u8
 Ketchup TV (720p),https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171
 Las Tortugas Ninja (720p),https://jmp2.uk/plu-63dd5d7a4e83e700088fbca8.m3u8
@@ -91,7 +93,6 @@ Avatar: A lenda de Aang,https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8
 Avatar: La Leyenda de Aang,https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8
 Camp Spoopy (576p),https://stream.ads.ottera.tv/playlist.m3u8?network_id=269
 Cartoon Network (United States) [Not 24/7;Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
-Cartoon Network Latin America Brazil,https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 Comedy Central South Park,https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
 Comedy Central South Park LatAm,https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
 Detective Conan,https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
@@ -137,7 +138,6 @@ Pluto TV Kids Club,https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8
 Pluto TV Kids LatAm,https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8
 Pluto TV Retro Kid,https://jmp2.uk/plu-6408b41b83f58900081d91ad.m3u8
 Rugrats,https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8
-Smurf TV (480p),https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065
 South Park,https://jmp2.uk/plu-62bdb1c5e25122000798ac79.m3u8
 South Park En Francais,https://jmp2.uk/plu-62bdb919d36cbd0007e6ab8a.m3u8
 South Park: Cartman Collection,https://jmp2.uk/plu-65df4934f7f0af0008c32545.m3u8

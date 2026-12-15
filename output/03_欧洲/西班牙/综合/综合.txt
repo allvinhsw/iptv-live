@@ -1,6 +1,7 @@
 西班牙·综合,#genre#
 3Cat Cameres del temps (1080p),https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
 3Cat Plats bruts (1080p),https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
+8 TV Cadiz (1080p) [Not 24/7],https://s.emisoras.tv:8081/sierradecadiz/index.m3u8
 9 la Loma TV (1080p) [Geo-blocked],https://9laloma.tv/live.m3u8
 12tv Alicante (1080p),https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8
 Antena 3 Internacional (1080p),http://138.59.177.78:9999/play/a08q/index.m3u8
@@ -14,7 +15,6 @@ Canal 4 Mallorca (1080p),https://5caf24a595d94.streamlock.net:1937/8110/8110/pla
 Canal 25 TV Barbastro (1080p),https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8
 Canal Extremadura (1080p),https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
 Canal San Roque (1080p) [Not 24/7],https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8
-Canal Sierra de Cadiz (1080p) [Not 24/7],https://s.emisoras.tv:8081/sierradecadiz/index.m3u8
 Canal Sur Andalucia (1080p),https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
 Canal Taronja Anoia (1080p),https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8
 CanalCosta Huelva (1080p),https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
@@ -26,12 +26,13 @@ ETB1 On (1080p),https://cdn1.etbon.eus/etb1on/index.m3u8
 ETB 1 (1080p) [Geo-blocked],https://cdn1.etbon.eus/etb1/index.m3u8
 ETB 2 (1080p) [Geo-blocked],https://cdn1.etbon.eus/etb2/index.m3u8
 ETB Events 1 (1080p),https://cdn1.etbon.eus/oc1/index.m3u8
+El Toro TV (1080p),https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8
 Emporda TV (1080p),https://video3.lhdserver.es/empordatv2/live.m3u8
 Fuerteventura TV (1080p),https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8
 Huelva TV (1080p),https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8
 Imas TV Ciudad Real (1080p) [Not 24/7],https://secure3.todostreaming.es/live/imastv-livestream.m3u8
 Interalmeria TV (1080p),https://interalmeria.tv/directo/live.m3u8
-La 1 (1080p) [Geo-blocked],https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+La 1 (1080p),https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D
 La 8 Mediterraneo (1080p),https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 La Septima (1080p),https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
 Maestrat TV (1080p),https://stream.maestrat.tv/hls/stream.m3u8
@@ -87,7 +88,6 @@ Canal Donana (720p) [Not 24/7],https://secure5.todostreaming.es/live/division-al
 Canal Malaga RTV (720p) [Not 24/7],https://canalmalaga-tv-live.flumotion.com/playlist.m3u8
 Canal Sur 2 (720p),https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8
 El Mueble (720p),https://jmp2.uk/plu-690dd10a37b131228d76d5b1.m3u8
-El Toro TV (720p),https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
 EsTuTele Madrid (720p),https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8
 Estepona Television (720p),https://cloudvideo.servers10.com:8081/8022/index.m3u8
 Fuengirola TV (720p),https://streaming004.gestec-video.com/hls/FTV.m3u8
@@ -126,11 +126,14 @@ like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",Vision 6 TV 
 3/24,https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
 7 Región de Murcia Ⓢ,https://rtv-murcia-live.globalmest.com/principal/smil:principal.smil/playlist.m3u8
 7TV,https://especial7tv.gestec-video.com/hls/regional.m3u8
+7TV Bahia,https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8
 7TV Cordoba,https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8
+7TV Costa Noroeste,https://streaming004.gestec-video.com/hls/7TVROTA.m3u8
 7TV Jaen,https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8
 7TV Jerez,https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8
 7TV Malaga,https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8
 7TV Sevilla,https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8
+7TV Sierra,https://streaming004.gestec-video.com/hls/7TVARCOS.m3u8
 8 La Marina TV (576p),https://streaming005.gestec-video.com/hls/canal24.m3u8
 24h,https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
 28 Kanala Tolosa,https://streaming.28kanala.eus/hls/z.m3u8

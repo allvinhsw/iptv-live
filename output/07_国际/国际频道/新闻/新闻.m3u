@@ -105,6 +105,8 @@ http://iptv12k.com:35461/live/test167/12345/1180.m3u8
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=524d539ec5fb663b&t=698309241824177859&line=0&token=xxx
 #EXTINF:-1 tvg-name="东森新闻台" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东森新闻台.png" group-title="国际频道·新闻",东森新闻台
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=524d539ec5fb663b&t=802204363905019412&line=2&token=xxx
+#EXTINF:-1 tvg-name="东森新闻台" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东森新闻台.png" group-title="国际频道·新闻",东森新闻台
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=524d539ec5fb663b&t=881470804769808464&line=1&token=xxx
 #EXTINF:-1 tvg-name="东森新闻台" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@88@1564_20230303074926.png" group-title="国际频道·新闻",东森新闻台
 https://hami.gxdx.org/hami/1564.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="东森新闻台" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@88@1564_20230303074926.png" group-title="国际频道·新闻",东森新闻台
@@ -120,15 +122,17 @@ https://www.youtube.com/watch?v=AEBeWMM1atA
 #EXTINF:-1 tvg-name="东海新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东海新闻频道.png" group-title="国际频道·新闻",东海新闻频道
 http://121.199.48.54/live1/jstv1.m3u8?id=jslygdh1&usign=lPlWAyYDyIek2m7UoJ-JRg@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="东海新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东海新闻频道.png" group-title="国际频道·新闻",东海新闻频道
-http://121.199.48.54/live1/jstv1.m3u8?id=jslygdh1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://live.jstv.com/@@
+http://121.199.48.54/live1/jstv1.m3u8?id=jslygdh1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="东海新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东海新闻频道.png" group-title="国际频道·新闻",东海新闻频道
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jslygdh1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jslygdh1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="东海新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东海新闻频道.png" group-title="国际频道·新闻",东海新闻频道
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jslygdh1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jslygdh1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="中国蓝新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/中国蓝新闻.png" group-title="国际频道·新闻",中国蓝新闻
 http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
 #EXTINF:-1 tvg-name="中国蓝新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/中国蓝新闻.png" group-title="国际频道·新闻",中国蓝新闻
 https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8?
+#EXTINF:-1 tvg-name="中国蓝新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/中国蓝新闻.png" group-title="国际频道·新闻",中国蓝新闻
+http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8?
 #EXTINF:-1 tvg-name="中国蓝新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/中国蓝新闻.png" group-title="国际频道·新闻",中国蓝新闻
 https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
 #EXTINF:-1 tvg-name="中天新闻台" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/中天新闻台.png" group-title="国际频道·新闻",中天新闻台
@@ -192,33 +196,33 @@ http://120.76.248.139/live/bfgd/4200000276.m3u8
 #EXTINF:-1 tvg-name="丹东新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/丹东新闻综合.png" group-title="国际频道·新闻",丹东新闻综合
 http://121.199.48.54/live1/tianma.m3u8?ip=https://zhddapp.tianma3600.com&id=11&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="丹东新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/丹东新闻综合.png" group-title="国际频道·新闻",丹东新闻综合
-http://121.199.48.54/live1/tianma.m3u8?ip=https://zhddapp.tianma3600.com&id=11&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/tianma.m3u8?ip=https://zhddapp.tianma3600.com&id=11&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="义乌新闻综合" group-title="国际频道·新闻",义乌新闻综合
 https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine
 #EXTINF:-1 tvg-name="义马新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/义马新闻综合.png" group-title="国际频道·新闻",义马新闻综合
 http://tvpull.dxhmt.cn:9081/tv/11281-1.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-name="乐山新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/乐山新闻综合.png" group-title="国际频道·新闻",乐山新闻综合
-http://121.199.48.54/live1/scy.m3u8?id=sclstv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/scy.m3u8?id=sclstv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="乐山新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/乐山新闻综合.png" group-title="国际频道·新闻",乐山新闻综合
 https://stream1.freetv.fun/le-shan-xin-wen-zong-he-1.m3u8
 #EXTINF:-1 tvg-name="乐山新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/乐山新闻综合.png" group-title="国际频道·新闻",乐山新闻综合
 https://stream1.freetv.fun/le-shan-xin-wen-zong-he-2.m3u8
 #EXTINF:-1 tvg-name="九寨沟新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/九寨沟新闻综合.png" group-title="国际频道·新闻",九寨沟新闻综合
-http://121.199.48.54/live1/scy.m3u8?id=scabjzg1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/scy.m3u8?id=scabjzg1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="云和新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云和新闻.png" group-title="国际频道·新闻",云和新闻
 http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?
 #EXTINF:-1 tvg-name="云和新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云和新闻综合.png" group-title="国际频道·新闻",云和新闻综合
 http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
 #EXTINF:-1 tvg-name="云和新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云和新闻综合.png" group-title="国际频道·新闻",云和新闻综合
-http://121.199.48.54/live1/qklive.m3u8?id=zjlsyh1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/qklive.m3u8?id=zjlsyh1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="亳州新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/亳州新闻.png" group-title="国际频道·新闻",亳州新闻
 http://zbbf2.ahbztv.com/live/416.m3u8
 #EXTINF:-1 tvg-name="仙桃新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/仙桃新闻综合.png" group-title="国际频道·新闻",仙桃新闻综合
 http://38.75.136.137:82/live2/hbtv.m3u8?id=hbxttv1&usign=lPlWAyYDyIek2m7UoJ-JRg@@Referer=https://m.hbtv.com.cn/@@
 #EXTINF:-1 tvg-name="仙桃新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/仙桃新闻综合.png" group-title="国际频道·新闻",仙桃新闻综合
-http://38.75.136.137:82/live2/hbtv.m3u8?id=hbxttv1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://m.hbtv.com.cn/@@
+http://38.75.136.137:82/live2/hbtv.m3u8?id=hbxttv1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://m.hbtv.com.cn/@@
 #EXTINF:-1 tvg-name="仙桃新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/仙桃新闻综合.png" group-title="国际频道·新闻",仙桃新闻综合
-http://121.199.48.54/live1/hbxttv.m3u8?id=hbxttv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/hbxttv.m3u8?id=hbxttv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="余姚新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/余姚新闻综合.png" group-title="国际频道·新闻",余姚新闻综合
 https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
 #EXTINF:-1 tvg-name="余姚新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/余姚新闻综合.png" group-title="国际频道·新闻",余姚新闻综合
@@ -230,17 +234,17 @@ http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="佳木斯新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/佳木斯新闻综合.png" group-title="国际频道·新闻",佳木斯新闻综合
 http://php.jdshipin.com/TVOD/hljyd.php?id=3221226451
 #EXTINF:-1 tvg-name="保康新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/保康新闻综合.png" group-title="国际频道·新闻",保康新闻综合
-http://121.199.48.54/live1/hbxybk.m3u8?id=hbxybk1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/hbxybk.m3u8?id=hbxybk1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="偃师新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/偃师新闻.png" group-title="国际频道·新闻",偃师新闻
 http://tvpull.dxhmt.cn:9081/tv/10381-1.m3u8?wsSecret=df15530a0abec41b14bca00fc96270d1&wsTime=1654956569
 #EXTINF:-1 tvg-name="六合新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/六合新闻综合.png" group-title="国际频道·新闻",六合新闻综合
 http://121.199.48.54/live1/jstv1.m3u8?id=jsnjlh1&usign=lPlWAyYDyIek2m7UoJ-JRg@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="六合新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/六合新闻综合.png" group-title="国际频道·新闻",六合新闻综合
-http://121.199.48.54/live1/jstv1.m3u8?id=jsnjlh1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://live.jstv.com/@@
+http://121.199.48.54/live1/jstv1.m3u8?id=jsnjlh1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="六合新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/六合新闻综合.png" group-title="国际频道·新闻",六合新闻综合
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsnjlh1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsnjlh1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="六合新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/六合新闻综合.png" group-title="国际频道·新闻",六合新闻综合
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jsnjlh1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jsnjlh1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="六安新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/六安新闻综合.png" group-title="国际频道·新闻",六安新闻综合
 http://ls.qingting.fm/live/267.m3u8
 #EXTINF:-1 tvg-name="六安新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/六安新闻综合.png" group-title="国际频道·新闻",六安新闻综合
@@ -248,13 +252,13 @@ http://pili-live-rtmp.luan2.hfmt.net/luan2/jjpd.m3u8
 #EXTINF:-1 tvg-name="六安新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/六安新闻综合.png" group-title="国际频道·新闻",六安新闻综合
 http://pili-live-rtmp.luan2.hfmt.net/luan2/jjpd.m3u8?zanhd
 #EXTINF:-1 tvg-name="六安新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/六安新闻综合.png" group-title="国际频道·新闻",六安新闻综合
-http://38.75.136.137:82/live2/ahtv2.m3u8?id=ahlatv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/ahtv2.m3u8?id=ahlatv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="六安新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/六安新闻综合.png" group-title="国际频道·新闻",六安新闻综合
-http://38.75.136.137:82/live2/ahtv3.m3u8?id=ahlatv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/ahtv3.m3u8?id=ahlatv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="兰溪新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兰溪新闻.png" group-title="国际频道·新闻",兰溪新闻
 http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="兰溪新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兰溪新闻综合.png" group-title="国际频道·新闻",兰溪新闻综合
-http://121.199.48.54/live1/ady.m3u8?id=zjlxtv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/ady.m3u8?id=zjlxtv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="兰溪新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/兰溪新闻综合.png" group-title="国际频道·新闻",兰溪新闻综合
 https://stream1.freetv.fun/lan-xi-xin-wen-zong-he-1.m3u8
 #EXTINF:-1 tvg-name="兰溪新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/兰溪新闻综合.png" group-title="国际频道·新闻",兰溪新闻综合
@@ -316,11 +320,11 @@ http://121.199.48.54/live1/jsbv1.m3u8?id=btv9&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="北京新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京新闻.png" group-title="国际频道·新闻",北京新闻
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv9_1/index.m3u8?adapt=0&BR=audio
 #EXTINF:-1 tvg-name="北京新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京新闻.png" group-title="国际频道·新闻",北京新闻
-http://38.75.136.137:82/live2/btv.m3u8?id=btv9&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/btv.m3u8?id=btv9&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="北京新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京新闻.png" group-title="国际频道·新闻",北京新闻
-http://121.199.48.54/live1/jsbv2b.m3u8?id=btv9&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=btv9&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="北京新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京新闻.png" group-title="国际频道·新闻",北京新闻
-http://121.199.48.54/live1/jsbv1.m3u8?id=btv9&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=btv9&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="北京新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京新闻.png" group-title="国际频道·新闻",北京新闻
 http://8.138.7.223/tv/bj.php?id=0007
 #EXTINF:-1 tvg-name="北京新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/北京新闻.png" group-title="国际频道·新闻",北京新闻
@@ -386,15 +390,13 @@ http://38.75.136.137:82/live2/jsqx.m3u8?id=jsnjxw&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="南京新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南京新闻综合.png" group-title="国际频道·新闻",南京新闻综合
 http://mg.cttv.vip/838109047
 #EXTINF:-1 tvg-name="南京新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南京新闻综合.png" group-title="国际频道·新闻",南京新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nanjingxwzh/50/20230719/index.m3u8?msisdn=202612122002474021b088038e4f3f845cd67e99e069e1&mdspid=&spid=699067&netType=0&sid=5910021863&pid=2028597139&timestamp=20261212200247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=838109047&ParentNodeID=-99&assertID=5910021863&client_ip=218.28.233.106&SecurityKey=20261212200247&promotionId=&mvid=5900006203&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8d44b0b20df2ea4023a4b88134c21db4
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nanjingxwzh/50/20230719/index.m3u8?msisdn=20261213160248e3d390720b794f239136c42cad9dadc9&mdspid=&spid=699067&netType=0&sid=5910021863&pid=2028597139&timestamp=20261213160248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=838109047&ParentNodeID=-99&assertID=5910021863&client_ip=218.28.233.106&SecurityKey=20261213160248&promotionId=&mvid=5900006203&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d52029c526c757ab0ae6e0e3c19675ce
 #EXTINF:-1 tvg-name="南京新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南京新闻综合.png" group-title="国际频道·新闻",南京新闻综合
-http://qwrt.ansun.de5.net:7088/%E5%8D%97%E4%BA%AC/%E5%8D%97%E4%BA%AC%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88
+http://121.199.48.54/live1/jstv1.m3u8?id=jsnjxw&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="南京新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南京新闻综合.png" group-title="国际频道·新闻",南京新闻综合
-http://121.199.48.54/live1/jstv1.m3u8?id=jsnjxw&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://live.jstv.com/@@
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsnjxw&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="南京新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南京新闻综合.png" group-title="国际频道·新闻",南京新闻综合
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsnjxw&usign=jFsaBSDj6mRaKylTTuEgyQ
-#EXTINF:-1 tvg-name="南京新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南京新闻综合.png" group-title="国际频道·新闻",南京新闻综合
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jsnjxw&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jsnjxw&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="南京新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南京新闻综合.png" group-title="国际频道·新闻",南京新闻综合
 http://8.138.7.223/tv/migu3.php?id=njxwzh
 #EXTINF:-1 tvg-name="南京新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/南京新闻综合.png" group-title="国际频道·新闻",南京新闻综合
@@ -422,11 +424,11 @@ http://121.199.48.54/live1/jxnctv.m3u8?id=jxnctv1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="南昌新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南昌新闻综合.png" group-title="国际频道·新闻",南昌新闻综合
 http://121.199.48.54/live1/jxnctv.m3u8?fmt=flv&id=jxnctv1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="南昌新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南昌新闻综合.png" group-title="国际频道·新闻",南昌新闻综合
-http://121.199.48.54/live1/jxnctv.m3u8?fmt=flv&id=jxnctv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/jxnctv.m3u8?fmt=flv&id=jxnctv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="南昌新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南昌新闻综合.png" group-title="国际频道·新闻",南昌新闻综合
-http://121.199.48.54/live1/jxnctv.m3u8?id=jxnctv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/jxnctv.m3u8?id=jxnctv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="南昌新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南昌新闻综合.png" group-title="国际频道·新闻",南昌新闻综合
-http://121.199.48.54/live1/jxnctv1.m3u8?id=jxnctv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/jxnctv1.m3u8?id=jxnctv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="南通新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南通新闻综合.png" group-title="国际频道·新闻",南通新闻综合
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=sbddYS&tk=FgM0vQMejxvG
 #EXTINF:-1 tvg-name="南通新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南通新闻综合.png" group-title="国际频道·新闻",南通新闻综合
@@ -452,21 +454,21 @@ http://xch819.cn:7788/955227985
 #EXTINF:-1 tvg-name="南通新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南通新闻综合.png" group-title="国际频道·新闻",南通新闻综合
 http://mg.cttv.vip/955227985
 #EXTINF:-1 tvg-name="南通新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南通新闻综合.png" group-title="国际频道·新闻",南通新闻综合
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ntxwzh/50/20250604/index.m3u8?msisdn=20261214160249a46b7a6d89914d99bc3aa266c0dc8b6f&mdspid=&spid=699067&netType=0&sid=5910022178&pid=2028597139&timestamp=20261214160249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=955227985&ParentNodeID=-99&assertID=5910022178&client_ip=218.28.233.106&SecurityKey=20261214160249&promotionId=&mvid=5900006706&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=994d702c051897fc7aedde9a12790589
+#EXTINF:-1 tvg-name="南通新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南通新闻综合.png" group-title="国际频道·新闻",南通新闻综合
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ntxwzh/50/20250604/index.m3u8?msisdn=2026121316025011cced91e74c48348b8c4f814c59a082&mdspid=&spid=699067&netType=0&sid=5910022178&pid=2028597139&timestamp=20261213160250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=955227985&ParentNodeID=-99&assertID=5910022178&client_ip=218.28.233.106&SecurityKey=20261213160250&promotionId=&mvid=5900006706&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=dfdad8374e24aca0eba991b988b8b067
 #EXTINF:-1 tvg-name="南通新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南通新闻综合.png" group-title="国际频道·新闻",南通新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ntxwzh/50/20250604/index.m3u8?msisdn=202612122002491d6e9993f09b49e8919ebebe8143112c&mdspid=&spid=699067&netType=0&sid=5910022178&pid=2028597139&timestamp=20261212200249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=955227985&ParentNodeID=-99&assertID=5910022178&client_ip=218.28.233.106&SecurityKey=20261212200249&promotionId=&mvid=5900006706&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=09a1dfd573064470a68e111fdc366efd
+http://121.199.48.54/live1/jstv1.m3u8?id=jsnttv1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="南通新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南通新闻综合.png" group-title="国际频道·新闻",南通新闻综合
-http://121.199.48.54/live1/jstv1.m3u8?id=jsnttv1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://live.jstv.com/@@
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsnttv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="南通新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南通新闻综合.png" group-title="国际频道·新闻",南通新闻综合
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsnttv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jsnttv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="南通新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南通新闻综合.png" group-title="国际频道·新闻",南通新闻综合
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jsnttv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/jsnttv.m3u8?fmt=hls&id=jsnttv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="南通新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南通新闻综合.png" group-title="国际频道·新闻",南通新闻综合
-http://121.199.48.54/live1/jsnttv.m3u8?fmt=hls&id=jsnttv1&usign=jFsaBSDj6mRaKylTTuEgyQ
-#EXTINF:-1 tvg-name="南通新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南通新闻综合.png" group-title="国际频道·新闻",南通新闻综合
-http://121.199.48.54/live1/jsnttv.m3u8?fmt=flv&id=jsnttv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/jsnttv.m3u8?fmt=flv&id=jsnttv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="南陵新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南陵新闻综合.png" group-title="国际频道·新闻",南陵新闻综合
-http://121.199.48.54/live1/hoge.m3u8?ip=ahwhtv&id=40&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/hoge.m3u8?ip=ahwhtv&id=40&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="叙州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/叙州新闻综合.png" group-title="国际频道·新闻",叙州新闻综合
 http://pili-live-hls.ybcxjd.com/jdh-live/2108111201035597.m3u8
 #EXTINF:-1 tvg-name="叙州新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/叙州新闻综合.png" group-title="国际频道·新闻",叙州新闻综合
@@ -486,11 +488,11 @@ http://121.199.48.54/live1/jstv1.m3u8?id=jszjjr1&usign=lPlWAyYDyIek2m7UoJ-JRg@@R
 #EXTINF:-1 tvg-name="句容新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/句容新闻综合.png" group-title="国际频道·新闻",句容新闻综合
 http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8?zjiangsd
 #EXTINF:-1 tvg-name="句容新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/句容新闻综合.png" group-title="国际频道·新闻",句容新闻综合
-http://121.199.48.54/live1/jstv1.m3u8?id=jszjjr1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://live.jstv.com/@@
+http://121.199.48.54/live1/jstv1.m3u8?id=jszjjr1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="句容新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/句容新闻综合.png" group-title="国际频道·新闻",句容新闻综合
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jszjjr1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jszjjr1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="句容新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/句容新闻综合.png" group-title="国际频道·新闻",句容新闻综合
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jszjjr1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jszjjr1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="句容新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/句容新闻综合.png" group-title="国际频道·新闻",句容新闻综合
 http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=298107&tk=6949f8ce7202
 #EXTINF:-1 tvg-name="台视新闻" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8F%B0%E8%A7%86%E6%96%B0%E9%97%BB.png" group-title="国际频道·新闻",台视新闻
@@ -504,7 +506,7 @@ http://jxlive.jxrmtzx.com:8091/live/xwzh.m3u8?zshanxd
 #EXTINF:-1 tvg-name="周口新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/周口新闻综合.png" group-title="国际频道·新闻",周口新闻综合
 http://121.199.48.54/live1/hatv.m3u8?id=hazktv1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="周口新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/周口新闻综合.png" group-title="国际频道·新闻",周口新闻综合
-http://121.199.48.54/live1/hatv.m3u8?id=hazktv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/hatv.m3u8?id=hazktv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="周口新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/周口新闻综合.png" group-title="国际频道·新闻",周口新闻综合
 https://stream1.freetv.fun/zhou-kou-xin-wen-zong-he-1.m3u8
 #EXTINF:-1 tvg-name="周口新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/周口新闻综合.png" group-title="国际频道·新闻",周口新闻综合
@@ -532,7 +534,7 @@ http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 tvg-name="嘉兴新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/嘉兴新闻综合.png" group-title="国际频道·新闻",嘉兴新闻综合
 http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
 #EXTINF:-1 tvg-name="嘉兴新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/嘉兴新闻综合.png" group-title="国际频道·新闻",嘉兴新闻综合
-http://121.199.48.54/live1/qklive.m3u8?id=zjjxtv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/qklive.m3u8?id=zjjxtv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="嘉兴新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/嘉兴新闻综合.png" group-title="国际频道·新闻",嘉兴新闻综合
 https://l.cztvcloud.com/channels/lantian/sxchannel06/1080p.m3u8
 #EXTINF:-1 tvg-name="嘉兴新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/嘉兴新闻综合.png" group-title="国际频道·新闻",嘉兴新闻综合
@@ -564,9 +566,9 @@ http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" group-title="国际频道·新闻",天津新闻
 http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" group-title="国际频道·新闻",天津新闻
-http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" group-title="国际频道·新闻",天津新闻
-http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="天津新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/天津新闻.png" group-title="国际频道·新闻",天津新闻
 http://nas.hssvm.com:8888/udp/225.1.1.130:5002
 #EXTINF:-1 tvg-name="太谷新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/太谷新闻综合.png" group-title="国际频道·新闻",太谷新闻综合
@@ -581,6 +583,8 @@ https://p2.vzan.com/slowlive/596867413819827251/live.m3u8
 http://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0
 #EXTINF:-1 tvg-name="太谷新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/太谷新闻综合.png" group-title="国际频道·新闻",太谷新闻综合
 https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;tpid=1516989100&amp;type=0
+#EXTINF:-1 tvg-name="太谷新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/太谷新闻综合.png" group-title="国际频道·新闻",太谷新闻综合
+http://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0
 #EXTINF:-1 tvg-name="夹江新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/夹江新闻综合.png" group-title="国际频道·新闻",夹江新闻综合
 http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd
 #EXTINF:-1 tvg-name="夹江新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/夹江新闻综合.png" group-title="国际频道·新闻",夹江新闻综合
@@ -612,7 +616,7 @@ http://live.xmcdn.com/live/1440/64.m3u8
 #EXTINF:-1 tvg-name="山东新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东新闻.png" group-title="国际频道·新闻",山东新闻
 http://ls.qingting.fm/live/60180.m3u8
 #EXTINF:-1 tvg-name="山东新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东新闻.png" group-title="国际频道·新闻",山东新闻
-http://121.199.48.54/live1/sdxw.m3u8?id=sdgg&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/sdxw.m3u8?id=sdgg&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="山东新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东新闻.png" group-title="国际频道·新闻",山东新闻
 https://stream1.freetv.fun/shan-dong-xin-wen-8.m3u8
 #EXTINF:-1 tvg-name="山东新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东新闻.png" group-title="国际频道·新闻",山东新闻
@@ -639,22 +643,24 @@ http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cz
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="嵊泗新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/嵊泗新闻综合.png" group-title="国际频道·新闻",嵊泗新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8
+#EXTINF:-1 tvg-name="嵩县综合新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/嵩县综合新闻.png" group-title="国际频道·新闻",嵩县综合新闻
+http://tvpull.dxhmt.cn:9081/tv/10325-1.m3u8?zhend
+#EXTINF:-1 tvg-name="嵩县综合新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/嵩县综合新闻.png" group-title="国际频道·新闻",嵩县综合新闻
+http://wshls.live.migucloud.com/live/MZCYG799_C0/playlist.m3u8?zhend
 #EXTINF:-1 tvg-name="嵩县综合新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/嵩县综合新闻.png" group-title="国际频道·新闻",嵩县综合新闻
 http://tvpull.dxhmt.cn:9081/tv/10325-1.m3u8?zhendhttp://wshls.live.migucloud.com/live/MZCYG799_C0/playlist.m3u8?zhend
 #EXTINF:-1 tvg-name="嵩县综合新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/嵩县综合新闻.png" group-title="国际频道·新闻",嵩县综合新闻
 http://wshls.live.migucloud.com/live/MZCYG799_C0/playlist.m3u8
-#EXTINF:-1 tvg-name="嵩县综合新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/嵩县综合新闻.png" group-title="国际频道·新闻",嵩县综合新闻
-http://wshls.live.migucloud.com/live/MZCYG799_C0/playlist.m3u8?zhend
 #EXTINF:-1 tvg-name="巩义新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/巩义新闻综合.png" group-title="国际频道·新闻",巩义新闻综合
 http://tvpull.dxhmt.cn:9081/tv/10181-1.m3u8?zhend
 #EXTINF:-1 tvg-name="常熟新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/常熟新闻频道.png" group-title="国际频道·新闻",常熟新闻频道
 http://121.199.48.54/live1/jstv1.m3u8?id=jsszcs1&usign=lPlWAyYDyIek2m7UoJ-JRg@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="常熟新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/常熟新闻频道.png" group-title="国际频道·新闻",常熟新闻频道
-http://121.199.48.54/live1/jstv1.m3u8?id=jsszcs1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://live.jstv.com/@@
+http://121.199.48.54/live1/jstv1.m3u8?id=jsszcs1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="常熟新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/常熟新闻频道.png" group-title="国际频道·新闻",常熟新闻频道
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsszcs1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsszcs1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="常熟新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/常熟新闻频道.png" group-title="国际频道·新闻",常熟新闻频道
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jsszcs1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jsszcs1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="平湖新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/平湖新闻.png" group-title="国际频道·新闻",平湖新闻
 http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8
 #EXTINF:-1 tvg-name="平湖新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/平湖新闻.png" group-title="国际频道·新闻",平湖新闻
@@ -662,7 +668,7 @@ http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="平湖新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/平湖新闻综合.png" group-title="国际频道·新闻",平湖新闻综合
 http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
 #EXTINF:-1 tvg-name="平湖新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/平湖新闻综合.png" group-title="国际频道·新闻",平湖新闻综合
-http://121.199.48.54/live1/qklive.m3u8?id=zjjxph1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/qklive.m3u8?id=zjjxph1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="平湖新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/平湖新闻综合.png" group-title="国际频道·新闻",平湖新闻综合
 https://stream1.freetv.fun/ping-hu-xin-wen-zong-he-5.m3u8
 #EXTINF:-1 tvg-name="平湖新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/平湖新闻综合.png" group-title="国际频道·新闻",平湖新闻综合
@@ -673,6 +679,8 @@ http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed
 https://stream1.freetv.fun/ping-hu-xin-wen-zong-he-1.m3u8
 #EXTINF:-1 tvg-name="平湖新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/平湖新闻综合.png" group-title="国际频道·新闻",平湖新闻综合
 https://stream1.freetv.fun/ping-hu-xin-wen-zong-he-3.m3u8
+#EXTINF:-1 tvg-name="平遥新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/平遥新闻综合.png" group-title="国际频道·新闻",平遥新闻综合
+http://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd
 #EXTINF:-1 tvg-name="平遥新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/平遥新闻综合.png" group-title="国际频道·新闻",平遥新闻综合
 https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd
 #EXTINF:-1 tvg-name="广东新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东新闻.png" group-title="国际频道·新闻",广东新闻
@@ -752,9 +760,9 @@ https://tencentplaywebsite.gztv.com/live/xinwen.m3u8?txSecret=c53d0e4d014632321a
 #EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广州新闻.png" group-title="国际频道·新闻",广州新闻
 https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d217bd6cf85c93e3b47b96504cd2dc1c&txTime=18e6ff29019
 #EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广州新闻.png" group-title="国际频道·新闻",广州新闻
-http://38.75.136.137:82/live2/gdgztv.m3u8?id=gdgzxw&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/gdgztv.m3u8?id=gdgzxw&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广州新闻.png" group-title="国际频道·新闻",广州新闻
-http://121.199.48.54/live1/gdgztv.m3u8?id=gdgzxw&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/gdgztv.m3u8?id=gdgzxw&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="广西新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西新闻.png" group-title="国际频道·新闻",广西新闻
 http://107.150.60.122/live/gxxw.m3u8
 #EXTINF:-1 tvg-name="广西新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西新闻.png" group-title="国际频道·新闻",广西新闻
@@ -778,9 +786,11 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxxw
 #EXTINF:-1 tvg-name="广西新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西新闻.png" group-title="国际频道·新闻",广西新闻
 http://204.12.221.218:8181/3m1080p/gxxw.m3u8
 #EXTINF:-1 tvg-name="广西新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西新闻.png" group-title="国际频道·新闻",广西新闻
-http://121.199.48.54/live1/jsbv2b.m3u8?id=gxxw&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://110.72.84.64:808/hls/206/index.m3u8
 #EXTINF:-1 tvg-name="广西新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西新闻.png" group-title="国际频道·新闻",广西新闻
-http://121.199.48.54/live1/jsbv1.m3u8?id=gxxw&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=gxxw&usign=RmFh-Y4Khw4fINs7J7YQyA
+#EXTINF:-1 tvg-name="广西新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西新闻.png" group-title="国际频道·新闻",广西新闻
+http://121.199.48.54/live1/jsbv1.m3u8?id=gxxw&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="广西新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/广西新闻.png" group-title="国际频道·新闻",广西新闻
 https://mobilelive.gxtv.cn/live/gx_live1007/playlist.m3u8
 #EXTINF:-1 tvg-name="庆元新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/庆元新闻综合.png" group-title="国际频道·新闻",庆元新闻综合
@@ -790,13 +800,13 @@ http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="开化新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/开化新闻.png" group-title="国际频道·新闻",开化新闻
 http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8
 #EXTINF:-1 tvg-name="开化新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/开化新闻综合.png" group-title="国际频道·新闻",开化新闻综合
-http://121.199.48.54/live1/qklive.m3u8?id=zjqzkh1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/qklive.m3u8?id=zjqzkh1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="开化新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/开化新闻综合.png" group-title="国际频道·新闻",开化新闻综合
 http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="开化新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/开化新闻综合.png" group-title="国际频道·新闻",开化新闻综合
 https://stream1.freetv.fun/kai-hua-xin-wen-zong-he-2.ctv
 #EXTINF:-1 tvg-name="开封新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/开封新闻综合.png" group-title="国际频道·新闻",开封新闻综合
-http://121.199.48.54/live1/hatv.m3u8?id=hakftv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/hatv.m3u8?id=hakftv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="开封新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/开封新闻综合.png" group-title="国际频道·新闻",开封新闻综合
 http://tvpull.dxhmt.cn:9081/tv/10200-2.m3u8?zhend
 #EXTINF:-1 tvg-name="开封新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/开封新闻综合.png" group-title="国际频道·新闻",开封新闻综合
@@ -808,11 +818,11 @@ https://lmt.kjzx.net:98/live1/live1.m3u8
 #EXTINF:-1 tvg-name="张家港新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/张家港新闻综合.png" group-title="国际频道·新闻",张家港新闻综合
 http://121.199.48.54/live1/jstv1.m3u8?id=jszjg1&usign=lPlWAyYDyIek2m7UoJ-JRg@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="张家港新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/张家港新闻综合.png" group-title="国际频道·新闻",张家港新闻综合
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jszjg1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jszjg1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="张家港新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/张家港新闻综合.png" group-title="国际频道·新闻",张家港新闻综合
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jszjg1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jszjg1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="张家港新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/张家港新闻综合.png" group-title="国际频道·新闻",张家港新闻综合
-http://121.199.48.54/live1/jstv1.m3u8?id=jszjg1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://live.jstv.com/@@
+http://121.199.48.54/live1/jstv1.m3u8?id=jszjg1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="徐州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/徐州新闻综合.png" group-title="国际频道·新闻",徐州新闻综合
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=8cx0Nx&tk=FgM0vQMejxvG
 #EXTINF:-1 tvg-name="徐州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/徐州新闻综合.png" group-title="国际频道·新闻",徐州新闻综合
@@ -830,15 +840,15 @@ http://175.24.134.198:1234/639731747
 #EXTINF:-1 tvg-name="徐州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/徐州新闻综合.png" group-title="国际频道·新闻",徐州新闻综合
 https://iptv.raind.fun/639731747
 #EXTINF:-1 tvg-name="徐州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/徐州新闻综合.png" group-title="国际频道·新闻",徐州新闻综合
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/xzxinwenzonghe/600/index.m3u8?msisdn=2026121416024954911dc134c94d0192796668c18d1a78&mdspid=&spid=699067&netType=0&sid=5500469368&pid=2028597139&timestamp=20261214160249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731747&ParentNodeID=-99&assertID=5500469368&client_ip=218.28.233.106&SecurityKey=20261214160249&promotionId=&mvid=5102012620&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a0e4e72cef4cdb195b78705abd817942
+#EXTINF:-1 tvg-name="徐州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/徐州新闻综合.png" group-title="国际频道·新闻",徐州新闻综合
 http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/xzxinwenzonghe/600/index.m3u8?msisdn=20261213160250a9b28ccda2b442968ddc19247740df63&mdspid=&spid=699067&netType=0&sid=5500469368&pid=2028597139&timestamp=20261213160250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731747&ParentNodeID=-99&assertID=5500469368&client_ip=218.28.233.106&SecurityKey=20261213160250&promotionId=&mvid=5102012620&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=620a3f0d0da59a0eba6aa9b0383ab592
 #EXTINF:-1 tvg-name="徐州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/徐州新闻综合.png" group-title="国际频道·新闻",徐州新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/xzxinwenzonghe/600/index.m3u8?msisdn=20261212200249261bd257282f494fabba59cc78a780e8&mdspid=&spid=699067&netType=0&sid=5500469368&pid=2028597139&timestamp=20261212200249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731747&ParentNodeID=-99&assertID=5500469368&client_ip=218.28.233.106&SecurityKey=20261212200249&promotionId=&mvid=5102012620&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c89488ea16e3f9207a964990b7930bbf
+http://121.199.48.54/live1/jstv1.m3u8?id=jsxztv1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="徐州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/徐州新闻综合.png" group-title="国际频道·新闻",徐州新闻综合
-http://121.199.48.54/live1/jstv1.m3u8?id=jsxztv1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://live.jstv.com/@@
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsxztv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="徐州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/徐州新闻综合.png" group-title="国际频道·新闻",徐州新闻综合
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsxztv1&usign=jFsaBSDj6mRaKylTTuEgyQ
-#EXTINF:-1 tvg-name="徐州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/徐州新闻综合.png" group-title="国际频道·新闻",徐州新闻综合
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jsxztv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jsxztv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="徐州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/徐州新闻综合.png" group-title="国际频道·新闻",徐州新闻综合
 http://8.138.7.223/tv/migu3.php?id=xzxwzh
 #EXTINF:-1 tvg-name="德化新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德化新闻综合.png" group-title="国际频道·新闻",德化新闻综合
@@ -854,11 +864,11 @@ https://stream1.freetv.fun/de-yang-xin-wen-zong-he-3.m3u8
 #EXTINF:-1 tvg-name="扬州新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/扬州新闻频道.png" group-title="国际频道·新闻",扬州新闻频道
 http://121.199.48.54/live1/jstv1.m3u8?id=jsyztv1&usign=lPlWAyYDyIek2m7UoJ-JRg@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="扬州新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/扬州新闻频道.png" group-title="国际频道·新闻",扬州新闻频道
-http://121.199.48.54/live1/jstv1.m3u8?id=jsyztv1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://live.jstv.com/@@
+http://121.199.48.54/live1/jstv1.m3u8?id=jsyztv1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="扬州新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/扬州新闻频道.png" group-title="国际频道·新闻",扬州新闻频道
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsyztv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsyztv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="扬州新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/扬州新闻频道.png" group-title="国际频道·新闻",扬州新闻频道
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jsyztv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jsyztv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="攀枝花新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/攀枝花新闻综合.png" group-title="国际频道·新闻",攀枝花新闻综合
 http://8.138.7.223/so/tool/live/20261205081956_00011.m3u8
 #EXTINF:-1 tvg-name="文山州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/文山州新闻综合.png" group-title="国际频道·新闻",文山州新闻综合
@@ -880,7 +890,7 @@ http://tvpull.dxhmt.cn:9081/tv/10323-1.m3u8?zhend
 #EXTINF:-1 tvg-name="新昌新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新昌新闻综合.png" group-title="国际频道·新闻",新昌新闻综合
 http://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
 #EXTINF:-1 tvg-name="新昌新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新昌新闻综合.png" group-title="国际频道·新闻",新昌新闻综合
-http://121.199.48.54/live1/ady.m3u8?id=zjsxxc1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/ady.m3u8?id=zjsxxc1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="新昌新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/新昌新闻综合.png" group-title="国际频道·新闻",新昌新闻综合
 https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
 #EXTINF:-1 tvg-name="新昌新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/新昌新闻综合.png" group-title="国际频道·新闻",新昌新闻综合
@@ -900,11 +910,11 @@ http://121.199.48.54/live1/jstv1.m3u8?id=jsxzxy1&usign=lPlWAyYDyIek2m7UoJ-JRg@@R
 #EXTINF:-1 tvg-name="新沂新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新沂新闻频道.png" group-title="国际频道·新闻",新沂新闻频道
 http://live.xysrmt.cn/xwzh/sd/live.m3u8
 #EXTINF:-1 tvg-name="新沂新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新沂新闻频道.png" group-title="国际频道·新闻",新沂新闻频道
-http://121.199.48.54/live1/jstv1.m3u8?id=jsxzxy1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://live.jstv.com/@@
+http://121.199.48.54/live1/jstv1.m3u8?id=jsxzxy1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="新沂新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新沂新闻频道.png" group-title="国际频道·新闻",新沂新闻频道
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsxzxy1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsxzxy1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="新沂新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新沂新闻频道.png" group-title="国际频道·新闻",新沂新闻频道
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jsxzxy1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jsxzxy1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新闻综合.png" group-title="国际频道·新闻",新闻综合
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226346/index.m3u8
 #EXTINF:-1 tvg-name="新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新闻综合.png" group-title="国际频道·新闻",新闻综合
@@ -942,9 +952,9 @@ http://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
 #EXTINF:-1 tvg-name="新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新闻综合.png" group-title="国际频道·新闻",新闻综合
 http://mg.cttv.vip/651632657
 #EXTINF:-1 tvg-name="新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新闻综合.png" group-title="国际频道·新闻",新闻综合
-https://tvfile.scjgtv.cn:443/nmip-media/channellive/channel104126/playlist.m3u8"
+http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/xinwenzonghehd/600/index.m3u8?msisdn=202612131602479fea095a316040f4930863a5329f4137&mdspid=&spid=600697&netType=0&sid=5910022325&pid=2028597139&timestamp=20261213160247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=651632657&ParentNodeID=-99&assertID=5910022325&client_ip=218.28.233.106&SecurityKey=20261213160247&promotionId=&mvid=5100001716&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=14cc1458ac7511309c111059b5f12ab9
 #EXTINF:-1 tvg-name="新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新闻综合.png" group-title="国际频道·新闻",新闻综合
-http://121.199.48.54/live1/jsbv2b.m3u8?id=shxwhd&usign=jFsaBSDj6mRaKylTTuEgyQ
+https://tvfile.scjgtv.cn:443/nmip-media/channellive/channel104126/playlist.m3u8"
 #EXTINF:-1 tvg-name="新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/新闻综合.png" group-title="国际频道·新闻",新闻综合
 http://z.b.bkpcp.top/m.php?id=shxw
 #EXTINF:-1 tvg-name="新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/新闻综合.png" group-title="国际频道·新闻",新闻综合
@@ -985,6 +995,8 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8
 http://iptv12k.com:35461/live/8032022060101/452381/1012.m3u8
 #EXTINF:-1 tvg-name="无线新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/无线新闻.png" group-title="国际频道·新闻",无线新闻
 http://iptv12k.com:35461/live/test167/12345/1012.m3u8
+#EXTINF:-1 tvg-name="无线新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/无线新闻.png" group-title="国际频道·新闻",无线新闻
+http://8.134.101.151/tvbnews
 #EXTINF:-1 tvg-name="无线新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/无线新闻.png" group-title="国际频道·新闻",无线新闻
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbxw
 #EXTINF:-1 tvg-name="无线新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/无线新闻.png" group-title="国际频道·新闻",无线新闻
@@ -1008,13 +1020,13 @@ http://m.m3u8.wifiwx.com/live/wifiwx-239.m3u8
 #EXTINF:-1 tvg-name="无锡新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/无锡新闻综合.png" group-title="国际频道·新闻",无锡新闻综合
 http://stream.thmz.com/wxtv1/sd/live.m3u8?zjiangsd#http://stream.thmz.com/wxtv1/playlist.m3u8?_upt=156143371706166361#http://stream.thmz.com/wxtv1/sd/live.m3u8?_upt=4ba3ab191698644028#http://stream.thmz.com/wxtv1/playlist.m3u8
 #EXTINF:-1 tvg-name="无锡新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/无锡新闻综合.png" group-title="国际频道·新闻",无锡新闻综合
-http://121.199.48.54/live1/jstv1.m3u8?id=jswxtv1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://live.jstv.com/@@
+http://121.199.48.54/live1/jstv1.m3u8?id=jswxtv1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="无锡新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/无锡新闻综合.png" group-title="国际频道·新闻",无锡新闻综合
-http://121.199.48.54/live1/jswxtv.m3u8?id=jswxtv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/jswxtv.m3u8?id=jswxtv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="无锡新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/无锡新闻综合.png" group-title="国际频道·新闻",无锡新闻综合
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jswxtv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jswxtv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="无锡新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/无锡新闻综合.png" group-title="国际频道·新闻",无锡新闻综合
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jswxtv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jswxtv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="无锡新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/无锡新闻综合.png" group-title="国际频道·新闻",无锡新闻综合
 http://m.m3u8.wifiwx.com/live/wifiwx-239.m3u8?zjiangsd
 #EXTINF:-1 tvg-name="无锡新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/无锡新闻综合.png" group-title="国际频道·新闻",无锡新闻综合
@@ -1030,7 +1042,7 @@ https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-raku
 #EXTINF:-1 tvg-name="日照新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/日照新闻综合.png" group-title="国际频道·新闻",日照新闻综合
 http://121.199.48.54/live1/hoge.m3u8?ip=sdrztv&id=6&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="日照新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/日照新闻综合.png" group-title="国际频道·新闻",日照新闻综合
-http://121.199.48.54/live1/hoge.m3u8?ip=sdrztv&id=6&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/hoge.m3u8?ip=sdrztv&id=6&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="日照新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/日照新闻综合.png" group-title="国际频道·新闻",日照新闻综合
 http://live.rzw.com.cn/xwzh/sd/live.m3u8?shandd
 #EXTINF:-1 tvg-name="旺苍新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/旺苍新闻综合.png" group-title="国际频道·新闻",旺苍新闻综合
@@ -1050,15 +1062,15 @@ http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="普陀新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/普陀新闻综合.png" group-title="国际频道·新闻",普陀新闻综合
 http://121.199.48.54/live1/qklive.m3u8?id=zjpttv1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="普陀新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/普陀新闻综合.png" group-title="国际频道·新闻",普陀新闻综合
-http://121.199.48.54/live1/qklive.m3u8?id=zjpttv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/qklive.m3u8?id=zjpttv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="普陀新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/普陀新闻综合.png" group-title="国际频道·新闻",普陀新闻综合
-http://121.199.48.54/live1/aikan.m3u8?id=zjpttv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/aikan.m3u8?id=zjpttv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="普陀新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/普陀新闻综合.png" group-title="国际频道·新闻",普陀新闻综合
 http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
 #EXTINF:-1 tvg-name="朝阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/朝阳新闻综合.png" group-title="国际频道·新闻",朝阳新闻综合
 http://120.76.248.139/live/bfgd/4200000282.m3u8
 #EXTINF:-1 tvg-name="朝阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/朝阳新闻综合.png" group-title="国际频道·新闻",朝阳新闻综合
-http://38.75.136.137:82/live2/lncytv.m3u8?id=lncytv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/lncytv.m3u8?id=lncytv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="松潘新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/松潘新闻综合.png" group-title="国际频道·新闻",松潘新闻综合
 http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-name="松潘新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/松潘新闻综合.png" group-title="国际频道·新闻",松潘新闻综合
@@ -1068,19 +1080,19 @@ http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd
 #EXTINF:-1 tvg-name="松阳新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/松阳新闻综合.png" group-title="国际频道·新闻",松阳新闻综合
 http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?fbl=
 #EXTINF:-1 tvg-name="枣庄新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/枣庄新闻综合.png" group-title="国际频道·新闻",枣庄新闻综合
-http://121.199.48.54/live1/sdzztv.m3u8?id=sdzztv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/sdzztv.m3u8?id=sdzztv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="枣庄新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/枣庄新闻综合.png" group-title="国际频道·新闻",枣庄新闻综合
 http://stream.zztvzd.com/1/sd/live.m3u8?shandd#http://stream.zztvzd.com/1/sd/live.m3u8
 #EXTINF:-1 tvg-name="桂林新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/桂林新闻.png" group-title="国际频道·新闻",桂林新闻
 https://pull.gltvs.com:443/live/glxw/playlist.m3u8?v=b0528684bf934e120e1c30fc808e6576&t=1796868188
+#EXTINF:-1 tvg-name="桐柏新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/桐柏新闻综合.png" group-title="国际频道·新闻",桐柏新闻综合
+http://tvpull.dxhmt.cn:9081/tv/11330-1.m3u8?zhend
 #EXTINF:-1 tvg-name="桐柏新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/桐柏新闻综合.png" group-title="国际频道·新闻",桐柏新闻综合
 http://tvpull.dxhmt.cn:9081/tv/11330-1.m3u8
-#EXTINF:-1 tvg-name="桐柏新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/桐柏新闻综合.png" group-title="国际频道·新闻",桐柏新闻综合
-http://tvpull.dxhmt.cn:9081/tv/11330-1.m3u8?zhend
 #EXTINF:-1 tvg-name="桑植新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/桑植新闻综合.png" group-title="国际频道·新闻",桑植新闻综合
 https://liveplay-srs.voc.com.cn/hls/tv/185_938292.m3u8@@Referer=https://xhncloud.voc.com.cn/@User-Agent=Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/99.0.4844.84Safari/537.36HBPC/12.1.3.306@@
 #EXTINF:-1 tvg-name="梓潼新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/梓潼新闻综合.png" group-title="国际频道·新闻",梓潼新闻综合
-http://121.199.48.54/live1/scy.m3u8?id=scmyzt1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/scy.m3u8?id=scmyzt1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="武义新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武义新闻综合.png" group-title="国际频道·新闻",武义新闻综合
 http://play-sh13.quklive.com/live/1707437639053211.m3u8?auth_key=2039926222-0c20643324d74ab6bca329f2864d9615-0-ad7dc9def9f83b2cc7693a23f6d91251
 #EXTINF:-1 tvg-name="武义新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武义新闻综合.png" group-title="国际频道·新闻",武义新闻综合
@@ -1088,7 +1100,7 @@ http://121.199.48.54/live1/qklive.m3u8?id=zjjhwy1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="武义新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武义新闻综合.png" group-title="国际频道·新闻",武义新闻综合
 http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed\r\n
 #EXTINF:-1 tvg-name="武义新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武义新闻综合.png" group-title="国际频道·新闻",武义新闻综合
-http://121.199.48.54/live1/qklive.m3u8?id=zjjhwy1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/qklive.m3u8?id=zjjhwy1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="武义新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/武义新闻综合.png" group-title="国际频道·新闻",武义新闻综合
 https://stream1.freetv.fun/wu-yi-xin-wen-zong-he-1.m3u8
 #EXTINF:-1 tvg-name="武义新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/武义新闻综合.png" group-title="国际频道·新闻",武义新闻综合
@@ -1194,7 +1206,7 @@ https://stream1.freetv.fun/jiang-xia-xin-wen-zong-he-5.m3u8
 #EXTINF:-1 tvg-name="江宁新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/江宁新闻.png" group-title="国际频道·新闻",江宁新闻
 rtmp://jiangning-tv-hls.cm.jstv.com/jiangning-tv/jnxwzh
 #EXTINF:-1 tvg-name="江油新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江油新闻综合.png" group-title="国际频道·新闻",江油新闻综合
-http://121.199.48.54/live1/scy.m3u8?id=scmyjy1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/scy.m3u8?id=scmyjy1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="江津新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江津新闻综合.png" group-title="国际频道·新闻",江津新闻综合
 http://222.179.155.21:1935/ch1.m3u8?zzhongqd
 #EXTINF:-1 tvg-name="江津新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江津新闻综合.png" group-title="国际频道·新闻",江津新闻综合
@@ -1290,13 +1302,11 @@ https://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8
 #EXTINF:-1 tvg-name="浙江新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江新闻.png" group-title="国际频道·新闻",浙江新闻
 http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv7&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="浙江新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江新闻.png" group-title="国际频道·新闻",浙江新闻
-http://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
+http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv7&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="浙江新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江新闻.png" group-title="国际频道·新闻",浙江新闻
-http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv7&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/zjtv.m3u8?id=zjtv7&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="浙江新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江新闻.png" group-title="国际频道·新闻",浙江新闻
-http://121.199.48.54/live1/zjtv.m3u8?id=zjtv7&usign=jFsaBSDj6mRaKylTTuEgyQ
-#EXTINF:-1 tvg-name="浙江新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江新闻.png" group-title="国际频道·新闻",浙江新闻
-http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv7&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv7&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="浙江新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/浙江新闻.png" group-title="国际频道·新闻",浙江新闻
 http://zwebl02.cztv.com/live/channel071080P.m3u8?auth_key=2524708799-0-0-e3b50ca59d2c0883d5386d8bc4cdefbc
 #EXTINF:-1 tvg-name="浙江新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/浙江新闻.png" group-title="国际频道·新闻",浙江新闻
@@ -1324,7 +1334,7 @@ http://satellitepull.cnr.cn/live/wxhainxwgb/playlist.m3u8
 #EXTINF:-1 tvg-name="海南新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海南新闻.png" group-title="国际频道·新闻",海南新闻
 http://hainan.lbds.us.ci/?id=3
 #EXTINF:-1 tvg-name="海南新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海南新闻.png" group-title="国际频道·新闻",海南新闻
-http://121.199.48.54/live1/hitv.m3u8?id=hixw&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/hitv.m3u8?id=hixw&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="海南新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/海南新闻.png" group-title="国际频道·新闻",海南新闻
 http://[2409:8087:5e00:24::1e]:6060/000000001000/4600001000000000111/1.m3u8
 #EXTINF:-1 tvg-name="海南新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/海南新闻.png" group-title="国际频道·新闻",海南新闻
@@ -1333,6 +1343,8 @@ https://stream1.freetv.fun/ipv6-hai-nan-xin-wen-6.m3u8
 http://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
 #EXTINF:-1 tvg-name="海宁新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海宁新闻综合.png" group-title="国际频道·新闻",海宁新闻综合
 https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8?zbid=293304&tpid=1708007815
+#EXTINF:-1 tvg-name="海宁新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海宁新闻综合.png" group-title="国际频道·新闻",海宁新闻综合
+http://live.hndachao.cn/xwzh/sd/live.m3u8?zzhed
 #EXTINF:-1 tvg-name="海宁新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/海宁新闻综合.png" group-title="国际频道·新闻",海宁新闻综合
 https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8?zbid=293304&amp;amp;tpid=1708007815
 #EXTINF:-1 tvg-name="海宁新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/海宁新闻综合.png" group-title="国际频道·新闻",海宁新闻综合
@@ -1346,7 +1358,7 @@ http://220.180.124.18:888/live/ch0.m3u8
 #EXTINF:-1 tvg-name="淮南新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/淮南新闻综合.png" group-title="国际频道·新闻",淮南新闻综合
 http://121.199.48.54/live1/ahqx.m3u8?id=ahhntv1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="淮南新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/淮南新闻综合.png" group-title="国际频道·新闻",淮南新闻综合
-http://121.199.48.54/live1/ahqx.m3u8?id=ahhntv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/ahqx.m3u8?id=ahhntv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="淮南新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/淮南新闻综合.png" group-title="国际频道·新闻",淮南新闻综合
 http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=6aa4d5&tk=6949f8ce7202
 #EXTINF:-1 tvg-name="淮安新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/淮安新闻综合.png" group-title="国际频道·新闻",淮安新闻综合
@@ -1360,9 +1372,9 @@ http://mg.cttv.vip/639731826
 #EXTINF:-1 tvg-name="淮安新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/淮安新闻综合.png" group-title="国际频道·新闻",淮安新闻综合
 http://xch819.cn:7788/639731826
 #EXTINF:-1 tvg-name="淮安新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/淮安新闻综合.png" group-title="国际频道·新闻",淮安新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/haxinwenzonghe/600/index.m3u8?msisdn=20261213160249a8aaf240164940c2b32b0ee22f0b43ca&mdspid=&spid=699067&netType=0&sid=5500469363&pid=2028597139&timestamp=20261213160249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731826&ParentNodeID=-99&assertID=5500469363&client_ip=218.28.233.106&SecurityKey=20261213160249&promotionId=&mvid=5102012618&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f241ea2cad8f8c9a71a182b18d0029ee
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/haxinwenzonghe/600/index.m3u8?msisdn=202612141602493deb652e1785476b99bc41a1683d489b&mdspid=&spid=699067&netType=0&sid=5500469363&pid=2028597139&timestamp=20261214160249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731826&ParentNodeID=-99&assertID=5500469363&client_ip=218.28.233.106&SecurityKey=20261214160249&promotionId=&mvid=5102012618&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=51fbb1237cde6bbc50edd5ba296d86cc
 #EXTINF:-1 tvg-name="淮安新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/淮安新闻综合.png" group-title="国际频道·新闻",淮安新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/haxinwenzonghe/600/index.m3u8?msisdn=202612122002482f434c0c3ac646e9ac9fe0651798b38d&mdspid=&spid=699067&netType=0&sid=5500469363&pid=2028597139&timestamp=20261212200248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731826&ParentNodeID=-99&assertID=5500469363&client_ip=218.28.233.106&SecurityKey=20261212200248&promotionId=&mvid=5102012618&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8080e70d7c8b7b2cbbfa99a18bbd75fb
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/haxinwenzonghe/600/index.m3u8?msisdn=20261213160249a8aaf240164940c2b32b0ee22f0b43ca&mdspid=&spid=699067&netType=0&sid=5500469363&pid=2028597139&timestamp=20261213160249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731826&ParentNodeID=-99&assertID=5500469363&client_ip=218.28.233.106&SecurityKey=20261213160249&promotionId=&mvid=5102012618&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f241ea2cad8f8c9a71a182b18d0029ee
 #EXTINF:-1 tvg-name="淮安新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/淮安新闻综合.png" group-title="国际频道·新闻",淮安新闻综合
 http://8.138.7.223/tv/migu3.php?id=haxwzh
 #EXTINF:-1 tvg-name="淮安新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/淮安新闻综合.png" group-title="国际频道·新闻",淮安新闻综合
@@ -1414,9 +1426,9 @@ http://xch819.cn:7788/639737327
 #EXTINF:-1 tvg-name="溧水新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/溧水新闻综合.png" group-title="国际频道·新闻",溧水新闻综合
 https://iptv.raind.fun/639737327
 #EXTINF:-1 tvg-name="溧水新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/溧水新闻综合.png" group-title="国际频道·新闻",溧水新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/wxxwzh/50/20250604/index.m3u8?msisdn=20261213160250b5d5a5c6535e4dffb11a6fb59274a888&mdspid=&spid=699067&netType=0&sid=5500469349&pid=2028597139&timestamp=20261213160250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639737327&ParentNodeID=-99&assertID=5500469349&client_ip=218.28.233.106&SecurityKey=20261213160250&promotionId=&mvid=5102012612&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3f8559006492481a9b044ff2a0ea80e2
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/wxxwzh/50/20250604/index.m3u8?msisdn=2026121416025068f4ef923dac4bacb7bc93fb336d9001&mdspid=&spid=699067&netType=0&sid=5500469349&pid=2028597139&timestamp=20261214160250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639737327&ParentNodeID=-99&assertID=5500469349&client_ip=218.28.233.106&SecurityKey=20261214160250&promotionId=&mvid=5102012612&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a113a9c281bf2f44cca432d76d61c04e
 #EXTINF:-1 tvg-name="溧水新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/溧水新闻综合.png" group-title="国际频道·新闻",溧水新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/wxxwzh/50/20250604/index.m3u8?msisdn=20261212200250e21a22fe985f4759bc031b222db72941&mdspid=&spid=699067&netType=0&sid=5500469349&pid=2028597139&timestamp=20261212200250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639737327&ParentNodeID=-99&assertID=5500469349&client_ip=218.28.233.106&SecurityKey=20261212200250&promotionId=&mvid=5102012612&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ec4ff97c259334409fe8e38fc3fd649f
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/wxxwzh/50/20250604/index.m3u8?msisdn=20261213160250b5d5a5c6535e4dffb11a6fb59274a888&mdspid=&spid=699067&netType=0&sid=5500469349&pid=2028597139&timestamp=20261213160250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639737327&ParentNodeID=-99&assertID=5500469349&client_ip=218.28.233.106&SecurityKey=20261213160250&promotionId=&mvid=5102012612&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3f8559006492481a9b044ff2a0ea80e2
 #EXTINF:-1 tvg-name="溧水新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/溧水新闻综合.png" group-title="国际频道·新闻",溧水新闻综合
 http://lishui-tv-hls.cm.jstv.com/lishui-tv/lsxwzh.m3u8
 #EXTINF:-1 tvg-name="溧水新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/溧水新闻综合.png" group-title="国际频道·新闻",溧水新闻综合
@@ -1426,11 +1438,13 @@ http://live.cztv.cc:85/live/xwpd.m3u8
 #EXTINF:-1 tvg-name="滁州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/滁州新闻综合.png" group-title="国际频道·新闻",滁州新闻综合
 http://121.199.48.54/live1/ahqx.m3u8?id=ahcutv1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="滁州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/滁州新闻综合.png" group-title="国际频道·新闻",滁州新闻综合
-http://121.199.48.54/live1/ahqx.m3u8?id=ahcutv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/ahqx.m3u8?id=ahcutv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="滁州新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/滁州新闻综合.png" group-title="国际频道·新闻",滁州新闻综合
 http://live.cztv.cc:85/live/xwpd.m3u8
 #EXTINF:-1 tvg-name="滁州新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/滁州新闻综合.png" group-title="国际频道·新闻",滁州新闻综合
 http://live.cztv.cc:85/live/xwpd.m3u8?zanhd
+#EXTINF:-1 tvg-name="滑县新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/滑县新闻.png" group-title="国际频道·新闻",滑县新闻
+http://tvpull.dxhmt.cn:9081/tv/10526-1.m3u8?zhend
 #EXTINF:-1 tvg-name="滑县新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/滑县新闻.png" group-title="国际频道·新闻",滑县新闻
 http://tvpull.dxhmt.cn:9081/tv/10526-1.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-name="滦平新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/滦平新闻.png" group-title="国际频道·新闻",滦平新闻
@@ -1440,7 +1454,7 @@ https://lmt.binzhouw.com:8443/live/909446c1cd66.m3u8
 #EXTINF:-1 tvg-name="滨海新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/滨海新闻综合.png" group-title="国际频道·新闻",滨海新闻综合
 http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
 #EXTINF:-1 tvg-name="漳州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/漳州新闻综合.png" group-title="国际频道·新闻",漳州新闻综合
-http://121.199.48.54/live1/ady.m3u8?id=fjzztv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/ady.m3u8?id=fjzztv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="漳州新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/漳州新闻综合.png" group-title="国际频道·新闻",漳州新闻综合
 https://stream1.freetv.fun/zhang-zhou-xin-wen-zong-he-1.m3u8
 #EXTINF:-1 tvg-name="漳州新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/漳州新闻综合.png" group-title="国际频道·新闻",漳州新闻综合
@@ -1452,7 +1466,7 @@ http://1.94.31.214/php/qilu.php?id=wfxwzh
 #EXTINF:-1 tvg-name="潍坊新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/潍坊新闻综合.png" group-title="国际频道·新闻",潍坊新闻综合
 http://121.199.48.54/live1/iqilu.m3u8?id=sdwftv1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="潍坊新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/潍坊新闻综合.png" group-title="国际频道·新闻",潍坊新闻综合
-http://121.199.48.54/live1/iqilu.m3u8?id=sdwftv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/iqilu.m3u8?id=sdwftv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="潍坊新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/潍坊新闻综合.png" group-title="国际频道·新闻",潍坊新闻综合
 https://stream1.freetv.fun/ipv6-wei-fang-xin-wen-zong-he-2.m3u8
 #EXTINF:-1 tvg-name="潍坊新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/潍坊新闻综合.png" group-title="国际频道·新闻",潍坊新闻综合
@@ -1478,15 +1492,15 @@ http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-name="珲春新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/珲春新闻综合.png" group-title="国际频道·新闻",珲春新闻综合
 http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild&quot;
 #EXTINF:-1 tvg-name="珲春新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/珲春新闻综合.png" group-title="国际频道·新闻",珲春新闻综合
-http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild&amp;amp;quot;
+http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild"
 #EXTINF:-1 tvg-name="珲春新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/珲春新闻综合.png" group-title="国际频道·新闻",珲春新闻综合
-http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild&amp;quot;
+http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild&amp;amp;quot;
 #EXTINF:-1 tvg-name="珲春新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/珲春新闻综合.png" group-title="国际频道·新闻",珲春新闻综合
 https://stream1.freetv.fun/hun-chun-xin-wen-zong-he-3.m3u8
 #EXTINF:-1 tvg-name="益阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/益阳新闻综合.png" group-title="国际频道·新闻",益阳新闻综合
 http://121.199.48.54/live1/hnyitv.m3u8?id=hnyitv1&usign=lPlWAyYDyIek2m7UoJ-JRg@@Referer=http://www.yyrtv.com/@User-Agent=Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/99.0.4844.84Safari/537.36HBPC/12.1.3.306@@
 #EXTINF:-1 tvg-name="益阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/益阳新闻综合.png" group-title="国际频道·新闻",益阳新闻综合
-http://121.199.48.54/live1/hnyitv.m3u8?id=hnyitv1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=http://www.yyrtv.com/@User-Agent=Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/99.0.4844.84Safari/537.36HBPC/12.1.3.306@@
+http://121.199.48.54/live1/hnyitv.m3u8?id=hnyitv1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=http://www.yyrtv.com/@User-Agent=Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/99.0.4844.84Safari/537.36HBPC/12.1.3.306@@
 #EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/石家庄新闻综合.png" group-title="国际频道·新闻",石家庄新闻综合
 https://live.sjzntv.cn/rftlive/809631088acd4294b547de1b96bb0001/809631088acd4294b547de1b96bb0001.m3u8
 #EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/石家庄新闻综合.png" group-title="国际频道·新闻",石家庄新闻综合
@@ -1538,15 +1552,13 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjxw
 #EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="国际频道·新闻",福建新闻
 http://198.204.228.26/live/fjxw.m3u8
 #EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="国际频道·新闻",福建新闻
-http://120.40.39.246:352/newlive/live/hls/18/live.m3u8
+http://121.199.48.54/live1/jsbv2b.m3u8?id=fjxw&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="国际频道·新闻",福建新闻
+http://121.199.48.54/live1/jsbv1.m3u8?id=fjxw&usign=RmFh-Y4Khw4fINs7J7YQyA
+#EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="国际频道·新闻",福建新闻
+http://121.199.48.54/live1/fjtv.m3u8?id=fjxw&usign=RmFh-Y4Khw4fINs7J7YQyA
+#EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/福建新闻.png" group-title="国际频道·新闻",福建新闻
 https://satellitepull.cnr.cn/live/wx32fjxwgb/playlist.m3u8
-#EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="国际频道·新闻",福建新闻
-http://121.199.48.54/live1/jsbv2b.m3u8?id=fjxw&usign=jFsaBSDj6mRaKylTTuEgyQ
-#EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="国际频道·新闻",福建新闻
-http://121.199.48.54/live1/jsbv1.m3u8?id=fjxw&usign=jFsaBSDj6mRaKylTTuEgyQ
-#EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建新闻.png" group-title="国际频道·新闻",福建新闻
-http://121.199.48.54/live1/fjtv.m3u8?id=fjxw&usign=jFsaBSDj6mRaKylTTuEgyQ
 #EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/福建新闻.png" group-title="国际频道·新闻",福建新闻
 https://stream1.freetv.fun/fu-jian-xin-wen-1.m3u8
 #EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/福建新闻.png" group-title="国际频道·新闻",福建新闻
@@ -1588,15 +1600,15 @@ https://ali-xwl.cztv.com/live/zhoushands.m3u8
 #EXTINF:-1 tvg-name="舟山新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/舟山新闻综合.png" group-title="国际频道·新闻",舟山新闻综合
 http://121.199.48.54/live1/qklive.m3u8?id=zjzstv1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="舟山新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/舟山新闻综合.png" group-title="国际频道·新闻",舟山新闻综合
-http://121.199.48.54/live1/qklive.m3u8?id=zjzstv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/qklive.m3u8?id=zjzstv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="舟山新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/舟山新闻综合.png" group-title="国际频道·新闻",舟山新闻综合
 http://play-sh13.quklive.com/live/1699001836208185.m3u8?auth_key=2027429324-c77bb6a7063c4cdea57f09ca22f9ef12-0-39c19a21f73b823db2150ea45b147eb2
 #EXTINF:-1 tvg-name="舟曲新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/舟曲新闻.png" group-title="国际频道·新闻",舟曲新闻
 http://pili-live-hls.hfmt.net/gntv/zqtv.m3u8?zgand
 #EXTINF:-1 tvg-name="芜湖新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/芜湖新闻综合.png" group-title="国际频道·新闻",芜湖新闻综合
-http://38.75.136.137:82/live2/ahtv2.m3u8?id=ahwhtv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/ahtv2.m3u8?id=ahwhtv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="芜湖新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/芜湖新闻综合.png" group-title="国际频道·新闻",芜湖新闻综合
-http://121.199.48.54/live1/hoge.m3u8?ip=ahwhtv&id=7&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/hoge.m3u8?ip=ahwhtv&id=7&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="芜湖新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/芜湖新闻综合.png" group-title="国际频道·新闻",芜湖新闻综合
 http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=0e8886&tk=6949f8ce7202
 #EXTINF:-1 tvg-name="芜湖新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/芜湖新闻综合.png" group-title="国际频道·新闻",芜湖新闻综合
@@ -1608,7 +1620,7 @@ http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="苍南新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/苍南新闻综合.png" group-title="国际频道·新闻",苍南新闻综合
 http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
 #EXTINF:-1 tvg-name="苍南新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/苍南新闻综合.png" group-title="国际频道·新闻",苍南新闻综合
-http://121.199.48.54/live1/qklive.m3u8?id=zjwzcn1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/qklive.m3u8?id=zjwzcn1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="苍南新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/苍南新闻综合.png" group-title="国际频道·新闻",苍南新闻综合
 https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
 #EXTINF:-1 tvg-name="苍南新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/苍南新闻综合.png" group-title="国际频道·新闻",苍南新闻综合
@@ -1624,11 +1636,13 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=0wiUQd&tk=FgM0vQMejxvG
 #EXTINF:-1 tvg-name="苏州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/苏州新闻综合.png" group-title="国际频道·新闻",苏州新闻综合
 http://121.199.48.54/live1/jstv1.m3u8?id=jssztv1&usign=lPlWAyYDyIek2m7UoJ-JRg@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="苏州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/苏州新闻综合.png" group-title="国际频道·新闻",苏州新闻综合
-http://121.199.48.54/live1/jstv1.m3u8?id=jssztv1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://live.jstv.com/@@
+http://live-auth.51kandianshi.com/szgd/csztv1.m3u8
 #EXTINF:-1 tvg-name="苏州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/苏州新闻综合.png" group-title="国际频道·新闻",苏州新闻综合
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jssztv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/jstv1.m3u8?id=jssztv1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="苏州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/苏州新闻综合.png" group-title="国际频道·新闻",苏州新闻综合
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jssztv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jssztv1&usign=RmFh-Y4Khw4fINs7J7YQyA
+#EXTINF:-1 tvg-name="苏州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/苏州新闻综合.png" group-title="国际频道·新闻",苏州新闻综合
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jssztv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="苏州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/苏州新闻综合.png" group-title="国际频道·新闻",苏州新闻综合
 http://8.138.7.223/tv/migu3.php?id=szxwzh
 #EXTINF:-1 tvg-name="苏州新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/苏州新闻综合.png" group-title="国际频道·新闻",苏州新闻综合
@@ -1646,7 +1660,7 @@ https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
 #EXTINF:-1 tvg-name="荆门新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/荆门新闻综合.png" group-title="国际频道·新闻",荆门新闻综合
 http://stream.jmtv.com.cn/xwzh/sd/live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-name="荆门新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/荆门新闻综合.png" group-title="国际频道·新闻",荆门新闻综合
-http://121.199.48.54/live1/hoge.m3u8?ip=hbjmtv&id=4&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/hoge.m3u8?ip=hbjmtv&id=4&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="荆门新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/荆门新闻综合.png" group-title="国际频道·新闻",荆门新闻综合
 https://stream1.freetv.fun/jing-men-xin-wen-zong-he-3.m3u8
 #EXTINF:-1 tvg-name="荆门新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/荆门新闻综合.png" group-title="国际频道·新闻",荆门新闻综合
@@ -1670,7 +1684,7 @@ http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="萧山新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/萧山新闻综合.png" group-title="国际频道·新闻",萧山新闻综合
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
 #EXTINF:-1 tvg-name="萧山新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/萧山新闻综合.png" group-title="国际频道·新闻",萧山新闻综合
-http://121.199.48.54/live1/qklive.m3u8?id=zjhzxs1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/qklive.m3u8?id=zjhzxs1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="萧山新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/萧山新闻综合.png" group-title="国际频道·新闻",萧山新闻综合
 https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 #EXTINF:-1 tvg-name="萧山新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/萧山新闻综合.png" group-title="国际频道·新闻",萧山新闻综合
@@ -1696,17 +1710,17 @@ https://stream1.freetv.fun/peng-an-xin-wen-zong-he-1.m3u8
 #EXTINF:-1 tvg-name="蓬安新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/蓬安新闻综合.png" group-title="国际频道·新闻",蓬安新闻综合
 https://stream1.freetv.fun/peng-an-xin-wen-zong-he-2.m3u8
 #EXTINF:-1 tvg-name="蓬溪新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/蓬溪新闻综合.png" group-title="国际频道·新闻",蓬溪新闻综合
-http://121.199.48.54/live1/scy.m3u8?id=scsnpx1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/scy.m3u8?id=scsnpx1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="衡阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/衡阳新闻综合.png" group-title="国际频道·新闻",衡阳新闻综合
 http://121.199.48.54/live1/hnhytv.m3u8?id=hnhytv1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="衡阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/衡阳新闻综合.png" group-title="国际频道·新闻",衡阳新闻综合
-http://121.199.48.54/live1/hnhytv.m3u8?id=hnhytv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/hnhytv.m3u8?id=hnhytv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="衡阳新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/衡阳新闻综合.png" group-title="国际频道·新闻",衡阳新闻综合
 https://liveplay-srs.voc.com.cn/hls/tv/183_554704.m3u8
 #EXTINF:-1 tvg-name="衢州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/衢州新闻综合.png" group-title="国际频道·新闻",衢州新闻综合
 https://ali-xwl.cztv.com/live/quzhouds.m3u8
 #EXTINF:-1 tvg-name="衢州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/衢州新闻综合.png" group-title="国际频道·新闻",衢州新闻综合
-http://121.199.48.54/live1/qklive.m3u8?id=zjqztv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/qklive.m3u8?id=zjqztv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="衢江新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/衢江新闻.png" group-title="国际频道·新闻",衢江新闻
 http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="衢江新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/衢江新闻综合.png" group-title="国际频道·新闻",衢江新闻综合
@@ -1716,7 +1730,7 @@ http://play-sh13.quklive.com/live/1700720505174325.m3u8?auth_key=2027466026-7724
 #EXTINF:-1 tvg-name="衢江新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/衢江新闻综合.png" group-title="国际频道·新闻",衢江新闻综合
 http://121.199.48.54/live1/qklive.m3u8?id=zjqzqj1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="衢江新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/衢江新闻综合.png" group-title="国际频道·新闻",衢江新闻综合
-http://121.199.48.54/live1/qklive.m3u8?id=zjqzqj1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/qklive.m3u8?id=zjqzqj1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="衢江新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/衢江新闻综合.png" group-title="国际频道·新闻",衢江新闻综合
 http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="衢江新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/衢江新闻综合.png" group-title="国际频道·新闻",衢江新闻综合
@@ -1748,7 +1762,7 @@ http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="象山新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/象山新闻综合.png" group-title="国际频道·新闻",象山新闻综合
 http://121.199.48.54/live1/qklive.m3u8?id=zjnbxs1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="象山新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/象山新闻综合.png" group-title="国际频道·新闻",象山新闻综合
-http://121.199.48.54/live1/qklive.m3u8?id=zjnbxs1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/qklive.m3u8?id=zjnbxs1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="象山新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/象山新闻综合.png" group-title="国际频道·新闻",象山新闻综合
 http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
 #EXTINF:-1 tvg-name="象山电视台新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/象山电视台新闻综合.png" group-title="国际频道·新闻",象山电视台新闻综合
@@ -1756,11 +1770,11 @@ http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="贾汪新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贾汪新闻频道.png" group-title="国际频道·新闻",贾汪新闻频道
 http://121.199.48.54/live1/jstv1.m3u8?id=jsxzjw1&usign=lPlWAyYDyIek2m7UoJ-JRg@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="贾汪新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贾汪新闻频道.png" group-title="国际频道·新闻",贾汪新闻频道
-http://121.199.48.54/live1/jstv1.m3u8?id=jsxzjw1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://live.jstv.com/@@
+http://121.199.48.54/live1/jstv1.m3u8?id=jsxzjw1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="贾汪新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贾汪新闻频道.png" group-title="国际频道·新闻",贾汪新闻频道
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsxzjw1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsxzjw1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="贾汪新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贾汪新闻频道.png" group-title="国际频道·新闻",贾汪新闻频道
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jsxzjw1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jsxzjw1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="赣州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/赣州新闻综合.png" group-title="国际频道·新闻",赣州新闻综合
 https://p8.vzan.com/slowlive/951727839795873617/live.m3u8?zbid=983533065&tpid=1396076621
 #EXTINF:-1 tvg-name="赣榆新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/赣榆新闻综合.png" group-title="国际频道·新闻",赣榆新闻综合
@@ -1780,7 +1794,7 @@ http://live.0359tv.com/lsdream/ss4Lj11/1000/live.m3u8
 #EXTINF:-1 tvg-name="运城新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/运城新闻综合.png" group-title="国际频道·新闻",运城新闻综合
 http://121.199.48.54/live1/sxtv.m3u8?id=sxyctv1&usign=lPlWAyYDyIek2m7UoJ-JRg@@User-Agent=Mozilla/5.0@@
 #EXTINF:-1 tvg-name="运城新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/运城新闻综合.png" group-title="国际频道·新闻",运城新闻综合
-http://121.199.48.54/live1/sxtv.m3u8?id=sxyctv1&usign=jFsaBSDj6mRaKylTTuEgyQ@@User-Agent=Mozilla/5.0@@
+http://121.199.48.54/live1/sxtv.m3u8?id=sxyctv1&usign=RmFh-Y4Khw4fINs7J7YQyA@@User-Agent=Mozilla/5.0@@
 #EXTINF:-1 tvg-name="连云港新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/连云港新闻综合.png" group-title="国际频道·新闻",连云港新闻综合
 http://z.b.bkpcp.top/m.php?id=lygxwzh
 #EXTINF:-1 tvg-name="遂昌新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/遂昌新闻综合.png" group-title="国际频道·新闻",遂昌新闻综合
@@ -1794,7 +1808,7 @@ https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="邯郸新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" group-title="国际频道·新闻",邯郸新闻
 http://bclivepull.handannews.com.cn/BClive/NewsBroadcast.m3u8
 #EXTINF:-1 tvg-name="邻水新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/邻水新闻综合.png" group-title="国际频道·新闻",邻水新闻综合
-http://121.199.48.54/live1/scy.m3u8?id=scgals1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/scy.m3u8?id=scgals1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="郸城新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/郸城新闻综合.png" group-title="国际频道·新闻",郸城新闻综合
 http://tvpull.dxhmt.cn:9081/tv/11625-1.m3u8?wsSecret=df15530a0abec41b14bca00fc96270d1&amp;wsTime=1654956569
 #EXTINF:-1 tvg-name="重庆新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆新闻.png" group-title="国际频道·新闻",重庆新闻
@@ -1836,9 +1850,7 @@ http://zjtv-wshls.homecdn.com/live/2aa50.m3u8?wsSession=a263bdc5a26cd01b57a80359
 #EXTINF:-1 tvg-name="镜电视新闻台" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@239@2006_20230119100452.png" group-title="国际频道·新闻",镜电视新闻台
 https://hami.gxdx.org/hami/2006.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="长沙新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/长沙新闻.png" group-title="国际频道·新闻",长沙新闻
-http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NzA3Njg3MCZ1dWlkPTMxMmE1OGRhNzIyYjQ2OGJhNTVmM2Y4NGVjMDg2YzkzJnM9MGFkZjk5YTY1YmZjMTBkMjYxNTQwNWU2N2ZhOGY5ZDQmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA
-#EXTINF:-1 tvg-name="长沙新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/长沙新闻.png" group-title="国际频道·新闻",长沙新闻
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MDgwMTY5JnV1aWQ9Yzg0MjE1YTliOTBlNDc1M2JjZGQ5YTgwMDQyN2VhZTMmcz04MWQ0ZjZjYWVjNGQzNTNmZTM3NWM0NWFiZDYwOTUxZiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+http://phonehw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTcxNDUyNzEmdXVpZD1mODYzODcxZTBiZmI0ZDZiYTMxNTUyYjQwYzZkZmQ5NSZzPTE4ZTRmMjdjZjMxNGI0NjhlOTUxNDA1NWNjYzFjMjI5JnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/CSXWMPP360.m3u8
 #EXTINF:-1 tvg-name="长沙新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/长沙新闻.png" group-title="国际频道·新闻",长沙新闻
 http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=71aaf7&tk=6949f8ce7202
 #EXTINF:-1 tvg-name="长沙新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/长沙新闻综合.png" group-title="国际频道·新闻",长沙新闻综合
@@ -1848,13 +1860,13 @@ http://ls.qingting.fm/live/4877.m3u8
 #EXTINF:-1 tvg-name="长沙新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/长沙新闻频道.png" group-title="国际频道·新闻",长沙新闻频道
 http://121.199.48.54/live1/hntv.m3u8?id=hncsxw&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="长沙新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/长沙新闻频道.png" group-title="国际频道·新闻",长沙新闻频道
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MTc3NjY5JnV1aWQ9NjZkMWEzMzdhZjIwNDFmZmExOGZiZGM3NDA3Njg1MWMmcz1kYzFiNDljOWU2MzgwOTJjY2M3ZDEyZjIxMGNkZDljMSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MjY0MDY5JnV1aWQ9Y2UyZTFmOTRmYjM4NDEwZGI3MGJlNDkxZDVkNTA4MmEmcz1lY2E5MWIyOGViYWJlNTg5ZTU2MzliNmEwNTI0MzQ5OCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8
 #EXTINF:-1 tvg-name="长沙新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/长沙新闻频道.png" group-title="国际频道·新闻",长沙新闻频道
-http://121.199.48.54/live1/hntv.m3u8?id=hncsxw&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/hntv.m3u8?id=hncsxw&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="长治新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/长治新闻综合.png" group-title="国际频道·新闻",长治新闻综合
 http://121.199.48.54/live1/sxtv.m3u8?id=sxcztv1&usign=lPlWAyYDyIek2m7UoJ-JRg@@User-Agent=Mozilla/5.0@@
 #EXTINF:-1 tvg-name="长治新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/长治新闻综合.png" group-title="国际频道·新闻",长治新闻综合
-http://121.199.48.54/live1/sxtv.m3u8?id=sxcztv1&usign=jFsaBSDj6mRaKylTTuEgyQ@@User-Agent=Mozilla/5.0@@
+http://121.199.48.54/live1/sxtv.m3u8?id=sxcztv1&usign=RmFh-Y4Khw4fINs7J7YQyA@@User-Agent=Mozilla/5.0@@
 #EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西新闻资讯.png" group-title="国际频道·新闻",陕西新闻资讯
 http://173.208.212.130:8181/1080p/sntv1.m3u8
 #EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西新闻资讯.png" group-title="国际频道·新闻",陕西新闻资讯
@@ -1882,17 +1894,15 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sntv1
 #EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西新闻资讯.png" group-title="国际频道·新闻",陕西新闻资讯
 http://mg.cttv.vip/956909289
 #EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西新闻资讯.png" group-title="国际频道·新闻",陕西新闻资讯
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxxwzx/50/20250804/index.m3u8?msisdn=202612121602512bd071a9e9ba450aafc00aa4f3f49a23&mdspid=&spid=600572&netType=0&sid=5910022187&pid=2028597139&timestamp=20261212160251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909289&ParentNodeID=-99&assertID=5910022187&client_ip=218.28.233.106&SecurityKey=20261212160251&promotionId=&mvid=5900006710&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b9ea6b1c15a2ad598e5bd6bfaf8c7bb5
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxxwzx/50/20250804/index.m3u8?msisdn=2026121316025150f588aa7604478da2e023c5da77d31c&mdspid=&spid=600572&netType=0&sid=5910022187&pid=2028597139&timestamp=20261213160251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909289&ParentNodeID=-99&assertID=5910022187&client_ip=218.28.233.106&SecurityKey=20261213160251&promotionId=&mvid=5900006710&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=54b55d1d8b05e1889cb3618ce77491c5
 #EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西新闻资讯.png" group-title="国际频道·新闻",陕西新闻资讯
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxxwzx/50/20250804/index.m3u8?msisdn=202612122002505d74dac7822c4fe8a23cd607ebdc0c61&mdspid=&spid=600572&netType=0&sid=5910022187&pid=2028597139&timestamp=20261212200250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909289&ParentNodeID=-99&assertID=5910022187&client_ip=218.28.233.106&SecurityKey=20261212200250&promotionId=&mvid=5900006710&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=179ae88e623a0d959e784e23f41e98b3
+http://121.199.48.54/live1/jsbv2b.m3u8?id=sntv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西新闻资讯.png" group-title="国际频道·新闻",陕西新闻资讯
-http://121.199.48.54/live1/jsbv2b.m3u8?id=sntv1&usign=jFsaBSDj6mRaKylTTuEgyQ
-#EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西新闻资讯.png" group-title="国际频道·新闻",陕西新闻资讯
-http://121.199.48.54/live1/jsbv1.m3u8?id=sntv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=sntv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/陕西新闻资讯.png" group-title="国际频道·新闻",陕西新闻资讯
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226357/index.m3u8
 #EXTINF:-1 tvg-name="隆昌新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/隆昌新闻综合.png" group-title="国际频道·新闻",隆昌新闻综合
-http://121.199.48.54/live1/scy.m3u8?id=scnjlc1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/scy.m3u8?id=scnjlc1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="雅安新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/雅安新闻综合.png" group-title="国际频道·新闻",雅安新闻综合
 https://play.yunxya.com/channellive/xinwen.m3u8
 #EXTINF:-1 tvg-name="雅安新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/雅安新闻综合.png" group-title="国际频道·新闻",雅安新闻综合
@@ -1912,11 +1922,11 @@ https://satellitepull.cnr.cn/live/wxlnjjtb/playlist.m3u8
 #EXTINF:-1 tvg-name="靖江新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/靖江新闻综合.png" group-title="国际频道·新闻",靖江新闻综合
 http://satellitepull.cnr.cn/live/wxlnjjtb/playlist.m3u8
 #EXTINF:-1 tvg-name="靖江新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/靖江新闻综合.png" group-title="国际频道·新闻",靖江新闻综合
-http://121.199.48.54/live1/jstv1.m3u8?id=jstzjj1&usign=jFsaBSDj6mRaKylTTuEgyQ@@Referer=https://live.jstv.com/@@
+http://121.199.48.54/live1/jstv1.m3u8?id=jstzjj1&usign=RmFh-Y4Khw4fINs7J7YQyA@@Referer=https://live.jstv.com/@@
 #EXTINF:-1 tvg-name="靖江新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/靖江新闻综合.png" group-title="国际频道·新闻",靖江新闻综合
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jstzjj1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jstzjj1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="靖江新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/靖江新闻综合.png" group-title="国际频道·新闻",靖江新闻综合
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jstzjj1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jstzjj1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="靖江新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/靖江新闻综合.png" group-title="国际频道·新闻",靖江新闻综合
 https://stream1.freetv.fun/jing-jiang-xin-wen-zong-he-1.m3u8
 #EXTINF:-1 tvg-name="靖江新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/靖江新闻综合.png" group-title="国际频道·新闻",靖江新闻综合
@@ -1938,7 +1948,7 @@ http://[2409:8087:1a01:df::4060]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/
 #EXTINF:-1 tvg-name="黄山新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黄山新闻综合.png" group-title="国际频道·新闻",黄山新闻综合
 http://121.199.48.54/live1/ahqx.m3u8?id=ahhstv1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="黄山新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黄山新闻综合.png" group-title="国际频道·新闻",黄山新闻综合
-http://121.199.48.54/live1/ahqx.m3u8?id=ahhstv1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/ahqx.m3u8?id=ahhstv1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="黄山新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/黄山新闻综合.png" group-title="国际频道·新闻",黄山新闻综合
 http://hslive.hsnewsnet.com/lsdream/hve9Wjs/1000/live.m3u8
 #EXTINF:-1 tvg-name="黑龙江新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江新闻.png" group-title="国际频道·新闻",黑龙江新闻
@@ -1951,8 +1961,6 @@ http://satellitepull.cnr.cn/live/wx32hljxwgb/playlist.m3u8
 http://112.99.195.122:65000/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江新闻法治.png" group-title="国际频道·新闻",黑龙江新闻法治
 https://ls.qingting.fm/live/4974/64k.m3u8
-#EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江新闻法治.png" group-title="国际频道·新闻",黑龙江新闻法治
-http://ls.qingting.fm/live/4974/64k.m3u8
 #EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江新闻法治.png" group-title="国际频道·新闻",黑龙江新闻法治
 http://php.jdshipin.com/TVOD/hljyd.php?id=3221226330
 #EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江新闻法治.png" group-title="国际频道·新闻",黑龙江新闻法治
@@ -1980,7 +1988,7 @@ http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="龙泉新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/龙泉新闻.png" group-title="国际频道·新闻",龙泉新闻
 http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed&quot;
 #EXTINF:-1 tvg-name="龙泉新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/龙泉新闻综合.png" group-title="国际频道·新闻",龙泉新闻综合
-http://121.199.48.54/live1/qklive.m3u8?id=zjlslq1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/qklive.m3u8?id=zjlslq1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="龙泉新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/龙泉新闻综合.png" group-title="国际频道·新闻",龙泉新闻综合
 http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
 #EXTINF:-1 tvg-name="龙泉新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/龙泉新闻综合.png" group-title="国际频道·新闻",龙泉新闻综合
@@ -1994,7 +2002,7 @@ http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
 #EXTINF:-1 tvg-name="龙游新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/龙游新闻综合.png" group-title="国际频道·新闻",龙游新闻综合
 http://121.199.48.54/live1/qklive.m3u8?id=zjqzly1&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="龙游新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/龙游新闻综合.png" group-title="国际频道·新闻",龙游新闻综合
-http://121.199.48.54/live1/qklive.m3u8?id=zjqzly1&usign=jFsaBSDj6mRaKylTTuEgyQ
+http://121.199.48.54/live1/qklive.m3u8?id=zjqzly1&usign=RmFh-Y4Khw4fINs7J7YQyA
 #EXTINF:-1 tvg-name="龙游新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/龙游新闻综合.png" group-title="国际频道·新闻",龙游新闻综合
 https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
 #EXTINF:-1 tvg-name="龙游新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/龙游新闻综合.png" group-title="国际频道·新闻",龙游新闻综合

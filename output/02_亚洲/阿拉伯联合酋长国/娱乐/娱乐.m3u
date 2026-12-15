@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Fann (1080p)" tvg-logo="https://i.imgur.com/bQWhS0W.png" group-title="阿拉伯联合酋长国·娱乐",Fann (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
 #EXTINF:-1 tvg-name="MBC 4 (1080p)" tvg-logo="https://i.imgur.com/BcXASJp.png" group-title="阿拉伯联合酋长国·娱乐",MBC 4 (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
 #EXTINF:-1 tvg-name="MBC Drama (United Arab Emirates) (1080p)" tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="阿拉伯联合酋长国·娱乐",MBC Drama (United Arab Emirates) (1080p)

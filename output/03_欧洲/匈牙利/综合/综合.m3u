@@ -167,6 +167,8 @@ rtmp://212.92.13.108/live/livestream1
 https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8
 #EXTINF:-1 tvg-name="Hegyvidék TV (Buda TV)" tvg-logo="https://hegyvidektv.hu/wp-content/uploads/2025/05/BUDATV_logo_picon.png" group-title="匈牙利·综合",Hegyvidék TV (Buda TV)
 http://budatv.streaming.aiproduction.hu/playlist.m3u
+#EXTINF:-1 tvg-name="Heti TV" tvg-logo="https://i.imgur.com/9vPTuBf.png" group-title="匈牙利·综合",Heti TV
+http://213.163.13.122:1559/udp/239.1.10.54:2000
 #EXTINF:-1 tvg-name="Hir TV" tvg-logo="https://i.imgur.com/xmIUDRN.png" group-title="匈牙利·综合",Hir TV
 https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
 #EXTINF:-1 tvg-name="Héviz TV" group-title="匈牙利·综合",Héviz TV
