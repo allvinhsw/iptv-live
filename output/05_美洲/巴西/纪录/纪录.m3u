@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Animal Planet (Brazil) HD (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="巴西·纪录",Animal Planet (Brazil) HD (720p)
+https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="Arte 1 (720p)" tvg-logo="https://i.imgur.com/Ivnk7A6.png" group-title="巴西·纪录",Arte 1 (720p)
 http://45.177.114.115/ARTE1/index.m3u8
 #EXTINF:-1 tvg-name="History (Brazil) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="巴西·纪录",History (Brazil) (720p)
@@ -7,5 +9,7 @@ http://45.177.114.114/HISTORY/index.m3u8
 https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Life America (720p)" tvg-logo="https://i.imgur.com/HZI0ilU.png" group-title="巴西·纪录",TV Life America (720p)
 https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
+#EXTINF:-1 tvg-name="Urban Docs (720p)" tvg-logo="https://i.imgur.com/hOSHO1T.png" group-title="巴西·纪录",Urban Docs (720p)
+https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8
 #EXTINF:-1 tvg-name="TV das Artes (360p)" tvg-logo="https://i.imgur.com/fSWaiKt.png" group-title="巴西·纪录",TV das Artes (360p)
 http://tv02.logicahost.com.br:1935/tvdasartes/tvdasartes/playlist.m3u8

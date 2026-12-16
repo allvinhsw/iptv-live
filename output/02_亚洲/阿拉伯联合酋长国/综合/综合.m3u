@@ -23,6 +23,14 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab
 https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
 #EXTINF:-1 tvg-name="MBC+ Power (1080p)" tvg-logo="https://i.imgur.com/SWa6PX4.png" group-title="阿拉伯联合酋长国·综合",MBC+ Power (1080p)
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
+#EXTINF:-1 tvg-name="OSN Family (1080p)" tvg-logo="https://i.imgur.com/UHKrdBL.png" group-title="阿拉伯联合酋长国·综合",OSN Family (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
+#EXTINF:-1 tvg-name="OSN Mezze (1080p)" tvg-logo="https://i.imgur.com/BGypWYj.png" group-title="阿拉伯联合酋长国·综合",OSN Mezze (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
+#EXTINF:-1 tvg-name="OSN Series Prime (1080p)" tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="阿拉伯联合酋长国·综合",OSN Series Prime (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
+#EXTINF:-1 tvg-name="OSN Yahala Bil Arabi (1080p)" tvg-logo="https://i.imgur.com/963jtZb.png" group-title="阿拉伯联合酋长国·综合",OSN Yahala Bil Arabi (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 #EXTINF:-1 tvg-name="PMC Royale (1080p)" group-title="阿拉伯联合酋长国·综合",PMC Royale (1080p)
 https://pmcrohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Pulse95 Radio (1080p)" tvg-logo="https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png" group-title="阿拉伯联合酋长国·综合",Pulse95 Radio (1080p)
@@ -37,6 +45,8 @@ https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
 #EXTINF:-1 tvg-name="Fatafeat (720p)" tvg-logo="https://i.imgur.com/jCsUXTk.png" group-title="阿拉伯联合酋长国·综合",Fatafeat (720p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
+#EXTINF:-1 tvg-name="OSN Showcase (720p)" tvg-logo="https://i.imgur.com/o43yDem.png" group-title="阿拉伯联合酋长国·综合",OSN Showcase (720p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
 #EXTINF:-1 tvg-name="Star World Middle East (720p)" tvg-logo="https://i.imgur.com/TD8d1eQ.png" group-title="阿拉伯联合酋长国·综合",Star World Middle East (720p)
 http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
 #EXTINF:-1 tvg-name="Abu Dhabi Sports 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Abu_Dhabi_Sports_logo_2023.svg/1920px-Abu_Dhabi_Sports_logo_2023.svg.png" group-title="阿拉伯联合酋长国·综合",Abu Dhabi Sports 1

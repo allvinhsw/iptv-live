@@ -11,6 +11,10 @@ MBC 1 (1080p),https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5
 MBC 5 (1080p),https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
 MBC FM (1080p),https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
 MBC+ Power (1080p),http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
+OSN Family (1080p),http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
+OSN Mezze (1080p),http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
+OSN Series Prime (1080p),http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
+OSN Yahala Bil Arabi (1080p),http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 PMC Royale (1080p),https://pmcrohls.wns.live/hls/stream.m3u8
 Pulse95 Radio (1080p),https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
 Sharjah Radio (1080p),https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8
@@ -18,6 +22,7 @@ Sharjah Sports (1080p) [Geo-blocked],https://svs.itworkscdn.net/smc4sportslive/s
 Watar Radio (1080p),https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8
 Al Yawm (720p),http://edge01.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
 Fatafeat (720p),http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
+OSN Showcase (720p),http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
 Star World Middle East (720p),http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
 Abu Dhabi Sports 1,https://vo-live.cdb.cdn.orange.com/Content/Channel/AbuDhabiSportsChannel1/HLS/index.m3u8
 Abu Dhabi Sports 2,https://vo-live.cdb.cdn.orange.com/Content/Channel/AbuDhabiSportsChannel2/HLS/index.m3u8

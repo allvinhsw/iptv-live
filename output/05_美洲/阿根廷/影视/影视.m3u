@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Cine.Ar (1080p)" tvg-logo="https://i.imgur.com/Iozv4tT.png" group-title="阿根廷·影视",Cine.Ar (1080p)
+http://200.50.155.180:8010/play/a0h12/index.m3u8
 #EXTINF:-1 tvg-name="Film & Arts (1080p)" tvg-logo="https://i.imgur.com/ukdmEKD.png" group-title="阿根廷·影视",Film & Arts (1080p)
 http://15.204.246.24:8080/FilmArtsHD/index.m3u8
 #EXTINF:-1 tvg-name="Primired (1080p) [Not 24/7]" tvg-logo="https://primired.vercel.app/imgs/primired-logo.png" group-title="阿根廷·影视",Primired (1080p) [Not 24/7]

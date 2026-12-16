@@ -170,6 +170,8 @@ https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
 http://45.177.114.115/TV_CULTURA/index.m3u8
 #EXTINF:-1 tvg-name="TV Difusao (720p)" tvg-logo="https://storage.googleapis.com/soultv-prod-media/media/brand/LOGO_TV_DIFUS%C3%83O_100x100px_doiivZN.png" group-title="巴西·综合",TV Difusao (720p)
 https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Escola (720p)" tvg-logo="https://i.imgur.com/OF6aGQj.png" group-title="巴西·综合",TV Escola (720p)
+https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Gazeta (720p)" tvg-logo="https://i.imgur.com/0sksWse.png" group-title="巴西·综合",TV Gazeta (720p)
 http://186.219.52.187/gazeta/index.m3u8
 #EXTINF:-1 tvg-name="TV Globo Sao Paulo (720p)" tvg-logo="https://i.imgur.com/OoSUg78.png" group-title="巴西·综合",TV Globo Sao Paulo (720p)
