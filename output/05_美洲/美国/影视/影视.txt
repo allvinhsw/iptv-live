@@ -17,6 +17,7 @@ Ebony TV by Lionsgate (1080p),https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3
 FMH Movies (1080p),http://45.186.254.75:8000/play/a07j/index.m3u8
 Gravitas Movies (1080p),https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
 HBO 2 Latin America HD (1080p),http://45.171.64.30:6060/play/a00i/index.m3u8
+HBO+ Latin America (1080p),http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
 Hallmark Movies & More (1080p),https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
 HerSphere (1080p) [Geo-blocked],https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-hersphere-vizious/playlist.m3u8
 ICC plus (1080p),https://icchls.wns.live/hls/stream.m3u8
@@ -41,9 +42,12 @@ Universal Cinema (1080p),http://45.167.1.138:8000/play/a06m
 Warner Channel (1080p),https://cdnbarinas.tvzamora.com/warner/index.m3u8
 Warner Channel Colombia (1080p),http://38.134.250.110:8000/play/a029/index.m3u8
 Warner Channel Mexico (1080p) [Geo-blocked],http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
+como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="Movies",HBO Latin America SD (1080p),https://streaming.onnethn.com/HBO/playlist.m3u8
 like Gecko) Chrome/83.0.4103.97 Safari/537.36" group-title="Movies",Mega Extreno HD (720p),https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_extremo.flv
 like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="Comedy;Movies;Series",Universal Comedy (1080p),http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
 like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Movies",Cinemax Latin America HD (1080p),https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
+like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Movies",HBO Latin America (1080p),https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
+like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Movies",HBO Signature Latin America (1080p),https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
 like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Movies;Series",HBO Xtreme Latin America (1080p),https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
 24 Hour Free Movies (720p),https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
 30A TV Classic Movies (720p),https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
@@ -77,6 +81,8 @@ Runtime Espanol (720p),https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m
 SYFY (720p),http://23.237.104.106:8080/USA_SYFY/index.m3u8
 Sony Movies (United States) (720p),https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
 Star Action (720p),http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
+Starz Encore Spanish (720p),http://168.228.44.241:9998/play/a0e1/index.m3u8
+Starz West (720p),http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 TCM (720p) [Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 TCM West (720p) [Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
 TVS Film Noir Network (720p),https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8

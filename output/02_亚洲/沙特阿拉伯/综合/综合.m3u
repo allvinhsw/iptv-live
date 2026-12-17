@@ -21,6 +21,14 @@ https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
 #EXTINF:-1 tvg-name="Big Time Plus (1080p)" tvg-logo="https://shahid.mbc.net/mediaObject/4e042cb6-500b-4e4c-a8ca-21a5a7a7a71b" group-title="沙特阿拉伯·综合",Big Time Plus (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
+#EXTINF:-1 tvg-name="KSA Sports 1 (1080p)" tvg-logo="https://i.imgur.com/ONKNOAp.png" group-title="沙特阿拉伯·综合",KSA Sports 1 (1080p)
+https://m3u8-byte.alwaysdata.net/live/9.m3u8
+#EXTINF:-1 tvg-name="KSA Sports 2 (1080p)" tvg-logo="https://i.imgur.com/v8ULLqg.png" group-title="沙特阿拉伯·综合",KSA Sports 2 (1080p)
+https://m3u8-byte.alwaysdata.net/live/10.m3u8
+#EXTINF:-1 tvg-name="KSA Sports 3 (1080p)" tvg-logo="https://i.imgur.com/BXfCvez.png" group-title="沙特阿拉伯·综合",KSA Sports 3 (1080p)
+https://m3u8-byte.alwaysdata.net/live/16.m3u8
+#EXTINF:-1 tvg-name="KSA Sports 4 (1080p)" tvg-logo="https://i.imgur.com/TNZEKP6.png" group-title="沙特阿拉伯·综合",KSA Sports 4 (1080p)
+https://m3u8-byte.alwaysdata.net/live/17.m3u8
 #EXTINF:-1 tvg-name="MBC Masr Drama (1080p)" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" group-title="沙特阿拉伯·综合",MBC Masr Drama (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
 #EXTINF:-1 tvg-name="Maraya (1080p)" tvg-logo="https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="沙特阿拉伯·综合",Maraya (1080p)
@@ -37,8 +45,8 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
 #EXTINF:-1 tvg-name="Saudia Radio (1080p)" tvg-logo="https://aloula.faulio.com/storage/mediagallery/32/f9/fullhd_4c7e170fe0169d36ed17d45a645d4e69fb961793.png" group-title="沙特阿拉伯·综合",Saudia Radio (1080p)
 https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8
-#EXTINF:-1 tvg-name="Thikrayat TV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/AKa1X9d.png" group-title="沙特阿拉伯·综合",Thikrayat TV (1080p) [Geo-blocked]
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
+#EXTINF:-1 tvg-name="Thikrayat TV (1080p)" tvg-logo="https://i.imgur.com/AKa1X9d.png" group-title="沙特阿拉伯·综合",Thikrayat TV (1080p)
+https://m3u8-byte.alwaysdata.net/live/3.m3u8
 #EXTINF:-1 tvg-name="Dr Pal TV (720p)" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Dr%20Pal%20TV.jpeg" group-title="沙特阿拉伯·综合",Dr Pal TV (720p)
 https://stream.cisk.tech/drpal/index.m3u8
 #EXTINF:-1 tvg-name="Al Ekhbariya" tvg-logo="https://i.imgur.com/WcRlHQm.png" group-title="沙特阿拉伯·综合",Al Ekhbariya

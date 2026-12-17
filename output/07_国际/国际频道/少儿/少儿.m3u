@@ -5,6 +5,8 @@ https://ssh101.bozztv.com/ssh101/rtvarberia3/playlist.m3u8
 http://8.138.7.223/so/tool/live/20261205082215_00013.m3u8
 #EXTINF:-1 tvg-name="内蒙少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",内蒙少儿
 http://play1-qk.nmtv.cn/live/1769652083789030.m3u8
+#EXTINF:-1 tvg-name="内蒙少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",内蒙少儿
+http://45.192.97.170:8880/play/165088.m3u8
 #EXTINF:-1 tvg-name="内蒙少儿" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/内蒙少儿.png" group-title="国际频道·少儿",内蒙少儿
 https://livestream-bt.nmtv.cn/nmtv/2318general.m3u8?txSecret=a2c948908728a0733cecbe1fadea23dc&txTime=771E8800
 #EXTINF:-1 tvg-name="北京卡酷少儿" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/北京卡酷少儿.png" group-title="国际频道·少儿",北京卡酷少儿
@@ -68,9 +70,11 @@ http://58.57.40.22:9901/tsfile/live/1024_1.m3u8
 #EXTINF:-1 tvg-name="山东少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",山东少儿
 http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",山东少儿
+http://223.78.65.165:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="山东少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",山东少儿
 http://45.192.97.170:8880/play/165050.m3u8
 #EXTINF:-1 tvg-name="山东少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",山东少儿
-http://121.199.48.54/live1/sdxw.m3u8?id=sdse&usign=JezVWFSugxYCgTxwOWLHeQ
+http://121.199.48.54/live1/sdxw.m3u8?id=sdse&usign=9ZFOer_GP_QPedFBRDk7Pg
 #EXTINF:-1 tvg-name="山东少儿" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东少儿.png" group-title="国际频道·少儿",山东少儿
 https://stream1.freetv.fun/shan-dong-shao-er-6.m3u8
 #EXTINF:-1 tvg-name="山东少儿" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东少儿.png" group-title="国际频道·少儿",山东少儿
@@ -102,15 +106,15 @@ http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv6&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="国际频道·少儿",江西少儿家庭
 http://198.204.228.26/live/jxtv6.m3u8
 #EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="国际频道·少儿",江西少儿家庭
-http://38.75.136.137:82/live2/jxtv.m3u8?id=jxtv6&usign=JezVWFSugxYCgTxwOWLHeQ
+http://38.75.136.137:82/live2/jxtv.m3u8?id=jxtv6&usign=9ZFOer_GP_QPedFBRDk7Pg
 #EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="国际频道·少儿",江西少儿家庭
-http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv6&usign=JezVWFSugxYCgTxwOWLHeQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv6&usign=9ZFOer_GP_QPedFBRDk7Pg
 #EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="国际频道·少儿",江西少儿家庭
-http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv6&usign=JezVWFSugxYCgTxwOWLHeQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv6&usign=9ZFOer_GP_QPedFBRDk7Pg
 #EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E5%B0%91%E5%84%BF%E7%A7%91%E6%95%99.png" group-title="国际频道·少儿",河北少儿科教
 http://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893427200&k=d4a455b288ebbc0f53903f4750372b0f
 #EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E5%B0%91%E5%84%BF%E7%A7%91%E6%95%99.png" group-title="国际频道·少儿",河北少儿科教
-http://121.199.48.54/live1/hetv.m3u8?id=hese&usign=JezVWFSugxYCgTxwOWLHeQ
+http://121.199.48.54/live1/hetv.m3u8?id=hese&usign=9ZFOer_GP_QPedFBRDk7Pg
 #EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E5%B0%91%E5%84%BF%E7%A7%91%E6%95%99.png" group-title="国际频道·少儿",河北少儿科教
 http://8.138.7.223/tv/heb.php?id=0005
 #EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E5%B0%91%E5%84%BF%E7%A7%91%E6%95%99.png" group-title="国际频道·少儿",河北少儿科教
@@ -133,6 +137,8 @@ https://stream1.freetv.fun/he-bei-shao-er-ke-jiao-8.ctv
 https://stream1.freetv.fun/he-bei-shao-er-ke-jiao-17.ctv
 #EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" group-title="国际频道·少儿",河北少儿科教
 https://stream1.freetv.fun/he-bei-shao-er-ke-jiao-3.m3u8
+#EXTINF:-1 tvg-name="济南少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%8E%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",济南少儿
+http://23.247.129.70:2026/live5/shandong/jinan.php?id=2234
 #EXTINF:-1 tvg-name="济南少儿" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/济南少儿.png" group-title="国际频道·少儿",济南少儿
 http://139.129.231.228/rtp/239.21.1.68:5002
 #EXTINF:-1 tvg-name="浙江少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",浙江少儿
@@ -180,7 +186,11 @@ http://vapi.91kds.cc/live1/hitv.m3u8?id=hiqs&apiKey=2079b631b519ec17da0bc09844eb
 #EXTINF:-1 tvg-name="海南少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",海南少儿
 http://121.199.48.54/live1/hitv.m3u8?id=hiqs&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="海南少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",海南少儿
-http://121.199.48.54/live1/hitv.m3u8?id=hiqs&usign=JezVWFSugxYCgTxwOWLHeQ
+http://123.207.224.130:123/hainan/hainan.php?id=sepd
+#EXTINF:-1 tvg-name="海南少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",海南少儿
+http://8.138.7.223/so/tool/live/20261205082215_00010.m3u8
+#EXTINF:-1 tvg-name="海南少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",海南少儿
+http://121.199.48.54/live1/hitv.m3u8?id=hiqs&usign=9ZFOer_GP_QPedFBRDk7Pg
 #EXTINF:-1 tvg-name="海南少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",海南少儿
 http://[2409:8087:5e00:24::1f]:6060/ZTE_CMS/08984400000000060000000000000323/1.m3u8
 #EXTINF:-1 tvg-name="海南少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",海南少儿
@@ -212,11 +222,13 @@ http://198.204.228.26/live/gdszse.m3u8
 #EXTINF:-1 tvg-name="深圳少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",深圳少儿
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdszse
 #EXTINF:-1 tvg-name="深圳少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",深圳少儿
+http://8.138.7.223/so/tool/live/20261205082215_00006.m3u8
+#EXTINF:-1 tvg-name="深圳少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",深圳少儿
 http://120.234.44.98:18180/TV00000000000000000043@HHZT
 #EXTINF:-1 tvg-name="深圳少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",深圳少儿
-http://121.199.48.54/live1/jsbv2b.m3u8?id=gdszse&usign=JezVWFSugxYCgTxwOWLHeQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=gdszse&usign=9ZFOer_GP_QPedFBRDk7Pg
 #EXTINF:-1 tvg-name="深圳少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",深圳少儿
-http://121.199.48.54/live1/jsbv1.m3u8?id=gdszse&usign=JezVWFSugxYCgTxwOWLHeQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=gdszse&usign=9ZFOer_GP_QPedFBRDk7Pg
 #EXTINF:-1 tvg-name="甘肃少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%98%E8%82%83%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",甘肃少儿
 http://8.138.7.223/so/tool/live/20261205082215_00003.m3u8
 #EXTINF:-1 tvg-name="甘肃少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%98%E8%82%83%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",甘肃少儿
@@ -252,11 +264,11 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjse
 #EXTINF:-1 tvg-name="福建少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",福建少儿
 http://198.204.228.26/live/fjse.m3u8
 #EXTINF:-1 tvg-name="福建少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",福建少儿
-http://121.199.48.54/live1/jsbv2b.m3u8?id=fjse&usign=JezVWFSugxYCgTxwOWLHeQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=fjse&usign=9ZFOer_GP_QPedFBRDk7Pg
 #EXTINF:-1 tvg-name="福建少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",福建少儿
-http://121.199.48.54/live1/jsbv1.m3u8?id=fjse&usign=JezVWFSugxYCgTxwOWLHeQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=fjse&usign=9ZFOer_GP_QPedFBRDk7Pg
 #EXTINF:-1 tvg-name="福建少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",福建少儿
-http://121.199.48.54/live1/fjtv.m3u8?id=fjse&usign=JezVWFSugxYCgTxwOWLHeQ
+http://121.199.48.54/live1/fjtv.m3u8?id=fjse&usign=9ZFOer_GP_QPedFBRDk7Pg
 #EXTINF:-1 tvg-name="福建少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",福建少儿
 https://live.264788.xyz/channel/fujianshaoer?streamid=e835a9456b847a72e1a0b8d64b585300&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="福建少儿" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/福建少儿.png" group-title="国际频道·少儿",福建少儿
@@ -280,7 +292,11 @@ https://ls.qingting.fm/live/4972/64k.m3u8
 #EXTINF:-1 tvg-name="黑龙江少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",黑龙江少儿
 http://112.99.195.122:65000/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="黑龙江少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",黑龙江少儿
+http://112.99.193.34:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="黑龙江少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",黑龙江少儿
 http://45.192.97.170:8880/play/165060.m3u8
+#EXTINF:-1 tvg-name="黑龙江少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",黑龙江少儿
+http://8.138.7.223/so/tool/live/20261205082215_00009.m3u8
 #EXTINF:-1 tvg-name="黑龙江少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",黑龙江少儿
 http://[2409:8087:1a01:df::4035]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226304/1.m3u8
 #EXTINF:-1 tvg-name="黑龙江少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="国际频道·少儿",黑龙江少儿

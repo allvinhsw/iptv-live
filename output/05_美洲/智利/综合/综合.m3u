@@ -29,6 +29,8 @@ https://5ff3d9babae13.streamlock.net/xedkektnqj/xedkektnqj/playlist.m3u8
 https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
 #EXTINF:-1 tvg-name="Enfoque Digital TV (1080p)" tvg-logo="https://i.imgur.com/GaJzjt5.png" group-title="智利·综合",Enfoque Digital TV (1080p)
 https://5eaccbab48461.streamlock.net:1936/8074/8074/playlist.m3u8
+#EXTINF:-1 tvg-name="FunBox (1080p)" tvg-logo="https://i.imgur.com/9MXM6jD.png" group-title="智利·综合",FunBox (1080p)
+http://186.148.196.100:8000/play/a00d
 #EXTINF:-1 tvg-name="Iquique TV (1080p)" tvg-logo="https://i.imgur.com/ZpXXLox.png" group-title="智利·综合",Iquique TV (1080p)
 https://origin.skarnetchile.com:8081/iquiquetv-hd/index.m3u8
 #EXTINF:-1 tvg-name="Islita TV (1080p)" tvg-logo="https://i.imgur.com/YGLbCeC.png" group-title="智利·综合",Islita TV (1080p)

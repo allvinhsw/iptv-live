@@ -69,6 +69,8 @@ http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8
 https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8
 #EXTINF:-1 tvg-name="Band (720p)" tvg-logo="https://i.imgur.com/1r5T6Pw.png" group-title="巴西·综合",Band (720p)
 http://170.84.165.204/BAND_HD/index.m3u8
+#EXTINF:-1 tvg-name="Band RS (720p)" tvg-logo="https://i.imgur.com/qgYBM8k.png" group-title="巴西·综合",Band RS (720p)
+https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="COM Brasil (720p)" tvg-logo="https://i.imgur.com/GrjGwKM.png" group-title="巴西·综合",COM Brasil (720p)
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
 #EXTINF:-1 tvg-name="Canal Gov (720p)" tvg-logo="https://i.imgur.com/rHPY0Yv.png" group-title="巴西·综合",Canal Gov (720p)
@@ -97,6 +99,8 @@ http://170.84.165.204/CANAL_21_HD/index.m3u8
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 #EXTINF:-1 tvg-name="Discovery Theater (720p)" tvg-logo="https://i.imgur.com/T07gvEb.png" group-title="巴西·综合",Discovery Theater (720p)
 https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8
+#EXTINF:-1 tvg-name="FashionTV (Brazil) (720p)" tvg-logo="https://i.imgur.com/cZWKyuM.png" group-title="巴西·综合",FashionTV (Brazil) (720p)
+https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="Fish TV (720p)" tvg-logo="https://www.fishtv.com/public/site/images/logos/fishtv.svg" group-title="巴西·综合",Fish TV (720p)
 http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 tvg-name="Fora Tedio TV (720p)" tvg-logo="https://i.imgur.com/R9ul4T1.png" group-title="巴西·综合",Fora Tedio TV (720p)
@@ -120,6 +124,8 @@ http://45.177.114.115/PLAY_TV/index.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 #EXTINF:-1 tvg-name="Record (720p)" tvg-logo="https://i.imgur.com/sz9gTTr.png" group-title="巴西·综合",Record (720p)
 http://170.84.165.204/Record_HD/index.m3u8
+#EXTINF:-1 tvg-name="RecordTV Sao Paulo (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png" group-title="巴西·综合",RecordTV Sao Paulo (720p)
+https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 #EXTINF:-1 tvg-name="Rede CNT Rio de Janeiro (720p)" tvg-logo="https://i.imgur.com/jcasAmw.png" group-title="巴西·综合",Rede CNT Rio de Janeiro (720p)
 http://170.83.49.66:8083/REDECNTHD/index.m3u8
 #EXTINF:-1 tvg-name="Rede Familia (720p)" tvg-logo="https://i.imgur.com/7KVFCrQ.png" group-title="巴西·综合",Rede Familia (720p)
