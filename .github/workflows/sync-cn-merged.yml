@@ -1,6 +1,6 @@
-# CN_URL = v80（全库 22886 线探满；3003 条无 PDATE 线路双帧实时判定；首条按实时>清晰>速度重排）
-# 2026-12-14 13:40 CST 触发：指向 v80 分发地址
-# 2026-12-17 补丁：下载后立刻注入 MV 组，消除「19:10 覆盖 → 19:40 补回」之间的空窗
+# CN_URL = v81（v80 基座 + 华语MV/韩流MV 已烘进源文件；下载后仍再做一次幂等注入）
+# 2026-12-14 13:40 CST：指向 v80 分发地址
+# 2026-12-17 补丁：源文件改为带 MV 组的 v81，注入步骤保留做幂等保护，消除覆盖→补回空窗
 name: sync-cn-merged
 
 on:
@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/3a7VTF8I1U
+  CN_URL: https://aka.doubaocdn.com/s/LHkgYucedo
 
 jobs:
   sync:
@@ -34,13 +34,16 @@ jobs:
           echo "EXTINF=$N LINES=$L"
           test "$N" -gt 11000
           test "$L" -gt 20000
+          grep -q 'group-title="韩流MV"' cn-merged/cn-merged.m3u
 
       - name: 注入 MV 组（华语MV / 韩流MV，固定置顶）
         run: |
           python3 tools/inject_mv1080.py
           N=$(grep -c '#EXTINF' cn-merged/cn-merged.m3u)
-          echo "EXTINF=${N}"
+          M=$(grep -c 'group-title="华语MV"\|group-title="韩流MV"' cn-merged/cn-merged.m3u)
+          echo "EXTINF=${N} MV=${M}"
           test "$N" -gt 11000
+          test "$M" -ge 2
           head -8 cn-merged/cn-merged.m3u
 
       - name: 提交
