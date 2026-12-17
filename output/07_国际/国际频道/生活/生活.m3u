@@ -28,19 +28,13 @@ http://198.204.228.26/live/btv7.m3u8
 #EXTINF:-1 tvg-name="北京生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8C%97%E4%BA%AC%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",北京生活
 http://121.199.48.54/live1/jsbv2b.m3u8?id=btv7&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="北京生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8C%97%E4%BA%AC%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",北京生活
-http://45.192.97.170:8880/play/1348.m3u8
-#EXTINF:-1 tvg-name="北京生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8C%97%E4%BA%AC%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",北京生活
-http://route.079915.xyz:4022/rtp/239.3.1.117:8000
-#EXTINF:-1 tvg-name="北京生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8C%97%E4%BA%AC%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",北京生活
-http://route.079915.xyz:4022/rtp/239.3.1.118:8000
-#EXTINF:-1 tvg-name="北京生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8C%97%E4%BA%AC%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",北京生活
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv7_1/index.m3u8?adapt=0&BR=audio
 #EXTINF:-1 tvg-name="北京生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8C%97%E4%BA%AC%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",北京生活
-http://38.75.136.137:82/live2/btv.m3u8?id=btv7&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://38.75.136.137:82/live2/btv.m3u8?id=btv7&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="北京生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8C%97%E4%BA%AC%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",北京生活
-http://121.199.48.54/live1/jsbv2b.m3u8?id=btv7&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jsbv2b.m3u8?id=btv7&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="北京生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8C%97%E4%BA%AC%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",北京生活
-http://121.199.48.54/live1/jsbv1.m3u8?id=btv7&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jsbv1.m3u8?id=btv7&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="北京生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8C%97%E4%BA%AC%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",北京生活
 http://8.138.7.223/tv/bj.php?id=0006
 #EXTINF:-1 tvg-name="北京生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/北京生活.png" group-title="国际频道·生活",北京生活
@@ -66,9 +60,9 @@ http://121.199.48.54/live1/jsnttv.m3u8?fmt=hls&id=jsnttv2&usign=lPlWAyYDyIek2m7U
 #EXTINF:-1 tvg-name="南通都市生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%97%E9%80%9A%E9%83%BD%E5%B8%82%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",南通都市生活
 http://121.199.48.54/live1/jsnttv.m3u8?fmt=flv&id=jsnttv2&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="南通都市生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%97%E9%80%9A%E9%83%BD%E5%B8%82%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",南通都市生活
-http://121.199.48.54/live1/jsnttv.m3u8?fmt=hls&id=jsnttv2&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jsnttv.m3u8?fmt=hls&id=jsnttv2&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="南通都市生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%97%E9%80%9A%E9%83%BD%E5%B8%82%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",南通都市生活
-http://121.199.48.54/live1/jsnttv.m3u8?fmt=flv&id=jsnttv2&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jsnttv.m3u8?fmt=flv&id=jsnttv2&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="南通都市生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/南通都市生活.png" group-title="国际频道·生活",南通都市生活
 https://cm-live.ntjoy.com/live/4f3.m3u8
 #EXTINF:-1 tvg-name="句容生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/句容生活.png" group-title="国际频道·生活",句容生活
@@ -106,15 +100,15 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlsh
 #EXTINF:-1 tvg-name="吉林生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%90%89%E6%9E%97%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",吉林生活
 http://8.137.121.66:20241/968553133
 #EXTINF:-1 tvg-name="吉林生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%90%89%E6%9E%97%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",吉林生活
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jlshpd/50/20261014/index.m3u8?msisdn=202612160002522e0ef18192034811a0096ad53d0044aa&mdspid=&spid=600572&netType=0&sid=5910022519&pid=2028597139&timestamp=20261216000252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968553133&ParentNodeID=-99&assertID=5910022519&client_ip=218.28.233.106&SecurityKey=20261216000252&promotionId=&mvid=5900006890&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b465561c9dbad5f49640f864d1536391
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jlshpd/50/20261014/index.m3u8?msisdn=202612161602527b5c3fc92ea44b6aac2d6cdf005d1c5f&mdspid=&spid=600572&netType=0&sid=5910022519&pid=2028597139&timestamp=20261216160252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968553133&ParentNodeID=-99&assertID=5910022519&client_ip=218.28.233.106&SecurityKey=20261216160252&promotionId=&mvid=5900006890&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d83556982116f72e2521196a9076cf88
 #EXTINF:-1 tvg-name="吉林生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%90%89%E6%9E%97%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",吉林生活
-http://121.199.48.54/live1/jsbv2b.m3u8?id=jlsh&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jlsh&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="吉林生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%90%89%E6%9E%97%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",吉林生活
-http://121.199.48.54/live1/jsbv1.m3u8?id=jlsh&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jsbv1.m3u8?id=jlsh&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="吉林生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%90%89%E6%9E%97%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",吉林生活
-http://38.75.136.137:82/live2/jltv.m3u8?id=jlsh&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://38.75.136.137:82/live2/jltv.m3u8?id=jlsh&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="吉林生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%90%89%E6%9E%97%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",吉林生活
-http://121.199.48.54/live1/hoge.m3u8?ip=jltv&id=354&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/hoge.m3u8?ip=jltv&id=354&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="吉林生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/吉林生活.png" group-title="国际频道·生活",吉林生活
 https://live.lalifeier.eu.org/jlntv/jlsh.m3u8?t=1745796321&key=8386cb03e732cd707a483bb89f1216af
 #EXTINF:-1 tvg-name="吉林生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/吉林生活.png" group-title="国际频道·生活",吉林生活
@@ -140,13 +134,11 @@ http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=d11865&tk=6949f8ce7202
 #EXTINF:-1 tvg-name="哈尔滨生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/哈尔滨生活.png" group-title="国际频道·生活",哈尔滨生活
 http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=f5e239&tk=6949f8ce7202
 #EXTINF:-1 tvg-name="安徽经济生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",安徽经济生活
-http://8.138.7.223/so/tool/live/20261108082039_00002.m3u8
+http://124.112.188.208:4022/rtp/238.1.79.44:4464
 #EXTINF:-1 tvg-name="安徽经济生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",安徽经济生活
-http://8.138.7.223/so/tool/live/20261205082215_00027.m3u8
+http://38.75.136.137:82/live2/ahtv2.m3u8?id=ahjj&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="安徽经济生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",安徽经济生活
-http://38.75.136.137:82/live2/ahtv2.m3u8?id=ahjj&usign=9ZFOer_GP_QPedFBRDk7Pg
-#EXTINF:-1 tvg-name="安徽经济生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",安徽经济生活
-http://38.75.136.137:82/live2/ahtv3.m3u8?id=ahjj&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://38.75.136.137:82/live2/ahtv3.m3u8?id=ahjj&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="安徽经济生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",安徽经济生活
 https://ahlive.ahwanyun.cn/live/5c6207583a334b048f77dddf370bd840/hls.m3u8
 #EXTINF:-1 tvg-name="安徽经济生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/安徽经济生活.png" group-title="国际频道·生活",安徽经济生活
@@ -172,9 +164,7 @@ http://ls.qingting.fm/live/60260.m3u8
 #EXTINF:-1 tvg-name="山东生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",山东生活
 http://223.78.65.165:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",山东生活
-http://45.192.97.170:8880/play/165046.m3u8
-#EXTINF:-1 tvg-name="山东生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",山东生活
-http://121.199.48.54/live1/sdxw.m3u8?id=sdsh&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/sdxw.m3u8?id=sdsh&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="山东生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东生活.png" group-title="国际频道·生活",山东生活
 http://livealone302.iqilu.com/iqilu/shpd.m3u8
 #EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",山西文体生活
@@ -184,19 +174,11 @@ http://121.199.48.54/live1/tidenew.m3u8?id=sxgg&usign=lPlWAyYDyIek2m7UoJ-JRg@@Us
 #EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",山西文体生活
 http://121.199.48.54/live1/sxtv.m3u8?id=sxgg&usign=lPlWAyYDyIek2m7UoJ-JRg@@User-Agent=Mozilla/5.0@@
 #EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",山西文体生活
-http://112.64.108.59:7788/626064707
-#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",山西文体生活
-http://175.24.134.198:1234/626064707
-#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",山西文体生活
 http://45.192.97.170:8880/play/165097.m3u8
 #EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",山西文体生活
-http://8.138.7.223/so/tool/live/20261205081408_00022.m3u8
+http://121.199.48.54/live1/tidenew.m3u8?id=sxgg&usign=5QFISxFjeiQBh8uCtb3lsA@@User-Agent=Mozilla/5.0@@
 #EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",山西文体生活
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jstiyu/600/index.m3u8?msisdn=20261215220250b25e12c3128c4b478113cef77fe62e3a&mdspid=&spid=699067&netType=0&sid=5500260554&pid=2028597139&timestamp=20261215220250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064707&ParentNodeID=-99&assertID=5500260554&client_ip=218.28.233.106&SecurityKey=20261215220250&promotionId=&mvid=5100186459&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b72b548c7079d3660a1a07b92cb855ad
-#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",山西文体生活
-http://121.199.48.54/live1/tidenew.m3u8?id=sxgg&usign=9ZFOer_GP_QPedFBRDk7Pg@@User-Agent=Mozilla/5.0@@
-#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",山西文体生活
-http://121.199.48.54/live1/sxtv.m3u8?id=sxgg&usign=9ZFOer_GP_QPedFBRDk7Pg@@User-Agent=Mozilla/5.0@@
+http://121.199.48.54/live1/sxtv.m3u8?id=sxgg&usign=5QFISxFjeiQBh8uCtb3lsA@@User-Agent=Mozilla/5.0@@
 #EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",山西文体生活
 http://live.cooltv.top/tv/tide.php?id=sxwtsh
 #EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",山西文体生活
@@ -211,6 +193,10 @@ https://live.lalifeier.eu.org/sxrtv/sxwtsh.m3u8?t=1746393735&key=ef71ca0281e5b34
 https://live.gdtv.ah.cn/live/newsTV.m3u8
 #EXTINF:-1 tvg-name="广德生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E5%BE%B7%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",广德生活
 http://live.gdtv.ah.cn/live/newsTV.m3u8
+#EXTINF:-1 tvg-name="开平生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BC%80%E5%B9%B3%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",开平生活
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=gdjmkp2
+#EXTINF:-1 tvg-name="开平生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BC%80%E5%B9%B3%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",开平生活
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=gdjmkp2
 #EXTINF:-1 tvg-name="徐州经济生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BE%90%E5%B7%9E%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",徐州经济生活
 http://stream3.huaihai.tv/xz2t/sd/live.m3u8
 #EXTINF:-1 tvg-name="新昌生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%96%B0%E6%98%8C%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",新昌生活
@@ -226,7 +212,7 @@ http://8.138.7.223/so/tool/live/20261205081440_00019.m3u8
 #EXTINF:-1 tvg-name="无锡生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%97%A0%E9%94%A1%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",无锡生活
 http://121.199.48.54/live1/jswxtv.m3u8?id=jswxtv4&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="无锡生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%97%A0%E9%94%A1%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",无锡生活
-http://121.199.48.54/live1/jswxtv.m3u8?id=jswxtv4&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jswxtv.m3u8?id=jswxtv4&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="无锡生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/无锡生活.png" group-title="国际频道·生活",无锡生活
 https://stream.thmz.com/wxtv4/playlist.m3u8
 #EXTINF:-1 tvg-name="无锡生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/无锡生活.png" group-title="国际频道·生活",无锡生活
@@ -240,7 +226,7 @@ http://8.138.7.223/so/tool/live/20261205081440_00004.m3u8
 #EXTINF:-1 tvg-name="杭州生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%9D%AD%E5%B7%9E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",杭州生活
 http://121.199.48.54/live1/zjhztv.m3u8?id=zjhztv3&usign=lPlWAyYDyIek2m7UoJ-JRg@@Referer=https://www.hoolo.tv/@@
 #EXTINF:-1 tvg-name="杭州生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%9D%AD%E5%B7%9E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",杭州生活
-http://121.199.48.54/live1/zjhztv.m3u8?id=zjhztv3&usign=9ZFOer_GP_QPedFBRDk7Pg@@Referer=https://www.hoolo.tv/@@
+http://121.199.48.54/live1/zjhztv.m3u8?id=zjhztv3&usign=5QFISxFjeiQBh8uCtb3lsA@@Referer=https://www.hoolo.tv/@@
 #EXTINF:-1 tvg-name="杭州生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/杭州生活.png" group-title="国际频道·生活",杭州生活
 http://goo.bkpcp.top/mg/hzsh
 #EXTINF:-1 tvg-name="杭州生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/杭州生活.png" group-title="国际频道·生活",杭州生活
@@ -266,7 +252,11 @@ http://xhyx.gz.cn:1698/hls/61/index.m3u8
 #EXTINF:-1 tvg-name="汕尾文化生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%95%E5%B0%BE%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",汕尾文化生活
 http://121.199.48.54/live1/tianma.m3u8?ip=gdswtv&id=36&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="汕尾文化生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%95%E5%B0%BE%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",汕尾文化生活
-http://121.199.48.54/live1/tianma.m3u8?ip=gdswtv&id=36&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=gdswtv2
+#EXTINF:-1 tvg-name="汕尾文化生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%95%E5%B0%BE%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",汕尾文化生活
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=gdswtv2
+#EXTINF:-1 tvg-name="汕尾文化生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%95%E5%B0%BE%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",汕尾文化生活
+http://121.199.48.54/live1/tianma.m3u8?ip=gdswtv&id=36&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",江西经济生活
 http://192.151.150.154/live/jxtv3.m3u8
 #EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",江西经济生活
@@ -290,13 +280,11 @@ http://115.150.63.77:85/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",江西经济生活
 http://45.192.97.170:8880/play/165065.m3u8
 #EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",江西经济生活
-http://8.138.7.223/so/tool/live/20261205081826_00030.m3u8
+http://38.75.136.137:82/live2/jxtv.m3u8?id=jxtv3&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",江西经济生活
-http://38.75.136.137:82/live2/jxtv.m3u8?id=jxtv3&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv3&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",江西经济生活
-http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv3&usign=9ZFOer_GP_QPedFBRDk7Pg
-#EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",江西经济生活
-http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv3&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv3&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="江门侨乡生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/江门侨乡生活.png" group-title="国际频道·生活",江门侨乡生活
 http://113.109.250.108:9999/udp/239.77.0.202:5146
 #EXTINF:-1 tvg-name="江门侨乡生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/江门侨乡生活.png" group-title="国际频道·生活",江门侨乡生活
@@ -306,11 +294,9 @@ http://121.199.48.54/live1/sdjntv.m3u8?id=sdjnsh&usign=lPlWAyYDyIek2m7UoJ-JRg@@R
 #EXTINF:-1 tvg-name="济南生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%8E%E5%8D%97%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",济南生活
 http://121.199.48.54/live1/sdjntv.m3u8?fmt=flv&id=sdjnsh&usign=lPlWAyYDyIek2m7UoJ-JRg@@Referer=txqc.com@@
 #EXTINF:-1 tvg-name="济南生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%8E%E5%8D%97%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",济南生活
-http://23.247.129.70:2026/live5/shandong/jinan.php?id=1855
+http://121.199.48.54/live1/sdjntv.m3u8?id=sdjnsh&usign=5QFISxFjeiQBh8uCtb3lsA@@Referer=txqc.com@@
 #EXTINF:-1 tvg-name="济南生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%8E%E5%8D%97%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",济南生活
-http://121.199.48.54/live1/sdjntv.m3u8?id=sdjnsh&usign=9ZFOer_GP_QPedFBRDk7Pg@@Referer=txqc.com@@
-#EXTINF:-1 tvg-name="济南生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%8E%E5%8D%97%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",济南生活
-http://121.199.48.54/live1/sdjntv.m3u8?fmt=flv&id=sdjnsh&usign=9ZFOer_GP_QPedFBRDk7Pg@@Referer=txqc.com@@
+http://121.199.48.54/live1/sdjntv.m3u8?fmt=flv&id=sdjnsh&usign=5QFISxFjeiQBh8uCtb3lsA@@Referer=txqc.com@@
 #EXTINF:-1 tvg-name="济南生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/济南生活.png" group-title="国际频道·生活",济南生活
 http://139.129.231.228/rtp/239.21.1.64:5002
 #EXTINF:-1 tvg-name="浙江生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",浙江生活
@@ -344,15 +330,15 @@ http://121.199.48.54/live1/zjtv.m3u8?id=zjtv3&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="浙江生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",浙江生活
 http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",浙江生活
-http://45.192.97.170:8880/play/11764.m3u8
-#EXTINF:-1 tvg-name="浙江生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",浙江生活
-http://8.138.7.223/so/tool/live/20261103204729_00003.m3u8
-#EXTINF:-1 tvg-name="浙江生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",浙江生活
-http://8.138.7.223/so/tool/live/20261205081545_00028.m3u8
+http://45.192.97.170:8880/play/11763.m3u8
 #EXTINF:-1 tvg-name="浙江生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",浙江生活
 http://ali-xwl.cztv.com/live/channel03720Plxw.m3u8
 #EXTINF:-1 tvg-name="浙江生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",浙江生活
-http://45.192.97.170:8880/play/11763.m3u8
+http://45.192.97.170:8880/play/11764.m3u8
+#EXTINF:-1 tvg-name="浙江生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",浙江生活
+http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv3&usign=5QFISxFjeiQBh8uCtb3lsA
+#EXTINF:-1 tvg-name="浙江生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",浙江生活
+http://121.199.48.54/live1/zjtv.m3u8?id=zjtv3&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="浙江生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/浙江生活.png" group-title="国际频道·生活",浙江生活
 https://stream1.freetv.fun/zhe-jiang-jing-ji-sheng-huo-1.ctv
 #EXTINF:-1 tvg-name="浙江生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/浙江生活.png" group-title="国际频道·生活",浙江生活
@@ -377,8 +363,6 @@ http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
 http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8
 #EXTINF:-1 tvg-name="浙江经济生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/浙江经济生活.png" group-title="国际频道·生活",浙江经济生活
 http://ls.qingting.fm/live/1099.m3u8
-#EXTINF:-1 tvg-name="浙江经济生活" group-title="国际频道·生活",浙江经济生活
-http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 #EXTINF:-1 tvg-name="湖北生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8C%97%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",湖北生活
 http://192.151.150.154/live/hbty.m3u8
 #EXTINF:-1 tvg-name="湖北生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8C%97%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",湖北生活
@@ -416,15 +400,13 @@ http://121.199.48.54/live1/jsbv2b.m3u8?id=shsshd&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%9F%E6%B4%BB%E6%97%B6%E5%B0%9A.png" group-title="国际频道·生活",生活时尚
 http://121.199.48.54/live1/jsbv1.m3u8?id=shsshd&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%9F%E6%B4%BB%E6%97%B6%E5%B0%9A.png" group-title="国际频道·生活",生活时尚
-http://8.138.7.223/so/tool/live/20261103215437_00004.m3u8
-#EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%9F%E6%B4%BB%E6%97%B6%E5%B0%9A.png" group-title="国际频道·生活",生活时尚
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shsshd
 #EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%9F%E6%B4%BB%E6%97%B6%E5%B0%9A.png" group-title="国际频道·生活",生活时尚
 http://39.77.161.195:4002/rtp/239.253.254.99:8000
 #EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%9F%E6%B4%BB%E6%97%B6%E5%B0%9A.png" group-title="国际频道·生活",生活时尚
-http://121.199.48.54/live1/jsbv2b.m3u8?id=shsshd&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jsbv2b.m3u8?id=shsshd&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%9F%E6%B4%BB%E6%97%B6%E5%B0%9A.png" group-title="国际频道·生活",生活时尚
-http://121.199.48.54/live1/jsbv1.m3u8?id=shsshd&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jsbv1.m3u8?id=shsshd&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/生活时尚.png" group-title="国际频道·生活",生活时尚
 https://stream1.freetv.fun/sheng-huo-shi-shang-9.ctv
 #EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/生活时尚.png" group-title="国际频道·生活",生活时尚
@@ -468,9 +450,9 @@ http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-name="舟山公共生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%88%9F%E5%B1%B1%E5%85%AC%E5%85%B1%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",舟山公共生活
 http://121.199.48.54/live1/qklive.m3u8?id=zjzstv2&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="舟山公共生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%88%9F%E5%B1%B1%E5%85%AC%E5%85%B1%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",舟山公共生活
-http://121.199.48.54/live1/qklive.m3u8?id=zjzstv2&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/qklive.m3u8?id=zjzstv2&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="芜湖生活频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%8A%9C%E6%B9%96%E7%94%9F%E6%B4%BB%E9%A2%91%E9%81%93.png" group-title="国际频道·生活",芜湖生活频道
-http://121.199.48.54/live1/hoge.m3u8?ip=ahwhtv&id=9&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/hoge.m3u8?ip=ahwhtv&id=9&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="苏州文化生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%8B%8F%E5%B7%9E%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",苏州文化生活
 https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
 #EXTINF:-1 tvg-name="苏州文化生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%8B%8F%E5%B7%9E%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",苏州文化生活
@@ -488,8 +470,6 @@ http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="萧山生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/萧山生活.png" group-title="国际频道·生活",萧山生活
 https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
 #EXTINF:-1 tvg-name="萧山生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/萧山生活.png" group-title="国际频道·生活",萧山生活
-http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="萧山生活频道" group-title="国际频道·生活",萧山生活频道
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="西宁生活服务" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/西宁生活服务.png" group-title="国际频道·生活",西宁生活服务
 https://liveout.xntv.tv/a65jur/90p2i1.m3u8
@@ -514,13 +494,13 @@ http://121.199.48.54/live1/jsbv1.m3u8?id=lnsh&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="辽宁生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",辽宁生活
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnsh
 #EXTINF:-1 tvg-name="辽宁生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",辽宁生活
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lnsh3m&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lnsh3m&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="辽宁生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",辽宁生活
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lnsh&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lnsh&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="辽宁生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",辽宁生活
-http://121.199.48.54/live1/jsbv1.m3u8?id=lnsh3m&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jsbv1.m3u8?id=lnsh3m&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="辽宁生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",辽宁生活
-http://121.199.48.54/live1/jsbv1.m3u8?id=lnsh&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/jsbv1.m3u8?id=lnsh&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="辽宁生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/辽宁生活.png" group-title="国际频道·生活",辽宁生活
 https://stream1.freetv.fun/liao-zhu-sheng-huo-1.m3u8
 #EXTINF:-1 tvg-name="银川生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%93%B6%E5%B7%9D%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",银川生活
@@ -532,7 +512,7 @@ http://121.199.48.54/live1/qklive.m3u8?id=nxycsh&usign=lPlWAyYDyIek2m7UoJ-JRg
 #EXTINF:-1 tvg-name="银川生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%93%B6%E5%B7%9D%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",银川生活
 http://www.ycen.com.cn/ycxw/sd/live.m3u8?zningxd
 #EXTINF:-1 tvg-name="银川生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%93%B6%E5%B7%9D%E7%94%9F%E6%B4%BB.png" group-title="国际频道·生活",银川生活
-http://121.199.48.54/live1/qklive.m3u8?id=nxycsh&usign=9ZFOer_GP_QPedFBRDk7Pg
+http://121.199.48.54/live1/qklive.m3u8?id=nxycsh&usign=5QFISxFjeiQBh8uCtb3lsA
 #EXTINF:-1 tvg-name="银川生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/银川生活.png" group-title="国际频道·生活",银川生活
 http://play-a2.quklive.com/live/1667883987087179.m3u8
 #EXTINF:-1 tvg-name="陕西生活" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/陕西生活.png" group-title="国际频道·生活",陕西生活
