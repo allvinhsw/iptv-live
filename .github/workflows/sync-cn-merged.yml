@@ -1,5 +1,6 @@
 # CN_URL = v80（全库 22886 线探满；3003 条无 PDATE 线路双帧实时判定；首条按实时>清晰>速度重排）
 # 2026-12-14 13:40 CST 触发：指向 v80 分发地址
+# 2026-12-17 补丁：下载后立刻注入 MV 组，消除「19:10 覆盖 → 19:40 补回」之间的空窗
 name: sync-cn-merged
 
 on:
@@ -33,6 +34,14 @@ jobs:
           echo "EXTINF=$N LINES=$L"
           test "$N" -gt 11000
           test "$L" -gt 20000
+
+      - name: 注入 MV 组（华语MV / 韩流MV，固定置顶）
+        run: |
+          python3 tools/inject_mv1080.py
+          N=$(grep -c '#EXTINF' cn-merged/cn-merged.m3u)
+          echo "EXTINF=${N}"
+          test "$N" -gt 11000
+          head -8 cn-merged/cn-merged.m3u
 
       - name: 提交
         run: |
