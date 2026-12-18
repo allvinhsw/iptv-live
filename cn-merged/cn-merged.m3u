@@ -26537,7 +26537,7 @@ http://121.199.48.54/live1/zjtv.m3u8?id=zjtv10&usign=iAC6PpvqWaMuHJ-udIHnjw
 http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv10&usign=wHmksju9hIEDgIVD22NMEQ
 http://hw-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 http://hw-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8?k=48877e6c28c2a0215eb8712eb48b888d&t=1577153884
-#EXTINF:-1 tvg-name="浙江好易购" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%25E6%25B5%2599%25E6%25B1%259F%25E5%25A5%25BD%25E6%2598%2593%25E8%25B4%25AD.png" group-title="浙江",浙江好易购
+#EXTINF:-1 tvg-name="浙江好易购" tvg-logo="" group-title="浙江",浙江好易购
 http://ali-m-l.cztv.com/channels/lantian/channel011/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江教科" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B5%99%E6%B1%9F%E6%95%99%E7%A7%91.png" group-title="浙江",浙江教科
 http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
@@ -31006,7 +31006,7 @@ https://stream1.freetv.fun/shan-tou-zong-he-6.ctv
 https://stream1.freetv.fun/shan-tou-zong-he-9.ctv
 https://stream1.freetv.fun/shan-tou-zong-he-1.ctv
 http://121.199.48.54/live1/gdsttv.m3u8?id=gdsttv1&usign=iAC6PpvqWaMuHJ-udIHnjw
-#EXTINF:-1 tvg-name="汕尾公共" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%25E6%25B1%2595%25E5%25B0%25BE%25E5%2585%25AC%25E5%2585%25B1.png" group-title="广东",汕尾公共
+#EXTINF:-1 tvg-name="汕尾公共" tvg-logo="" group-title="广东",汕尾公共
 http://dslive.grtn.cn/swzh/sd/live.m3u8
 #EXTINF:-1 tvg-name="汕尾文化生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/汕尾文化生活.png" group-title="广东",汕尾文化生活
 http://xhyx.gz.cn:1698/hls/61/index.m3u8
@@ -33125,7 +33125,7 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226398/index.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221230352/index.m3u8
 #EXTINF:-1 tvg-name="咪咕体育2" tvg-logo="" group-title="影视轮播",咪咕体育2
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221230373/index.m3u8
-#EXTINF:-1 tvg-name="明星大片" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%25E6%2598%258E%25E6%2598%259F%25E5%25A4%25A7%25E7%2589%2587.png" group-title="影视轮播",明星大片
+#EXTINF:-1 tvg-name="明星大片" tvg-logo="" group-title="影视轮播",明星大片
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225664/index.m3u8
 #EXTINF:-1 tvg-name="墨逗电影" tvg-logo="" group-title="影视轮播",墨逗电影
 https://goodiptv.club/douyu/9614847
