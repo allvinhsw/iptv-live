@@ -1,6 +1,5 @@
-# CN_URL = v81（v80 基座 + 华语MV/韩流MV 已烘进源文件；下载后仍再做一次幂等注入）
-# 2026-12-14 13:40 CST：指向 v80 分发地址
-# 2026-12-17 补丁：源文件改为带 MV 组的 v81，注入步骤保留做幂等保护，消除覆盖→补回空窗
+# CN_URL = v82（v81 基座 + 国外分组补源；下载后仍做幂等 MV 注入）
+# 2026-12-17：v81 带 MV 组；2026-12-19：v82 国外死源复核与补源
 name: sync-cn-merged
 
 on:
@@ -15,7 +14,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/LHkgYucedo
+  CN_URL: https://aka.doubaocdn.com/s/qv9ittCXSr
 
 jobs:
   sync:
