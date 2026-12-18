@@ -5,10 +5,16 @@ https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
 https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
 #EXTINF:-1 tvg-name="Al Masriyah (1080p)" tvg-logo="https://i.ibb.co/Kx7wmXCQ/almasriya.png" group-title="埃及·综合",Al Masriyah (1080p)
 http://185.9.2.18/chid_247/index.m3u8
+#EXTINF:-1 tvg-name="Al Qahera News (1080p)" tvg-logo="https://i.imgur.com/37t7yfO.png" group-title="埃及·综合",Al Qahera News (1080p)
+http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
 #EXTINF:-1 tvg-name="Alfath Sonnah TV (1080p)" tvg-logo="https://i.imgur.com/7VYJStp.png" group-title="埃及·综合",Alfath Sonnah TV (1080p)
 https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
-#EXTINF:-1 tvg-name="Hya TV (1080p)" tvg-logo="https://i.imgur.com/XjBIi0e.png" group-title="埃及·综合",Hya TV (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=187
+#EXTINF:-1 tvg-name="CBC (Egypt) (1080p)" tvg-logo="https://i.imgur.com/8apNaLP.png" group-title="埃及·综合",CBC (Egypt) (1080p)
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+#EXTINF:-1 tvg-name="Extra Live (1080p)" tvg-logo="https://i.imgur.com/Cv2O0Cj.png" group-title="埃及·综合",Extra Live (1080p)
+http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
+#EXTINF:-1 tvg-name="Extra News (1080p)" tvg-logo="https://i.imgur.com/9HREF7o.png" group-title="埃及·综合",Extra News (1080p)
+http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
 #EXTINF:-1 tvg-name="Koogi TV (1080p)" tvg-logo="https://i.imgur.com/zojMTP9.png" group-title="埃及·综合",Koogi TV (1080p)
 https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="MBC 1 Egypt (1080p)" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="埃及·综合",MBC 1 Egypt (1080p)
@@ -24,6 +30,10 @@ https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
 https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 tvg-name="Watan TV (1080p)" tvg-logo="https://i.imgur.com/pZyKaUH.png" group-title="埃及·综合",Watan TV (1080p)
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
+#EXTINF:-1 tvg-name="CBC Drama (720p)" tvg-logo="https://i.imgur.com/I8YdakH.png" group-title="埃及·综合",CBC Drama (720p)
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
+#EXTINF:-1 tvg-name="CBC Sofra (720p)" tvg-logo="https://i.imgur.com/YAdk2WR.png" group-title="埃及·综合",CBC Sofra (720p)
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
 #EXTINF:-1 tvg-name="Coptic TV (720p) [Not 24/7]" tvg-logo="https://www.ctvchannel.tv/images/CTV-logo-white.png" group-title="埃及·综合",Coptic TV (720p) [Not 24/7]
 https://ctv.icopts.app/CTV/index.fmp4.m3u8
 #EXTINF:-1 tvg-name="DMC (720p)" tvg-logo="https://i.imgur.com/iy70Xxr.png" group-title="埃及·综合",DMC (720p)
@@ -48,6 +58,8 @@ https://ctv.icopts.app/CTV/index.fmp4.m3u8
 https://9090video.mobtada.com/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Huda TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/58/Logo_huda_%D8%AD%D8%AC%D9%85_%D9%83%D8%A8%D9%8A%D8%B1.gif" group-title="埃及·综合",Huda TV
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
+#EXTINF:-1 tvg-name="Hya TV (576p)" tvg-logo="https://i.imgur.com/XjBIi0e.png" group-title="埃及·综合",Hya TV (576p)
+http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
 #EXTINF:-1 tvg-name="Koogi TV" group-title="埃及·综合",Koogi TV
 https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="MBC Masr 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/MBC_Masr_Logo.png" group-title="埃及·综合",MBC Masr 1

@@ -3,6 +3,10 @@
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Eretz Nehederet" tvg-logo="https://antifriz.tv/storage/images/channel_logos/ce3919cce3112574510488fb00ec4a7a.png" group-title="以色列·娱乐",Eretz Nehederet
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="FreeTV Comedy" tvg-logo="https://cms.freetv.tv/uploads/comedy_13a7ab94fb.webp" group-title="以色列·娱乐",FreeTV Comedy
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="FreeTV Comedy 2" tvg-logo="https://cms.freetv.tv/uploads/freetvcomedy_6415d26723.webp" group-title="以色列·娱乐",FreeTV Comedy 2
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Reality Channel" tvg-logo="https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png" group-title="以色列·娱乐",Reality Channel
 https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8
 #EXTINF:-1 tvg-name="Vacation Channel" tvg-logo="https://static.g-cdn.app/streams/vacation-channel-il-hd.png" group-title="以色列·娱乐",Vacation Channel

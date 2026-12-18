@@ -227,6 +227,8 @@ http://141.94.193.53:80/Minimax/index.m3u8
 https://stream.moranettv.hu/live/index.m3u8
 #EXTINF:-1 tvg-name="Mozi+ Ⓖ" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/mozi.png" group-title="匈牙利·综合",Mozi+ Ⓖ
 http://141.94.193.53:80/Mozi+_HD/index.m3u8
+#EXTINF:-1 tvg-name="MusicPlus TV" tvg-logo="https://musicplustv.hu/assets/musicplus-logo-smooth.svg" group-title="匈牙利·综合",MusicPlus TV
+http://88.212.7.14/live/music_plus/index.m3u8
 #EXTINF:-1 tvg-name="Nat Geo" tvg-logo="https://www.tvmustra.hu/logok/csatikon/nghd.gif" group-title="匈牙利·综合",Nat Geo
 http://141.94.193.53:80/Nat_Geo_HD/index.m3u8
 #EXTINF:-1 tvg-name="Oroszlányi Városi Televízió" tvg-logo="https://i.imgur.com/P0fxUH5.png" group-title="匈牙利·综合",Oroszlányi Városi Televízió

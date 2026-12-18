@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Antena 21 HD (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/QE0XWLh.png" group-title="多米尼加共和国·娱乐",Antena 21 HD (720p) [Not 24/7]
-https://hls.tvabierta.net/hls/021.m3u8
+#EXTINF:-1 tvg-name="Antena 21 HD (1080p)" tvg-logo="https://i.imgur.com/QE0XWLh.png" group-title="多米尼加共和国·娱乐",Antena 21 HD (1080p)
+https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8
 #EXTINF:-1 tvg-name="Bellavision (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/XqQ3kCs.png" group-title="多米尼加共和国·娱乐",Bellavision (1080p) [Not 24/7]
 https://fox.hostlagarto.com:8081/bellavision8hd/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="COCO TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/CnAc7jU.png" group-title="多米尼加共和国·娱乐",COCO TV (1080p) [Not 24/7]
@@ -17,12 +17,12 @@ https://edge.essastream.com/telemax/tracks-v1a1/mono.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8
 #EXTINF:-1 tvg-name="Alegre TV RD (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/O6USO8r.png" group-title="多米尼加共和国·娱乐",Alegre TV RD (720p) [Not 24/7]
 https://streamunoapp.com:3149/live/alegretvlive.m3u8
+#EXTINF:-1 tvg-name="Antena 21 (720p)" tvg-logo="https://i.imgur.com/QE0XWLh.png" group-title="多米尼加共和国·娱乐",Antena 21 (720p)
+https://cdn4.wind.do/streams/antena21/antena21_master.m3u8
 #EXTINF:-1 tvg-name="Bonches Latinos TV (720p)" tvg-logo="https://i.imgur.com/Kp8x0NS.png" group-title="多米尼加共和国·娱乐",Bonches Latinos TV (720p)
 https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8
 #EXTINF:-1 tvg-name="Cibaena TV (720p)" tvg-logo="https://i.imgur.com/iHjdckl.png" group-title="多米尼加共和国·娱乐",Cibaena TV (720p)
 https://streamunoapp.com:3958/live/cibaenatvlive.m3u8
-#EXTINF:-1 tvg-name="Claro Vision TV (720p)" tvg-logo="https://i.imgur.com/MpTgJMJ.png" group-title="多米尼加共和国·娱乐",Claro Vision TV (720p)
-https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8
 #EXTINF:-1 tvg-name="Gi Television (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/br9TNG8.png" group-title="多米尼加共和国·娱乐",Gi Television (720p) [Not 24/7]
 https://canal.gitelevisionserver.com/live/DIEEFIh506fL8huspvl0f0c2PZF3/index.m3u8
 #EXTINF:-1 tvg-name="Nitida TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/z9JkxcM.png" group-title="多米尼加共和国·娱乐",Nitida TV (720p) [Not 24/7]
@@ -33,8 +33,6 @@ https://streamtvs.tvcanalsur.com.do/hls/stream.m3u8
 https://soportedvb.click:3891/live/visionndvlive.m3u8
 #EXTINF:-1 tvg-name="Yunavision (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/YjceEv5.png" group-title="多米尼加共和国·娱乐",Yunavision (720p) [Not 24/7]
 https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8
-#EXTINF:-1 tvg-name="Antena 21 (480p)" tvg-logo="https://i.imgur.com/QE0XWLh.png" group-title="多米尼加共和国·娱乐",Antena 21 (480p)
-https://alba-do-antena7-c21.stream.mediatiquestream.com/index.m3u8
 #EXTINF:-1 tvg-name="GalaxiATeVe (360p)" tvg-logo="https://grupomediosdelnorte.com/iptv/galaxia.png" group-title="多米尼加共和国·娱乐",GalaxiATeVe (360p)
 https://streaming.grupomediosdelnorte.com:19360/galaxiateve/galaxiateve.m3u8
 #EXTINF:-1 tvg-name="R&E TV (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/HpKQYp3.png" group-title="多米尼加共和国·娱乐",R&E TV (480p) [Not 24/7]

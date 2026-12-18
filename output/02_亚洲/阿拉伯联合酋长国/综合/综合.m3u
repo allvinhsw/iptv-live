@@ -29,6 +29,8 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
 #EXTINF:-1 tvg-name="OSN Series Prime (1080p)" tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="阿拉伯联合酋长国·综合",OSN Series Prime (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
+#EXTINF:-1 tvg-name="OSN Showcase Classics (1080p)" tvg-logo="https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png" group-title="阿拉伯联合酋长国·综合",OSN Showcase Classics (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
 #EXTINF:-1 tvg-name="OSN Yahala Bil Arabi (1080p)" tvg-logo="https://i.imgur.com/963jtZb.png" group-title="阿拉伯联合酋长国·综合",OSN Yahala Bil Arabi (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 #EXTINF:-1 tvg-name="PMC Royale (1080p)" group-title="阿拉伯联合酋长国·综合",PMC Royale (1080p)

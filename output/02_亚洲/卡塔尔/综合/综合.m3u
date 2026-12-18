@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="beIN 4K (2160p)" tvg-logo="https://i.imgur.com/TTxh9tZ.png" group-title="卡塔尔·综合",beIN 4K (2160p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
 #EXTINF:-1 tvg-name="Al Jazeera Documentary (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="卡塔尔·综合",Al Jazeera Documentary (1080p) [Geo-blocked]
 https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
 #EXTINF:-1 tvg-name="Al Maaref TV (1080p)" tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="卡塔尔·综合",Al Maaref TV (1080p)

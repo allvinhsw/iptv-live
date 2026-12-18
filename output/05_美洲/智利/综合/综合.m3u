@@ -29,7 +29,7 @@ https://5ff3d9babae13.streamlock.net/xedkektnqj/xedkektnqj/playlist.m3u8
 https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
 #EXTINF:-1 tvg-name="Enfoque Digital TV (1080p)" tvg-logo="https://i.imgur.com/GaJzjt5.png" group-title="智利·综合",Enfoque Digital TV (1080p)
 https://5eaccbab48461.streamlock.net:1936/8074/8074/playlist.m3u8
-#EXTINF:-1 tvg-name="FunBox (1080p)" tvg-logo="https://i.imgur.com/9MXM6jD.png" group-title="智利·综合",FunBox (1080p)
+#EXTINF:-1 tvg-name="FunBox (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfA8c7azvObSS8VcFnd-xuHh3mcXezXPqgz5R0BFtxuZhYQ8Kovg5DMsY&s=10" group-title="智利·综合",FunBox (1080p)
 http://186.148.196.100:8000/play/a00d
 #EXTINF:-1 tvg-name="Iquique TV (1080p)" tvg-logo="https://i.imgur.com/ZpXXLox.png" group-title="智利·综合",Iquique TV (1080p)
 https://origin.skarnetchile.com:8081/iquiquetv-hd/index.m3u8
@@ -96,8 +96,6 @@ https://5ff3d9babae13.streamlock.net/ubyecbxnfd/ubyecbxnfd/playlist.m3u8
 #EXTINF:-1 tvg-name="Vision Plus TV (1080i)" tvg-logo="https://i.imgur.com/mpNcG5F.png" group-title="智利·综合",Vision Plus TV (1080i)
 #EXTVLCOPT:http-referrer=https://visionplustv.cl/
 https://5ff3d9babae13.streamlock.net/jwagpqxehu/jwagpqxehu/playlist.m3u8
-#EXTINF:-1 tvg-name="13P (720p)" tvg-logo="https://i.imgur.com/R6D228s.png" group-title="智利·综合",13P (720p)
-https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8
 #EXTINF:-1 tvg-name="13T (720p)" tvg-logo="https://i.imgur.com/csBNi2L.png" group-title="智利·综合",13T (720p)
 https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
 #EXTINF:-1 tvg-name="Alternativa TV (720p)" tvg-logo="https://i.imgur.com/KCrSbgv.png" group-title="智利·综合",Alternativa TV (720p)

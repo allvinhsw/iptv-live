@@ -13,7 +13,7 @@ Cinecanal Pacific (1080p),http://138.121.15.230:9002/CINECANAL/index.m3u8
 Cinemax Classics (1080p),http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 Cinemax Hits (1080p),http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 DUST (1080p),https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
-Ebony TV by Lionsgate (1080p),https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8
+Ebony TV by Lionsgate (1080p) [Geo-blocked],https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
 FMH Movies (1080p),http://45.186.254.75:8000/play/a07j/index.m3u8
 Gravitas Movies (1080p),https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
 HBO 2 Latin America HD (1080p),http://45.171.64.30:6060/play/a00i/index.m3u8
@@ -35,9 +35,12 @@ OuterSphere (1080p),https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
 Paramount Network (United States) (1080p),http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 Pure Flix TV (1080p) [Geo-blocked],https://amg01884-gac-amg01884c1-vizio-us-5495.playouts.now.amagi.tv/playlist.m3u8
 Scares by Shudder (1080p),https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-origin/out/v1/live.m3u8
+Sony Channel Andes (1080p),http://15.204.246.24:8080/SonyHD/index.m3u8
+Sony Channel Andes HD (1080p),https://cdnbarinas.tvzamora.com/sony/index.m3u8
 Sony Movies Latin America (1080p),https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 Star Channel Latin America (1080p),http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 TCM Middle East (1080p),http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+Tribeca Channel (1080p) [Geo-blocked],https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8
 Universal Cinema (1080p),http://45.167.1.138:8000/play/a06m
 Warner Channel (1080p),https://cdnbarinas.tvzamora.com/warner/index.m3u8
 Warner Channel Colombia (1080p),http://38.134.250.110:8000/play/a029/index.m3u8

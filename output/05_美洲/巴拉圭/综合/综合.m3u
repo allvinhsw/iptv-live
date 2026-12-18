@@ -36,7 +36,7 @@ https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8
 http://45.170.130.224:8000/play/a03x/index.m3u8?hls
 #EXTINF:-1 tvg-name="TV Canindeyu (1080p)" tvg-logo="https://i.imgur.com/cateqjx.jpeg" group-title="巴拉圭·综合",TV Canindeyu (1080p)
 https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
-#EXTINF:-1 tvg-name="Telefuturo (Paraguay) (1080p)" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="巴拉圭·综合",Telefuturo (Paraguay) (1080p)
+#EXTINF:-1 tvg-name="Telefuturo (1080p)" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="巴拉圭·综合",Telefuturo (1080p)
 http://158.172.217.18:8000/play/a0ns/index.m3u8
 #EXTINF:-1 tvg-name="UniRadio TV (1080p)" tvg-logo="https://i.imgur.com/Co3YrU0.png" group-title="巴拉圭·综合",UniRadio TV (1080p)
 https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8
