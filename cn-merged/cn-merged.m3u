@@ -5800,11 +5800,8 @@ https://cc.qquu.bid/nas2-wireless/alt-stream/live1155.m3u8?key=XqVGqY6w4-aUy3ROc
 #EXTINF:-1 tvg-name="日本 · NHK BSP" tvg-logo="" group-title="亚洲",日本 · NHK BSP
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1154.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="日本 · NHK General TV" tvg-logo="" group-title="亚洲",日本 · NHK General TV
+http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
-https://nhk4.mov3.co/hls/nhk.m3u8
-#EXTINF:-1 tvg-name="日本 · NHK General TV JOJGDTV" tvg-logo="" group-title="亚洲",日本 · NHK General TV JOJGDTV
-#EXTINF:-1 tvg-name="日本 · NHK General TV JOJG-DTV (1080i)" tvg-logo="" group-title="亚洲",日本 · NHK General TV JOJG-DTV (1080i)
-https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 #EXTINF:-1 tvg-name="日本 · NHK WORLD JAPAN" tvg-logo="https://wsrv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/NHK_World-Japan_TV.svg/500px-NHK_World-Japan_TV.svg.png" group-title="亚洲",日本 · NHK WORLD JAPAN
 http://170.83.16.50/NHK_WORLD/index.m3u8
 https://hami.gxdx.org/hami/1974.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
@@ -5826,7 +5823,6 @@ https://iptv.raind.fun/651632657
 http://8.138.7.223/tv/migu.php?id=shxwzh
 https://my9.ltd/tv/migu/?pid=651632657
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226346/index.m3u8
-https://n24-cdn-live.ntv.co.jp/ch01/index_high.m3u8
 http://api3.52tb.xyz/info?id=371&token=20221127jxwhhemby
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shxwhd
 http://8.138.7.223/tv/shtv.php?id=xwzh
@@ -5842,13 +5838,12 @@ https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8
 https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
 https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8
 https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
-#EXTINF:-1 tvg-name="日本 · 日本购物频道" tvg-logo="" group-title="亚洲", 日本 · 日本购物 Channel
-https://stream3.shopch.jp/HLS/master.m3u8
 #EXTINF:-1 tvg-name="日本 · 日テレNEWS24" tvg-logo="" group-title="亚洲",日本 · 日テレNEWS24
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-name="日本 · Sakuranbo TV" tvg-logo="https://wsrv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg" group-title="亚洲",日本 · Sakuranbo TV
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
 #EXTINF:-1 tvg-name="日本 · Shop Channel" tvg-logo="" group-title="亚洲",日本 · Shop Channel
+http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
 #EXTINF:-1 tvg-name="日本 · TBS NEWS" tvg-logo="" group-title="亚洲",日本 · TBS NEWS
 http://103.255.250.188:5002/cs11.m3u8?channel=zhongying&gid=cs11&token=guoziyun
 #EXTINF:-1 tvg-name="日本 · TBS（限速源）" tvg-logo="" group-title="亚洲",日本 · TBS（限速源）
