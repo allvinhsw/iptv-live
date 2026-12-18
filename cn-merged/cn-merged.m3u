@@ -1,6 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="阿七点歌台" tvg-logo="" group-title="华语MV",阿七点歌台
 https://douyu.445569.xyz/live/3186217
+#EXTINF:-1 tvg-name="斗鱼最强女团Kpop女团点播直播间" tvg-logo="" group-title="韩流MV",斗鱼最强女团Kpop女团点播直播间
+https://douyu.445569.xyz/live/329667
+#EXTINF:-1 tvg-name="非常757女团：好运常伴" tvg-logo="" group-title="韩流MV",非常757女团：好运常伴
+https://douyu.445569.xyz/live/11660486
 #EXTINF:-1 tvg-name="NEW K-POP" tvg-logo="" group-title="韩流MV",NEW K-POP
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus
 #EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="央视频道",CCTV-1 综合
