@@ -1,5 +1,5 @@
-# CN_URL = v82（v81 基座 + 国外分组补源；下载后仍做幂等 MV 注入）
-# 2026-12-17：v81 带 MV 组；2026-12-19：v82 国外死源复核与补源
+# CN_URL = v83（v82 基座 + 日本分组补源归位；下载后仍做幂等 MV 注入）
+# 2026-12-17：v81 带 MV 组；2026-12-19：v82 国外死源复核与补源；v83 日本分组补源
 name: sync-cn-merged
 
 on:
@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/qv9ittCXSr
+  CN_URL: https://aka.doubaocdn.com/s/zr0WNvrWhV
 
 jobs:
   sync:
