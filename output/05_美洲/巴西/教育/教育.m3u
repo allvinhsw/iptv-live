@@ -11,13 +11,11 @@ https://app.tvufop.com.br/hls/tvufop.m3u8
 #EXTINF:-1 tvg-name="TVE RS (1080p)" tvg-logo="https://i.imgur.com/MQ6lJpS.png" group-title="巴西·教育",TVE RS (1080p)
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-name="AgroCanal (720p)" tvg-logo="https://i.imgur.com/5XyopHf.png" group-title="巴西·教育",AgroCanal (720p)
-http://170.83.49.66:8083/AGROCANALHD/index.m3u8
+http://186.219.52.187/agro_canal/index.m3u8
 #EXTINF:-1 tvg-name="Canal Educacao (720p)" tvg-logo="https://i.imgur.com/OOB7nrS.png" group-title="巴西·教育",Canal Educacao (720p)
 http://45.177.114.115/CANAL_EDUCACAO/index.m3u8
 #EXTINF:-1 tvg-name="Canal Futura (720p)" tvg-logo="https://i.imgur.com/LgynEBC.png" group-title="巴西·教育",Canal Futura (720p)
 http://170.83.16.50/FUTURA/index.m3u8
-#EXTINF:-1 tvg-name="Futura (720p)" tvg-logo="https://i.ibb.co/Pz6Nqk7w/logo-futura-vazado.png" group-title="巴西·教育",Futura (720p)
-http://170.83.49.66:8083/FUTURAHD/index.m3u8
 #EXTINF:-1 tvg-name="ISTV (Brazil) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/RUKVrOH.png" group-title="巴西·教育",ISTV (Brazil) (720p) [Not 24/7]
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 #EXTINF:-1 tvg-name="Rede Minas (720p)" tvg-logo="https://i.imgur.com/MtQWAHv.png" group-title="巴西·教育",Rede Minas (720p)

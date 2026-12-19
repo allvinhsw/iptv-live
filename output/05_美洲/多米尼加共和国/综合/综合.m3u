@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="AION TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/DBvm7YS.png" group-title="多米尼加共和国·综合",AION TV (1080p) [Not 24/7]
+https://edge.essastream.com/aiontelevision/playlist.m3u8
 #EXTINF:-1 tvg-name="Aguila TV (1080p) [Not 24/7]" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3770-294x165-FFFFFF.jpg" group-title="多米尼加共和国·综合",Aguila TV (1080p) [Not 24/7]
 https://fox.hostlagarto.com:8081/aguilatv/playlist.m3u8
 #EXTINF:-1 tvg-name="Ahora TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/dyJyuXc.png" group-title="多米尼加共和国·综合",Ahora TV (1080p) [Not 24/7]
@@ -67,6 +69,8 @@ https://edge.essastream.com/informetv/tracks-v1a1/mono.m3u8
 https://streamunoapp.com:3616/live/juniorrodrigueztvlive.m3u8
 #EXTINF:-1 tvg-name="Laguna TV (1080p) [Not 24/7]" tvg-logo="https://dominicanchannels.com/wp-content/uploads/lagunatv.jpg" group-title="多米尼加共和国·综合",Laguna TV (1080p) [Not 24/7]
 https://cnn.hostlagarto.com/lagutv/playlist.m3u8
+#EXTINF:-1 tvg-name="Luna TV Canal 53 (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/EvX5aqI.png" group-title="多米尼加共和国·综合",Luna TV Canal 53 (1080p) [Not 24/7]
+https://stream.lunatv.do/hls/prueba.m3u8
 #EXTINF:-1 tvg-name="Manaclar Television (1080p) [Not 24/7]" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3445-294x165-FFFFFF.jpg" group-title="多米尼加共和国·综合",Manaclar Television (1080p) [Not 24/7]
 https://5790d294af2dc.streamlock.net/manaclar/manaclar/playlist.m3u8
 #EXTINF:-1 tvg-name="Mega Cine TV (1080p)" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg" group-title="多米尼加共和国·综合",Mega Cine TV (1080p)
@@ -144,6 +148,8 @@ https://live2.telemicro.com.do/abr/live/ref-a-live-telemicrocast-1080p/playlist_
 https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8
 #EXTINF:-1 tvg-name="Alcarrizos TV (720p) [Not 24/7]" tvg-logo="https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg" group-title="多米尼加共和国·综合",Alcarrizos TV (720p) [Not 24/7]
 https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8
+#EXTINF:-1 tvg-name="Bani Vision (720p) [Not 24/7]" tvg-logo="https://www.banivision.com/wp-content/uploads/2023/04/Bani-Vision-Favicon.png" group-title="多米尼加共和国·综合",Bani Vision (720p) [Not 24/7]
+https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8
 #EXTINF:-1 tvg-name="Boca Chica TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/npiRBPC.png" group-title="多米尼加共和国·综合",Boca Chica TV (720p) [Not 24/7]
 https://fox.hostlagarto.com:8081/bocachicatv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Bonao TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/en1vCZB.png" group-title="多米尼加共和国·综合",Bonao TV (720p) [Not 24/7]
@@ -222,6 +228,8 @@ https://cnn.hostlagarto.com/ondatv/index.m3u8
 https://edge.essastream.com/portaldigital/index.m3u8
 #EXTINF:-1 tvg-name="Punta Cana TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/KF7fLTx.png" group-title="多米尼加共和国·综合",Punta Cana TV (720p) [Not 24/7]
 https://fox.hostlagarto.com:8081/puntacanatv/index.m3u8
+#EXTINF:-1 tvg-name="R Television (720p) [Not 24/7]" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg" group-title="多米尼加共和国·综合",R Television (720p) [Not 24/7]
+https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8
 #EXTINF:-1 tvg-name="Ready TV Canal 6 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/ZONPQhR.png" group-title="多米尼加共和国·综合",Ready TV Canal 6 (720p) [Not 24/7]
 https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8
 #EXTINF:-1 tvg-name="Retro vision TV (720p) [Not 24/7]" tvg-logo="https://retrovisionmia.com/assets/retrovision-logo-BHToA3lv.png" group-title="多米尼加共和国·综合",Retro vision TV (720p) [Not 24/7]
@@ -278,6 +286,8 @@ https://fox.hostlagarto.com:8081/teleturtv/tracks-v1a1/mono.m3u8
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 #EXTINF:-1 tvg-name="Tom And Jerry (720p) [Not 24/7]" tvg-logo="https://gia.tv/streams/pptv/208314.jpg?1750373428" group-title="多米尼加共和国·综合",Tom And Jerry (720p) [Not 24/7]
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
+#EXTINF:-1 tvg-name="Turismo RDTV (720p) [Not 24/7]" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3800-294x165-FFFFFF.jpg" group-title="多米尼加共和国·综合",Turismo RDTV (720p) [Not 24/7]
+https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8
 #EXTINF:-1 tvg-name="UVA TV (720p) [Not 24/7]" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3918-294x165-FFFFFF.jpg" group-title="多米尼加共和国·综合",UVA TV (720p) [Not 24/7]
 https://www.uvatvhd.com/hls.php?file=live.m3u8
 #EXTINF:-1 tvg-name="Vallevision (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/lNpgFAU.png" group-title="多米尼加共和国·综合",Vallevision (720p) [Not 24/7]
@@ -356,7 +366,11 @@ https://live.dionelysterrero.com/senalestv/stream.m3u8
 https://teleola.ddns.net/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Telecontacto" tvg-logo="https://i.imgur.com/TMvV9dF.png" group-title="多米尼加共和国·综合",Telecontacto
 https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8
+#EXTINF:-1 tvg-name="Telefuturo (Dominican Republic) (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/QpnctoU.png" group-title="多米尼加共和国·综合",Telefuturo (Dominican Republic) (480p) [Not 24/7]
+https://canalesdominicanos.live/s.php?c=023&f=stream.m3u8
 #EXTINF:-1 tvg-name="Telemetro TV [Not 24/7]" tvg-logo="https://imgur.com/Ck2NL0t.png" group-title="多米尼加共和国·综合",Telemetro TV [Not 24/7]
 https://streamunoapp.com:3366/live/telemetrolive.m3u8
+#EXTINF:-1 tvg-name="Teleuniverso (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/gQev8ST.png" group-title="多米尼加共和国·综合",Teleuniverso (480p) [Not 24/7]
+https://canalesdominicanos.live/s.php?c=029&f=stream.m3u8
 #EXTINF:-1 tvg-name="Tour Spot TV (1280p) [Not 24/7]" tvg-logo="https://imgur.com/khj869k.png" group-title="多米尼加共和国·综合",Tour Spot TV (1280p) [Not 24/7]
 https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8

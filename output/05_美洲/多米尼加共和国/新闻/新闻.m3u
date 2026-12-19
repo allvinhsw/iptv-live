@@ -3,6 +3,8 @@
 https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8
 #EXTINF:-1 tvg-name="RDN (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/x02CGSW.png" group-title="多米尼加共和国·新闻",RDN (1080p) [Not 24/7]
 https://edge.essastream.com/rdntv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="RNN DOS (1080p)" tvg-logo="https://i.imgur.com/12Z9qPw.png" group-title="多米尼加共和国·新闻",RNN DOS (1080p)
+https://live.obitv.com.do/canal67.m3u8
 #EXTINF:-1 tvg-name="Telenews TV (1080p)" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3878-294x165-FFFFFF.jpg" group-title="多米尼加共和国·新闻",Telenews TV (1080p)
 https://stream1.28tv.online/TeleNewsCanal40/index.m3u8
 #EXTINF:-1 tvg-name="Television del Este (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/mmjbcGr.png" group-title="多米尼加共和国·新闻",Television del Este (1080p) [Not 24/7]

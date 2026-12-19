@@ -5,6 +5,8 @@ https://live.obslivestream.com/makaomux/index.m3u8
 http://cm.hostlagarto.com:8081/hits360tv/hits360HD.myStream/playlist.m3u8
 #EXTINF:-1 tvg-name="Maimon TV Canal 3 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/twldaaC.png" group-title="多米尼加共和国·音乐",Maimon TV Canal 3 (720p) [Not 24/7]
 https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8
+#EXTINF:-1 tvg-name="Montones TV (720p)" tvg-logo="https://montonestv.com/wp-content/uploads/2025/11/montones-logo.png" group-title="多米尼加共和国·音乐",Montones TV (720p)
+https://183.giatvcdn.com/ssh101/ssh101/montonestvrd/chunks.m3u8
 #EXTINF:-1 tvg-name="Siembra TV (Dominican Republic) (720p)" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3226-294x165-FFFFFF.jpg" group-title="多米尼加共和国·音乐",Siembra TV (Dominican Republic) (720p)
 https://streamunoapp.com:3809/live/siembratvlive.m3u8
 #EXTINF:-1 tvg-name="TV Exitos (720p)" tvg-logo="https://i.imgur.com/ahz7X7u.png" group-title="多米尼加共和国·音乐",TV Exitos (720p)

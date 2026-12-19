@@ -184,18 +184,30 @@ https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u
 https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
 #EXTINF:-1 tvg-name="Nandighosha TV (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Nandighosha.png" group-title="印度·综合",Nandighosha TV (576p)
 https://d1msejlow1t3l4.cloudfront.net/fta/Nandighoshatv/playlist.m3u8
+#EXTINF:-1 tvg-name="News18 Bangla" tvg-logo="https://dtil.tmsimg.com/assets/s143607_ld_h15_aa.png" group-title="印度·综合",News18 Bangla
+https://nw18live.cdn.jio.com/bpk-tv/News18_Bangla_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-name="News18 Bihar Jharkhand" tvg-logo="https://dtil.tmsimg.com/assets/s143608_ld_h9_aa.png" group-title="印度·综合",News18 Bihar Jharkhand
+https://nw18live.cdn.jio.com/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-name="News18 Gujarati" tvg-logo="https://dtil.tmsimg.com/assets/s143609_ld_h15_aa.png" group-title="印度·综合",News18 Gujarati
+https://nw18live.cdn.jio.com/bpk-tv/News18_Gujarati_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-name="News18 India Ⓨ" tvg-logo="https://i.imgur.com/BR4BUAw.png" group-title="印度·综合",News18 India Ⓨ
 https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-name="News18 Kannada" tvg-logo="https://i.imgur.com/CQUGLoK.png" group-title="印度·综合",News18 Kannada
 https://nw18live.cdn.jio.com/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-name="News18 Kerala" tvg-logo="https://dtil.tmsimg.com/assets/s143613_ld_h15_aa.png" group-title="印度·综合",News18 Kerala
+https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-name="News18 Lokmat" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/82/News18Lokmatlogos.jpg" group-title="印度·综合",News18 Lokmat
 https://nw18live.cdn.jio.com/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-name="News18 Marathi Ⓨ" tvg-logo="https://i.imgur.com/orxCvCa.png" group-title="印度·综合",News18 Marathi Ⓨ
 https://www.youtube.com/@News18Marathi/live
+#EXTINF:-1 tvg-name="News18 Odia" tvg-logo="https://dtil.tmsimg.com/assets/s143616_ld_h15_aa.png" group-title="印度·综合",News18 Odia
+https://nw18live.cdn.jio.com/bpk-tv/News18_Odia_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-name="News18 Rajasthan" tvg-logo="https://dtil.tmsimg.com/assets/s143618_ld_h9_aa.png" group-title="印度·综合",News18 Rajasthan
+https://nw18live.cdn.jio.com/bpk-tv/News18_Rajasthan_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-name="News18 Telugu Ⓨ" tvg-logo="https://i.imgur.com/NsieorM.jpeg" group-title="印度·综合",News18 Telugu Ⓨ
 https://www.youtube.com/@News18Telugu/live
-#EXTINF:-1 tvg-name="News18 UP Uttarakhand Ⓨ" tvg-logo="https://i.imgur.com/nKwoe8n.png" group-title="印度·综合",News18 UP Uttarakhand Ⓨ
-https://www.youtube.com/@News18UPUttarakhand/live
+#EXTINF:-1 tvg-name="News18 UP Uttarakhand" tvg-logo="https://i.imgur.com/nKwoe8n.png" group-title="印度·综合",News18 UP Uttarakhand
+https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-name="News24 Ⓨ" tvg-logo="https://i.imgur.com/N5BbEek.jpeg" group-title="印度·综合",News24 Ⓨ
 https://www.youtube.com/@News24thinkfirst/live
 #EXTINF:-1 tvg-name="Puthuyugam TV (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143693_ld_h15_aa.png?lock=720x540" group-title="印度·综合",Puthuyugam TV (576p)

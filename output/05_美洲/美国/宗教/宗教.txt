@@ -20,7 +20,6 @@ CBN News (1080p),https://fastly.live.brightcove.com/6380396819112/us-east-1/7345
 CSat TV (1080p) [Not 24/7],http://media.smc-host.com:1935/csat.tv/smil:csat.smil/playlist.m3u8
 Catholic TV (1080p),https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8
 Daystar TV (1080p),https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
-Daystar TV Espanol (1080p),http://167.249.23.102:8000/play/a0ev/index.m3u8
 Dr. Gene Scott (1080p),https://wescottcc.piksel.tech/hls/live/2041478/adp/playlist.m3u8
 EWTN (United States) Latin America (1080p),http://38.250.174.39:8199/play/a02y/index.m3u8
 Elbeshara GTV (1080p) [Not 24/7],http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8
@@ -75,6 +74,7 @@ Canal de la Fe (720p),https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dac
 Catholic Faith Network (720p),https://uni8rtmp.tulix.tv/cfntv/cfntv/playlist.m3u8
 Cornerstone TV (720p),https://2-fss-1.themediacdn.com/pl_122/206280-3059514-1/playlist.m3u8
 Dare To Dream Network (720p),https://3abn.bozztv.com/3abn2/d2d_live/smil:d2d_live.smil/playlist.m3u8
+Daystar TV Espanol (720p),https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8
 Daystar TV WSLF-LD (720p),https://content.uplynk.com/channel/1992858a34c3423dbdad491d07ae6f75.m3u8
 ESNE TV (720p),http://168.196.127.137:6001/play/a071/index.m3u8
 EWTN (United States) (720p) [Geo-blocked],https://cdn3.wowza.com/1/QjRzVXJtVml5SUVx/WGJRSWxz/hls/live/playlist.m3u8

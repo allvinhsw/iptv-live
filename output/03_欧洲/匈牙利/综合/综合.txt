@@ -43,14 +43,17 @@ AMC Ⓖ,http://141.94.193.53:80/AMC_HD/index.m3u8
 ATV,http://141.94.193.53:80/ATV_HD/index.m3u8
 ATV (Hungary) (160p),https://streamservers.atv.hu/atvlive/atvstream_1_aac/playlist.m3u8
 ATV Spirit (360p),https://streamservers.atv.hu/atvliveedge/_definst_/atvstream_2_aac/playlist.m3u8
+AlföldTV,https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8
 Animal Planet (Hungary),http://88.212.7.14/live/animal_hun/index.m3u8
 Apostol TV,https://live.apostoltv.hu/live/playlist.m3u8
 Apostol TV (576p),https://live.apostoltv.hu/live/playlist.m3u8
 BTV (Hungary) (360p),https://cloudfront44.lexanetwork.com:1344/freerelay/babolnatv.sdp/playlist.m3u8
+Bajai TV,https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
 Balaton TV,https://stream.iptvservice.eu/hls/balatontv.m3u8
 Balaton TV (432p),https://stream.iptvservice.eu/hls/balatontv.m3u8
 Bartók Rádió,https://budapest-cache-1.antik.sk/live/bartok_radio/index.m3u8
 Berente TV,https://stream.streaming4u.hu/BerenteTV/index.m3u8
+Budakalász Ⓨ,https://www.youtube.com/tvbudakalasz/live
 Budapest Europa Televizio (576p),https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
 Budapest Európa TV,https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
 City TV (Hungary),https://citytv.hu/playlist.m3u8
@@ -59,10 +62,9 @@ Cool,http://141.94.193.53:80/Cool_HD/index.m3u8
 DTV Ⓖ,https://cloudfront44.lexanetwork.com:1344/relay44_1/livestream002.sdp/playlist.m3u8
 Dance TV,https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
 Dankó Rádió,https://icast.connectmedia.hu/4747/mr7.aac
-DikhTv Ⓨ,http://88.212.7.14/live/dikh/playlist.m3u8
+DikhTv Ⓨ,https://www.youtube.com/c/DikhTvGipsyTv/live
 Duna TV Ⓖ,http://141.94.193.53:80/Duna_HD/index.m3u8
 Duna World / M4+ Sport,http://141.94.193.53:80/Duna_World_M4_Sport+_HD/index.m3u8
-ES TV (Esztergom),https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE040.sdp/playlist.m3u8
 ESTV (420p),https://cloudfront44.lexanetwork.com:1344/relay01/HDE032.sdp/playlist.m3u8
 EWTN TV,https://hls.iptvservice.eu/hls/ewtn-hd.m3u8
 EWTN/Bonum TV,https://dash2.antik.sk/live/ewtn_bonum/index.m3u8
@@ -78,7 +80,7 @@ Galaxy4,https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m
 Galaxy4 Ⓖ,http://141.94.193.53:80/Galaxy4_HD/index.m3u8
 Gyongyosi TV (576p),https://cloudfront41.lexanetwork.com:1344/relay02/livestream005.sdp/playlist.m3u8
 Gyöngyös TV,https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE043.sdp/playlist.m3u8
-Halom TV,rtmp://212.92.13.108/live/livestream1
+Halom TV,http://212.92.13.108:8080/live/livestream1.m3u8
 Halom TV (576i),rtmp://212.92.13.108/live/livestream1
 Hegyvidek TV,https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8
 Hegyvidék TV (Buda TV),http://budatv.streaming.aiproduction.hu/playlist.m3u
@@ -90,7 +92,6 @@ Hír TV,https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u
 Izaura TV Ⓖ,http://141.94.193.53:80/Izaura_TV_HD/index.m3u8
 Jaszsagi Tersegi TV (440p),https://cloudfront44.lexanetwork.com:1344/relay01/broadcast007.sdp/playlist.m3u8
 Juventus Rádió,https://budapest-cache-1.antik.sk/live/juventus/index.m3u8
-Jászsági Térségi TV,https://cloudfront44.lexanetwork.com:1344/relay01/broadcast007.sdp/playlist.m3u8
 Kanizsa TV,https://cloudfront44.lexanetwork.com:1344/freerelay/kanizsavtv.sdp/playlist.m3u8
 Kanizsa TV (400p),https://cloudfront44.lexanetwork.com:1344/freerelay/kanizsavtv.sdp/playlist.m3u8
 Kapos TV,https://cloudfront44.lexanetwork.com:1344/relay01/broadcast004.sdp/playlist.m3u8
@@ -102,6 +103,7 @@ Komáromi Televízió,https://cloudfront44.lexanetwork.com:1344/relay01/HDE017.s
 Kossuth Rádió,https://budapest-cache-1.antik.sk/live/kossuth_radio/index.m3u8
 Liceum TV (576p),http://193.225.32.62:8890/live.m3u8
 Líceum TV,http://193.225.32.62:8890/live.m3u8
+Lóverseny közvetítés,https://cloudfront41.lexanetwork.com:1344/xrelay/loverseny2.sdp/playlist.m3u8
 M1 Ⓖ,http://141.94.193.53:80/M1_HD/index.m3u8
 M2 / Petőfi TV Ⓖ,http://141.94.193.53:80/M2_HD/index.m3u8
 M4 Sport Ⓖ,http://141.94.193.53:80/M4_Sport_HD/index.m3u8

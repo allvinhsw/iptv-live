@@ -78,7 +78,7 @@ http://45.177.114.115/TV_BRASIL_2/index.m3u8
 #EXTINF:-1 tvg-name="Canal Libras (720p)" tvg-logo="https://i.imgur.com/LnWWKzP.png" group-title="巴西·综合",Canal Libras (720p)
 https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8
 #EXTINF:-1 tvg-name="Canal Rural (720p)" tvg-logo="https://i.imgur.com/w9R9IIX.png" group-title="巴西·综合",Canal Rural (720p)
-http://170.83.49.66:8083/CANALRURALHD/index.m3u8
+http://186.219.52.187/canal_rural/index.m3u8
 #EXTINF:-1 tvg-name="Canal do Boi (720p)" tvg-logo="https://i.imgur.com/pVM5MhS.png" group-title="巴西·综合",Canal do Boi (720p)
 http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 #EXTINF:-1 tvg-name="Catve2 (720p)" tvg-logo="https://i.imgur.com/qiVfsfB.png" group-title="巴西·综合",Catve2 (720p)
@@ -114,8 +114,6 @@ https://live.kpoptv.top/cdn/index.m3u8
 https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
 #EXTINF:-1 tvg-name="MKK Web TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/A8Yhtid.png" group-title="巴西·综合",MKK Web TV (720p) [Not 24/7]
 https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8
-#EXTINF:-1 tvg-name="Music Box Brazil (720p)" tvg-logo="https://i.imgur.com/CDPCF2X.png" group-title="巴西·综合",Music Box Brazil (720p)
-http://170.83.49.66:8083/MUSICBOXBRASILHD/index.m3u8
 #EXTINF:-1 tvg-name="Play TV (Brazil) (720p)" tvg-logo="https://i.imgur.com/Ikrj3lk.png" group-title="巴西·综合",Play TV (Brazil) (720p)
 http://45.177.114.115/PLAY_TV/index.m3u8
 #EXTINF:-1 tvg-name="RBATV (720p)" tvg-logo="https://i.imgur.com/ZWFxlU1.png" group-title="巴西·综合",RBATV (720p)
@@ -125,7 +123,7 @@ http://170.84.165.204/Record_HD/index.m3u8
 #EXTINF:-1 tvg-name="RecordTV Sao Paulo (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png" group-title="巴西·综合",RecordTV Sao Paulo (720p)
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 #EXTINF:-1 tvg-name="Rede CNT Rio de Janeiro (720p)" tvg-logo="https://i.imgur.com/jcasAmw.png" group-title="巴西·综合",Rede CNT Rio de Janeiro (720p)
-http://170.83.49.66:8083/REDECNTHD/index.m3u8
+http://170.84.165.204/CNT_HD/index.m3u8
 #EXTINF:-1 tvg-name="Rede Familia (720p)" tvg-logo="https://i.imgur.com/7KVFCrQ.png" group-title="巴西·综合",Rede Familia (720p)
 http://186.219.52.187/rede_familia/index.m3u8
 #EXTINF:-1 tvg-name="Rede Meio Norte (720p)" tvg-logo="https://i.imgur.com/KVdTi0M.png" group-title="巴西·综合",Rede Meio Norte (720p)
@@ -228,8 +226,6 @@ https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
 #EXTINF:-1 tvg-name="Terra Viva (720p)" tvg-logo="https://i.imgur.com/wnYsE3O.png" group-title="巴西·综合",Terra Viva (720p)
 http://45.177.114.115/TERRAVIVA/index.m3u8
-#EXTINF:-1 tvg-name="Travel Box Brazil (720p)" tvg-logo="https://i.imgur.com/3tBJERH.png" group-title="巴西·综合",Travel Box Brazil (720p)
-http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8
 #EXTINF:-1 tvg-name="WooHoo (720p)" tvg-logo="https://i.imgur.com/me622pa.png" group-title="巴西·综合",WooHoo (720p)
 http://170.83.16.50/WOOHOO/index.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="General",TV Guarapari (720p)" tvg-logo="https://i.imgur.com/eDNzwK0.png" group-title="巴西·综合",like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="General",TV Guarapari (720p)

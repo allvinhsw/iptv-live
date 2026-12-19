@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="ATV+ (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/ATV%2B_logo_2020.png" group-title="秘鲁·新闻",ATV+ (1080p)
-http://45.171.108.253:8888/ATV/index.m3u8
+http://190.93.224.42/ATV-PLUS/index.m3u8
 #EXTINF:-1 tvg-name="Canal N (1080p)" tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="秘鲁·新闻",Canal N (1080p)
 http://38.250.174.39:8199/play/a03o/index.m3u8
 #EXTINF:-1 tvg-name="Exitosa TV (1080p)" tvg-logo="https://i.imgur.com/pu0BSB7.png" group-title="秘鲁·新闻",Exitosa TV (1080p)

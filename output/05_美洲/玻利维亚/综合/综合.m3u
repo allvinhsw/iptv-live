@@ -31,14 +31,10 @@ http://190.181.61.93:8000/play/1520/index.m3u8
 http://186.33.57.100:8000/play/a2il/index.m3u8
 #EXTINF:-1 tvg-name="F10 HD (720p)" tvg-logo="https://i.imgur.com/OEsT0KN.png" group-title="玻利维亚·综合",F10 HD (720p)
 http://15.204.246.24:8080/F10HD/index.m3u8
-#EXTINF:-1 tvg-name="Gigavision (1080p)" tvg-logo="https://i.imgur.com/fE3BkcT.png" group-title="玻利维亚·综合",Gigavision (1080p)
-http://158.172.155.130:8000/play/a0e7/index.m3u8
 #EXTINF:-1 tvg-name="Gigavision La Paz (1080p)" tvg-logo="https://i.imgur.com/fE3BkcT.png" group-title="玻利维亚·综合",Gigavision La Paz (1080p)
 http://190.181.61.93:8000/play/a00i/index.m3u8
 #EXTINF:-1 tvg-name="GoGoPlayTV (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg" group-title="玻利维亚·综合",GoGoPlayTV (1080p)
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
-#EXTINF:-1 tvg-name="PAT (1080p)" tvg-logo="https://i.imgur.com/4A7R2Jt.png" group-title="玻利维亚·综合",PAT (1080p)
-http://158.172.155.130:8000/play/a0e6/index.m3u8
 #EXTINF:-1 tvg-name="PI MEDIA TV (1080p)" tvg-logo="https://pimediatv.weebly.com/uploads/1/2/8/7/12877343/published/pigran.png" group-title="玻利维亚·综合",PI MEDIA TV (1080p)
 https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8
 #EXTINF:-1 tvg-name="Poder de Dios TV (1080p)" tvg-logo="https://i.imgur.com/jUfRz3L.png" group-title="玻利维亚·综合",Poder de Dios TV (1080p)
@@ -175,6 +171,8 @@ https://tv3.bitstreaming.net:3680/live/zuracatvlive.m3u8
 http://190.181.61.93:8000/play/a00k/index.m3u8
 #EXTINF:-1 tvg-name="Delta TV" tvg-logo="https://i.imgur.com/FcciYMD.png" group-title="玻利维亚·综合",Delta TV
 https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="PAT (576p)" tvg-logo="https://i.imgur.com/4A7R2Jt.png" group-title="玻利维亚·综合",PAT (576p)
+http://186.33.57.100:8000/play/a1vm/index.m3u8
 #EXTINF:-1 tvg-name="Palenque TV (576p)" tvg-logo="https://i.imgur.com/wAIBvaO.png" group-title="玻利维亚·综合",Palenque TV (576p)
 http://15.204.246.24:8080/PalenqueTVSD/index.m3u8
 #EXTINF:-1 tvg-name="Red CCTV (480p)" tvg-logo="https://i.imgur.com/YC5FRmq.png" group-title="玻利维亚·综合",Red CCTV (480p)

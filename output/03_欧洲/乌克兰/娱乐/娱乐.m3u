@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Svarozhychy (1080p)" tvg-logo="https://i.imgur.com/VnAgQA4.png" group-title="乌克兰·娱乐",Svarozhychy (1080p)
 http://svarozhichi.cdn-03.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
-#EXTINF:-1 tvg-name="K2 (720p)" tvg-logo="https://i.imgur.com/NMhydr5.png" group-title="乌克兰·娱乐",K2 (720p)
+#EXTINF:-1 tvg-name="K2 (Ukraine) (720p)" tvg-logo="https://i.imgur.com/NMhydr5.png" group-title="乌克兰·娱乐",K2 (Ukraine) (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8
 #EXTINF:-1 tvg-name="Sonce" tvg-logo="https://i.imgur.com/MrkQLTp.png" group-title="乌克兰·娱乐",Sonce
 #EXTVLCOPT:http-user-agent=curl/8.16.0

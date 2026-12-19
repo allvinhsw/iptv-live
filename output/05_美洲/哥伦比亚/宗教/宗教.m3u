@@ -9,8 +9,9 @@ https://canal.mediaserver.com.co/live/oracionconson.m3u8
 https://stream.canaltelesantiago.com:8000/play/TELESANTIAGO/index.m3u8
 #EXTINF:-1 tvg-name="Frecuencia F TV (1080p)" tvg-logo="https://i.imgur.com/Cw5k96N.png" group-title="哥伦比亚·宗教",Frecuencia F TV (1080p)
 https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8
-#EXTINF:-1 tvg-name="Tele Vid (1080p)" tvg-logo="https://i.imgur.com/OZ4kiXP.png" group-title="哥伦比亚·宗教",Tele Vid (1080p)
-http://200.122.223.13:55000/play/a01n/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="Religious",Tele Vid (1080p)" tvg-logo="https://i.imgur.com/OZ4kiXP.png" group-title="哥伦比亚·宗教",like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="Religious",Tele Vid (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
+https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Bendicion Channel (720p)" tvg-logo="https://i.imgur.com/yKzV7m7.png" group-title="哥伦比亚·宗教",Bendicion Channel (720p)
 https://s.emisoras.tv:8081/bendicionchannel/index.m3u8
 #EXTINF:-1 tvg-name="Bethel Colombia (720p)" tvg-logo="https://i.imgur.com/BYdMsLL.png" group-title="哥伦比亚·宗教",Bethel Colombia (720p)

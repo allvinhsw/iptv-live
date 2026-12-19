@@ -11,6 +11,7 @@ Deluxe Lounge HD – Pluto TV,https://service-stitcher.clusters.pluto.tv/v1/stit
 Discovery Turbo (Italy) (1080p),https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 Fano TV (1080p),https://5cbd3bc28341f.streamlock.net:444/fanotv_live/_definst_/43DA-3923-9C72-4E9F/playlist.m3u8
 Food Network (Italy) (1080p),https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
+Italia 1 (1080p),http://edge01.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8
 Italia 1 HD (720p),https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
 Italian Fishing TV (1080p),https://fms.premio.link/fishingtv/playlist.m3u8
 LA7 HD (1080p),https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
@@ -18,6 +19,7 @@ La Nuova TV (1080p),https://play.video.serverroom.net/lanuovatvbas/livestream/pl
 MediterraniaTV (1080p),https://59bb40cf810aa.streamlock.net:4443/streamingvincente/streamingvincente/playlist.m3u8
 Nove (1080p),https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 Primocanale (1080p) [Not 24/7],https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
+R101 TV (1080p),http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8
 RTM TV (1080p),https://5f22d76e220e1.streamlock.net/rtm/rtm/playlist.m3u8
 Radio Norba TV (1080p),https://stream12.xdevel.com/video0s975885-2349/stream/playlist_dvr.m3u8
 Radio Studio Delta TV (1080p) [Not 24/7],https://5ce9406b73c33.streamlock.net/RSD/ngrp:livestream_all/playlist.m3u8
@@ -26,8 +28,10 @@ Rai 1 HD (1080p),https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.l
 Rai 2 HD (720p),http://team-tv.co:81/rai2/index.m3u8
 Rai 3 (1080p),http://team-tv.co:81/rai3/index.m3u8
 Rai 4 HD (720p),http://team-tv.co:81/rai4/index.m3u8
+Rai 5 (1080p),http://edge01.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8
 Rai Gulp (1080p),http://5.180.164.197:8080/RAIGULP/index.m3u8
 Rai Italia North Americas (1080p),http://138.59.177.78:9999/play/a0gf/index.m3u8
+Rai Premium (1080p),http://edge01.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8
 Rai Storia (1080p),http://team-tv.co:81/raistoria/index.m3u8
 Real Time (1080p),https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
 Real Time HD (720p),http://102.129.186.182:81/realtime/index.m3u8
@@ -37,6 +41,10 @@ Rete 8 (1080p),https://64b16f23efbee.streamlock.net/rete8/rete8/playlist.m3u8
 Rete TV Italia (1080p),https://57068da1deb21.streamlock.net/retetvitalia/retetvitalia/playlist.m3u8
 Romantica TV (1080p),https://stream10.xdevel.com/video0s977363-1901/stream/playlist_dvr.m3u8
 Senato TV (1080p),https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
+Sky Arte (1080p),http://edge01.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
+Sky Crime (1080p),http://edge01.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
+Sky Investigation (1080p) [Not 24/7],http://edge01.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8
+Sky Serie (1080p) [Not 24/7],http://edge01.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
 TLT Molise (1080p),https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
 TV Prato (1080p),https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8
 Tele Liberta' HD,https://streaming.liberta.it/hls/liberta.m3u8
@@ -298,7 +306,6 @@ Il banco dei pugni – Pluto TV,https://service-stitcher.clusters.pluto.tv/v1/st
 Inazuma Eleven – Pluto TV,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/612375086abc84000738fc03/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 Iris Ⓖ,https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
 Italia2TV (480p) [Geo-blocked],http://wms.shared.streamshow.it/italia2/mp4:italia2/playlist.m3u8
-Italia 1 [Geo-blocked],https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i1)/index.m3u8
 Italia 1 Ⓖ,https://live02-seg.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/index.m3u8
 Italia 2 Tv,https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
 Italia 2 Ⓖ,https://live02-seg.msf.cdn.mediaset.net/live/ch-i2/i2-clr.isml/index.m3u8
@@ -468,7 +475,6 @@ Rai 3 Trentino-Alto Adige Trento (408p),https://tgrtrento-live.akamaized.net/hls
 Rai 3 Ⓖ,https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709&output=7&forceUserAgent=rainet/4.0.5
 Rai 4 (576p),https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=746966
 Rai 4 Ⓖ,https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746966&output=7&forceUserAgent=rainet/4.0.5
-Rai 5 (576p),http://team-tv.co:81/rai5/index.m3u8
 Rai 5 Ⓖ,https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=395276&output=7&forceUserAgent=rainet/4.0.5
 Rai Gulp Ⓖ,https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953&output=7&forceUserAgent=rainet/4.0.5
 Rai Italia Asia e Australia,https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
@@ -777,7 +783,6 @@ Zerouno Tv News,https://5f22d76e220e1.streamlock.net/01news/01news/playlist.m3u8
 duckTV,https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
 il61,https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",Radio Monte Carlo TV,http://95.141.36.9:8080/stream/180/index.m3u8
-like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",Rai Premium,http://95.141.36.9:8080/stream/170/index.m3u8
 teleMonteneve (480p) [Not 24/7],http://wms.shared.streamshow.it:1935/telemonteneve/telemonteneve/live.m3u8
 è Tv Marche,https://live.ipstream.it/etvmarche/etvmarche.stream/playlist.m3u8
 è Tv Rete7,https://live.ipstream.it/etv/etv.stream/playlist.m3u8
