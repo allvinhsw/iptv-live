@@ -5,6 +5,8 @@ https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
 https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-name="Cine+ Classic (1080p)" tvg-logo="https://i.imgur.com/y2zeLS3.jpeg" group-title="法国·影视",Cine+ Classic (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
+#EXTINF:-1 tvg-name="Cine+ Emotion (1080p)" tvg-logo="https://i.imgur.com/upYjPvc.jpeg" group-title="法国·影视",Cine+ Emotion (1080p)
+http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
 #EXTINF:-1 tvg-name="Emotion L (1080p)" tvg-logo="https://i.imgur.com/MP34aaj.png" group-title="法国·影视",Emotion L (1080p)
 https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-name="ScreamIN (1080p)" tvg-logo="https://i.imgur.com/tGmKbil.png" group-title="法国·影视",ScreamIN (1080p)
@@ -17,6 +19,12 @@ https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/
 https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-name="TF1 Series Films (1080p)" tvg-logo="https://i.imgur.com/4CJIDKQ.png" group-title="法国·影视",TF1 Series Films (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="AnimationVideoPhoto WebTV (720p)" tvg-logo="https://direct.animationvideophoto.fr/logo/logo-webtv.png" group-title="法国·影视",AnimationVideoPhoto WebTV (720p)
+https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ Box Office (720p)" tvg-logo="https://i.imgur.com/RPZFpcH.png" group-title="法国·影视",Canal+ Box Office (720p)
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
+#EXTINF:-1 tvg-name="Cine+ Frisson (720p)" tvg-logo="https://i.imgur.com/MwFtbnR.jpeg" group-title="法国·影视",Cine+ Frisson (720p)
+http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
 #EXTINF:-1 tvg-name="TCM Cinema (720p)" tvg-logo="https://i.imgur.com/fT4XxM6.png" group-title="法国·影视",TCM Cinema (720p)
 http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 #EXTINF:-1 tvg-name="Action (540p)" tvg-logo="https://i.imgur.com/Zv9VsVq.png" group-title="法国·影视",Action (540p)

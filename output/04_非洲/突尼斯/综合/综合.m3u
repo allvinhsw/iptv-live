@@ -7,3 +7,13 @@ https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
 https://tv.elyssatv.com/live/master.m3u8
 #EXTINF:-1 tvg-name="Mosaique FM (1080p)" tvg-logo="https://i.imgur.com/GDUykah.png" group-title="突尼斯·综合",Mosaique FM (1080p)
 https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
+#EXTINF:-1 tvg-name="Elhiwar Ettounsi TV (720p)" tvg-logo="https://i.imgur.com/qYG1qLO.png" group-title="突尼斯·综合",Elhiwar Ettounsi TV (720p)
+http://edge01.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8
+#EXTINF:-1 tvg-name="Hannibal TV (720p)" tvg-logo="https://i.imgur.com/sIMmkBo.png" group-title="突尼斯·综合",Hannibal TV (720p)
+http://edge01.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
+#EXTINF:-1 tvg-name="Telvza TV (720p)" tvg-logo="https://i.imgur.com/3VTZ1QC.png" group-title="突尼斯·综合",Telvza TV (720p)
+http://edge01.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
+#EXTINF:-1 tvg-name="Attessia TV (576p)" tvg-logo="https://i.imgur.com/kmfRNVy.png" group-title="突尼斯·综合",Attessia TV (576p)
+http://edge01.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
+#EXTINF:-1 tvg-name="Tunisna TV (576p)" tvg-logo="https://i.imgur.com/EePmh2R.png" group-title="突尼斯·综合",Tunisna TV (576p)
+http://edge01.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8

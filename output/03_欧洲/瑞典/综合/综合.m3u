@@ -9,10 +9,16 @@ https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/play
 https://svt-live-channel.akamaized.net/l6/se/svtk/master-fmp4.m3u8?defaultSubLang=1&format=hls
 #EXTINF:-1 tvg-name="Miracle Channel (1080p)" tvg-logo="https://i.imgur.com/yrt7Rw9.png" group-title="瑞典·综合",Miracle Channel (1080p)
 https://live.miracleonline.org/hls/miracle1.m3u8
+#EXTINF:-1 tvg-name="SF-kanalen (1080p)" tvg-logo="https://i.imgur.com/YpnN63k.png" group-title="瑞典·综合",SF-kanalen (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/sf_kanalen/index.m3u8
 #EXTINF:-1 tvg-name="SVT1 HD (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/j6KusQX.png" group-title="瑞典·综合",SVT1 HD (1080p) [Geo-blocked]
 https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLang=1&format=hls
 #EXTINF:-1 tvg-name="SVT2 HD (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/pGWvCxp.png" group-title="瑞典·综合",SVT2 HD (1080p) [Geo-blocked]
 https://svt-live-channel.akamaized.net/l6/se/svt2/master-fmp4.m3u8?defaultSubLang=1&format=hls
+#EXTINF:-1 tvg-name="TV4 Hits (1080p)" tvg-logo="https://i.imgur.com/EPYOSwZ.png" group-title="瑞典·综合",TV4 Hits (1080p)
+http://edge01.cdn.omxx.net/live/no/no/unit/c_more_hits_hd/index.m3u8
+#EXTINF:-1 tvg-name="V Series (1080p)" tvg-logo="https://i.imgur.com/IXWuXB0.png" group-title="瑞典·综合",V Series (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
 #EXTINF:-1 tvg-name="Aznews TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Kw17XfP.png" group-title="瑞典·综合",Aznews TV (720p) [Not 24/7]
 https://edge1.socialsmart.tv/aznews/smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Comedy Central (Sweden) DK (720p)" tvg-logo="https://images.pluto.tv/channels/61c0989431084d0007eab12d/colorLogoPNG.png" group-title="瑞典·综合",Comedy Central (Sweden) DK (720p)
@@ -21,6 +27,12 @@ https://jmp2.uk/plu-61c0989431084d0007eab12d.m3u8
 http://edge01.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8
 #EXTINF:-1 tvg-name="SVT2 (720p)" tvg-logo="https://i.imgur.com/pGWvCxp.png" group-title="瑞典·综合",SVT2 (720p)
 http://edge01.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8
+#EXTINF:-1 tvg-name="Sjuan (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Sjuan_2018.svg/960px-Sjuan_2018.svg.png" group-title="瑞典·综合",Sjuan (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/sjuan/index.m3u8
+#EXTINF:-1 tvg-name="TV4 (Sweden) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/TV4sweden_logo.svg/960px-TV4sweden_logo.svg.png" group-title="瑞典·综合",TV4 (Sweden) (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Guld (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/TV4_Guld_Logo_2023.svg" group-title="瑞典·综合",TV4 Guld (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_guld/index.m3u8
 #EXTINF:-1 tvg-name="7th Heaven" tvg-logo="https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png" group-title="瑞典·综合",7th Heaven
 https://jmp2.uk/plu-6728cab6e482950008b76d8c.m3u8
 #EXTINF:-1 tvg-name="7th Heaven DK" tvg-logo="https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png" group-title="瑞典·综合",7th Heaven DK

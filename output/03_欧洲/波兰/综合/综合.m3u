@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="AXN Poland (1080p)" tvg-logo="https://i.imgur.com/i5wOhkf.png" group-title="波兰·综合",AXN Poland (1080p)
 http://92.114.85.87:8015/play/a00f/index.m3u8
-#EXTINF:-1 tvg-name="Active Family HD (1080i)" tvg-logo="https://i.imgur.com/I1wdWAo.png" group-title="波兰·综合",Active Family HD (1080i)
-http://92.114.85.87:8010/play/a00p/index.m3u8
 #EXTINF:-1 tvg-name="BTB 2 (1080p)" tvg-logo="https://i.imgur.com/C5g0ejM.png" group-title="波兰·综合",BTB 2 (1080p)
 https://emisja.btb.j00r.us/iptv/session/2/hls.m3u8
 #EXTINF:-1 tvg-name="BTB 3 (1080p)" tvg-logo="https://i.imgur.com/Z193940.png" group-title="波兰·综合",BTB 3 (1080p)
@@ -75,6 +73,8 @@ http://57.128.210.196:8080/195/index.m3u8
 http://57.128.210.196:8080/192/index.m3u8
 #EXTINF:-1 tvg-name="Polsat Viasat History (1080p)" tvg-logo="https://i.imgur.com/X16UGUf.png" group-title="波兰·综合",Polsat Viasat History (1080p)
 http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
+#EXTINF:-1 tvg-name="Polsat Viasat History (1080p)" tvg-logo="https://i.imgur.com/X16UGUf.png" group-title="波兰·综合",Polsat Viasat History (1080p)
+http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
 #EXTINF:-1 tvg-name="Puls 2 (1080p)" tvg-logo="https://i.imgur.com/EOnzPiZ.png" group-title="波兰·综合",Puls 2 (1080p)
 https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
 #EXTINF:-1 tvg-name="Puls 2 HD (1080p)" tvg-logo="https://i.imgur.com/EOnzPiZ.png" group-title="波兰·综合",Puls 2 HD (1080p)
@@ -105,6 +105,8 @@ http://46.149.222.219:18002/tv4hd
 https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd
 #EXTINF:-1 tvg-name="TV6 (1080p)" tvg-logo="https://i.imgur.com/sW2PQ9z.png" group-title="波兰·综合",TV6 (1080p)
 http://57.128.210.196:8080/160/index.m3u8
+#EXTINF:-1 tvg-name="TV Okazje (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/DbALkkV.png" group-title="波兰·综合",TV Okazje (1080p) [Geo-blocked]
+https://lb2-e3-20.pluscdn.pl/ch/1523532/366/dash/2cf383bb/live.mpd
 #EXTINF:-1 tvg-name="TV Puls (1080p)" tvg-logo="https://i.imgur.com/gXA7pai.png" group-title="波兰·综合",TV Puls (1080p)
 https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8
 #EXTINF:-1 tvg-name="TV Puls HD (1080p)" tvg-logo="https://i.imgur.com/gXA7pai.png" group-title="波兰·综合",TV Puls HD (1080p)
@@ -207,8 +209,6 @@ http://92.114.85.87:8018/play/a00k/index.m3u8
 https://stream.4fun.tv:8889/hls/4fk.m3u8
 #EXTINF:-1 tvg-name="4 Fun TV Ⓢ" tvg-logo="https://i.imgur.com/rI1wo2l.png" group-title="波兰·综合",4 Fun TV Ⓢ
 https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8
-#EXTINF:-1 tvg-name="AXN Black (Poland) (576i)" tvg-logo="https://i.imgur.com/Nqvx6nz.png" group-title="波兰·综合",AXN Black (Poland) (576i)
-http://92.114.85.87:8014/play/a00h/index.m3u8
 #EXTINF:-1 tvg-name="AXN Black (Poland) (576i) Ⓢ" tvg-logo="https://i.imgur.com/Nqvx6nz.png" group-title="波兰·综合",AXN Black (Poland) (576i) Ⓢ
 http://92.114.85.87:8014/play/a00h/index.m3u8
 #EXTINF:-1 tvg-name="AXN White (Poland) (576i) Ⓢ" tvg-logo="https://i.imgur.com/DaAyLE7.png" group-title="波兰·综合",AXN White (Poland) (576i) Ⓢ
@@ -221,18 +221,12 @@ https://iptv.prosto.tv/ch171/index.m3u8
 https://103f01c3ff79408e83c9212f8a374ecc.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_BjgtjmeDarmoweFilmy/playlist.m3u8
 #EXTINF:-1 tvg-name="Buzzfeed Unsolved" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/e16cfcc7-2040-4bd5-8339-16d499f8799e-width200-quality90.png" group-title="波兰·综合",Buzzfeed Unsolved
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883099
-#EXTINF:-1 tvg-name="CANAL+ 360 (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Canal360_1920x1080.png/960px-Canal360_1920x1080.png" group-title="波兰·综合",CANAL+ 360 (576i)
-http://92.114.85.87:8019/play/a003/index.m3u8
 #EXTINF:-1 tvg-name="CANAL+ 360 (576i) Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Canal360_1920x1080.png/960px-Canal360_1920x1080.png" group-title="波兰·综合",CANAL+ 360 (576i) Ⓢ
 http://92.114.85.87:8019/play/a003/index.m3u8
 #EXTINF:-1 tvg-name="CBeebies (Poland) (576p) Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png" group-title="波兰·综合",CBeebies (Poland) (576p) Ⓢ
 http://92.114.85.87:8017/play/a004/index.m3u8
-#EXTINF:-1 tvg-name="Canal+ Domo (576i)" tvg-logo="https://i.imgur.com/Iz2BxbR.png" group-title="波兰·综合",Canal+ Domo (576i)
-http://92.114.85.87:8019/play/a008/index.m3u8
 #EXTINF:-1 tvg-name="Canal+ Domo (576i) Ⓢ" tvg-logo="https://i.imgur.com/Iz2BxbR.png" group-title="波兰·综合",Canal+ Domo (576i) Ⓢ
 http://92.114.85.87:8019/play/a008/index.m3u8
-#EXTINF:-1 tvg-name="Canal+ Kuchnia (576i)" tvg-logo="https://i.imgur.com/d1JTJBl.png" group-title="波兰·综合",Canal+ Kuchnia (576i)
-http://92.114.85.87:8019/play/a009/index.m3u8
 #EXTINF:-1 tvg-name="Canal+ Kuchnia (576i) Ⓢ" tvg-logo="https://i.imgur.com/d1JTJBl.png" group-title="波兰·综合",Canal+ Kuchnia (576i) Ⓢ
 http://92.114.85.87:8019/play/a009/index.m3u8
 #EXTINF:-1 tvg-name="Car City Adventures Ⓢ" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/bd356b80-79d9-46ff-9674-e69aaf10022f-width200-quality90.jpeg" group-title="波兰·综合",Car City Adventures Ⓢ
@@ -249,8 +243,6 @@ http://92.114.85.87:8002/play/a00e/index.m3u8
 http://92.114.85.87:8018/play/a009/index.m3u8
 #EXTINF:-1 tvg-name="FILMBOX+ Hits (576i) Ⓢ" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="波兰·综合",FILMBOX+ Hits (576i) Ⓢ
 http://92.114.85.87:8008/play/a00a/index.m3u8
-#EXTINF:-1 tvg-name="Fokus TV" tvg-logo="https://i.imgur.com/emWWd5k.png" group-title="波兰·综合",Fokus TV
-http://92.114.85.87:8018/play/a00i/index.m3u8
 #EXTINF:-1 tvg-name="Fokus TV Ⓢ" tvg-logo="https://i.imgur.com/emWWd5k.png" group-title="波兰·综合",Fokus TV Ⓢ
 http://92.114.85.87:8018/play/a00i/index.m3u8
 #EXTINF:-1 tvg-name="Fox (Poland) (576i) Ⓢ" tvg-logo="https://i.imgur.com/hSDN9YQ.png" group-title="波兰·综合",Fox (Poland) (576i) Ⓢ
@@ -261,8 +253,6 @@ https://b6c7c7d1020a4588982ca7c2625f85d1.mediatailor.us-east-1.amazonaws.com/v1/
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
 #EXTINF:-1 tvg-name="History (Poland) (576i) Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="波兰·综合",History (Poland) (576i) Ⓢ
 http://92.114.85.87:8015/play/a00c/index.m3u8
-#EXTINF:-1 tvg-name="Home TV" tvg-logo="https://i.imgur.com/qAFR1Cr.png" group-title="波兰·综合",Home TV
-http://92.114.85.87:8010/play/a00h/index.m3u8
 #EXTINF:-1 tvg-name="ITVN Europe" tvg-logo="https://i.imgur.com/SotIgxZ.png" group-title="波兰·综合",ITVN Europe
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362
 #EXTINF:-1 tvg-name="ITVN Extra" tvg-logo="https://i.imgur.com/OvvGzAR.png" group-title="波兰·综合",ITVN Extra
@@ -283,10 +273,10 @@ http://92.114.85.87:8013/play/a004/index.m3u8
 http://92.114.85.87:8013/play/a005/index.m3u8
 #EXTINF:-1 tvg-name="Nicktoons (Poland) (576i) Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="波兰·综合",Nicktoons (Poland) (576i) Ⓢ
 http://92.114.85.87:8013/play/a008/index.m3u8
-#EXTINF:-1 tvg-name="Polonia 1 (576i)" tvg-logo="https://i.imgur.com/4TVDMGD.png" group-title="波兰·综合",Polonia 1 (576i)
-http://92.114.85.87:8012/play/a006/index.m3u8
 #EXTINF:-1 tvg-name="Polonia 1 (576i) Ⓢ" tvg-logo="https://i.imgur.com/4TVDMGD.png" group-title="波兰·综合",Polonia 1 (576i) Ⓢ
 http://92.114.85.87:8012/play/a006/index.m3u8
+#EXTINF:-1 tvg-name="Polonia 1 (576p)" tvg-logo="https://i.imgur.com/4TVDMGD.png" group-title="波兰·综合",Polonia 1 (576p)
+http://edge01.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8
 #EXTINF:-1 tvg-name="Polsat 1 [Not 24/7]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Polsat_1_2021_gradient.svg/960px-Polsat_1_2021_gradient.svg.png" group-title="波兰·综合",Polsat 1 [Not 24/7]
 https://kotmruk.github.io/polish-potato/polsat1.m3u8
 #EXTINF:-1 tvg-name="Polsat JimJam (576p) Ⓢ" tvg-logo="https://i.imgur.com/GjppUlg.png" group-title="波兰·综合",Polsat JimJam (576p) Ⓢ
@@ -295,10 +285,8 @@ http://185.227.34.179:8080/jimjam/index.m3u8
 http://92.114.85.87:8014/play/a00g/index.m3u8
 #EXTINF:-1 tvg-name="Polsat Viasat Nature Ⓢ" tvg-logo="https://i.imgur.com/TUcM0oS.png" group-title="波兰·综合",Polsat Viasat Nature Ⓢ
 http://92.114.85.87:8016/play/a004/index.m3u8
-#EXTINF:-1 tvg-name="Polsat X" tvg-logo="https://i.imgur.com/8juCHsb.png" group-title="波兰·综合",Polsat X
+#EXTINF:-1 tvg-name="Polsat X" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/Polsat_X_2025_gradient_rekonstrukcja.svg/revision/latest?cb=20250424120345" group-title="波兰·综合",Polsat X
 https://bingbang.kotmiuaczek.workers.dev/?id=1594464
-#EXTINF:-1 tvg-name="Romance TV (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Romance_TV_Logo_10.2019.svg/960px-Romance_TV_Logo_10.2019.svg.png" group-title="波兰·综合",Romance TV (576i)
-http://92.114.85.87:8009/play/a00a/index.m3u8
 #EXTINF:-1 tvg-name="Romance TV (576i) Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Romance_TV_Logo_10.2019.svg/960px-Romance_TV_Logo_10.2019.svg.png" group-title="波兰·综合",Romance TV (576i) Ⓢ
 http://92.114.85.87:8009/play/a00a/index.m3u8
 #EXTINF:-1 tvg-name="Royalworld" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/39438460-99ba-412e-ac19-9342249384af-width200-quality90.jpeg" group-title="波兰·综合",Royalworld
@@ -307,32 +295,20 @@ https://ac76260b1102416c93f3d20958bfeb4b.mediatailor.us-east-1.amazonaws.com/v1/
 https://stream.sferatv.pl/sferatvlive/live.m3u8
 #EXTINF:-1 tvg-name="Sfera TV (480p) [Not 24/7] Ⓢ" tvg-logo="https://i.imgur.com/aK7xfKi.png" group-title="波兰·综合",Sfera TV (480p) [Not 24/7] Ⓢ
 https://stream.sferatv.pl/sferatvlive/live.m3u8
-#EXTINF:-1 tvg-name="Stopklatka TV" tvg-logo="https://i.imgur.com/qqNsIkx.png" group-title="波兰·综合",Stopklatka TV
-http://92.114.85.87:8018/play/a004/index.m3u8
 #EXTINF:-1 tvg-name="Stopklatka TV Ⓢ" tvg-logo="https://i.imgur.com/qqNsIkx.png" group-title="波兰·综合",Stopklatka TV Ⓢ
 http://92.114.85.87:8018/play/a004/index.m3u8
 #EXTINF:-1 tvg-name="Sundance TV (Poland) (576i) Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SundanceTV_2014.svg/960px-SundanceTV_2014.svg.png" group-title="波兰·综合",Sundance TV (Poland) (576i) Ⓢ
 http://92.114.85.87:8003/play/a004/index.m3u8
-#EXTINF:-1 tvg-name="Super Polsat" tvg-logo="https://i.imgur.com/6KXJRHc.png" group-title="波兰·综合",Super Polsat
-http://92.114.85.87:8004/play/a00c/index.m3u8
 #EXTINF:-1 tvg-name="Super Polsat Ⓢ" tvg-logo="https://i.imgur.com/6KXJRHc.png" group-title="波兰·综合",Super Polsat Ⓢ
 http://92.114.85.87:8004/play/a00c/index.m3u8
-#EXTINF:-1 tvg-name="Szlagier TV" tvg-logo="https://i.imgur.com/VQk19Ng.png" group-title="波兰·综合",Szlagier TV
-http://92.114.85.87:8010/play/a00l/index.m3u8
 #EXTINF:-1 tvg-name="TV Kujawy (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/dGP7cIW.png" group-title="波兰·综合",TV Kujawy (576p) [Not 24/7]
 http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
 #EXTINF:-1 tvg-name="TV Kujawy (576p) [Not 24/7] Ⓢ" tvg-logo="https://i.imgur.com/dGP7cIW.png" group-title="波兰·综合",TV Kujawy (576p) [Not 24/7] Ⓢ
 http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
-#EXTINF:-1 tvg-name="TV Okazje (576i)" tvg-logo="https://i.imgur.com/DbALkkV.png" group-title="波兰·综合",TV Okazje (576i)
-http://92.114.85.87:8014/play/a008/index.m3u8
 #EXTINF:-1 tvg-name="TV Okazje (576i) Ⓢ" tvg-logo="https://i.imgur.com/DbALkkV.png" group-title="波兰·综合",TV Okazje (576i) Ⓢ
 http://92.114.85.87:8014/play/a008/index.m3u8
-#EXTINF:-1 tvg-name="TV Republika" tvg-logo="https://i.imgur.com/ljpK6dZ.png" group-title="波兰·综合",TV Republika
-http://92.114.85.87:8018/play/a008/index.m3u8
 #EXTINF:-1 tvg-name="TV Republika Ⓢ" tvg-logo="https://i.imgur.com/ljpK6dZ.png" group-title="波兰·综合",TV Republika Ⓢ
 http://92.114.85.87:8018/play/a008/index.m3u8
-#EXTINF:-1 tvg-name="TVC Super" tvg-logo="https://radiopolska.pl/files/thumb/32049b3594ccdd5/300" group-title="波兰·综合",TVC Super
-http://92.114.85.87:8010/play/a00n/index.m3u8
 #EXTINF:-1 tvg-name="TVK Stella (576p) Ⓢ" tvg-logo="https://www.tvkstella.pl/img/poster.png" group-title="波兰·综合",TVK Stella (576p) Ⓢ
 https://stream.tvkstella.pl/stella/stella.m3u8
 #EXTINF:-1 tvg-name="TVP2" tvg-logo="https://i.imgur.com/XxCc32B.png" group-title="波兰·综合",TVP2
@@ -357,37 +333,20 @@ http://185.227.34.179:8080/tvp-rozrywka/index.m3u8
 https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
 #EXTINF:-1 tvg-name="TVT Zgorzelec (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/zhzVpgf.jpg" group-title="波兰·综合",TVT Zgorzelec (576p) [Not 24/7]
 http://gargoyle.tomkow.pl/hls/tvt.m3u8
-#EXTINF:-1 tvg-name="Tele5 (576i)" tvg-logo="https://i.imgur.com/36ZNsIL.png" group-title="波兰·综合",Tele5 (576i)
-http://92.114.85.87:8012/play/a005/index.m3u8
 #EXTINF:-1 tvg-name="Tele5 (576i) Ⓢ" tvg-logo="https://i.imgur.com/36ZNsIL.png" group-title="波兰·综合",Tele5 (576i) Ⓢ
 http://92.114.85.87:8012/play/a005/index.m3u8
 #EXTINF:-1 tvg-name="Telewizja Regionalna Zary" tvg-logo="https://i.imgur.com/FB9H8DO.png" group-title="波兰·综合",Telewizja Regionalna Zary
 https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd_output_0.m3u8
 #EXTINF:-1 tvg-name="Telewizja Regionalna Zary Ⓢ" tvg-logo="https://i.imgur.com/FB9H8DO.png" group-title="波兰·综合",Telewizja Regionalna Zary Ⓢ
 https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd_output_0.m3u8
-#EXTINF:-1 tvg-name="Travel Channel (Poland) (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Travel_Channel_logo-cerulean_blue.png/960px-Travel_Channel_logo-cerulean_blue.png" group-title="波兰·综合",Travel Channel (Poland) (576i)
-http://92.114.85.87:8011/play/a00d/index.m3u8
 #EXTINF:-1 tvg-name="Travel Channel (Poland) (576i) Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Travel_Channel_logo-cerulean_blue.png/960px-Travel_Channel_logo-cerulean_blue.png" group-title="波兰·综合",Travel Channel (Poland) (576i) Ⓢ
 http://92.114.85.87:8011/play/a00d/index.m3u8
-#EXTINF:-1 tvg-name="Viasat True Crime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Viasat_True_Crime_%2820.05.2026%29.png" group-title="波兰·综合",Viasat True Crime
-http://92.114.85.87:8010/play/a00a/index.m3u8
-#EXTINF:-1 tvg-name="WP TV (576i)" tvg-logo="https://ocdn.eu/ptv2-images-transforms/1/NIbkrRsb2dvLW1pZ3JhdGVkL3dwLnBuZ5KVAmQAwsOVAgAowsM" group-title="波兰·综合",WP TV (576i)
-http://92.114.85.87:8002/play/a008/index.m3u8
 #EXTINF:-1 tvg-name="World Billiards Ⓢ" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/80af06f2-a12e-4406-bd13-b932fd69fffe-width200-quality90.png" group-title="波兰·综合",World Billiards Ⓢ
 https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
 #EXTINF:-1 tvg-name="Wydarzenia 24 (576i) Ⓢ" tvg-logo="https://i.imgur.com/uYpUnHP.png" group-title="波兰·综合",Wydarzenia 24 (576i) Ⓢ
 http://92.114.85.87:8016/play/a007/index.m3u8
 #EXTINF:-1 tvg-name="Zoom TV (576i) Ⓢ" tvg-logo="https://i.imgur.com/UtZM4zm.png" group-title="波兰·综合",Zoom TV (576i) Ⓢ
 http://92.114.85.87:8001/play/a00y/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Undefined",Power TV (Poland)" tvg-logo="https://i.imgur.com/YtaCmIc.png" group-title="波兰·综合",like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Undefined",Power TV (Poland)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://92.114.85.87:8010/play/a00k/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Undefined",TVC (Poland)" tvg-logo="https://i.imgur.com/1Wmib2f.png" group-title="波兰·综合",like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Undefined",TVC (Poland)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://92.114.85.87:8010/play/a00m/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Undefined",TVS (Poland)" tvg-logo="https://i.imgur.com/RHwlp35.png" group-title="波兰·综合",like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Undefined",TVS (Poland)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://92.114.85.87:8010/play/a00e/index.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="General",Belsat TV" tvg-logo="https://i.imgur.com/qJyjSR6.png" group-title="波兰·综合",like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="General",Belsat TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 http://138.201.201.47/playlist.php?id=belsattv

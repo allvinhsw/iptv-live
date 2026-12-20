@@ -1,5 +1,5 @@
 美国·影视,#genre#
-AMC Latin America (1080p),http://15.204.246.24:8080/AMCHD/index.m3u8
+AMC Latin America (1080p),http://138.121.15.230:9002/AMC/index.m3u8
 AMC Thrillers (1080p),https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
 AVI Rewind (1080p),http://45.70.201.81:8000/play/a010/index.m3u8
 AXN Latin America (1080p),http://138.121.15.230:9002/AXN/index.m3u8
@@ -36,6 +36,7 @@ Pure Flix TV (1080p) [Geo-blocked],https://amg01884-gac-amg01884c1-vizio-us-5495
 Scares by Shudder (1080p),https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-origin/out/v1/live.m3u8
 Sony Movies Latin America (1080p),https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 Star Channel Latin America (1080p),http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
+Starz (1080p),http://23.237.104.27:8080/USA_STARZ/index.m3u8
 TCM Middle East (1080p),http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 Tribeca Channel (1080p) [Geo-blocked],https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8
 Universal Cinema (1080p),http://45.167.1.138:8000/play/a06m
@@ -64,8 +65,6 @@ De Pelicula US (720p),http://138.121.15.230:9002/DEPELICULA/index.m3u8
 EBS Cinema (720p),https://rpn.bozztv.com/ebstv/ebscinema/index.m3u8
 FilmRise Forensic Files (720p) [Geo-blocked],https://pb-x9qsxrudiq9d2.akamaized.net/webvtt/v1/18584c3f3a2a4df8/88886014/master.m3u8
 FrightFlix (720p),https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2229
-HBO (United States) (720p),http://tvsen7.aynascope.net/hbo/index.m3u8
-HBO Hits (720p),http://tvsen7.aynascope.net/hbo2/index.m3u8
 Hallmark Mystery (720p) [Geo-blocked],http://41.205.93.154/HALLMARK/index.m3u8
 Made In Hollywood (720p),https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8
 Maxcine 2 (720p),https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8
@@ -83,7 +82,7 @@ Sony Movies (United States) (720p),https://a-cdn.klowdtv.com/live1/smc_720p/play
 Star Action (720p),http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 Starz Encore Spanish (720p),http://168.228.44.241:9998/play/a0e1/index.m3u8
 Starz West (720p),http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
-TCM (United States) (720p) [Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
+TCM (United States) (720p),http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
 TCM (United States) West (720p) [Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
 TVS Film Noir Network (720p),https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
 Warner Channel Brazil (720p),https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8

@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Korean Central Television (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/p02AEOF.png" group-title="朝鲜·综合",Korean Central Television (1080p) [Not 24/7]
 https://stream.intchoson.com/kctv/index.m3u8
-#EXTINF:-1 tvg-name="Mansudae Television (1080i) [Not 24/7]" tvg-logo="https://i.imgur.com/7xowUs2.png" group-title="朝鲜·综合",Mansudae Television (1080i) [Not 24/7]
-https://live.koryocdn.org/mansudae/index.m3u8
 #EXTINF:-1 tvg-name="Ryongnamsan Television (1080i) [Not 24/7]" tvg-logo="https://i.imgur.com/1BHJjY4.png" group-title="朝鲜·综合",Ryongnamsan Television (1080i) [Not 24/7]
 https://live.koryocdn.org/ryongnamsan/index.m3u8
 #EXTINF:-1 tvg-name="Sports Television (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/HvFpGeH.png" group-title="朝鲜·综合",Sports Television (1080p) [Not 24/7]

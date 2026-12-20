@@ -1,5 +1,6 @@
 美国·体育,#genre#
 ACC Digital Network (1080p),https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
+ACC Network (1080p),http://23.237.104.106:8080/USA_ACCN/index.m3u8
 ACL Cornhole TV (1080p),https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 American Ninja Warrior (1080p),https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
 Billiard TV (1080p) [Geo-blocked],https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
@@ -12,7 +13,7 @@ ESPN 5 Latin America (1080p),http://181.78.12.119:16123/play/ch19/index.m3u8
 ESPN 6 Latin America (1080p),http://38.250.174.39:8199/play/a01a/index.m3u8
 ESPN 7 Latin America (1080p),https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
 ESPN (United States) HD (720p),http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-ESPN Deportes HD (720p),http://168.228.44.241:9998/play/a0dz/index.m3u8
+ESPN Deportes (1080p),http://168.228.194.242:48002/play/a0of/index.m3u8
 ESPN Latin America Colombia (1080p),http://181.78.211.244:8005/play/a08q/index.m3u8
 ESPNU HD (720p),http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 FITE 24/7 (1080p),https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
@@ -55,10 +56,10 @@ BEK Sports West (720p),https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smi
 Big Ten Network (720p),http://23.237.104.106:8080/USA_BTN/index.m3u8
 CBS Sports Golazo Network (720p),https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 CBS Sports HQ (720p),https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
+ESPN (United States) (720p) [Geo-blocked],http://212.5.144.156:8080/espn/index.m3u8
 FTF Sports (720p),https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
 Fox Deportes (720p),https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
 Fox Sports 1 (720p),http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-Fox Sports 2 (720p),https://tvsen7.aynascope.net/foxsports2/index.m3u8
 Glory Kickboxing Poland (720p),https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
 Golazo Network (720p),https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 HBCU-GO Sports (720p),https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
@@ -80,10 +81,10 @@ TVS Sports Bureau (720p),https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.
 TVS Women Sports (720p),https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
 Tennis Channel +2 (720p),https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
 USA Network (720p),http://200.32.231.178/USA_NETWORK/index.m3u8
-Willow (720p),http://tvsen5.aynascope.net/willowhd/index.m3u8
+Willow (720p),https://tvsen5.aynaott.com/willowhd/index.m3u8
 XFC TV (720p),https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247
+Yes Network (720p),http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 Bellator MMA,https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
-ESPN (United States) (432p),http://tvsen7.aynascope.net/espn/index.m3u8
 Golf Channel (United States) (576p),https://tvsen6.aynaott.com/golfchannel/index.m3u8
 MMA TV (576p),http://31.148.48.15/M1_Global/index.m3u8
 Marquee Sports Network (576p),https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8

@@ -3,6 +3,8 @@
 https://novacasthd.com/hls/buendiamundo/index.m3u8
 #EXTINF:-1 tvg-name="UNE TV (1080p)" tvg-logo="https://i.imgur.com/V9Fpd3Y.png" group-title="洪都拉斯·新闻",UNE TV (1080p)
 http://45.166.93.156:9999/play/a0jo/index.m3u8
+#EXTINF:-1 tvg-name="HCH (720p)" tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="洪都拉斯·新闻",HCH (720p)
+https://streaming.onnethn.com/HCH/playlist.m3u8
 #EXTINF:-1 tvg-name="Lenca TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/fc5IHSy.png" group-title="洪都拉斯·新闻",Lenca TV (720p) [Not 24/7]
 https://lencatelevision.com/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Mas Noticias Television (720p)" tvg-logo="https://i.imgur.com/FG4nfRX.jpg" group-title="洪都拉斯·新闻",Mas Noticias Television (720p)

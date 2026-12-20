@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="National Geographic (Sweden) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="瑞典·纪录",National Geographic (Sweden) (1080p)
+http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Fakta (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ef/TV4_Fakta_Logo_2023.svg" group-title="瑞典·纪录",TV4 Fakta (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8
 #EXTINF:-1 tvg-name="Komala TV" tvg-logo="https://i.imgur.com/D6KBLB8.png" group-title="瑞典·纪录",Komala TV
 https://komhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Alien Invasion (Sweden)" tvg-logo="https://images.pluto.tv/channels/650999b86a841400083bd1ab/colorLogoPNG.png" group-title="瑞典·纪录",Pluto TV Alien Invasion (Sweden)

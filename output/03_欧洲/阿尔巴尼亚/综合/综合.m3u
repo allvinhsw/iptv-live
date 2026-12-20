@@ -17,6 +17,8 @@ https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
 #EXTINF:-1 tvg-name="TV Johaniter (720p)" tvg-logo="https://i.imgur.com/Zo9lJgP.png" group-title="阿尔巴尼亚·综合",TV Johaniter (720p)
 https://protokolldns.xyz/johaniterweb44547dsd/index.m3u8
+#EXTINF:-1 tvg-name="Tring Tring (720p)" tvg-logo="https://i.imgur.com/VrXyMt5.png" group-title="阿尔巴尼亚·综合",Tring Tring (720p)
+http://edge01.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
 #EXTINF:-1 tvg-name="A2 CNN Albania" tvg-logo="https://i.imgur.com/TgO3Lzi.png" group-title="阿尔巴尼亚·综合",A2 CNN Albania
 https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="ABC News Albania Ⓣ" tvg-logo="https://i.imgur.com/aObcudw.png" group-title="阿尔巴尼亚·综合",ABC News Albania Ⓣ
@@ -27,10 +29,12 @@ https://albportal.net/albkanalemusic.m3u8
 https://5d00db0e0fcd5.streamlock.net/7236/7236/playlist.m3u8
 #EXTINF:-1 tvg-name="Alpo TV" tvg-logo="https://i.imgur.com/Pr4ixiA.png" group-title="阿尔巴尼亚·综合",Alpo TV
 https://vs.sednastream.com:1936/alportv/alportv/playlist.m3u8
+#EXTINF:-1 tvg-name="Bang Bang (576p)" tvg-logo="https://i.imgur.com/lpS2PpS.png" group-title="阿尔巴尼亚·综合",Bang Bang (576p)
+http://edge01.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
 #EXTINF:-1 tvg-name="CNA" tvg-logo="https://i.imgur.com/X3ukD5t.png" group-title="阿尔巴尼亚·综合",CNA
 https://live1.mediadesk.al/cnatvlive.m3u8
-#EXTINF:-1 tvg-name="Cufo" tvg-logo="https://i.imgur.com/GbBHtwD.png" group-title="阿尔巴尼亚·综合",Cufo
-https://digitalb-live.morescreens.com/DAL_1_005/playlist.m3u8?application_id=backoffice1&application_installation_id=1&authority_instance_id=spectar-prd-digitalb&detected_delivery_method=hls&id=DAL_1_005&playlist_template=nginx&profile_id=1&ps=94d0066599d8f74d1c090e93ac4617b6491d3629d2e2d770870fcef1f7effa25b204aa53b3821da5e9e65bee8e94331bcae2cb344d0739ca3a938b4ef2051cc8&subscriber_id=1&token=142cda7d50870275a9ca7988ff001b32ab30709b&uuid=backoffice1&vh=7ab82e63aae8510c6b37ea16da502e54e441a5a1a88bce0c8ed63da99bce948d86253d64ae00424dda8b9c8b6e2cd0f6cd79d8b0a56e10759210cdf4f6761d11&video_id=12498
+#EXTINF:-1 tvg-name="Cufo (576p)" tvg-logo="https://i.imgur.com/GbBHtwD.png" group-title="阿尔巴尼亚·综合",Cufo (576p)
+http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8
 #EXTINF:-1 tvg-name="Euronews Albania Ⓨ" tvg-logo="https://i.imgur.com/Skf6vdi.png" group-title="阿尔巴尼亚·综合",Euronews Albania Ⓨ
 https://www.youtube.com/@EuronewsAlbania/live
 #EXTINF:-1 tvg-name="Kanali 7 Ⓢ" tvg-logo="https://i.imgur.com/rL2v9pM.png" group-title="阿尔巴尼亚·综合",Kanali 7 Ⓢ

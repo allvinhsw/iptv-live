@@ -5,6 +5,10 @@ https://5421175365ea3.streamlock.net/live/smil:switch.smil/playlist.m3u8
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="zenith (1080p)" tvg-logo="https://znth.tv/images/logo.png" group-title="法国·纪录",zenith (1080p)
 https://live.azenagroup.com/zenith/index.ll.m3u8
+#EXTINF:-1 tvg-name="Berbere TV (720p)" tvg-logo="https://i.imgur.com/Uc2PAmL.png" group-title="法国·纪录",Berbere TV (720p)
+http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ Docs (720p)" tvg-logo="https://i.imgur.com/WFXhE8f.png" group-title="法国·纪录",Canal+ Docs (720p)
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
 #EXTINF:-1 tvg-name="Histoire TV (720p)" tvg-logo="https://i.imgur.com/hxuJXll.png" group-title="法国·纪录",Histoire TV (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Museum TV French [Geo-blocked]" tvg-logo="https://i.imgur.com/WbjURLo.png" group-title="法国·纪录",Museum TV French [Geo-blocked]

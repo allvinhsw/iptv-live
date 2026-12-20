@@ -68,6 +68,8 @@ https://stream.oursnetworktv.com/latin/telaVision/playlist.m3u8
 https://cloud2.streaminglivehd.com:1936/8224/8224/playlist.m3u8
 #EXTINF:-1 tvg-name="Television Comayagua Canal 40 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/uDLhsDM.png" group-title="洪都拉斯·综合",Television Comayagua Canal 40 (720p) [Not 24/7]
 https://mediacp.us:8081/8034/index.m3u8
+#EXTINF:-1 tvg-name="VTV (Honduras) (720p)" tvg-logo="https://i.imgur.com/CsPkwD5.png" group-title="洪都拉斯·综合",VTV (Honduras) (720p)
+https://streaming.onnethn.com/VTV/playlist.m3u8
 #EXTINF:-1 tvg-name="Alfa & Omega Vision (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/4BSKCQT.png" group-title="洪都拉斯·综合",Alfa & Omega Vision (480p) [Not 24/7]
 https://srv.panelcast.net/dorian/dorian/playlist.m3u8
 #EXTINF:-1 tvg-name="Aviva TV (288p) [Not 24/7]" tvg-logo="https://i.imgur.com/0jMM4TQ.png" group-title="洪都拉斯·综合",Aviva TV (288p) [Not 24/7]
@@ -88,7 +90,5 @@ https://5e85d90130e77.streamlock.net/6024/6024/playlist.m3u8
 https://stream.oursnetworktv.com/latin/Tv39Talanga/playlist.m3u8
 #EXTINF:-1 tvg-name="UNAH UTV (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/GhzaYbK.png" group-title="洪都拉斯·综合",UNAH UTV (360p) [Not 24/7]
 https://live-utv.unah.edu.hn/web/salida.m3u8
-#EXTINF:-1 tvg-name="VTV (Honduras) (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/CsPkwD5.png" group-title="洪都拉斯·综合",VTV (Honduras) (480p) [Not 24/7]
-https://d3q93l5bumjyoq.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-name="Waldivision Internacional" tvg-logo="https://i.imgur.com/NB8pfpb.png" group-title="洪都拉斯·综合",Waldivision Internacional
 https://media.streambrothers.com:19360/8308/8308.m3u8
