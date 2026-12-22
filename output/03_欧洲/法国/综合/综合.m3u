@@ -234,6 +234,6 @@ https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
 http://145.239.5.177/331a/index.m3u8
 #EXTINF:-1 tvg-name="franceinfo: Ⓨ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Franceinfo.svg/500px-Franceinfo.svg.png" group-title="法国·综合",franceinfo: Ⓨ
 https://www.youtube.com/c/franceinfo/live
-#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Undefined",Syfy" tvg-logo="https://i.imgur.com/gUOXdjv.png" group-title="法国·综合",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Undefined",Syfy
+#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Undefined",Syfy (France)" tvg-logo="https://i.imgur.com/gUOXdjv.png" group-title="法国·综合",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Undefined",Syfy (France)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://99.27.51.147:8080/SYFY/index.m3u8

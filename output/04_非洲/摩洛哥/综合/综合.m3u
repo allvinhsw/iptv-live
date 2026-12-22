@@ -11,15 +11,25 @@ https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
 #EXTINF:-1 tvg-name="Medi1TV Maghreb (1080p)" tvg-logo="https://i.imgur.com/F5OFQsp.jpeg" group-title="摩洛哥·综合",Medi1TV Maghreb (1080p)
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
+#EXTINF:-1 tvg-name="Tele Maroc (1080p)" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png" group-title="摩洛哥·综合",Tele Maroc (1080p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
+#EXTINF:-1 tvg-name="Aflam TV (720p)" tvg-logo="https://i.imgur.com/XqQxO9J.png" group-title="摩洛哥·综合",Aflam TV (720p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
 #EXTINF:-1 tvg-name="Arryadia (720p)" tvg-logo="https://i.imgur.com/XjzK3gZ.png" group-title="摩洛哥·综合",Arryadia (720p)
 http://149.100.11.252:8000/play/a065/index.m3u8
 #EXTINF:-1 tvg-name="Chada TV (720p)" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png" group-title="摩洛哥·综合",Chada TV (720p)
 https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
+#EXTINF:-1 tvg-name="Laayoune TV (720p)" tvg-logo="https://www.snrt.ma/sites/default/files/2023-04/laayoune.png" group-title="摩洛哥·综合",Laayoune TV (720p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8
 #EXTINF:-1 tvg-name="StoryChannel TV (720p)" tvg-logo="https://i.imgur.com/ZBV6xph.png" group-title="摩洛哥·综合",StoryChannel TV (720p)
 https://136044159.r.cdnsun.net/storychannel.m3u8
 #EXTINF:-1 tvg-name="2M (576p)" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="摩洛哥·综合",2M (576p)
 http://185.9.2.18/chid_218/index.m3u8
+#EXTINF:-1 tvg-name="2M MENA (576p)" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="摩洛哥·综合",2M MENA (576p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8
 #EXTINF:-1 tvg-name="2M Monde (360p)" tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="摩洛哥·综合",2M Monde (360p)
 #EXTVLCOPT:http-referrer=http://www.radio2m.ma/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0
 https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8
+#EXTINF:-1 tvg-name="Tamazight TV (576p)" tvg-logo="https://i.imgur.com/fm6S7we.png" group-title="摩洛哥·综合",Tamazight TV (576p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8

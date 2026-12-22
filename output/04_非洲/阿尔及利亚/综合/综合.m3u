@@ -19,6 +19,8 @@ https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
 http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 #EXTINF:-1 tvg-name="One TV (Algeria) (1080p)" tvg-logo="https://i.imgur.com/wluVKm3.png" group-title="阿尔及利亚·综合",One TV (Algeria) (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
+#EXTINF:-1 tvg-name="TV1 (Algeria) (1080p)" tvg-logo="https://i.imgur.com/F0DOrxX.png" group-title="阿尔及利亚·综合",TV1 (Algeria) (1080p)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8
 #EXTINF:-1 tvg-name="TV2 (Algeria) (1080p)" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="阿尔及利亚·综合",TV2 (Algeria) (1080p)
 http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 tvg-name="TV3 (Algeria) (1080p)" tvg-logo="https://i.imgur.com/EQTGCbm.png" group-title="阿尔及利亚·综合",TV3 (Algeria) (1080p)

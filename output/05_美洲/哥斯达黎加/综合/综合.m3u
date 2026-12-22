@@ -3,8 +3,6 @@
 https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8
 #EXTINF:-1 tvg-name="Extrema Kids TV (1080p) [Not 24/7]" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg" group-title="哥斯达黎加·综合",Extrema Kids TV (1080p) [Not 24/7]
 https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
-#EXTINF:-1 tvg-name="FUTV (1080p)" tvg-logo="https://i.imgur.com/f8BkLql.png" group-title="哥斯达黎加·综合",FUTV (1080p)
-http://45.228.234.9:8000/play/a06o/index.m3u8
 #EXTINF:-1 tvg-name="Limon TV (1080p) [Not 24/7]" tvg-logo="https://i.ibb.co/rdpcv7C/1689421727166.jpg" group-title="哥斯达黎加·综合",Limon TV (1080p) [Not 24/7]
 http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8
 #EXTINF:-1 tvg-name="Los Santos TV (1080i)" tvg-logo="https://lossantostv.com/logolstv.png" group-title="哥斯达黎加·综合",Los Santos TV (1080i)
@@ -36,6 +34,8 @@ http://45.5.117.188:8000/play/a02w/index.m3u8
 https://acceso.mediosdecostarica.com:3511/stream/play.m3u8
 #EXTINF:-1 tvg-name="Coto Brus TV (720p)" tvg-logo="https://i.ibb.co/vJZqrFY/a4ed367c69c23110d458a332af95be0be64566f288ccb5f261689344e6ba5e0d.png" group-title="哥斯达黎加·综合",Coto Brus TV (720p)
 https://cloudvideo.servers10.com:8081/8030/index.m3u8
+#EXTINF:-1 tvg-name="FUTV (720p)" tvg-logo="https://i.imgur.com/f8BkLql.png" group-title="哥斯达黎加·综合",FUTV (720p)
+http://186.33.57.100:8000/play/a179/index.m3u8
 #EXTINF:-1 tvg-name="GAMTV.cr (720p)" tvg-logo="https://i.ibb.co/xFCS7wM/GAMTVCR.png" group-title="哥斯达黎加·综合",GAMTV.cr (720p)
 https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8
 #EXTINF:-1 tvg-name="Garabito TV (720p)" tvg-logo="https://i.imgur.com/sAYNKJ8.png" group-title="哥斯达黎加·综合",Garabito TV (720p)

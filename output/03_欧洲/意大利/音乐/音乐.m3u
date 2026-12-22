@@ -35,6 +35,8 @@ https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
 https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="Radio Bruno TV (720p)" tvg-logo="https://i.imgur.com/WBcwDb7.png" group-title="意大利·音乐",Radio Bruno TV (720p)
 http://stream7.xdevel.com/video0s975758-1051/stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Italia Trend TV (720p)" tvg-logo="https://i.imgur.com/HNrKqGM.png" group-title="意大利·音乐",Radio Italia Trend TV (720p)
+https://amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv/hls/amagi_hls_data_rakutenAA-radioitalia-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-name="Radio Piter Pan TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/hbqVWV4.png" group-title="意大利·音乐",Radio Piter Pan TV (720p) [Not 24/7]
 https://58d921499d3d3.streamlock.net/RadioPiterpanTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="51 Radio TV (480p) [Geo-blocked]" tvg-logo="https://www.51news.it/images/loghi/logo_tv_radio_51news.png" group-title="意大利·音乐",51 Radio TV (480p) [Geo-blocked]

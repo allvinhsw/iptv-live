@@ -19,6 +19,8 @@ https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
 https://frikanalen.no/stream/index.m3u8
 #EXTINF:-1 tvg-name="NRK1 (720p)" tvg-logo="https://i.imgur.com/9tj8ds7.png" group-title="挪威·综合",NRK1 (720p)
 http://185.19.191.171:8090/NRK1/index.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon (Norway) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="挪威·综合",Nickelodeon (Norway) (720p)
+http://edge02.cdn.omxx.net/live/no/no/nickelodeon/nickelodeon_hd/index.m3u8
 #EXTINF:-1 tvg-name="TVModum (720p)" tvg-logo="https://i.imgur.com/kljua5X.png" group-title="挪威·综合",TVModum (720p)
 https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8
 #EXTINF:-1 tvg-name="Frikanalen" tvg-logo="https://i.imgur.com/rY3Owxl.png" group-title="挪威·综合",Frikanalen

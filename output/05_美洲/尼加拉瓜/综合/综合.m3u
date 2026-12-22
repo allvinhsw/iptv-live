@@ -25,7 +25,5 @@ http://ott.streann.com:8080/loadbalancer/services/public/channels/59e60c4997381e
 http://138.117.4.70:8075/Canal06_CooTel/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 10 (Nicaragua) (480p)" tvg-logo="https://i.imgur.com/ztp781b.png" group-title="尼加拉瓜·综合",Canal 10 (Nicaragua) (480p)
 https://ddycmnicl95kp.cloudfront.net/live/ja5k3h31wv9r/master.m3u8
-#EXTINF:-1 tvg-name="Canal 12 (576p)" tvg-logo="https://i.imgur.com/UhEW8cj.png" group-title="尼加拉瓜·综合",Canal 12 (576p)
-http://45.228.234.9:8000/play/a06s/index.m3u8
 #EXTINF:-1 tvg-name="Viva TV [Not 24/7]" tvg-logo="https://i.imgur.com/n0buXRa.jpeg" group-title="尼加拉瓜·综合",Viva TV [Not 24/7]
 https://cdn.amixtv.com/vivatv/index.m3u8
