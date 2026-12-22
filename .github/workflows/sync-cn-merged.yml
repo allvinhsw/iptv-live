@@ -1,5 +1,5 @@
-# CN_URL = v87（死源清理：静态黑名单/组播/点播 + 结构性 404/DNS/非流当场清 234 条；超时/403/5xx 阵发性保留待复测；下载后幂等注入 MV）
-# 2026-12-17：v81 带 MV 组；v82 国外死源复核；v83 日本补源；v84 全库治理；v85 汇总复测；v86 zilong 并入；v87 死源清理
+# CN_URL = v88（iptv-org 四份同源清单：去重 11583，库内已有 7775，黑名单 92，组播 99，点播 1；探活三关并入 15——5 新建台/10 备位；剔除存疑/静帧/缺帧；附带清理残留 D 类组播 2 线）
+# 2026-12-17：v81 带 MV 组；v82 国外死源复核；v83 日本补源；v84 全库治理；v85 汇总复测；v86 zilong 并入；v87 死源清理；v88 iptv-org 并入
 # v87 修订：MV 常驻黑名单/广告域源（445569.xyz、its-newid.net）已剔除，dyn 待补录，MV 数量不做强校验
 name: sync-cn-merged
 
@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/3GUAbqdgPN
+  CN_URL: https://aka.doubaocdn.com/s/dnRzRzPRfi
 
 jobs:
   sync:
