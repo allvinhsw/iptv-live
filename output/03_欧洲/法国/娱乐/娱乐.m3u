@@ -2,7 +2,11 @@
 #EXTINF:-1 tvg-name="13eme Rue (1080p)" tvg-logo="https://i.imgur.com/k0DCMTL.png" group-title="法国·娱乐",13eme Rue (1080p)
 http://92.5.166.217:3000/direct/1295685361
 #EXTINF:-1 tvg-name="C Star (1080p)" tvg-logo="https://i.imgur.com/w4kAX1V.png" group-title="法国·娱乐",C Star (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ (1080p)" tvg-logo="https://i.imgur.com/5HcyMnW.png" group-title="法国·娱乐",Canal+ (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel (France) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="法国·娱乐",Discovery Channel (France) (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
 #EXTINF:-1 tvg-name="M6 SD (1080p)" tvg-logo="https://i.imgur.com/7GVp3fW.png" group-title="法国·娱乐",M6 SD (1080p)
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="RMC Life (1080p)" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/3606/w512" group-title="法国·娱乐",RMC Life (1080p)
@@ -20,12 +24,8 @@ http://99.27.51.147:8080/M6/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="AB1 (720p)" tvg-logo="https://i.imgur.com/9C7UsOe.png" group-title="法国·娱乐",AB1 (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="Canal+ (720p)" tvg-logo="https://i.imgur.com/5HcyMnW.png" group-title="法国·娱乐",Canal+ (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
 #EXTINF:-1 tvg-name="MTV (France) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="法国·娱乐",MTV (France) (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="Discovery Channel (France)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="法国·娱乐",Discovery Channel (France)
-http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
 #EXTINF:-1 tvg-name="M6 International" tvg-logo="https://i.imgur.com/67KIo8a.png" group-title="法国·娱乐",M6 International
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778
 #EXTINF:-1 tvg-name="Persiana Reality" group-title="法国·娱乐",Persiana Reality

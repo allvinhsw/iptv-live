@@ -1,8 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Al Mamlaka TV (1080p)" tvg-logo="https://i.imgur.com/UeTseMV.png" group-title="约旦·综合",Al Mamlaka TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8
 #EXTINF:-1 tvg-name="Alhaqeqa Aldawlia (1080p) [Not 24/7]" group-title="约旦·综合",Alhaqeqa Aldawlia (1080p) [Not 24/7]
 https://ghaasiflu.online/alhqeqa/index.m3u8
 #EXTINF:-1 tvg-name="Altaghier TV (1080p)" tvg-logo="https://i.imgur.com/YTyCBvB.png" group-title="约旦·综合",Altaghier TV (1080p)
 https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
+#EXTINF:-1 tvg-name="Amman TV (1080p)" tvg-logo="https://i.imgur.com/5l7kw0b.png" group-title="约旦·综合",Amman TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8
 #EXTINF:-1 tvg-name="Jordan Archive (1080p)" tvg-logo="https://i.imgur.com/8UrCl4k.png" group-title="约旦·综合",Jordan Archive (1080p)
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8
 #EXTINF:-1 tvg-name="Jordan Comedy (1080p)" tvg-logo="https://i.imgur.com/DuwwoO2.png" group-title="约旦·综合",Jordan Comedy (1080p)
@@ -27,10 +31,6 @@ http://45.63.116.205/hls4/stream1.m3u8
 http://45.63.116.205/hls/stream1.m3u8
 #EXTINF:-1 tvg-name="Roya TV (Jordan) (1080p)" tvg-logo="https://i.imgur.com/WX80rty.png" group-title="约旦·综合",Roya TV (Jordan) (1080p)
 https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Al Mamlaka TV (720p)" tvg-logo="https://i.imgur.com/UeTseMV.png" group-title="约旦·综合",Al Mamlaka TV (720p)
-http://edge01.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8
-#EXTINF:-1 tvg-name="Amman TV (720p)" tvg-logo="https://i.imgur.com/5l7kw0b.png" group-title="约旦·综合",Amman TV (720p)
-https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
 #EXTINF:-1 tvg-name="Melody FM (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/J8omcNz.png" group-title="约旦·综合",Melody FM (720p) [Not 24/7]
 https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Rotana Tarab Jordan City View (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/NjgOBts.png" group-title="约旦·综合",Rotana Tarab Jordan City View (720p) [Not 24/7]
