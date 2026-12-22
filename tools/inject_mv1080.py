@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # 把 MV 组注入 cn-merged，固定放在央视频道之前
-# 华语MV：阿七点歌台（1080p）
-# 韩流MV：动态女团轮播房（data/mv_live_rooms.json，实测>=720p）+ NEW K-POP（1080p）
+# 华语MV / 韩流MV：仅挂动态实测房 data/mv_live_rooms.json（>=720p）；
+# 常驻黑名单/广告域源（445569.xyz、its-newid.net）已剔除，待补录可靠 MV 房
 import json, os, re, sys
 
 PATH = "cn-merged/cn-merged.m3u"
@@ -20,11 +20,7 @@ def esc(s):
 
 block = []
 
-# 华语MV：KTV 点歌轮播（斗鱼镜像，永久入口）
-block.append(('#EXTINF:-1 tvg-name="阿七点歌台" tvg-logo="" group-title="华语MV",阿七点歌台',
-              'https://douyu.445569.xyz/live/3186217'))
-
-# 韩流MV：动态拓到的女团轮播房排在前面（只在播的才挂）
+# 动态拓到的女团轮播房排在前面（只在播的才挂）
 dyn = []
 if os.path.exists(DYN):
     try:
@@ -37,10 +33,6 @@ for d in dyn:
         continue
     name = esc(d.get("name") or d.get("title", "")[:20] or "女团轮播")
     block.append((f'#EXTINF:-1 tvg-name="{name}" tvg-logo="" group-title="韩流MV",{name}', u))
-
-# 韩流MV：常驻 K-Pop 频道
-block.append(('#EXTINF:-1 tvg-name="NEW K-POP" tvg-logo="" group-title="韩流MV",NEW K-POP',
-              'https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus'))
 
 # ---- 以下为写入逻辑 ----
 lines = open(PATH, encoding="utf-8", errors="ignore").read().splitlines()

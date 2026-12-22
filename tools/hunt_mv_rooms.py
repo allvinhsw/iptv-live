@@ -4,7 +4,8 @@
 import json, re, subprocess, os
 from concurrent.futures import ThreadPoolExecutor
 
-SRC = "https://douyu.445569.xyz/"
+# 黑名单镜像站已停用（445569.xyz 属死源黑名单）；新 MV 房需人工从公开清单补录后写 data/mv_live_rooms.json
+SRC = ""
 KEY = ("女团", "kpop", "韩舞", "mv点播", "mv 轮播", "音乐mv", "mv点歌")
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0 Safari/537.36"
 OUT = "data/mv_live_rooms.json"
@@ -12,6 +13,8 @@ MAX = 2
 
 
 def fetch():
+    if not SRC:
+        return ""
     return subprocess.run(["curl", "-s", "-A", UA, "--max-time", "40", SRC],
                           capture_output=True, text=True).stdout
 
@@ -66,6 +69,12 @@ def probe(c):
 
 def main():
     prev = []
+    if not SRC:
+        # 抓取源已停用：清空旧 dyn，不沿用黑名单域遗留房
+        os.makedirs("data", exist_ok=True)
+        json.dump([], open(OUT, "w"), ensure_ascii=False, indent=1)
+        print("source disabled; dyn cleared")
+        return 0
     if os.path.exists(OUT):
         try:
             prev = json.load(open(OUT))
