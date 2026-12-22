@@ -1,5 +1,5 @@
-# CN_URL = v85（第4轮傍晚有效轮汇总判定；白天三轮全挂阵发性删线，结构性当场清；新池56条三关入位；春晚组建；限速标签清除；空台留名；下载后幂等注入 MV）
-# 2026-12-17：v81 带 MV 组；2026-12-19：v82 国外死源复核与补源；v83 日本分组补源；v84 全库治理轮；v85 汇总复测与双端上线
+# CN_URL = v86（zilong 公开源四道工序核验并入：春晚5届/影视轮播/国内补备位/RT欧洲；v85 判死治理基座；下载后幂等注入 MV）
+# 2026-12-17：v81 带 MV 组；2026-12-19：v82 国外死源复核与补源；v83 日本分组补源；v84 全库治理轮；v85 汇总复测；v86 zilong 源并入
 name: sync-cn-merged
 
 on:
@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 env:
-  CN_URL: https://aka.doubaocdn.com/s/VQMHZBiute
+  CN_URL: https://aka.doubaocdn.com/s/6dJq4dvK9n
 
 jobs:
   sync:
