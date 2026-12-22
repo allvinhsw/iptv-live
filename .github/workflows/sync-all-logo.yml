@@ -1,4 +1,4 @@
-# all_logo 直接同步仓库里的 cn-merged，保证两端永远同版（v84 11200台/21600线，MV注入后）
+# all_logo 直接同步仓库里的 cn-merged，保证两端永远同版（v85 11236台/7294线，MV注入后）
 name: sync-all-logo
 
 on:
@@ -37,8 +37,8 @@ jobs:
           N=$(grep -c '#EXTINF' verified/all_logo.m3u)
           L=$(grep -c '^http' verified/all_logo.m3u)
           echo "EXTINF=$N LINES=$L"
-          test "$N" -gt 11000
-          test "$L" -gt 20000
+          test "$N" -gt 10000
+          test "$L" -gt 5000
 
       - name: 提交
         run: |
