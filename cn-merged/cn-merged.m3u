@@ -5182,15 +5182,15 @@ http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3
 #EXTINF:-1 tvg-name="MMATV.com" tvg-logo="" group-title="亚洲", 乌兹别克斯坦 · MMATV.com
 https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="LollywoodHD电视台" tvg-logo="" group-title="亚洲", 巴基斯坦 · LollywoodHD TV
-#EXTINF:-1 tvg-name="巴基斯坦 · PTV Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ptv-sports.png" group-title="亚洲",巴基斯坦 · PTV Sports
+#EXTINF:-1 tvg-name="巴基斯坦 · PTV Sports" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ptv-sports.png" group-title="亚洲",巴基斯坦 · PTV Sports
 http://103.16.24.4:8083/4.m3u8
-#EXTINF:-1 tvg-name="印度 · Star Gold Select" tvg-logo="logos/star-gold-select-fa81030f74.png" group-title="亚洲",印度 · Star Gold Select
+#EXTINF:-1 tvg-name="印度 · Star Gold Select" tvg-logo="" group-title="亚洲",印度 · Star Gold Select
 http://103.213.31.99/iptvlivestream/netSTARGOLDSELECTHD1500.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="孟加拉 · Rajdhani TV" tvg-logo="logos/rajdhani-tv.png" group-title="亚洲",孟加拉 · Rajdhani TV
 http://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
-#EXTINF:-1 tvg-name="印度 · Channel Y" tvg-logo="logos/channel-y-6ae6f1983c5d70e277de.png" group-title="亚洲",印度 · Channel Y
+#EXTINF:-1 tvg-name="印度 · Channel Y" tvg-logo="" group-title="亚洲",印度 · Channel Y
 http://cdn19.live247stream.com/channely/tv/playlist.m3u8
-#EXTINF:-1 tvg-name="TV BRICS Portuguese" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVBRICSPortuguese.br.png" group-title="亚洲",TV BRICS Portuguese
+#EXTINF:-1 tvg-name="TV BRICS Portuguese" tvg-logo="" group-title="亚洲",TV BRICS Portuguese
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="印度 · Aamar Bangla" tvg-logo="" group-title="亚洲",印度 · Aamar Bangla
 http://115.187.41.216:8080/hls/amarbangla/index.m3u8
@@ -9545,15 +9545,15 @@ https://5f22d76e220e1.streamlock.net/vintageradiotv/vintageradiotv/playlist.m3u8
 #EXTINF:-1 tvg-name="Вистел" tvg-logo="" group-title="欧洲", 俄罗斯 · Вистел
 #EXTINF:-1 tvg-name="马耳他 · Smash 7News" tvg-logo="https://stream.smashmalta.com:25463/images/icons/smash/Smash7News.png" group-title="欧洲",马耳他 · Smash 7News
 https://stream.smashmalta.com/live/webplayer/livestream/16.m3u8
-#EXTINF:-1 tvg-name="马耳他 · The Morning Show TV" tvg-logo="https://stream.smashmalta.com:25463/images/icons/local/themorningshowtv.png" group-title="欧洲",马耳他 · The Morning Show TV
+#EXTINF:-1 tvg-name="马耳他 · The Morning Show TV" tvg-logo="" group-title="欧洲",马耳他 · The Morning Show TV
 https://stream.smashmalta.com/live/webplayer/livestream/5.m3u8
 #EXTINF:-1 tvg-name="马耳他 · Smash Talk" tvg-logo="https://stream.smashmalta.com:25463/images/icons/smash/SmashTALK.png" group-title="欧洲",马耳他 · Smash Talk
 https://stream.smashmalta.com/live/webplayer/livestream/15.m3u8
 #EXTINF:-1 tvg-name="意大利 · Cremona 1" tvg-logo="" group-title="欧洲",意大利 · Cremona 1
 https://cdn2.streamshow.it/cloud-cremona1/cremona1/playlist.m3u8
-#EXTINF:-1 tvg-name="西班牙 · Canal Málaga" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CanalMalagaRTV.es.png" group-title="欧洲",西班牙 · Canal Málaga
+#EXTINF:-1 tvg-name="西班牙 · Canal Málaga" tvg-logo="" group-title="欧洲",西班牙 · Canal Málaga
 http://canalmalaga-tv-live.flumotion.com/playlist.m3u8
-#EXTINF:-1 tvg-name="希腊 · NRG 91 TV" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/NRG91.gr.png" group-title="欧洲",希腊 · NRG 91 TV
+#EXTINF:-1 tvg-name="希腊 · NRG 91 TV" tvg-logo="" group-title="欧洲",希腊 · NRG 91 TV
 http://tv.nrg91.gr:1935/onweb/live/playlist.m3u8
 #EXTINF:-1 tvg-name="马耳他 · Smash Country" tvg-logo="" group-title="欧洲",马耳他 · Smash Country
 https://stream.smashmalta.com/live/webplayermt/livestream/11.m3u8
@@ -12855,13 +12855,13 @@ https://media.slactech.com:1936/ZIZDirect/ZIZDirect/playlist.m3u8
 #EXTINF:-1 tvg-name="特立尼达和多巴哥 · The Islamic Network" tvg-logo="" group-title="北美洲",特立尼达和多巴哥 · The Islamic Network
 https://video1.getstreamhosting.com:1936/8322/8322/playlist.m3u8
 #EXTINF:-1 tvg-name="TheIslamic频道" tvg-logo="" group-title="北美洲", 美国 · TheIslamic Channel
-#EXTINF:-1 tvg-name="美国 · beIN Sports Xtra" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/beINSPORTSXTRA.us.png" group-title="北美洲",美国 · beIN Sports Xtra
+#EXTINF:-1 tvg-name="美国 · beIN Sports Xtra" tvg-logo="" group-title="北美洲",美国 · beIN Sports Xtra
 https://d9ssxzmclhfo4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t7en7ol3kq3sp/f881b29a-280a-4416-be20-40db0fcc0f07/3.m3u8
-#EXTINF:-1 tvg-name="美国 · ESPN 4" tvg-logo="logos/espn-4-latin-america-36fdd20088255ff1effc.png" group-title="北美洲",美国 · ESPN 4
+#EXTINF:-1 tvg-name="美国 · ESPN 4" tvg-logo="" group-title="北美洲",美国 · ESPN 4
 http://181.78.49.113:9999/play/a07e/index.m3u8
-#EXTINF:-1 tvg-name="美国 · ESPN 5" tvg-logo="logos/espn-5-latin-america-9728fabc58979185abf9.png" group-title="北美洲",美国 · ESPN 5
+#EXTINF:-1 tvg-name="美国 · ESPN 5" tvg-logo="" group-title="北美洲",美国 · ESPN 5
 http://181.78.49.113:9999/play/a07f/index.m3u8
-#EXTINF:-1 tvg-name="美国 · WTMO-CD 31.1" tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="北美洲",美国 · WTMO-CD 31.1
+#EXTINF:-1 tvg-name="美国 · WTMO-CD 31.1" tvg-logo="" group-title="北美洲",美国 · WTMO-CD 31.1
 https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/adcee832-5511-4ed1-bcef-58616c0f530f/4.m3u8
 #EXTINF:-1 tvg-name="美国 · Lifetime Movies" tvg-logo="" group-title="北美洲",美国 · Lifetime Movies
 http://23.237.104.27:8080/USA_LMN/index.m3u8
@@ -14565,7 +14565,7 @@ http://45.170.130.224:8000/play/a00x/index.m3u8
 #EXTINF:-1 tvg-name="RadioMonumental电视台" tvg-logo="" group-title="南美洲", 智利 · RadioMonumental TV
 #EXTINF:-1 tvg-name="TelePeyi" tvg-logo="" group-title="南美洲", 法属圭亚那 · TelePeyi
 https://edge20.vedge.infomaniak.com/livecast/ik:33dm06/manifest.m3u8
-#EXTINF:-1 tvg-name="Locomotion" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Locomotion.ar.png" group-title="南美洲",Locomotion
+#EXTINF:-1 tvg-name="Locomotion" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Locomotion.ar.png" group-title="南美洲",Locomotion
 http://146.19.49.197:81/live/loco_hi/index.m3u8
 #EXTINF:-1 tvg-name="Sony Movies Latin America" tvg-logo="logos/sony-movies-latin-america-576p-bf6439568c.png" group-title="南美洲",Sony Movies Latin America
 http://154.12.110.160:8100/play/a03y/index.m3u8
@@ -17359,7 +17359,7 @@ http://123.207.224.130:123/guizhou/renhuai.php
 #EXTINF:-1 tvg-name="铜仁城市生活" tvg-logo="" group-title="贵州",铜仁城市生活
 #EXTINF:-1 tvg-name="铜仁新闻综合" tvg-logo="" group-title="贵州",铜仁新闻综合
 #EXTINF:-1 tvg-name="安顺综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%AE%89%E9%A1%BA%E7%BB%BC%E5%90%88.png" group-title="贵州",安顺综合
-#EXTINF:-1 tvg-name="贵州卫视 4K" tvg-logo="" group-title="贵州",贵州卫视 4K
+#EXTINF:-1 tvg-name="贵州卫视 4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="贵州",贵州卫视 4K
 https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 tvg-name="云南都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BA%91%E5%8D%97%E9%83%BD%E5%B8%82.png" group-title="云南",云南都市频道
 #EXTINF:-1 tvg-name="云南丽江白水台" tvg-logo="" group-title="云南",云南丽江白水台
