@@ -5,6 +5,8 @@ https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
 https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Gugak TV (1080p)" tvg-logo="https://i.imgur.com/Ey7Htm8.png" group-title="韩国·综合",Gugak TV (1080p)
 https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Gugbang TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/f1tz5fg.png" group-title="韩国·综合",Gugbang TV (1080p) [Not 24/7]
+http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="HLAQ-DTV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/FGsKCH3.png" group-title="韩国·综合",HLAQ-DTV (1080p) [Not 24/7]
 http://123.254.93.7:1935/tvlive/livestream2/playlist.m3u8
 #EXTINF:-1 tvg-name="HLAT-DTV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/3VSuYsn.png" group-title="韩国·综合",HLAT-DTV (1080p) [Not 24/7]
@@ -17,6 +19,8 @@ https://stream1.knn.co.kr/hls/9ly4534y7dm2xfa123r2_tv/index.m3u8
 https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
 #EXTINF:-1 tvg-name="K Shopping (1080p)" tvg-logo="https://i.imgur.com/Tmb3xK8.png" group-title="韩国·综合",K Shopping (1080p)
 https://fhs8036.bd-61.ktcdn.co.kr/klive/smil:klive.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="KTV (South Korea) (1080p)" tvg-logo="https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png" group-title="韩国·综合",KTV (South Korea) (1080p)
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="MBC Gyeongnam TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/Ronb1JP.png" group-title="韩国·综合",MBC Gyeongnam TV (1080p) [Not 24/7]
 https://624a79c87201d.streamlock.net/MBCTV/TV1.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="WBC TV (1080p)" tvg-logo="https://i.imgur.com/IkFev3L.png" group-title="韩国·综合",WBC TV (1080p)
@@ -49,8 +53,6 @@ http://183.110.27.87/mtnlive/720/playlist.m3u8
 http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8
 #EXTINF:-1 tvg-name="NS Home Shopping (720p)" tvg-logo="https://i.imgur.com/Q9xsDQo.png" group-title="韩国·综合",NS Home Shopping (720p)
 https://livestream.nsmall.com/IPHONE/nsmallMobile.m3u8
-#EXTINF:-1 tvg-name="NS Shop+ (720p)" tvg-logo="https://i.imgur.com/7KmXNci.png" group-title="韩国·综合",NS Shop+ (720p)
-https://shoppstream.nsmall.com/IPHONE/mobile.m3u8
 #EXTINF:-1 tvg-name="National Assembly TV (720p)" tvg-logo="https://i.imgur.com/UKdB8vD.png" group-title="韩国·综合",National Assembly TV (720p)
 https://github.com/BellezaEmporium/IPTV_Exception/raw/master/channels/kr/natv.m3u8
 #EXTINF:-1 tvg-name="RTV (South Korea) (720p)" tvg-logo="https://i.imgur.com/Vhp7yR7.png" group-title="韩国·综合",RTV (South Korea) (720p)

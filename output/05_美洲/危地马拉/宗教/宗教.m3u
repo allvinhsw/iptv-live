@@ -13,8 +13,6 @@ http://45.166.93.156:9999/play/a0ff/index.m3u8
 https://s.emisoras.tv:8081/canal30tvbethel/index.m3u8
 #EXTINF:-1 tvg-name="Canal Peniel (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Z7aKJCt.png" group-title="危地马拉·宗教",Canal Peniel (720p) [Not 24/7]
 https://cdn.streamhispanatv.net:3840/live/penielfamlive.m3u8
-#EXTINF:-1 tvg-name="Candelaria TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Mq1yoUQ.png" group-title="危地马拉·宗教",Candelaria TV (720p) [Not 24/7]
-https://cdn.streamhispanatv.net:3921/live/candetvlive.m3u8
 #EXTINF:-1 tvg-name="El-Roi TV (720p)" tvg-logo="https://i.imgur.com/h8S0eA4.png" group-title="危地马拉·宗教",El-Roi TV (720p)
 https://cdn.streamhispanatv.net:3648/live/elroitvlive.m3u8
 #EXTINF:-1 tvg-name="Franchs TV (720p)" tvg-logo="https://i.imgur.com/Rr9pKQh.png" group-title="危地马拉·宗教",Franchs TV (720p)

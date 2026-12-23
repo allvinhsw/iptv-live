@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="贵州卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",贵州卫视4K
+https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://live.fanmingming.com/tv/三沙卫视.png" group-title="中国·卫视",三沙卫视
 http://58.248.112.205:8006/GD_CUCC/G_SANSHA-HQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHVaHhm7EfB24tSDTA%2B4ZUJz1BWtWU81eWqPvN0PhI2pD&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
 #EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",三沙卫视
@@ -406,9 +408,9 @@ http://206.187.210.30/sf/yt.php?l=1&type=play&id=snnl
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",农林卫视
 http://222.90.21.30:9901/hls/66/index.m3u8#http://gxlive.snrtv.com/nlws-SD.m3u8
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",农林卫视
-http://121.199.48.54/live1/jsbv2b.m3u8?id=snnl&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=snnl&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",农林卫视
-http://121.199.48.54/live1/jsbv1.m3u8?id=snnl&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=snnl&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/凤凰卫视.png" group-title="中国·卫视",凤凰卫视
 http://cdn.132.us.kg/live/fhzw/stream.m3u8
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/凤凰卫视.png" group-title="中国·卫视",凤凰卫视
@@ -872,11 +874,11 @@ http://206.187.210.30/sf/yt.php?l=0&type=play&id=qhzy
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",安多卫视
 https://liveout.xntv.tv/a65jur/90p2i1.m3u8?zqinghd#https://liveout.xntv.tv/a65jur/96iln2.m3u8#https://liveout.xntv.tv/a65jur/90p2i1.m3u8?zqing
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",安多卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=qhzy&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/xuexi1.m3u8?id=qhzy&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",安多卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=qhzy&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/xuexi.m3u8?id=qhzy&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",安多卫视
-http://121.199.48.54/live1/qhtv.m3u8?id=qhzy&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/qhtv.m3u8?id=qhzy&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/安多卫视.png" group-title="中国·卫视",安多卫视
 http://php.jdshipin.com/TVOD/hljyd.php?id=3221225659
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/安多卫视.png" group-title="中国·卫视",安多卫视
@@ -1240,11 +1242,11 @@ http://206.187.210.30/sf/yt.php?l=0&type=play&id=kbws
 #EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",康巴卫视
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=kbws
 #EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",康巴卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=kbws&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/xuexi.m3u8?id=kbws&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",康巴卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=kbws&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/xuexi1.m3u8?id=kbws&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="中国·卫视",康巴卫视
-http://121.199.48.54/live1/kbws.m3u8?id=kbws&usign=B9DxNmeS96QQK0Bydk1dPQ@@referer=https://www.kangbatv.com/@@
+http://121.199.48.54/live1/kbws.m3u8?id=kbws&usign=rZ3q6CQzh_zqnL_pM80-yg@@referer=https://www.kangbatv.com/@@
 #EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/康巴卫视.png" group-title="中国·卫视",康巴卫视
 http://php.jdshipin.com/TVOD/hljyd.php?id=3221225660
 #EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/康巴卫视.png" group-title="中国·卫视",康巴卫视

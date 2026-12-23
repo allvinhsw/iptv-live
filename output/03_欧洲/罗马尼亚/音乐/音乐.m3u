@@ -53,8 +53,6 @@ https://media.3netmedia.ro/hls/stream.m3u8
 https://stream3.srr.ro/live/radio-iasi/playlist.m3u8
 #EXTINF:-1 tvg-name="Radio Romania Oltenia-Craiova (576p)" tvg-logo="https://www.rador.ro/wp-content/uploads/2017/06/logo-radio-oltenia-craiova.png" group-title="罗马尼亚·音乐",Radio Romania Oltenia-Craiova (576p)
 https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8
-#EXTINF:-1 tvg-name="Radio Romania Resita (576p) [Not 24/7]" tvg-logo="https://www.radioresita.ro/wp-content/themes/radioresita/images/custom/logo-main.svg" group-title="罗马尼亚·音乐",Radio Romania Resita (576p) [Not 24/7]
-https://stream3.srr.ro/RadioResita/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Radio Romania Targu Mures (576p)" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-romania-targu-mures/fb_cover.jpg" group-title="罗马尼亚·音乐",Radio Romania Targu Mures (576p)
 https://stream3.srr.ro/live/radio-muresr/playlist.m3u8
 #EXTINF:-1 tvg-name="Romantic FM (576i)" tvg-logo="https://assets.antenaplay.ro/2023/08/16/u0AuO3YCe1bdz3xSHgeK.png" group-title="罗马尼亚·音乐",Romantic FM (576i)

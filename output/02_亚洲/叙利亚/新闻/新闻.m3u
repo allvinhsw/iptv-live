@@ -8,6 +8,6 @@ https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="Syria TV (1080p)" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" group-title="叙利亚·新闻",Syria TV (1080p)
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-name="Syrian News Channel (1080p)" tvg-logo="https://i.imgur.com/G17eCq6.png" group-title="叙利亚·新闻",Syrian News Channel (1080p)
-http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
 #EXTINF:-1 tvg-name="Welat TV (1080i)" tvg-logo="https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4" group-title="叙利亚·新闻",Welat TV (1080i)
 https://stream.badinan.xyz/welat/tv/playlist.m3u8

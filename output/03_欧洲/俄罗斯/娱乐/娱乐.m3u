@@ -29,14 +29,10 @@ http://45.11.139.43:8555/8kanal/index.m3u8
 http://flussonic.linkintel.ru/che/index.m3u8
 #EXTINF:-1 tvg-name="Friday! (576p)" tvg-logo="https://i.imgur.com/UfmlXxe.png" group-title="俄罗斯·娱乐",Friday! (576p)
 http://31.148.5.241/kanal_16/index.m3u8
-#EXTINF:-1 tvg-name="Friday! International Kazakhstan (576p)" tvg-logo="https://i.imgur.com/N2z3EZC.png" group-title="俄罗斯·娱乐",Friday! International Kazakhstan (576p)
-https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="India (576p)" tvg-logo="https://i.imgur.com/xDVcDOc.png" group-title="俄罗斯·娱乐",India (576p)
-https://fs.uplink.kz/india/mono.m3u8?token=onlinetv
+http://31.148.48.15/Zee_TV_Russia/index.m3u8
 #EXTINF:-1 tvg-name="TNT4 (576p)" tvg-logo="https://i.imgur.com/gBokU5i.png" group-title="俄罗斯·娱乐",TNT4 (576p)
 http://176.118.197.101/TNT4/index.m3u8
-#EXTINF:-1 tvg-name="TNT4 International (576p)" tvg-logo="https://i.imgur.com/gBokU5i.png" group-title="俄罗斯·娱乐",TNT4 International (576p)
-https://fs.uplink.kz/tnt4/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="TNT (Russia) (576p)" tvg-logo="https://i.imgur.com/T4A6rEI.png" group-title="俄罗斯·娱乐",TNT (Russia) (576p)
 http://31.148.5.241/kanal_19/index.m3u8
 #EXTINF:-1 tvg-name="TV-3 (576p)" tvg-logo="https://i.imgur.com/JLAvq8O.png" group-title="俄罗斯·娱乐",TV-3 (576p)

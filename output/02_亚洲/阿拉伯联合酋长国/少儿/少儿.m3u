@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="MBC 3 (1080p)" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="阿拉伯联合酋长国·少儿",MBC 3 (1080p)
-http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
 #EXTINF:-1 tvg-name="Nick Jr. Arabia (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="阿拉伯联合酋长国·少儿",Nick Jr. Arabia (1080p)
 http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon Arabia (1080i)" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="阿拉伯联合酋长国·少儿",Nickelodeon Arabia (1080i)

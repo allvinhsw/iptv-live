@@ -40,7 +40,7 @@ http://58.147.140.106:8000/play/a0ji/index.m3u8
 #EXTINF:-1 tvg-name="BRIDGE (576p)" tvg-logo="https://i.imgur.com/qYObfrG.png" group-title="俄罗斯·音乐",BRIDGE (576p)
 http://178.134.1.158:8081/BRIDGE/index.m3u8
 #EXTINF:-1 tvg-name="BRIDGE Classic (576p)" tvg-logo="https://i.imgur.com/JJTQq81.png" group-title="俄罗斯·音乐",BRIDGE Classic (576p)
-https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
+http://31.148.48.15/Bridge_TV_Classic/index.m3u8
 #EXTINF:-1 tvg-name="BRIDGE Hits (576p)" tvg-logo="https://i.imgur.com/sIW9oR4.png" group-title="俄罗斯·音乐",BRIDGE Hits (576p)
 http://31.148.48.15/Bridge_TV_Dance/index.m3u8
 #EXTINF:-1 tvg-name="BRIDGE Rock (576p)" tvg-logo="https://i.imgur.com/MHuwct2.png" group-title="俄罗斯·音乐",BRIDGE Rock (576p)

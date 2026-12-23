@@ -30,8 +30,6 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8
 http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8
 #EXTINF:-1 tvg-name="SK 1 (720p)" tvg-logo="https://i.imgur.com/XiXwr5h.png" group-title="乌克兰·新闻",SK 1 (720p)
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
-#EXTINF:-1 tvg-name="Ternopil 1 (720p)" tvg-logo="https://i.imgur.com/f5EtIzV.png" group-title="乌克兰·新闻",Ternopil 1 (720p)
-https://ott.columbus.te.ua/ternopil1/index.m3u8
 #EXTINF:-1 tvg-name="100% NEWS (576p)" tvg-logo="https://i.imgur.com/bSXKdK5.png" group-title="乌克兰·新闻",100% NEWS (576p)
 http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
 #EXTINF:-1 tvg-name="ChP info (576p)" tvg-logo="https://i.imgur.com/2cYzroj.png" group-title="乌克兰·新闻",ChP info (576p)

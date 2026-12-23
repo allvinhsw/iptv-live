@@ -86,7 +86,7 @@ http://online-video.rbc.ru/online2/rbctv.m3u8
 #EXTINF:-1 tvg-name="RZD TV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/lf1r9L6.png" group-title="俄罗斯·综合",RZD TV (1080p) [Geo-blocked]
 http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="Russia-1 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="俄罗斯·综合",Russia-1 (1080p)
-http://edge01.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
 #EXTINF:-1 tvg-name="Russia-1 +1 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="俄罗斯·综合",Russia-1 +1 (1080p)
 https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
 #EXTINF:-1 tvg-name="Russia-1 +2 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="俄罗斯·综合",Russia-1 +2 (1080p)
@@ -275,19 +275,15 @@ https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
 #EXTINF:-1 tvg-name="Auto Plus (576p)" tvg-logo="https://i.imgur.com/sVc8cFt.png" group-title="俄罗斯·综合",Auto Plus (576p)
 http://31.148.48.15/Avto_Plus/index.m3u8
 #EXTINF:-1 tvg-name="Avto24 (576p)" tvg-logo="https://i.imgur.com/GXSXmN2.png" group-title="俄罗斯·综合",Avto24 (576p)
-https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv
+http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 tvg-name="Belros Ⓢ" tvg-logo="https://i.imgur.com/HWqxjGl.png" group-title="俄罗斯·综合",Belros Ⓢ
 https://live2.mediacdn.ru/sr1/tro/playlist.m3u8
-#EXTINF:-1 tvg-name="Big Planet (576p)" tvg-logo="https://i.imgur.com/wyuqWTR.png" group-title="俄罗斯·综合",Big Planet (576p)
-https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Bober (576p)" tvg-logo="https://i.imgur.com/clWWhB8.png" group-title="俄罗斯·综合",Bober (576p)
 http://88.212.15.50/live/test_bober/playlist.m3u8
 #EXTINF:-1 tvg-name="Channel 5 (Russia) (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png" group-title="俄罗斯·综合",Channel 5 (Russia) (576p)
 http://31.148.5.241/kanal_5/index.m3u8
 #EXTINF:-1 tvg-name="Channel 10 (Russia) (576i)" tvg-logo="https://i.imgur.com/k8JjFDw.png" group-title="俄罗斯·综合",Channel 10 (Russia) (576i)
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
-#EXTINF:-1 tvg-name="Channel One CIS (576p)" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="俄罗斯·综合",Channel One CIS (576p)
-https://fs.uplink.kz/perviy_kanal_sng/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Channel-16 (406p) [Not 24/7]" tvg-logo="https://i.imgur.com/7tNDKHe.png" group-title="俄罗斯·综合",Channel-16 (406p) [Not 24/7]
 http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
 #EXTINF:-1 tvg-name="City Eden AutoGid [Not 24/7]" tvg-logo="https://i.imgur.com/qpe8L27.png" group-title="俄罗斯·综合",City Eden AutoGid [Not 24/7]
@@ -296,8 +292,6 @@ https://cityeden.catcast.tv/content/47515/index.m3u8
 https://cityeden.catcast.tv/content/47516/index.m3u8
 #EXTINF:-1 tvg-name="City Eden TeleNovella [Not 24/7]" tvg-logo="https://i.imgur.com/mT5liTh.png" group-title="俄罗斯·综合",City Eden TeleNovella [Not 24/7]
 https://cityeden.catcast.tv/content/46209/index.m3u8
-#EXTINF:-1 tvg-name="Da Vinci (576p)" tvg-logo="https://i.imgur.com/V8AUJP6.png" group-title="俄罗斯·综合",Da Vinci (576p)
-https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Enisey (576p)" tvg-logo="https://i.imgur.com/57deE7f.png" group-title="俄罗斯·综合",Enisey (576p)
 http://tshift-1.telecoma.tv/enisei/index.m3u8
 #EXTINF:-1 tvg-name="Gubernia Samara (576p)" tvg-logo="https://i.imgur.com/IlL57Rm.png" group-title="俄罗斯·综合",Gubernia Samara (576p)
@@ -306,8 +300,6 @@ http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
 http://178.124.179.122:8080/KVN-TV/index.m3u8
 #EXTINF:-1 tvg-name="Kavkaz 24 (576p)" tvg-logo="https://i.imgur.com/DyJw1Pi.png" group-title="俄罗斯·综合",Kavkaz 24 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
-#EXTINF:-1 tvg-name="Kinokomedija (576p)" tvg-logo="https://i.imgur.com/dVjtth0.png" group-title="俄罗斯·综合",Kinokomedija (576p)
-https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Komedia (576p)" tvg-logo="https://i.imgur.com/VRC5juh.png" group-title="俄罗斯·综合",Komedia (576p)
 http://176.118.197.101/Komediya/index.m3u8
 #EXTINF:-1 tvg-name="Kto est kto (576p)" tvg-logo="https://i.imgur.com/PmD17UQ.png" group-title="俄罗斯·综合",Kto est kto (576p)
@@ -321,8 +313,6 @@ https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1 tvg-name="Kuraj-TV (576p)" tvg-logo="https://i.imgur.com/hZXBD9F.png" group-title="俄罗斯·综合",Kuraj-TV (576p)
 https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
-#EXTINF:-1 tvg-name="Lapki Live (576p)" tvg-logo="https://lapki.live/lapki_og.png" group-title="俄罗斯·综合",Lapki Live (576p)
-https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="LenTV24" tvg-logo="https://i.imgur.com/d02uxkB.png" group-title="俄罗斯·综合",LenTV24
 https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657
 #EXTINF:-1 tvg-name="Mir +2 (540p) [Not 24/7]" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="俄罗斯·综合",Mir +2 (540p) [Not 24/7]
@@ -387,8 +377,6 @@ http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 http://176.118.197.101/Retro/index.m3u8
 #EXTINF:-1 tvg-name="Rus (576p)" tvg-logo="https://i.imgur.com/KuL21f9.png" group-title="俄罗斯·综合",Rus (576p)
 http://31.148.5.241/kanal_21/index.m3u8
-#EXTINF:-1 tvg-name="Rybalka i okhota (576p)" tvg-logo="https://www.cableman.ru/sites/default/files/rybalka_i_ohota_int.png" group-title="俄罗斯·综合",Rybalka i okhota (576p)
-https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2
 #EXTINF:-1 tvg-name="STS (576p)" tvg-logo="https://i.imgur.com/ilUzAeb.png" group-title="俄罗斯·综合",STS (576p)
 http://31.148.5.241/kanal_13/index.m3u8
 #EXTINF:-1 tvg-name="Salyam (576p)" tvg-logo="https://i.imgur.com/FfULLr1.png" group-title="俄罗斯·综合",Salyam (576p)
@@ -412,7 +400,7 @@ http://88.212.15.50/live/svoboda/index.m3u8
 #EXTINF:-1 tvg-name="T24 (576p)" tvg-logo="https://i.imgur.com/1W6R14o.png" group-title="俄罗斯·综合",T24 (576p)
 http://178.134.1.158:8081/t24/index.m3u8
 #EXTINF:-1 tvg-name="TNV-Planet (576p)" tvg-logo="https://i.imgur.com/ijA1zDw.png" group-title="俄罗斯·综合",TNV-Planet (576p)
-https://fs.uplink.kz/tnv/mono.m3u8?token=onlinetv
+https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Centr (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg" group-title="俄罗斯·综合",TV Centr (576p)
 http://31.148.5.241/kanal_10/index.m3u8
 #EXTINF:-1 tvg-name="TV PRO" tvg-logo="https://i.imgur.com/sbuSefI.png" group-title="俄罗斯·综合",TV PRO
@@ -427,8 +415,6 @@ https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
 https://streaming.astrakhan.ru/telplushd/playlist.m3u8
 #EXTINF:-1 tvg-name="Tochka TV (576p)" tvg-logo="https://i.imgur.com/yyNR5jG.png" group-title="俄罗斯·综合",Tochka TV (576p)
 http://31.148.48.15/Tochka_TV/index.m3u8
-#EXTINF:-1 tvg-name="Tochka otryva (576p)" tvg-logo="https://tv-stream.ru/uploads/Tochka_Otriva_c4317672bb.svg" group-title="俄罗斯·综合",Tochka otryva (576p)
-https://fs.uplink.kz/tochka_otriva/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Tonus (576p)" tvg-logo="https://i.imgur.com/pGm8QCj.png" group-title="俄罗斯·综合",Tonus (576p)
 http://194.143.148.28:8080/Mir24/index.m3u8
 #EXTINF:-1 tvg-name="Vetta 24 (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/zKH1b5k.png" group-title="俄罗斯·综合",Vetta 24 (576p) [Not 24/7]
@@ -445,8 +431,6 @@ http://185.57.68.33/40/index.m3u8
 http://31.148.48.15/Zhivaya_Planeta/index.m3u8
 #EXTINF:-1 tvg-name="Zoo TV (576p)" tvg-logo="https://i.imgur.com/p7WzqGS.png" group-title="俄罗斯·综合",Zoo TV (576p)
 http://31.148.48.15/Zoo_TV/index.m3u8
-#EXTINF:-1 tvg-name="Zoopark (576p)" tvg-logo="https://tv-stream.ru/uploads/Zoopark_300h300_zelenyj_vert_0f85755619.svg" group-title="俄罗斯·综合",Zoopark (576p)
-https://fs.uplink.kz/zoopark/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Family",STS Love (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/3/35/%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg/1920px-%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg.png" group-title="俄罗斯·综合",like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Family",STS Love (576i)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8

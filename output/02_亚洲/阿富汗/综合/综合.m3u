@@ -11,8 +11,6 @@ https://rta-tv.akamaized.net/live/SD/RTA-4/RTA/RTA-4.m3u8
 https://fflive-darya-educationtv.b-cdn.net/master.m3u8
 #EXTINF:-1 tvg-name="Sharq Radio TV (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sharq_TV_Logo_2020.jpg/960px-Sharq_TV_Logo_2020.jpg" group-title="阿富汗·综合",Sharq Radio TV (1080p)
 https://59nyqa5elwap-hls-live.5centscdn.com/Sharq/eec89088ee408b80387155272b113256.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="Bahar TV (720p) [Not 24/7]" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nErN-N8qBYQy7YZnf-eAS2A97TFf1Ljs7yv2nxsc6T3A=s160-c-k-c0x00ffffff-no-rj" group-title="阿富汗·综合",Bahar TV (720p) [Not 24/7]
-https://59d39900ebfb8.streamlock.net/bahartv/bahartv/playlist.m3u8
 #EXTINF:-1 tvg-name="Eslah TV (720p)" tvg-logo="https://i.imgur.com/To7VnsA.png" group-title="阿富汗·综合",Eslah TV (720p)
 https://eslahtvhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Hewad TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/cK2eWUZ.png" group-title="阿富汗·综合",Hewad TV (720p) [Not 24/7]

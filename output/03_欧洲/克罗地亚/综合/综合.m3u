@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="CMC TV (1080p)" tvg-logo="https://i.imgur.com/FCb7Ag2.png" group-title="克罗地亚·综合",CMC TV (1080p)
 https://stream.cmctv.hr:49998/cmc/live.m3u8
-#EXTINF:-1 tvg-name="HRT 1 HD (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/lDSctzX.png" group-title="克罗地亚·综合",HRT 1 HD (1080p) [Geo-blocked]
-https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT1/default/index.mpd
 #EXTINF:-1 tvg-name="HRT 2 HD (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/yyePcl1.png" group-title="克罗地亚·综合",HRT 2 HD (1080p) [Geo-blocked]
 https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT2/default/index.mpd
 #EXTINF:-1 tvg-name="HRT 3 HD (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/4OrOJRx.png" group-title="克罗地亚·综合",HRT 3 HD (720p) [Geo-blocked]

@@ -5,8 +5,6 @@ http://168.228.44.241:9999/play/a01m/index.m3u8
 https://183.giatvcdn.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/playlist.m3u8
 #EXTINF:-1 tvg-name="Guatevision (1080p)" tvg-logo="https://i.imgur.com/mbmHPnO.png" group-title="危地马拉·综合",Guatevision (1080p)
 http://200.115.120.1:8000/play/ca066/index.m3u8
-#EXTINF:-1 tvg-name="Tunevision (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/XNiXqgj.png" group-title="危地马拉·综合",Tunevision (1080p) [Not 24/7]
-https://cdn.streamhispanatv.net:3852/live/tunevisionlive.m3u8
 #EXTINF:-1 tvg-name="como Gecko) Chrome" group-title="General",SIL TV (1080p)" tvg-logo="https://i.imgur.com/tWZXRVu.png" group-title="危地马拉·综合",como Gecko) Chrome" group-title="General",SIL TV (1080p)
 #EXTVLCOPT:http-referrer=https://www.facebook.com/Siltv32
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome

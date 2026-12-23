@@ -23,7 +23,5 @@ https://folxsloapp.b-cdn.net/1080p/index.m3u8
 https://streamer01.xploretv.si/__cl/cg:prod/__c/A1_SI_AKANALHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
 #EXTINF:-1 tvg-name="TV SLO 1" tvg-logo="https://i.imgur.com/E3YmlxF.png" group-title="斯洛文尼亚·综合",TV SLO 1
 https://streamer03.xploretv.si/__cl/cg:prod/__c/A1_SI_SLO1HD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
-#EXTINF:-1 tvg-name="TV SLO 2" tvg-logo="https://i.imgur.com/OPlzjjv.png" group-title="斯洛文尼亚·综合",TV SLO 2
-https://streamer03.xploretv.si/__cl/cg:prod/__c/A1_SI_SLO2HD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
 #EXTINF:-1 tvg-name="TV SLO 3" tvg-logo="https://i.imgur.com/yPb2FKg.png" group-title="斯洛文尼亚·综合",TV SLO 3
 https://streamer03.xploretv.si/__cl/cg:prod/__c/A1_SI_SLO3HD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true

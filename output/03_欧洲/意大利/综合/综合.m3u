@@ -24,7 +24,7 @@ https://5cbd3bc28341f.streamlock.net:444/fanotv_live/_definst_/43DA-3923-9C72-4E
 #EXTINF:-1 tvg-name="Food Network (Italy) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="意大利·综合",Food Network (Italy) (1080p)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
 #EXTINF:-1 tvg-name="Italia 1 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/500px-Italia_1_logo.svg.png" group-title="意大利·综合",Italia 1 (1080p)
-http://edge01.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8
 #EXTINF:-1 tvg-name="Italia 1 HD (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/500px-Italia_1_logo.svg.png" group-title="意大利·综合",Italia 1 HD (720p)
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Italian Fishing TV (1080p)" tvg-logo="https://i.imgur.com/qrn6tUO.png" group-title="意大利·综合",Italian Fishing TV (1080p)
@@ -40,7 +40,7 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 #EXTINF:-1 tvg-name="Primocanale (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/eunZ2Sa.png" group-title="意大利·综合",Primocanale (1080p) [Not 24/7]
 https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="R101 TV (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/R101_-_Logo_2015.svg/500px-R101_-_Logo_2015.svg.png" group-title="意大利·综合",R101 TV (1080p)
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8
 #EXTINF:-1 tvg-name="RTM TV (1080p)" tvg-logo="https://i.imgur.com/w9Twxsi.png" group-title="意大利·综合",RTM TV (1080p)
 https://5f22d76e220e1.streamlock.net/rtm/rtm/playlist.m3u8
 #EXTINF:-1 tvg-name="Radio Norba TV (1080p)" tvg-logo="https://i.imgur.com/Tucoyzy.png" group-title="意大利·综合",Radio Norba TV (1080p)
@@ -58,13 +58,13 @@ http://team-tv.co:81/rai3/index.m3u8
 #EXTINF:-1 tvg-name="Rai 4 HD (720p)" tvg-logo="https://i.imgur.com/sEY21rg.png" group-title="意大利·综合",Rai 4 HD (720p)
 http://team-tv.co:81/rai4/index.m3u8
 #EXTINF:-1 tvg-name="Rai 5 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png" group-title="意大利·综合",Rai 5 (1080p)
-http://edge01.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8
 #EXTINF:-1 tvg-name="Rai Gulp (1080p)" tvg-logo="https://i.imgur.com/irAhPJM.png" group-title="意大利·综合",Rai Gulp (1080p)
 http://5.180.164.197:8080/RAIGULP/index.m3u8
 #EXTINF:-1 tvg-name="Rai Italia North Americas (1080p)" tvg-logo="https://i.imgur.com/1nN4rEP.png" group-title="意大利·综合",Rai Italia North Americas (1080p)
 http://138.59.177.78:9999/play/a0gf/index.m3u8
 #EXTINF:-1 tvg-name="Rai Premium (1080p)" tvg-logo="https://i.imgur.com/40g5Urz.png" group-title="意大利·综合",Rai Premium (1080p)
-http://edge01.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8
 #EXTINF:-1 tvg-name="Rai Storia (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png" group-title="意大利·综合",Rai Storia (1080p)
 http://team-tv.co:81/raistoria/index.m3u8
 #EXTINF:-1 tvg-name="Real Time (1080p)" tvg-logo="https://i.imgur.com/SPlk2Gx.png" group-title="意大利·综合",Real Time (1080p)
@@ -84,13 +84,13 @@ https://stream10.xdevel.com/video0s977363-1901/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-name="Senato TV (1080p)" tvg-logo="https://i.imgur.com/h4NyN5d.png" group-title="意大利·综合",Senato TV (1080p)
 https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
 #EXTINF:-1 tvg-name="Sky Arte (1080p)" tvg-logo="https://i.imgur.com/IK4Hlwt.png" group-title="意大利·综合",Sky Arte (1080p)
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
 #EXTINF:-1 tvg-name="Sky Crime (1080p)" tvg-logo="https://i.imgur.com/GtzBChY.png" group-title="意大利·综合",Sky Crime (1080p)
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
 #EXTINF:-1 tvg-name="Sky Investigation (1080p) [Not 24/7]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sky_Investigation.svg/960px-Sky_Investigation.svg.png" group-title="意大利·综合",Sky Investigation (1080p) [Not 24/7]
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8
 #EXTINF:-1 tvg-name="Sky Serie (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/ofaaIKf.png" group-title="意大利·综合",Sky Serie (1080p) [Not 24/7]
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
 #EXTINF:-1 tvg-name="TLT Molise (1080p)" tvg-logo="https://i.imgur.com/4G8fqtn.png" group-title="意大利·综合",TLT Molise (1080p)
 https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Prato (1080p)" tvg-logo="https://i.imgur.com/72mAJtf.png" group-title="意大利·综合",TV Prato (1080p)
@@ -136,9 +136,6 @@ https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",Rai Italia (1080p)" tvg-logo="https://i.imgur.com/1nN4rEP.png" group-title="意大利·综合",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",Rai Italia (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",Rai Italia Australia (1080p)" tvg-logo="https://i.imgur.com/1nN4rEP.png" group-title="意大利·综合",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",Rai Italia Australia (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",Rai Italia South Americas (1080p)" tvg-logo="https://i.imgur.com/1nN4rEP.png" group-title="意大利·综合",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",Rai Italia South Americas (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8
@@ -1365,8 +1362,6 @@ https://router.xdevel.com/video0s86-21/stream/playlist.m3u8
 https://57068da1deb21.streamlock.net/teletibur/teletibur/playlist.m3u8
 #EXTINF:-1 tvg-name="TeleTusciaSabina 2000 (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/cfexNL9.png" group-title="意大利·综合",TeleTusciaSabina 2000 (576p) [Not 24/7]
 http://ts2000tv.streaming.nextware.it:8081/ts2000tv/ts2000tv/playlist.m3u8
-#EXTINF:-1 tvg-name="TeleVenezia (576p)" tvg-logo="https://i.imgur.com/RG4o4Ni.png" group-title="意大利·综合",TeleVenezia (576p)
-https://59d8c0cee6f3d.streamlock.net/televenezia/televenezia/playlist.m3u8
 #EXTINF:-1 tvg-name="Teleacras (576p)" tvg-logo="https://i.imgur.com/c3Kw2XT.png" group-title="意大利·综合",Teleacras (576p)
 https://5cbd3bc28341f.streamlock.net:444/teleacras/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Telecampione" tvg-logo="https://i.imgur.com/LhjwmME.png" group-title="意大利·综合",Telecampione

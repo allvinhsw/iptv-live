@@ -32,8 +32,8 @@ like Gecko) Chrome/129.0.0.0 Safari/537.36" group-title="Undefined",TV Bahia (10
 Adesso TV (720p),https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 AgroBrasil TV (720p) [Not 24/7],http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8
 Alpha Channel (720p),https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8
+Arte 1 (720p),http://45.177.114.115/ARTE1/index.m3u8
 Band (720p),http://170.84.165.204/BAND_HD/index.m3u8
-Band RS (720p),https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8
 COM Brasil (720p),https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
 Canal Gov (720p),http://45.177.114.115/TV_BRASIL_2/index.m3u8
 Canal Libras (720p),https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8
@@ -47,11 +47,9 @@ Conexao TV (720p),https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/p
 Cultura Fast (720p),https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
 Cultura Para (720p),http://170.84.165.204/CANAL_21_HD/index.m3u8
 Demais TV (720p),https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
-Discovery Theater (720p),https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8
-FashionTV (Brazil) (720p),https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8
 Fish TV (720p),http://170.83.16.50/FISH_TV/index.m3u8
 Fora Tedio TV (720p),https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
-HBO Family (720p),https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8
+History (Brazil) (720p),http://45.177.114.114/HISTORY/index.m3u8
 KpopTV Play (720p),https://live.kpoptv.top/cdn/index.m3u8
 Lamore Rock Show WebTV (720p),https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
 MKK Web TV (720p) [Not 24/7],https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8
@@ -63,7 +61,6 @@ Rede CNT Rio de Janeiro (720p),http://170.84.165.204/CNT_HD/index.m3u8
 Rede Familia (720p),http://186.219.52.187/rede_familia/index.m3u8
 Rede Meio Norte (720p),https://maystreaming.cloudecast.com/redemeio/index.m3u8
 Rede RC (720p) [Not 24/7],http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8
-Rede TV! (720p),https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8
 Rede TV! Mais (720p),https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 Rede TV! SD (720p),http://170.83.16.50/REDE_TV/index.m3u8
 Retro Cartoon (720p),https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8
@@ -83,13 +80,13 @@ TV Cancao Nova (720p),http://170.83.16.50/CANCAO_NOVA/index.m3u8
 TV Clube (720p),https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
 TV Cultura (720p),http://45.177.114.115/TV_CULTURA/index.m3u8
 TV Difusao (720p),https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
-TV Escola (720p),https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8
 TV Gazeta (720p),http://186.219.52.187/gazeta/index.m3u8
 TV Globo Sao Paulo (720p),http://170.84.165.204/Globo_HD/index.m3u8
 TV Grao Para (720p),https://video01.kshost.com.br:4443/moises3834/moises3834/playlist.m3u8
 TV Guara (720p) [Not 24/7],https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
 TV Justica (720p),http://170.83.16.50/TV_JUSTICA/index.m3u8
 TV Liberdade (720p) [Not 24/7],https://srv1.paineldevideo.com/liberdaderadioetv/liberdaderadioetv/playlist.m3u8
+TV Life America (720p),https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
 TV Litoral RN (720p),https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8
 TV Marajoara (720p),https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
 TV Metropole (720p) [Not 24/7],https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
@@ -155,6 +152,7 @@ TV Sao Raimundo (268p),https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 TV Series (480p),https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 TV Sol Comunidade (480p) [Not 24/7],http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8
 TV Sul Bahia (320p),https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
+TV das Artes (360p),http://tv02.logicahost.com.br:1935/tvdasartes/tvdasartes/playlist.m3u8
 TVC-Rio,https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8
 TVCOM Maceio (480p),https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8
 TVE RS,http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8

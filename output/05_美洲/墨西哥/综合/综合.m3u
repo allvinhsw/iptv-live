@@ -29,8 +29,6 @@ https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 https://stream.crealatv.com/live.m3u8
 #EXTINF:-1 tvg-name="Despierta TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/hywjKNo.jpg" group-title="墨西哥·综合",Despierta TV (1080p) [Not 24/7]
 https://video2.lhdserver.es/despiertatv/live.m3u8
-#EXTINF:-1 tvg-name="Discovery Home & Health Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" group-title="墨西哥·综合",Discovery Home & Health Latin America (1080p)
-https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 #EXTINF:-1 tvg-name="Distrito Comedia (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" group-title="墨西哥·综合",Distrito Comedia (1080p)
 http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 tvg-name="Golden (1080p)" tvg-logo="https://i.imgur.com/NNd1lYl.png" group-title="墨西哥·综合",Golden (1080p)
@@ -116,8 +114,6 @@ https://stream-207963.castr.net/65313d270e749722b6474684/live_0424eb20dfbf11ee82
 https://stream-207963.castr.net/65313d270e749722b6474684/live_0bd65ed0dfbf11ee848c53d8a686e201/index.fmp4.m3u8
 #EXTINF:-1 tvg-name="Canal 13 Puebla (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/SlycKgZ.png" group-title="墨西哥·综合",Canal 13 Puebla (720p) [Not 24/7]
 https://stream-207963.castr.net/65313d270e749722b6474684/live_19c1e870dfbf11eeadd41749c3286f4a/index.fmp4.m3u8
-#EXTINF:-1 tvg-name="Canal 13 Tabasco (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/SlycKgZ.png" group-title="墨西哥·综合",Canal 13 Tabasco (720p) [Not 24/7]
-https://stream-207963.castr.net/65313d270e749722b6474684/live_185f5f10888711ee83e2f144889e3879/index.fmp4.m3u8
 #EXTINF:-1 tvg-name="Canal 13 Tapachula (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/SlycKgZ.png" group-title="墨西哥·综合",Canal 13 Tapachula (720p) [Not 24/7]
 https://stream-207963.castr.net/65313d270e749722b6474684/live_2b589fc0dfbf11ee9ce13534ca2a46c3/index.fmp4.m3u8
 #EXTINF:-1 tvg-name="Canal 22 Nacional (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/6qiYvhe.png" group-title="墨西哥·综合",Canal 22 Nacional (720p) [Geo-blocked]

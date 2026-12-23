@@ -15,8 +15,6 @@ http://31.148.48.15/Zhivi/index.m3u8
 http://31.148.48.15/RTG_HD/index.m3u8
 #EXTINF:-1 tvg-name="City Eden MedZdrav [Not 24/7]" tvg-logo="https://i.imgur.com/BM4E0Kr.png" group-title="俄罗斯·生活",City Eden MedZdrav [Not 24/7]
 https://cityeden.catcast.tv/content/47519/index.m3u8
-#EXTINF:-1 tvg-name="Domashnie Zhivotnye (576p)" tvg-logo="https://tv-stream.ru/uploads/D_Zh_ad21d48199.svg" group-title="俄罗斯·生活",Domashnie Zhivotnye (576p)
-https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Domashniy (576p)" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" group-title="俄罗斯·生活",Domashniy (576p)
 http://31.148.5.241/kanal_14/index.m3u8
 #EXTINF:-1 tvg-name="NTV Style (576p)" tvg-logo="https://i.imgur.com/rX6K6qT.png" group-title="俄罗斯·生活",NTV Style (576p)

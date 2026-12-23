@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Channel 5 (Thailand) (1080p)" tvg-logo="https://i.imgur.com/wOIaqg7.png" group-title="泰国·综合",Channel 5 (Thailand) (1080p)
 https://639bc5877c5fe.streamlock.net/tv5hdlive/tv5hdlive/playlist.m3u8
-#EXTINF:-1 tvg-name="Channel 7 (Thailand) (1080p)" tvg-logo="https://i.imgur.com/SBCIwek.png" group-title="泰国·综合",Channel 7 (Thailand) (1080p)
+#EXTINF:-1 tvg-name="Channel 7 (1080p)" tvg-logo="https://i.imgur.com/SBCIwek.png" group-title="泰国·综合",Channel 7 (1080p)
 https://lb1-live-mv.v2h-cdn.com/hls/ffac/gohg/gohg.m3u8
 #EXTINF:-1 tvg-name="Charoen Cable 37 TV (1080p)" tvg-logo="https://www.cabletv.co.th/wp-content/uploads/2023/01/Artboard-3.png" group-title="泰国·综合",Charoen Cable 37 TV (1080p)
 http://www5.cabletv.co.th/StreamToCTV/cablechannel/playlist.m3u8
@@ -27,8 +27,6 @@ https://fastly.live.brightcove.com/1846248737588002042/ap-southeast-1/6075037809
 http://symc-cdn.violin.co.th:1935/tndedge/whitechannel/chunklist.m3u8
 #EXTINF:-1 tvg-name="Workpoint TV (1080p)" tvg-logo="https://i.imgur.com/zq6Xshf.png" group-title="泰国·综合",Workpoint TV (1080p)
 https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8
-#EXTINF:-1 tvg-name="Zee Nung (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/OqlxU7t.png" group-title="泰国·综合",Zee Nung (1080p) [Geo-blocked]
-https://amg17931-zee-amg17931c4-samsung-th-5592.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeenung-samsungth/playlist.m3u8
 #EXTINF:-1 tvg-name="Boonniyom TV (720p)" tvg-logo="https://i.imgur.com/KvdFCD5.png" group-title="泰国·综合",Boonniyom TV (720p)
 https://live.x2.co.th/live/bntv.m3u8
 #EXTINF:-1 tvg-name="GMM 25 (720p)" tvg-logo="https://i.imgur.com/uARba6N.png" group-title="泰国·综合",GMM 25 (720p)

@@ -73,6 +73,8 @@ http://61.221.215.25:8800/hls/57/index.m3u8
 http://iptv12k.com:35461/live/8032022060101/452381/1233.m3u8
 #EXTINF:-1 tvg-name="动物星球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8A%A8%E7%89%A9%E6%98%9F%E7%90%83.png" group-title="国际频道·纪录",动物星球
 http://iptv12k.com:35461/live/test167/12345/1233.m3u8
+#EXTINF:-1 tvg-name="单挑荒野第一季" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%95%E6%8C%91%E8%8D%92%E9%87%8E%E7%AC%AC%E4%B8%80%E5%AD%A3.png" group-title="国际频道·纪录",单挑荒野第一季
+https://lunbo.ottiptv.cc/yy/1354933535
 #EXTINF:-1 tvg-name="国家地理" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%9B%BD%E5%AE%B6%E5%9C%B0%E7%90%86.png" group-title="国际频道·纪录",国家地理
 http://31.43.191.125:8080/VIP019301734188047280/7bce5254f13d/34877
 #EXTINF:-1 tvg-name="国家地理" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%9B%BD%E5%AE%B6%E5%9C%B0%E7%90%86.png" group-title="国际频道·纪录",国家地理
@@ -90,25 +92,25 @@ http://121.199.48.54/live1/jsbv2b.m3u8?id=qsdw&usign=v86cak0v3OACGPqNp9J4Nw
 #EXTINF:-1 tvg-name="求索动物" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E5%8A%A8%E7%89%A9.png" group-title="国际频道·纪录",求索动物
 http://121.199.48.54/live1/jsbv1.m3u8?id=qsdw&usign=v86cak0v3OACGPqNp9J4Nw
 #EXTINF:-1 tvg-name="求索动物" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E5%8A%A8%E7%89%A9.png" group-title="国际频道·纪录",求索动物
-http://121.199.48.54/live1/jsbv2b.m3u8?id=qsdw&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=qsdw&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="求索动物" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E5%8A%A8%E7%89%A9.png" group-title="国际频道·纪录",求索动物
-http://121.199.48.54/live1/jsbv1.m3u8?id=qsdw&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=qsdw&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="求索生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E7%94%9F%E6%B4%BB.png" group-title="国际频道·纪录",求索生活
 http://121.199.48.54/live1/jsbv2b.m3u8?id=qssh&usign=v86cak0v3OACGPqNp9J4Nw
 #EXTINF:-1 tvg-name="求索生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E7%94%9F%E6%B4%BB.png" group-title="国际频道·纪录",求索生活
 http://121.199.48.54/live1/jsbv1.m3u8?id=qssh&usign=v86cak0v3OACGPqNp9J4Nw
 #EXTINF:-1 tvg-name="求索生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E7%94%9F%E6%B4%BB.png" group-title="国际频道·纪录",求索生活
-http://121.199.48.54/live1/jsbv2b.m3u8?id=qssh&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=qssh&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="求索生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E7%94%9F%E6%B4%BB.png" group-title="国际频道·纪录",求索生活
-http://121.199.48.54/live1/jsbv1.m3u8?id=qssh&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=qssh&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="求索科学" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E7%A7%91%E5%AD%A6.png" group-title="国际频道·纪录",求索科学
 http://121.199.48.54/live1/jsbv1.m3u8?id=qskx&usign=v86cak0v3OACGPqNp9J4Nw
 #EXTINF:-1 tvg-name="求索科学" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E7%A7%91%E5%AD%A6.png" group-title="国际频道·纪录",求索科学
 http://121.199.48.54/live1/jsbv2b.m3u8?id=qskx&usign=v86cak0v3OACGPqNp9J4Nw
 #EXTINF:-1 tvg-name="求索科学" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E7%A7%91%E5%AD%A6.png" group-title="国际频道·纪录",求索科学
-http://121.199.48.54/live1/jsbv2b.m3u8?id=qskx&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=qskx&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="求索科学" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E7%A7%91%E5%AD%A6.png" group-title="国际频道·纪录",求索科学
-http://121.199.48.54/live1/jsbv1.m3u8?id=qskx&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=qskx&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="求索纪录" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E7%BA%AA%E5%BD%95.png" group-title="国际频道·纪录",求索纪录
 http://192.151.150.154/live/qsjl.m3u8
 #EXTINF:-1 tvg-name="求索纪录" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E7%BA%AA%E5%BD%95.png" group-title="国际频道·纪录",求索纪录
@@ -128,11 +130,9 @@ http://60.2.190.206:4000/udp/239.253.93.236:6414
 #EXTINF:-1 tvg-name="求索纪录" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E7%BA%AA%E5%BD%95.png" group-title="国际频道·纪录",求索纪录
 http://www.893224162.xyz:8188/rtp/239.94.1.142:5140
 #EXTINF:-1 tvg-name="求索纪录" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E7%BA%AA%E5%BD%95.png" group-title="国际频道·纪录",求索纪录
-http://14.145.187.183:4022/rtp/239.77.0.21:5146
+http://121.199.48.54/live1/jsbv2b.m3u8?id=qsjl&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="求索纪录" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E7%BA%AA%E5%BD%95.png" group-title="国际频道·纪录",求索纪录
-http://121.199.48.54/live1/jsbv2b.m3u8?id=qsjl&usign=B9DxNmeS96QQK0Bydk1dPQ
-#EXTINF:-1 tvg-name="求索纪录" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%82%E7%B4%A2%E7%BA%AA%E5%BD%95.png" group-title="国际频道·纪录",求索纪录
-http://121.199.48.54/live1/jsbv1.m3u8?id=qsjl&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=qsjl&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1 tvg-name="精品纪录" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%B2%BE%E5%93%81%E7%BA%AA%E5%BD%95.png" group-title="国际频道·纪录",精品纪录
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225672/index.m3u8
 #EXTINF:-1 tvg-name="美食星球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BE%8E%E9%A3%9F%E6%98%9F%E7%90%83.png" group-title="国际频道·纪录",美食星球
@@ -143,6 +143,8 @@ https://hrtv.118138.xyz/hr/576O6aOf5pif55CD.m3u8
 http://iptv12k.com:35461/live/test167/12345/1259.m3u8
 #EXTINF:-1 tvg-name="美食星球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BE%8E%E9%A3%9F%E6%98%9F%E7%90%83.png" group-title="国际频道·纪录",美食星球
 http://iptv12k.com:35461/live/8032022060101/452381/1259.m3u8
+#EXTINF:-1 tvg-name="舌尖上的中国第一季" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%88%8C%E5%B0%96%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%B8%80%E5%AD%A3.png" group-title="国际频道·纪录",舌尖上的中国第一季
+https://lunbo.ottiptv.cc/yy/1354930952
 #EXTINF:-1 tvg-name="航拍中国第一季" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%88%AA%E6%8B%8D%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%B8%80%E5%AD%A3.png" group-title="国际频道·纪录",航拍中国第一季
 http://newcntv.qcloudcdn.com/asp/hls/4000/0303000a/3/default/8edf3fb6a69148ea9a7dc0b5a9d99fdb/4000.m3u8
 #EXTINF:-1 tvg-name="航拍中国第三季" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%88%AA%E6%8B%8D%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%B8%89%E5%AD%A3.png" group-title="国际频道·纪录",航拍中国第三季
