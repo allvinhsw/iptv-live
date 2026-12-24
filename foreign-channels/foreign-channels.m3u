@@ -969,15 +969,15 @@ https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8
 http://163.61.226.31:9981/stream/channelid/1866402338?profile=pass
 https://fta.ektv.in/live/174/master.m3u8
 #EXTINF:-1 tvg-name="B4U Kadak" tvg-logo="http://192.168.1.3:8080/logo/6b86663d2a31ff63.png" group-title="国外·亚洲·印度",B4U Kadak
+https://mumt06.tangotv.in/qYyB8fXVB4UKADAK/index.m3u8
 https://cdn.pishow.tv/ott/live/227/master.m3u8
 https://fta.ektv.in/live/44/44_0.m3u8
-https://mumt06.tangotv.in/qYyB8fXVB4UKADAK/index.m3u8
 https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="B4U Movies" tvg-logo="http://192.168.1.3:8080/logo/4ce5660b3b6c7230.png" group-title="国外·亚洲·印度",B4U Movies
+https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8
 https://cdn.pishow.tv/ott/live/419/master.m3u8
 https://fta.ektv.in/live/43/43_0.m3u8
 https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8
-https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8
 #EXTINF:-1 tvg-name="B4U Music" tvg-logo="http://192.168.1.3:8080/logo/6f73ec07e38ea73e.png" group-title="国外·亚洲·印度",B4U Music
 https://cdn.pishow.tv/ott/live/415/master.m3u8
 https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
@@ -986,17 +986,18 @@ http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
 #EXTINF:-1 tvg-name="BBC News South Asia" group-title="国外·亚洲·印度",BBC News South Asia
 https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
 #EXTINF:-1 tvg-name="BHI Channel" group-title="国外·亚洲·印度",BHI Channel
-https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8
 https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
+https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="BIG TV" group-title="国外·亚洲·印度",BIG TV
-https://stream.ottlive.co.in/bigtv/index.m3u8
 https://mumbai-edge.smartplaytv.in/BIGTV/index.m3u8
+https://stream.ottlive.co.in/bigtv/index.m3u8
 #EXTINF:-1 tvg-name="BSTV" group-title="国外·亚洲·印度",BSTV
 https://zkpywwqbybeg-hls-live.5centscdn.com/bstv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="BT TV" group-title="国外·亚洲·印度",BT TV
 https://feeds.intoday.in/bttv/itgd.m3u8
 #EXTINF:-1 tvg-name="Balle Balle" group-title="国外·亚洲·印度",Balle Balle
 https://mumt04.tangotv.in/m18aqlK4BALLEBALLE/index.m3u8
+https://fta.ektv.in/live/365/master.m3u8
 https://cdn.pishow.tv/ott/live/987/master.m3u8
 https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
 https://streams.tangotv.in/BALLEBALLE/ORIGIN/index.m3u8
@@ -1004,7 +1005,6 @@ https://mcncdndigital.com/BalleBalleTV/livestream/playlist.m3u8
 https://mcncdndigital.com/worldpunjabitv/index.m3u8
 https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8
 https://mcncdndigital.com/balleballetv/index.m3u8
-https://fta.ektv.in/live/365/master.m3u8
 #EXTINF:-1 tvg-name="Bangla Jago" group-title="国外·亚洲·印度",Bangla Jago
 https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
 #EXTINF:-1 tvg-name="Bangla Jago TV" group-title="国外·亚洲·印度",Bangla Jago TV
@@ -1063,8 +1063,8 @@ https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.
 #EXTINF:-1 tvg-name="CTV" group-title="国外·亚洲·印度",CTV
 https://stream.ottlive.co.in/ctv/index.m3u8
 #EXTINF:-1 tvg-name="CTVN AKD Plus" group-title="国外·亚洲·印度",CTVN AKD Plus
-https://cdn.pishow.tv/ott/live/448/master.m3u8
 https://live.legitpro.co.in/ctvnakdplus/index.m3u8
+https://cdn.pishow.tv/ott/live/448/master.m3u8
 #EXTINF:-1 tvg-name="CVR English" group-title="国外·亚洲·印度",CVR English
 https://fta.ektv.in/live/701/master.m3u8
 https://yuppnimrestreammum.akamaized.net/181224/smil:cvrnewseng.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
@@ -1093,8 +1093,8 @@ https://cdn.pishow.tv/ott/live/1627/master.m3u8
 https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8
 https://streams.tangotv.in/CHARDIKALATIMETV/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="Chardikla Time TV North America" group-title="国外·亚洲·印度",Chardikla Time TV North America
-https://chardikalanorthamerica.gigabitcdn.net/in-chardikala/chardikala-north-usa/playlist.m3u8
 https://chardiklatimestvna.akamaized.net/chardiklatimetvna/master.m3u8
+https://chardikalanorthamerica.gigabitcdn.net/in-chardikala/chardikala-north-usa/playlist.m3u8
 #EXTINF:-1 tvg-name="Chhaya Chitram Telugu" group-title="国外·亚洲·印度",Chhaya Chitram Telugu
 https://samitaorigin.tangotv.in/CHHAYACHITRAMTELUGU/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="City Channel" group-title="国外·亚洲·印度",City Channel
@@ -1194,9 +1194,9 @@ https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8
 #EXTINF:-1 tvg-name="DY 365" group-title="国外·亚洲·印度",DY 365
 https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8
 #EXTINF:-1 tvg-name="Daily Post TV" group-title="国外·亚洲·印度",Daily Post TV
+https://streams.tangotv.in/DAILYPOST/ORIGIN/index.m3u8
 https://stream.ottlive.co.in/dailypost/index.m3u8
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/103b8dd3-a888-4d1d-89a5-8a4bc25e48c1/index.m3u8
-https://streams.tangotv.in/DAILYPOST/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="Dangal 2" tvg-logo="http://192.168.1.3:8080/logo/3c32ae7ca43373fb.png" group-title="国外·亚洲·印度",Dangal 2
 https://streams.tangotv.in/DANGAL2/ORIGIN/index.m3u8
 http://163.61.226.31:9981/stream/channelid/568470441?profile=pass
@@ -1571,8 +1571,8 @@ http://27.124.71.27/Sun_Bangla/index.m3u8
 #EXTINF:-1 tvg-name="Life TV" group-title="国外·亚洲·印度",Life TV
 https://lifetv.livebox.co.in/lifetvhls/lifetv.m3u8
 #EXTINF:-1 tvg-name="Live Times" group-title="国外·亚洲·印度",Live Times
-https://stream.ottlive.co.in/livetimetv/index.m3u8
 https://mumt01.tangotv.in/O5aw8Zn3LIVETIMES/index.m3u8
+https://stream.ottlive.co.in/livetimetv/index.m3u8
 #EXTINF:-1 tvg-name="Living India News" group-title="国外·亚洲·印度",Living India News
 https://livingindiaottlive.akamaized.net/livingindia/index.m3u8
 https://livingindia.ottlive.co.in/livingindia/index.m3u8
@@ -1639,8 +1639,8 @@ https://mumt01.tangotv.in/O5aw8Zn3MAKKALTV/index.m3u8
 https://5k8q87azdy4v-hls-live.wmncdn.net/MAKKAL/271ddf829afeece44d8732757fba1a66.sdp/playlist.m3u8
 https://fta.ektv.in/live/683/master.m3u8
 #EXTINF:-1 tvg-name="Malai Murasu TV" group-title="国外·亚洲·印度",Malai Murasu TV
-https://fta.ektv.in/live/690/master.m3u8
 https://mumt04.tangotv.in/m18aqlK4MALAIMURASUSEITHIGAL/index.m3u8
+https://fta.ektv.in/live/690/master.m3u8
 https://streams.tangotv.in/MALAIMURASUSEITHIGAL/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="Mangalmay TV" group-title="国外·亚洲·印度",Mangalmay TV
 https://yupplivegcpusa.yuppcdn.net/100823/mangalmay_1800/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
@@ -2014,8 +2014,8 @@ https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/index.m3u8
 https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/tracks-v1a1/mono.m3u8
 https://fta.ektv.in/live/239/master.m3u8
 #EXTINF:-1 tvg-name="Public Music" group-title="国外·亚洲·印度",Public Music
-https://fta.ektv.in/live/240/master.m3u8
 https://mumt04.tangotv.in/m18aqlK4PUBLICMUSIC/index.m3u8
+https://fta.ektv.in/live/240/master.m3u8
 #EXTINF:-1 tvg-name="Public TV" group-title="国外·亚洲·印度",Public TV
 https://mumt04.tangotv.in/m18aqlK4PUBLICTV/index.m3u8
 #EXTINF:-1 tvg-name="Pudhari News" group-title="国外·亚洲·印度",Pudhari News
@@ -3202,8 +3202,8 @@ https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-name="Haber Global" group-title="国外·亚洲·土耳其",Haber Global
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 tvg-name="Haber61 TV" group-title="国外·亚洲·土耳其",Haber61 TV
-https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
 https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
+https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Habertürk TV" group-title="国外·亚洲·土耳其",Habertürk TV
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8
 #EXTINF:-1 tvg-name="Halk TV" group-title="国外·亚洲·土耳其",Halk TV
@@ -3728,8 +3728,8 @@ https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/manifest.mpd
 #EXTINF:-1 tvg-name="Asharq Radio" group-title="国外·亚洲·沙特阿拉伯",Asharq Radio
 https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8
 #EXTINF:-1 tvg-name="Atfal & Mawaheb TV" group-title="国外·亚洲·沙特阿拉伯",Atfal & Mawaheb TV
-https://5d658d7e9f562.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
+https://5d658d7e9f562.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 #EXTINF:-1 tvg-name="Bab Al Hara" group-title="国外·亚洲·沙特阿拉伯",Bab Al Hara
 https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
 #EXTINF:-1 tvg-name="Big Time Plus" group-title="国外·亚洲·沙特阿拉伯",Big Time Plus
@@ -4145,8 +4145,8 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e9
 #EXTINF:-1 tvg-name="MBC 5" group-title="国外·亚洲·阿联酋",MBC 5
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
 #EXTINF:-1 tvg-name="MBC Action" group-title="国外·亚洲·阿联酋",MBC Action
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
 http://185.9.2.18/chid_378/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
 #EXTINF:-1 tvg-name="MBC Bollywood" group-title="国外·亚洲·阿联酋",MBC Bollywood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 #EXTINF:-1 tvg-name="MBC Drama" group-title="国外·亚洲·阿联酋",MBC Drama
@@ -7700,8 +7700,8 @@ http://edge02.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8
 #EXTINF:-1 tvg-name="Sjuan" group-title="国外·欧洲·瑞典",Sjuan
 http://edge02.cdn.omxx.net/live/se/se/unit/sjuan/index.m3u8
 #EXTINF:-1 tvg-name="TV 4" group-title="国外·欧洲·瑞典",TV 4
-http://edge02.cdn.omxx.net/live/se/se/unit/tv4/index.m3u8
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4/index.m3u8
 http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-name="TV4 Fakta" group-title="国外·欧洲·瑞典",TV4 Fakta
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8
@@ -8744,8 +8744,8 @@ https://jmp2.uk/stvp-GBBD1100002L5
 #EXTINF:-1 tvg-name="992. CNBC" tvg-logo="http://192.168.1.3:8080/logo/55ef61c79ddb7a32.png" group-title="国外·欧洲·英国",992. CNBC
 https://jmp2.uk/stvp-GBBD3600001NO
 #EXTINF:-1 tvg-name="AMC Europe Bulgary" group-title="国外·欧洲·英国",AMC Europe Bulgary
-http://212.70.131.37:8000/play/a05k
 http://213.91.179.28:8000/play/a0by
+http://212.70.131.37:8000/play/a05k
 #EXTINF:-1 tvg-name="AMC Europe Czech Republic" group-title="国外·欧洲·英国",AMC Europe Czech Republic
 http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="AMC Europe Hungary" group-title="国外·欧洲·英国",AMC Europe Hungary
@@ -15790,6 +15790,8 @@ https://streaming.nrjaudio.fm/ou8fr6gk7oiu
 https://streaming.nrjaudio.fm/ouwvr3sk6j4d
 #EXTINF:-1 tvg-name="820. NOSTALGIE BLUES" tvg-logo="http://192.168.1.3:8080/logo/21b0cb6b578a0738.png" group-title="国外未分组",820. NOSTALGIE BLUES
 https://streaming.nrjaudio.fm/ou5zyjirv93h
+#EXTINF:-1 tvg-name="821. NOSTALGIE BONNE ANNEE 2027" tvg-logo="http://192.168.1.3:8080/logo/2b0ffea06157b3a7.png" group-title="国外未分组",821. NOSTALGIE BONNE ANNEE 2027
+https://streaming.nrjaudio.fm/our6btvukkaq
 #EXTINF:-1 tvg-name="821. NOSTALGIE BONNE MUSIQUE BONNE HUMEUR 80" tvg-logo="http://192.168.1.3:8080/logo/3f942c32781803a9.png" group-title="国外未分组",821. NOSTALGIE BONNE MUSIQUE BONNE HUMEUR 80
 https://streaming.nrjaudio.fm/ouhg7wapu6pb
 #EXTINF:-1 tvg-name="822. NOSTALGIE BRITISH 80" tvg-logo="http://192.168.1.3:8080/logo/ea975fe20cec0f11.png" group-title="国外未分组",822. NOSTALGIE BRITISH 80
@@ -15908,6 +15910,8 @@ https://streaming.nrjaudio.fm/oua8s6w2dqao
 https://streaming.nrjaudio.fm/ougtderb92oc
 #EXTINF:-1 tvg-name="879. NOSTALGIE POP ROCK" tvg-logo="http://192.168.1.3:8080/logo/4c800675b2443657.png" group-title="国外未分组",879. NOSTALGIE POP ROCK
 https://streaming.nrjaudio.fm/ougfsyrb92oc
+#EXTINF:-1 tvg-name="880. NOSTALGIE POUR BIEN FINIR L' ANNEE" tvg-logo="http://192.168.1.3:8080/logo/b7bdbd3ecbef0182.png" group-title="国外未分组",880. NOSTALGIE POUR BIEN FINIR L' ANNEE
+https://streaming.nrjaudio.fm/ouhgfsapu6pb
 #EXTINF:-1 tvg-name="880. NOSTALGIE REVEILLONS" tvg-logo="http://192.168.1.3:8080/logo/ad4b037fb854382c.png" group-title="国外未分组",880. NOSTALGIE REVEILLONS
 https://streaming.nrjaudio.fm/oudnuc2h9r57
 #EXTINF:-1 tvg-name="881. NOSTALGIE ROCK" tvg-logo="http://192.168.1.3:8080/logo/ee1882741ca43650.png" group-title="国外未分组",881. NOSTALGIE ROCK
@@ -17277,8 +17281,8 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19
 #EXTINF:-1 tvg-name="Onda 15 TV" group-title="国外未分组",Onda 15 TV
 https://cloudvideo.servers10.com:8081/8034/index.m3u8
 #EXTINF:-1 tvg-name="One" group-title="国外未分组",One
-https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
+https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
 #EXTINF:-1 tvg-name="Only Music" tvg-logo="http://192.168.1.3:8080/logo/be76f9615a15663e.png" group-title="国外未分组",Only Music
 https://livestream.unlimitedcdn.com/onlymusic/index.m3u8
 #EXTINF:-1 tvg-name="Outdoor America" group-title="国外未分组",Outdoor America
