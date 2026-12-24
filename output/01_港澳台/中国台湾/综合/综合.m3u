@@ -29,12 +29,18 @@ https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 https://www.youtube.com/c/twctvnews/live
 #EXTINF:-1 tvg-name="CTV News Channel (中視新聞台) Ⓨ" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/6/67/CTV_News_logo.png" group-title="中国台湾·综合",CTV News Channel (中視新聞台) Ⓨ
 https://www.youtube.com/watch?v=TCnaIE_SAtM
+#EXTINF:-1 tvg-name="CTi Entertainment" tvg-logo="https://i.imgur.com/FLzDLMv.png" group-title="中国台湾·综合",CTi Entertainment
+http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
 #EXTINF:-1 tvg-name="Congress Channel 1 Ⓨ" tvg-logo="https://i.imgur.com/0dVlvsz.png" group-title="中国台湾·综合",Congress Channel 1 Ⓨ
 https://www.youtube.com/watch?v=x6XVbD7Ln78
 #EXTINF:-1 tvg-name="Congress Channel 2 Ⓨ" tvg-logo="https://i.imgur.com/htGr996.png" group-title="中国台湾·综合",Congress Channel 2 Ⓨ
 https://www.youtube.com/watch?v=Lj8OWF6nzcg
 #EXTINF:-1 tvg-name="EBC Foreign Movie" tvg-logo="https://i.imgur.com/oUhYdea.png" group-title="中国台湾·综合",EBC Foreign Movie
 http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="EBC Movie" tvg-logo="https://i.imgur.com/wCHFqoD.png" group-title="中国台湾·综合",EBC Movie
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
+#EXTINF:-1 tvg-name="EBC Variety" tvg-logo="https://i.imgur.com/H0lfVpg.png" group-title="中国台湾·综合",EBC Variety
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
 #EXTINF:-1 tvg-name="FTV News (民視新聞台) Ⓨ" tvg-logo="https://i.imgur.com/j9Gebr5.png" group-title="中国台湾·综合",FTV News (民視新聞台) Ⓨ
 https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-name="FTV One (民視第一台)" tvg-logo="https://i.imgur.com/HBT2o0I.png" group-title="中国台湾·综合",FTV One (民視第一台)
@@ -55,6 +61,14 @@ http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
 https://www.youtube.com/watch?v=uDqQo8a7Xmk
 #EXTINF:-1 tvg-name="TTV News (台視新聞台) Ⓨ" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/3/3f/TTV_News_Channel_with_HD_2016.png" group-title="中国台湾·综合",TTV News (台視新聞台) Ⓨ
 https://www.youtube.com/@TTV_NEWS/live
+#EXTINF:-1 tvg-name="Videoland Drama" tvg-logo="https://drama.videoland.com.tw/images/drama_logo.png" group-title="中国台湾·综合",Videoland Drama
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+#EXTINF:-1 tvg-name="Videoland Max TV" tvg-logo="https://i.imgur.com/YGOpkiy.png" group-title="中国台湾·综合",Videoland Max TV
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
+#EXTINF:-1 tvg-name="Videoland Movie" tvg-logo="https://i.imgur.com/nrurO3e.png" group-title="中国台湾·综合",Videoland Movie
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
+#EXTINF:-1 tvg-name="Videoland Sports" tvg-logo="https://i.imgur.com/9FCjq5E.png" group-title="中国台湾·综合",Videoland Sports
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
 #EXTINF:-1 tvg-name="三立台湾" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/三立台湾.png" group-title="中国台湾·综合",三立台湾
 https://cdn.iptv8k.top/dl/jrys.php?id=269&time=20240926215313&ip=111.229.253.40
 #EXTINF:-1 tvg-name="三立台湾" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/三立台湾.png" group-title="中国台湾·综合",三立台湾
@@ -81,5 +95,3 @@ http://4gtv.cnlive.club/channel/nce5d867/index.m3u8?q=1782639885837
 https://tv.iill.top/litv/4gtv-4gtv001
 #EXTINF:-1 tvg-name="民视台湾台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="中国台湾·综合",民视台湾台
 https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
-#EXTINF:-1 tvg-name="民视台湾台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="中国台湾·综合",民视台湾台
-http://ktpremium.world:2095/live/80996723/20332/918589.ts

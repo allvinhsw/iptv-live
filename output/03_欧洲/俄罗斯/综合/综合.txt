@@ -28,7 +28,7 @@ Magnat (1080p),https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
 Mir HD (1080p) [Not 24/7],http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 Moskva 24 (1080p),https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
 NTS (1080p) [Not 24/7],https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
-NTV (Russia) HD (1080p),http://flussonic.linkintel.ru/ntv/index.m3u8
+NTV (Russia) HD (1080p),https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
 NTV Sledstviye veli (1080p) [Geo-blocked],https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
 NVK Sakha (1080p) [Not 24/7],https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
 Nevskiy (1080p),https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
@@ -138,7 +138,6 @@ Auto Plus (576p),http://31.148.48.15/Avto_Plus/index.m3u8
 Avto24 (576p),http://185.121.1.163:8083/Avto24/index.m3u8
 Belros Ⓢ,https://live2.mediacdn.ru/sr1/tro/playlist.m3u8
 Bober (576p),http://88.212.15.50/live/test_bober/playlist.m3u8
-Channel 5 (Russia) (576p),http://31.148.5.241/kanal_5/index.m3u8
 Channel 10 (Russia) (576i),https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
 Channel-16 (406p) [Not 24/7],http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
 City Eden AutoGid [Not 24/7],https://cityeden.catcast.tv/content/47515/index.m3u8
@@ -146,7 +145,7 @@ City Eden Recepty Gurmana [Not 24/7],https://cityeden.catcast.tv/content/47516/i
 City Eden TeleNovella [Not 24/7],https://cityeden.catcast.tv/content/46209/index.m3u8
 Enisey (576p),http://tshift-1.telecoma.tv/enisei/index.m3u8
 Gubernia Samara (576p),http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
-KVN TV (576p),http://178.124.179.122:8080/KVN-TV/index.m3u8
+KVN TV (576p),https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
 Kavkaz 24 (576p),https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
 Komedia (576p),http://176.118.197.101/Komediya/index.m3u8
 Kto est kto (576p),http://31.148.48.15/Kto_est_kto/index.m3u8
@@ -163,7 +162,7 @@ Mir Seriala (576p),http://176.118.197.101/MirSeriala/index.m3u8
 Moskva. Doveriye (576p),https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
 NST (576p),https://vod.tuva.ru/nst/index.m3u8
 NTK 21 [Geo-blocked],https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
-NTV (Russia) (576p),http://31.148.5.241/kanal_4/index.m3u8
+NTV (Russia) (576p),http://176.118.197.101/NTV/index.m3u8
 NTV (Russia) +1 (576p),https://cdn.ntv.ru/ntv1/playlist.m3u8
 NTV (Russia) +2 (576p),https://cdn.ntv.ru/ntv2/playlist.m3u8
 NTV (Russia) +4 (576p),https://cdn.ntv.ru/ntv4/playlist.m3u8
@@ -174,18 +173,17 @@ NTV-Hit (576p),http://178.134.1.158:8081/ntvhit/index.m3u8
 Nika TV (576p) [Not 24/7],https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
 Nostalgia (Russia) (576p),http://176.118.197.101/Nostalgiya/index.m3u8
 NovgorOblTV [Geo-blocked],https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
-OTR (576p),http://31.148.5.241/kanal_9/index.m3u8
+OTR (576p),http://31.148.48.15/OTR/index.m3u8
 Okhota i rybalka (576p),http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 Prosveshchenie (576p),http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
-REN TV (576p),http://31.148.5.241/kanal_11/index.m3u8
+REN TV (576p),http://31.148.48.15/REN-TV/index.m3u8
 RT Documentary English Ⓖ,https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
 RT Д Русский Ⓖ,https://hls.rt.com/hls/rtdru.m3u8
 RTR-Planeta Asia (576p),https://streaming.televizor-24-tochka.ru/live/211.m3u8
 Radio HIT Orsk,http://hithd.camsh.orsk.ru/hls/hithd.m3u8
 Red Line (480p),http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 Retro (576p),http://176.118.197.101/Retro/index.m3u8
-Rus (576p),http://31.148.5.241/kanal_21/index.m3u8
-STS (576p),http://31.148.5.241/kanal_13/index.m3u8
+STS (576p),http://176.118.197.101/CTC/index.m3u8
 Salyam (576p),https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
 Sankt-Peterburg (576p),http://31.148.48.15/Sankt_Peterburg/index.m3u8
 Sarafan (576p),http://31.148.48.15/Sarafan/index.m3u8
@@ -197,7 +195,7 @@ Surgut 24,https://sitv.ru/vgtrk/stv.m3u8
 Svoboda,http://88.212.15.50/live/svoboda/index.m3u8
 T24 (576p),http://178.134.1.158:8081/t24/index.m3u8
 TNV-Planet (576p),https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
-TV Centr (576p),http://31.148.5.241/kanal_10/index.m3u8
+TV Centr (576p),https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
 TV PRO,http://rtmp.tvpro-online.ru/hls/ch1.m3u8
 TVK (Russia) (576p),https://air.tvk6.ru/tvk24/playlist.m3u8
 Tavriya (576p),https://streaming.televizor-24-tochka.ru/live/24.m3u8
@@ -213,6 +211,7 @@ Zagorodnaya Zhizn (576p),http://185.57.68.33/40/index.m3u8
 Zhivaya Planeta (576p),http://31.148.48.15/Zhivaya_Planeta/index.m3u8
 Zoo TV (576p),http://31.148.48.15/Zoo_TV/index.m3u8
 like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Family",STS Love (576i),https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8
+like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="General",Channel 5 (Russia) (576p),https://streaming.televizor-24-tochka.ru/live/8.m3u8
 like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="General",Channel 5 International (576i),https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
 like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Undefined",Pobeda (576p),https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8
 like Gecko) Chrome/146.0.0.0 Safari/537.36 OPR/130.0.0.0 (Edition std-2)" group-title="General",Rossiya 1 Vainah (576i),https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8

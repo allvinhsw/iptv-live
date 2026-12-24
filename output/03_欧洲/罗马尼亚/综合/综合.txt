@@ -4,7 +4,6 @@ Alba Carolina TV (1080p),https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
 Antena 1 (Romania) HD (1440p),https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 Chefi.ro (1080p),https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8
 Chefi.ro HD (1080i),https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8
-Food Network (Romania) HD (1080i),http://92.83.151.161:8808/play/a050/index.m3u8
 IasiTV Life (1080p) [Not 24/7],https://tv.streambox.ro/hls/itv/index.m3u8
 Info HD (576i),https://netstreaming.eu/InfoHd.m3u8
 JOB TV (1080p),https://jobtvserver.eu/hls/stream.m3u8
@@ -12,12 +11,12 @@ Kanal D2 (1080i),https://stream2.kanald.ro/iphone/knd2-live.m3u8
 Metropola TV (1080p) [Not 24/7],https://www.livemetropolatv.ro/MetropolaTV/Metro/playlist.m3u8
 National TV2 (1080i),http://91.235.165.117:8002/play/a098/index.m3u8
 PRO TV HD (1080p),http://91.235.165.117:8001/play/a08s/index.m3u8
+Prima TV (Romania) HD (1080i),http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_tv/index.m3u8
 Pro Arena HD (1080p),http://91.235.165.117:8001/play/a082/index.m3u8
 TVR 1 HD (1080i),https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8
 TVR 2 HD (1080i),https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8
 TVR 3 HD (1080i),https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8
 Tele7ABC HD (720p),https://live.tele7abc.ro/hls/stream/index.m3u8
-UTV (Romania) HD (1080i),http://92.83.151.161:8808/play/a054/index.m3u8
 Arges TV (720p),https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8
 Columna TV (720p),https://cdn.streamnet.pro/columnatv/live/playlist.m3u8
 Gorj TV (720p),https://kick.n4ri.xyz/gorjtvlive247/index.m3u8
@@ -69,7 +68,6 @@ Romania TV (576p),https://hls01ns.antenaplay.ro/hls/romania-tv-sd/index.m3u8
 România TV Ⓖ,https://livestream.romaniatv.net/clients/romaniatv/playlist.m3u8
 Sangeorz TV (576p),https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1
 Sens TV (576i),https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8
-Shop On TV [Geo-blocked],https://vs2131.vcdn.biz/83fb49b0104556c361dcb36ea95fd934_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/e9596a33-a050-4b9b-8272-e207bba1bb6d/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.73*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid3820389301482790180-b4000000.m3u8
 Smart TV (576i),https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8
 TV1 (Romania) (576i),https://netstreaming.eu/tv1.m3u8
 TV Arad (576i),https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8

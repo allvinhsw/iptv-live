@@ -36,9 +36,9 @@ http://178.134.1.158:8081/babytime/index.m3u8
 #EXTINF:-1 tvg-name="Cartoon Classics" tvg-logo="https://sales.planbkino.tv//b/c/471.png" group-title="俄罗斯·少儿",Cartoon Classics
 http://88.218.242.237:8001/Cartoon_Classics
 #EXTINF:-1 tvg-name="Gulli Girl (576p)" tvg-logo="https://i.imgur.com/lbViDuC.png" group-title="俄罗斯·少儿",Gulli Girl (576p)
-http://flussonic.linkintel.ru/gulli_girl/index.m3u8
+https://live-3.otcnet.ru/GulliGirl/index.m3u8
 #EXTINF:-1 tvg-name="Mama (576p)" tvg-logo="https://i.imgur.com/kmMIjjf.png" group-title="俄罗斯·少儿",Mama (576p)
-http://flussonic.linkintel.ru/mama/index.m3u8
+http://31.148.48.15/Mama/index.m3u8
 #EXTINF:-1 tvg-name="Mult i muzyka (576p)" tvg-logo="https://i.imgur.com/SYt6BZP.png" group-title="俄罗斯·少儿",Mult i muzyka (576p)
 http://31.148.48.15/Multimuzika/index.m3u8
 #EXTINF:-1 tvg-name="Multilandia (576p)" tvg-logo="https://i.imgur.com/ccwijY0.png" group-title="俄罗斯·少儿",Multilandia (576p)
@@ -52,6 +52,6 @@ http://31.148.48.15/Solnce/index.m3u8
 #EXTINF:-1 tvg-name="Tamyr (576p)" tvg-logo="https://i.imgur.com/Ia3acCB.png" group-title="俄罗斯·少儿",Tamyr (576p)
 https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
 #EXTINF:-1 tvg-name="TiJi (Russia) (576p)" tvg-logo="https://i.imgur.com/QCOUJ30.png" group-title="俄罗斯·少儿",TiJi (Russia) (576p)
-http://flussonic.linkintel.ru/tiji/index.m3u8
+https://live-3.otcnet.ru/Tiji/index.m3u8
 #EXTINF:-1 tvg-name="Unikum (576p)" tvg-logo="https://i.imgur.com/kSJZjDL.png" group-title="俄罗斯·少儿",Unikum (576p)
 http://31.148.48.15/Detskiy/index.m3u8

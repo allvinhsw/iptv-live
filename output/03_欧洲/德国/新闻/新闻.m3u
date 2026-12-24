@@ -17,5 +17,7 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8
 #EXTINF:-1 tvg-name="DW العربية" tvg-logo="https://i.imgur.com/A1xzjOI.png" group-title="德国·新闻",DW العربية
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
-#EXTINF:-1 tvg-name="WELT" tvg-logo="https://i.imgur.com/s4TZoxx.png" group-title="德国·新闻",WELT
-https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="News",WELT (576p)" tvg-logo="https://i.imgur.com/s4TZoxx.png" group-title="德国·新闻",like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="News",WELT (576p)
+#EXTVLCOPT:http-referrer=https://s5.hopslan.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8

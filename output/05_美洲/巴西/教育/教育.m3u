@@ -20,8 +20,6 @@ http://170.83.16.50/FUTURA/index.m3u8
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 #EXTINF:-1 tvg-name="Rede Minas (720p)" tvg-logo="https://i.imgur.com/MtQWAHv.png" group-title="巴西·教育",Rede Minas (720p)
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
-#EXTINF:-1 tvg-name="TV UFG (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Yp3dbJo.png" group-title="巴西·教育",TV UFG (720p) [Not 24/7]
-http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8
 #EXTINF:-1 tvg-name="Unisul TV (720p)" tvg-logo="https://i.imgur.com/N0TvAFz.png" group-title="巴西·教育",Unisul TV (720p)
 https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
 #EXTINF:-1 tvg-name="Canal Saude" tvg-logo="https://i.imgur.com/ht4tUOc.png" group-title="巴西·教育",Canal Saude

@@ -21,6 +21,8 @@ https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-a
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
 #EXTINF:-1 tvg-name="TAP Sports (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/4GmuJMD.png" group-title="菲律宾·综合",TAP Sports (1080p) [Geo-blocked]
 https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8
+#EXTINF:-1 tvg-name="The Filipino Channel (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png" group-title="菲律宾·综合",The Filipino Channel (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
 #EXTINF:-1 tvg-name="CLTV 36 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/2fGhl7q.png" group-title="菲律宾·综合",CLTV 36 (720p) [Not 24/7]
 https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8
 #EXTINF:-1 tvg-name="Cinema One Global (720p)" tvg-logo="https://i.imgur.com/zN8mfDR.png" group-title="菲律宾·综合",Cinema One Global (720p)

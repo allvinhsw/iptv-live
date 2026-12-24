@@ -5,9 +5,9 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8
 http://edge02.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8
 #EXTINF:-1 tvg-name="Rai Movie HD (1080p)" tvg-logo="https://i.imgur.com/0FjxXU9.png" group-title="意大利·影视",Rai Movie HD (1080p)
 http://team-tv.co:81/raimovie/index.m3u8
-#EXTINF:-1 tvg-name="Sky Cinema Comedy (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png" group-title="意大利·影视",Sky Cinema Comedy (1080p)
+#EXTINF:-1 tvg-name="Sky Cinema Comedy (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cc/Sky_Cinema_Comedy_-_2021_logo.svg" group-title="意大利·影视",Sky Cinema Comedy (1080p)
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
-#EXTINF:-1 tvg-name="Sky Cinema Drama (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png" group-title="意大利·影视",Sky Cinema Drama (1080p)
+#EXTINF:-1 tvg-name="Sky Cinema Drama (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/14/Sky_Cinema_Drama_-_2021_logo.svg" group-title="意大利·影视",Sky Cinema Drama (1080p)
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
 #EXTINF:-1 tvg-name="Sky Primafila 1 (1080p)" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="意大利·影视",Sky Primafila 1 (1080p)
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
