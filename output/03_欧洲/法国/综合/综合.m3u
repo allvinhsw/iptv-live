@@ -42,7 +42,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u
 #EXTINF:-1 tvg-name="TFX (1080p)" tvg-logo="https://i.imgur.com/d91GcVf.png" group-title="法国·综合",TFX (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="TMC (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png" group-title="法国·综合",TMC (1080p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8
 #EXTINF:-1 tvg-name="TV5 Monde (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_TV5_Monde_-_2021.svg/960px-Logo_TV5_Monde_-_2021.svg.png" group-title="法国·综合",TV5 Monde (1080p)
 http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
 #EXTINF:-1 tvg-name="TV5Monde Asia (1080p)" tvg-logo="https://i.imgur.com/FRsRXRR.png" group-title="法国·综合",TV5Monde Asia (1080p)

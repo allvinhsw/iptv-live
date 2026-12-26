@@ -69,3 +69,11 @@ https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
 https://op-group1-swiftservehd-1.dens.tv/h/h18/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Undefined",SRF 1 (576p) [Geo-blocked]" tvg-logo="https://i.imgur.com/xgml2Pl.png" group-title="瑞士·综合",like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Undefined",SRF 1 (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://lsvs-srf1-d.akamaized.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://lsvs-srf1-d.akamaized.net/out/v1/lsvs/srf-1/cmaf-dash-widevine-l3/dash-master.mpd
+#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Undefined",SRF zwei (576p) [Geo-blocked]" tvg-logo="https://i.imgur.com/887SKjm.png" group-title="瑞士·综合",like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Undefined",SRF zwei (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://lsvs-srfzwei-d.akamaized.net
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://lsvs-srfzwei-d.akamaized.net/out/v1/lsvs/srf-2/cmaf-dash-widevine-l3/dash-master.mpd

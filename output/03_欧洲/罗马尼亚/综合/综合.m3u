@@ -5,6 +5,8 @@ https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
 #EXTINF:-1 tvg-name="Antena 1 (Romania) HD (1440p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/47/Antena_1_2022.svg/revision/latest?cb=20221028125414" group-title="罗马尼亚·综合",Antena 1 (Romania) HD (1440p)
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
+#EXTINF:-1 tvg-name="Ardeal TV (1080p)" tvg-logo="https://i.imgur.com/5XwtFKd.png" group-title="罗马尼亚·综合",Ardeal TV (1080p)
+https://kick.n4ri.xyz/ardealtv/index.m3u8
 #EXTINF:-1 tvg-name="Chefi.ro (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1c/Chefi.ro_2026.png" group-title="罗马尼亚·综合",Chefi.ro (1080p)
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8
 #EXTINF:-1 tvg-name="Chefi.ro HD (1080i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1c/Chefi.ro_2026.png" group-title="罗马尼亚·综合",Chefi.ro HD (1080i)
@@ -67,8 +69,6 @@ https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playlist.m3u8
 https://live3vox.antenaplay.ro/a3free/a3free.m3u8
 #EXTINF:-1 tvg-name="Antena International (576p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/38/Antena_Interna%C8%9Bional_2022.png/revision/latest/scale-to-width-down/512" group-title="罗马尼亚·综合",Antena International (576p)
 https://live77cdn2.antenaplay.ro/live2_sdi06/live2_sdi06.m3u8
-#EXTINF:-1 tvg-name="Ardeal TV" tvg-logo="https://i.imgur.com/5XwtFKd.png" group-title="罗马尼亚·综合",Ardeal TV
-https://kick.n4ri.xyz/ardealtv/index.m3u8
 #EXTINF:-1 tvg-name="Banat TV" tvg-logo="https://i.imgur.com/yVsocid.png" group-title="罗马尼亚·综合",Banat TV
 https://www.btv.ro/hls/banat-tv.m3u8
 #EXTINF:-1 tvg-name="Bihor TV (576p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d8/Bihortvlogo.png/revision/latest/scale-to-width-down/1000?cb=20241223065621" group-title="罗马尼亚·综合",Bihor TV (576p)
@@ -199,8 +199,8 @@ https://dvb.tennet.ro/mobile_tv/telestar.m3u8
 https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
 #EXTINF:-1 tvg-name="Trinitas TV (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/91/Trinitas_TV_%282018%29.svg/revision/latest?cb=20210506192259" group-title="罗马尼亚·综合",Trinitas TV (576i)
 https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8
-#EXTINF:-1 tvg-name="UTV (Romania) (576i)" tvg-logo="https://i.imgur.com/aBdz9IT.png" group-title="罗马尼亚·综合",UTV (Romania) (576i)
-https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8
+#EXTINF:-1 tvg-name="UTV (Romania) (576p)" tvg-logo="https://i.imgur.com/aBdz9IT.png" group-title="罗马尼亚·综合",UTV (Romania) (576p)
+http://85.122.151.4:2323
 #EXTINF:-1 tvg-name="Zece TV" tvg-logo="https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp" group-title="罗马尼亚·综合",Zece TV
 https://zecetv.ilink.ro:8088/hls/live.m3u8
 #EXTINF:-1 tvg-name="iRoast (576p)" tvg-logo="https://assets.antenaplay.ro/2026/05/07/1CKR5EoJo1qeSZCe9lkT.png" group-title="罗马尼亚·综合",iRoast (576p)

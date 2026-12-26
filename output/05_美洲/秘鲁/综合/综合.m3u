@@ -1,10 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="ATV (Peru) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ATV_Peru_2025.svg/1920px-ATV_Peru_2025.svg.png" group-title="秘鲁·综合",ATV (Peru) (1080p)
-http://190.93.224.42/ATV/index.m3u8
+http://38.250.174.39:8199/play/a03x/index.m3u8
 #EXTINF:-1 tvg-name="ATV Sur (1080p)" tvg-logo="https://i.imgur.com/LnyVa5H.png" group-title="秘鲁·综合",ATV Sur (1080p)
 http://190.93.224.42/ATV-SUR/index.m3u8
 #EXTINF:-1 tvg-name="America Television (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Am%C3%A9rica_HD.svg/960px-Am%C3%A9rica_HD.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="秘鲁·综合",America Television (1080p)
-http://190.93.224.42/AMERICA-TV/index.m3u8
+http://38.250.174.39:8199/play/a017/index.m3u8
 #EXTINF:-1 tvg-name="CNC Cajamarca (1080p)" tvg-logo="https://i.imgur.com/l9OJjoT.png" group-title="秘鲁·综合",CNC Cajamarca (1080p)
 https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8
 #EXTINF:-1 tvg-name="Casma TV (1080p)" tvg-logo="https://i.imgur.com/42aE0nm.jpeg" group-title="秘鲁·综合",Casma TV (1080p)
@@ -14,7 +14,7 @@ http://45.70.201.81:8000/play/a00p/index.m3u8
 #EXTINF:-1 tvg-name="Genios TV (1080p)" tvg-logo="https://i.imgur.com/iH2Lx6E.png" group-title="秘鲁·综合",Genios TV (1080p)
 https://sc3.wasidata.com/Genios2_1902/video.m3u8
 #EXTINF:-1 tvg-name="Global TV (Peru) (1080p)" tvg-logo="https://i.imgur.com/yuEou9C.png" group-title="秘鲁·综合",Global TV (Peru) (1080p)
-http://190.93.224.42/GLOBAL/index.m3u8
+http://38.250.174.39:8199/play/a03z/index.m3u8
 #EXTINF:-1 tvg-name="Justicia TV (Peru) (1080p)" tvg-logo="https://i.imgur.com/VOjLXJd.png" group-title="秘鲁·综合",Justicia TV (Peru) (1080p)
 http://190.93.224.42/JUSTICIA-TV/index.m3u8
 #EXTINF:-1 tvg-name="La Tremenda TV (1080p)" tvg-logo="https://i.pinimg.com/736x/46/24/d3/4624d356bfdaa6254c2597f686108841.jpg" group-title="秘鲁·综合",La Tremenda TV (1080p)
@@ -26,7 +26,7 @@ https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3
 #EXTINF:-1 tvg-name="Onda TV (Peru) (1080p)" tvg-logo="https://i.imgur.com/gbjdiLW.jpeg" group-title="秘鲁·综合",Onda TV (Peru) (1080p)
 https://v4.tustreaming.cl:2020/hls/ondatv/ondatv.m3u8
 #EXTINF:-1 tvg-name="Panamericana TV (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_Panamericana_2020.png/1280px-Logo_Panamericana_2020.png" group-title="秘鲁·综合",Panamericana TV (1080p)
-http://181.224.200.5:2277/play/kkio/index.m3u8
+http://38.250.174.39:8199/play/a03w/index.m3u8
 #EXTINF:-1 tvg-name="Rumbo Minero TV (1080p)" tvg-logo="https://www.rumbominero.com/wp-content/uploads/2021/05/logo_RM_AM_2.png" group-title="秘鲁·综合",Rumbo Minero TV (1080p)
 http://38.87.224.19:2220/play/a049/index.m3u8
 #EXTINF:-1 tvg-name="SelvaTV (1080p)" tvg-logo="https://i.imgur.com/CVgix1C.png" group-title="秘鲁·综合",SelvaTV (1080p)
@@ -34,7 +34,7 @@ https://videoserver.tmcreativos.com:2020/hls/selvatv/selvatv.m3u8
 #EXTINF:-1 tvg-name="Sullana TV (1080p)" tvg-logo="https://i.imgur.com/BOqtK0a.png" group-title="秘鲁·综合",Sullana TV (1080p)
 https://mundial.cpustream.com:8081/sullanatv/video.m3u8
 #EXTINF:-1 tvg-name="TV Peru (1080p)" tvg-logo="https://i.imgur.com/6io0IrX.png" group-title="秘鲁·综合",TV Peru (1080p)
-http://181.224.200.5:2277/play/a0dx/index.m3u8
+http://38.250.174.39:8199/play/a03n/index.m3u8
 #EXTINF:-1 tvg-name="TVenLinea (1080p)" tvg-logo="https://i.imgur.com/txV8lw0.png" group-title="秘鲁·综合",TVenLinea (1080p)
 https://srt.tvdatta.com/tvenlinea/index.m3u8
 #EXTINF:-1 tvg-name="Telelima (1080p)" tvg-logo="https://telelima.pe/img/logo.png" group-title="秘鲁·综合",Telelima (1080p)
@@ -48,7 +48,7 @@ https://eu1.servers10.com:8081/8162/index.m3u8
 #EXTINF:-1 tvg-name="Unitel (Peru) (1080p)" tvg-logo="https://i.imgur.com/F0PWpyc.png" group-title="秘鲁·综合",Unitel (Peru) (1080p)
 https://play.agenciastreaming.com:8081/uniteltv/index.m3u8
 #EXTINF:-1 tvg-name="Willax TV (1080p)" tvg-logo="https://i.imgur.com/bZnDDPH.png" group-title="秘鲁·综合",Willax TV (1080p)
-http://190.93.224.42/WILLAX/index.m3u8
+http://38.250.174.39:8199/play/a03q/index.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="General",Antena 1 (Peru) (1080p)" tvg-logo="https://i.imgur.com/Bt0yGtw.jpeg" group-title="秘鲁·综合",like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="General",Antena 1 (Peru) (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/antenauno.stream/playlist.m3u8

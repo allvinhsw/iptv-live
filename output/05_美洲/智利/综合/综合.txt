@@ -21,7 +21,7 @@ La Metro TV (1080p),https://jireh-8-hls-video-us-isp.dps.live/hls-video/931b5844
 La Red (1080p),http://186.33.57.100:8000/play/a2sz/index.m3u8
 Maray TV (1080p),https://5eaccbab48461.streamlock.net:1936/8242/ngrp:8242_all/playlist.m3u8
 Mas Radio TV (1080p),https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8
-Mega (Chile) (1080p),http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+Mega (Chile) (1080p),http://186.33.57.100:8000/play/a1h4/index.m3u8
 Mega Ficcion (1080p),http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 Mi Radio TV (1080p),https://scl.edge.grupoz.cl/miradio2/live/playlist.m3u8
 Oli TV (Chile) (1080p),https://v4.tustreaming.cl/retroplaytv/index.m3u8
@@ -34,6 +34,7 @@ RTV Nuble (1080p),https://tv.arkeo.cl:1936/canalrtv/canalrtv/playlist.m3u8
 Radio Bohemia TV (1080p),https://portalstream.cl:8080/bohemia1.m3u8
 Radio Ritmo FM (1080p) [Not 24/7],https://panel.tvstream.cl:1936/8046/8046/playlist.m3u8
 Sextavision (1080p),https://5ff3d9babae13.streamlock.net/fzkqsdfray/fzkqsdfray/playlist.m3u8
+TV Chile (1080p),https://streaming.onnethn.com/TV_CHILE/index.m3u8
 TV UCT (1080p),https://unlimited1-us.dps.live/uct/uct.smil/playlist.m3u8
 TV+ (1080p),https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8
 TVN3 (1080p) [Geo-blocked],https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
@@ -59,7 +60,7 @@ Canal Local (720p),https://v2.tustreaming.cl/canallocalcl/index.m3u8
 Canal Survision Alerce (720p),https://s1.tvdatta.com:3384/live/canal20tvlive.m3u8
 Central TV (Chile) (720p),https://freya.mivideo.pro/centraltv/video.m3u8
 China Channel (720p),https://v2.tustreaming.cl/chinachannel/index.m3u8
-Club TV (720p),https://tv.arkeo.cl:1936/clubtv/clubtv/playlist.m3u8
+Club TV (Chile) (720p),https://tv.arkeo.cl:1936/clubtv/clubtv/playlist.m3u8
 Concepcion TV (720p),https://stream.blserver.cl/hls/ctv/index.m3u8
 Cooperativa (720p),https://unlimited1-cl-isp.dps.live/coopetv/coopetv.smil/playlist.m3u8
 Coyhaique TV (720p),https://v2.tustreaming.cl/coyhaiquetv/index.m3u8

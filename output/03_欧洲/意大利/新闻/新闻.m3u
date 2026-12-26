@@ -29,6 +29,8 @@ https://telejato.liberotratto.com/hls/0/stream.m3u8
 https://live.ipstream.it/etvmarche/etvmarche.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="eTv Rete 7 (720p)" tvg-logo="https://i.imgur.com/xYVI5OC.png" group-title="意大利·新闻",eTv Rete 7 (720p)
 https://live.ipstream.it/etv/etv.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Club TV (Italy) (576p)" group-title="意大利·新闻",Club TV (Italy) (576p)
+https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
 #EXTINF:-1 tvg-name="TSN TeleSondrio News (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/eE37h7Q.png" group-title="意大利·新闻",TSN TeleSondrio News (480p) [Not 24/7]
 https://59d8c0cee6f3d.streamlock.net/tsn/tsn_mobile/playlist.m3u8
 #EXTINF:-1 tvg-name="tv9 Telemaremma (576p)" tvg-logo="https://i.imgur.com/3WAyf6H.png" group-title="意大利·新闻",tv9 Telemaremma (576p)

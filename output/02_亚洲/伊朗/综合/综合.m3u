@@ -3,6 +3,8 @@
 https://ncdn.telewebion.ir/faratar/live/playlist.m3u8
 #EXTINF:-1 tvg-name="IRIB UHD-HDR" tvg-logo="https://i.imgur.com/qZ98jaa.png" group-title="伊朗·综合",IRIB UHD-HDR
 https://ncdn.telewebion.ir/faratar/live/playlist.m3u8
+#EXTINF:-1 tvg-name="AVA Family (1080p)" group-title="伊朗·综合",AVA Family (1080p)
+https://familyhls.avatv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Abadan TV (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/3/39/Abadan_tv.png" group-title="伊朗·综合",Abadan TV (1080p)
 https://ncdn.telewebion.ir/abadan/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Aftab TV (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/6/6e/Arak_AFTAB.svg/960px-Arak_AFTAB.svg.png" group-title="伊朗·综合",Aftab TV (1080p)
@@ -63,8 +65,6 @@ https://ncdn.telewebion.ir/sepehr/live/playlist.m3u8
 https://ncdn.telewebion.ir/nava/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Velayat TV (720p)" tvg-logo="https://static.telewebion.com/channelsLogo/ae05de5b-9fe4-4012-900a-4d0763d6fafc/default" group-title="伊朗·综合",Velayat TV (720p)
 https://ncdn.telewebion.ir/velayat/live/playlist.m3u8
-#EXTINF:-1 tvg-name="AVA Family" group-title="伊朗·综合",AVA Family
-https://familyhls.avatv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="AVA Series" tvg-logo="https://i.imgur.com/8AfAfZE.png" group-title="伊朗·综合",AVA Series
 https://avaserieshls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Aflak TV (576p)" tvg-logo="https://i.imgur.com/LkLCHpf.png" group-title="伊朗·综合",Aflak TV (576p)

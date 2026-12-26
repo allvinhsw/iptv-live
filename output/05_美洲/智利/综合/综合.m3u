@@ -44,7 +44,7 @@ https://5eaccbab48461.streamlock.net:1936/8242/ngrp:8242_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Mas Radio TV (1080p)" tvg-logo="https://cdn.m3u.cl/logo/1495_Mas_Radio_TV.png" group-title="智利·综合",Mas Radio TV (1080p)
 https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8
 #EXTINF:-1 tvg-name="Mega (Chile) (1080p)" tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="智利·综合",Mega (Chile) (1080p)
-http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+http://186.33.57.100:8000/play/a1h4/index.m3u8
 #EXTINF:-1 tvg-name="Mega Ficcion (1080p)" tvg-logo="https://i.imgur.com/aQdhJie.png" group-title="智利·综合",Mega Ficcion (1080p)
 http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-name="Mi Radio TV (1080p)" tvg-logo="https://i.imgur.com/XEpLWJw.png" group-title="智利·综合",Mi Radio TV (1080p)
@@ -69,6 +69,8 @@ https://portalstream.cl:8080/bohemia1.m3u8
 https://panel.tvstream.cl:1936/8046/8046/playlist.m3u8
 #EXTINF:-1 tvg-name="Sextavision (1080p)" tvg-logo="https://i.imgur.com/mwUZBU9.png" group-title="智利·综合",Sextavision (1080p)
 https://5ff3d9babae13.streamlock.net/fzkqsdfray/fzkqsdfray/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Chile (1080p)" tvg-logo="https://i.imgur.com/oYFto0V.png" group-title="智利·综合",TV Chile (1080p)
+https://streaming.onnethn.com/TV_CHILE/index.m3u8
 #EXTINF:-1 tvg-name="TV UCT (1080p)" tvg-logo="https://i.imgur.com/tpI0WQH.png" group-title="智利·综合",TV UCT (1080p)
 https://unlimited1-us.dps.live/uct/uct.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TV+ (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/TV%2B_%282018%29.png/960px-TV%2B_%282018%29.png" group-title="智利·综合",TV+ (1080p)
@@ -120,7 +122,7 @@ https://s1.tvdatta.com:3384/live/canal20tvlive.m3u8
 https://freya.mivideo.pro/centraltv/video.m3u8
 #EXTINF:-1 tvg-name="China Channel (720p)" tvg-logo="https://cdn.m3u.cl/logo/1769_China_Channel.png" group-title="智利·综合",China Channel (720p)
 https://v2.tustreaming.cl/chinachannel/index.m3u8
-#EXTINF:-1 tvg-name="Club TV (720p)" tvg-logo="https://i.imgur.com/6fmQLF8.png" group-title="智利·综合",Club TV (720p)
+#EXTINF:-1 tvg-name="Club TV (Chile) (720p)" tvg-logo="https://i.imgur.com/6fmQLF8.png" group-title="智利·综合",Club TV (Chile) (720p)
 https://tv.arkeo.cl:1936/clubtv/clubtv/playlist.m3u8
 #EXTINF:-1 tvg-name="Concepcion TV (720p)" tvg-logo="https://i.imgur.com/9k0yAxj.jpeg" group-title="智利·综合",Concepcion TV (720p)
 https://stream.blserver.cl/hls/ctv/index.m3u8

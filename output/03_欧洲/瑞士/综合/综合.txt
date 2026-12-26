@@ -33,3 +33,5 @@ SRF 1,http://51.91.73.99:25461/sweden/PM66f7Y43H/25849
 TVM 3,http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
 Teleticino,https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8
 like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="Movies",My Cinema Europe [Geo-blocked],https://op-group1-swiftservehd-1.dens.tv/h/h18/index.m3u8
+like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Undefined",SRF 1 (576p) [Geo-blocked],https://lsvs-srf1-d.akamaized.net/out/v1/lsvs/srf-1/cmaf-dash-widevine-l3/dash-master.mpd
+like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Undefined",SRF zwei (576p) [Geo-blocked],https://lsvs-srfzwei-d.akamaized.net/out/v1/lsvs/srf-2/cmaf-dash-widevine-l3/dash-master.mpd

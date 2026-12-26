@@ -2,6 +2,7 @@
 A7TV (1080p),https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 Alba Carolina TV (1080p),https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
 Antena 1 (Romania) HD (1440p),https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
+Ardeal TV (1080p),https://kick.n4ri.xyz/ardealtv/index.m3u8
 Chefi.ro (1080p),https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8
 Chefi.ro HD (1080i),https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8
 IasiTV Life (1080p) [Not 24/7],https://tv.streambox.ro/hls/itv/index.m3u8
@@ -33,7 +34,6 @@ Agro TV (Romania) (360p) [Not 24/7],https://agrotv.streamnet.ro/mobile_tv/agrotv
 Aleph Business (1280p),https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playlist.m3u8
 Antena 3 CNN,https://live3vox.antenaplay.ro/a3free/a3free.m3u8
 Antena International (576p),https://live77cdn2.antenaplay.ro/live2_sdi06/live2_sdi06.m3u8
-Ardeal TV,https://kick.n4ri.xyz/ardealtv/index.m3u8
 Banat TV,https://www.btv.ro/hls/banat-tv.m3u8
 Bihor TV (576p),https://bihor-tv.ro/hls/bihortv.m3u8
 Bucovina TV (576i),https://www.bucovinatv.ro/proxy/video/playlist.m3u8
@@ -99,7 +99,7 @@ TeleM Botosani (540p) [Not 24/7],http://89.137.197.15:8080/testing/pl5/playlist/
 Telestar1,https://dvb.tennet.ro/mobile_tv/telestar.m3u8
 Timeless Dizi Channel (576i),https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
 Trinitas TV (576i),https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8
-UTV (Romania) (576i),https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8
+UTV (Romania) (576p),http://85.122.151.4:2323
 Zece TV,https://zecetv.ilink.ro:8088/hls/live.m3u8
 iRoast (576p),https://live77cdn2.antenaplay.ro/live2_fast/ch3/stream.m3u8
 iUmor (576p),https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8

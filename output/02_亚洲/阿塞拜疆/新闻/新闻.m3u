@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Baku.TV (1080p)" tvg-logo="https://i.imgur.com/r4FzxSg.png" group-title="阿塞拜疆·新闻",Baku.TV (1080p)
+https://rtmp.baku.tv/hls/bakutv.m3u8
+#EXTINF:-1 tvg-name="ARB 24" tvg-logo="https://i.imgur.com/mtvIFyq.png" group-title="阿塞拜疆·新闻",ARB 24
+#EXTVLCOPT:http-referrer=https://tvstream.az/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://az.tvstream.az/hls/stream5/stream.m3u8
+#EXTINF:-1 tvg-name="AnewZ TV" tvg-logo="https://i.imgur.com/Lwgdbuu.png" group-title="阿塞拜疆·新闻",AnewZ TV
+http://svln.li/anewz.m3u8
+#EXTINF:-1 tvg-name="CBC (Azerbaijan) [Geo-blocked]" tvg-logo="https://i.imgur.com/wVT0dwO.png" group-title="阿塞拜疆·新闻",CBC (Azerbaijan) [Geo-blocked]
+http://185.118.50.218/cbc/video.m3u8
+#EXTINF:-1 tvg-name="Kapaz TV [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/az/thumb/3/3e/K%C9%99p%C9%99z_TV_%282019-h.h.%29.png/500px-K%C9%99p%C9%99z_TV_%282019-h.h.%29.png" group-title="阿塞拜疆·新闻",Kapaz TV [Geo-blocked]
+http://85.132.78.122:8050/hls/stream/index.m3u8

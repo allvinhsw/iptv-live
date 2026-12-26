@@ -16,6 +16,7 @@ OSN Mezze (1080p),http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
 OSN Series Prime (1080p),http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 OSN Showcase Classics (1080p),http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
 OSN Yahala Bil Arabi (1080p),http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
+PMC (1080p),https://pmchls.wns.live/hls/stream.m3u8
 PMC Royale (1080p),https://pmcrohls.wns.live/hls/stream.m3u8
 Pulse95 Radio (1080p),https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
 Sharjah Radio (1080p),https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8
@@ -56,7 +57,6 @@ MBC Max Ⓢ,http://37.122.156.107:4000/play/a07i/index.m3u8
 MBC Persia,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
 National Geographic Abu Dhabi,https://admdn2.cdn.mangomolo.com/nagtv/smil:nagtv.stream.smil/playlist.m3u8
 Noor Dubai,https://dmiffthvll.cdn.mangomolo.com/noordubaitv/smil:noordubaitv.smil/playlist.m3u8
-PMC,https://pmchls.wns.live/hls/stream.m3u8
 Sama Dubai,https://dmieigthvll.cdn.mgmlcdn.com/samadubaiht/smil:samadubai.stream.smil/playlist.m3u8
 Sharjah Sports,https://svs.itworkscdn.net/smc4sportslive/smc4.smil/playlist.m3u8
 Sharjah TV,https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8

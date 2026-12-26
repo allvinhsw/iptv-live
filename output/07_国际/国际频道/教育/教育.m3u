@@ -8,9 +8,11 @@ http://121.199.48.54/live1/jsbv2b.m3u8?id=shjy&usign=4BWxuh9_gg-smcul3IYEag
 #EXTINF:-1 tvg-name="上海教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" group-title="国际频道·教育",上海教育
 http://tencent-live.setv.sh.cn/live/programme_setvweb.m3u8?txSecret=fd19aacaed289e44e3f6d8baa5485a41&txTime=82DF98A7
 #EXTINF:-1 tvg-name="上海教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" group-title="国际频道·教育",上海教育
-http://121.199.48.54/live1/jsbv2b.m3u8?id=shjy&usign=p1ZNCrgOdFPyDkEz5YhgGA
+http://107.150.60.122/live/shjy.m3u8
 #EXTINF:-1 tvg-name="上海教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" group-title="国际频道·教育",上海教育
-http://121.199.48.54/live1/jsbv1.m3u8?id=shjy&usign=p1ZNCrgOdFPyDkEz5YhgGA
+http://121.199.48.54/live1/jsbv2b.m3u8?id=shjy&usign=HJHkrRvX-V7jzURZsH0CYg
+#EXTINF:-1 tvg-name="上海教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" group-title="国际频道·教育",上海教育
+http://121.199.48.54/live1/jsbv1.m3u8?id=shjy&usign=HJHkrRvX-V7jzURZsH0CYg
 #EXTINF:-1 tvg-name="兵团八师石河子教育" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团八师石河子教育.png" group-title="国际频道·教育",兵团八师石河子教育
 http://124.88.144.73:1935/live/jiaoyu/playlist.m3u8
 #EXTINF:-1 tvg-name="兵团八师石河子教育" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团八师石河子教育.png" group-title="国际频道·教育",兵团八师石河子教育
@@ -35,6 +37,10 @@ http://183.11.239.36:808/hls/72/index.m3u8
 http://gslbmgsplive.miguvideo.com/migu/kailu/sdjyws/50/20250915/index.m3u8?msisdn=20261225044035eab2c2f5359b464582b15694b7295f9d&mdspid=&spid=600697&netType=0&sid=5910022199&pid=2028597139&timestamp=20261225044035&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609154353&ParentNodeID=-99&assertID=5910022199&client_ip=2409:8a00:6015:ab01:b1c7:db98:4724:aa3f&SecurityKey=20261225044035&promotionId=&mvid=2200208305&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a767a958953ca4992a569aaec4c2b601&ddCalcu=1a07e662b792a0c945c8e9a5a39c6a54a929
 #EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="国际频道·教育",山东教育
 http://xch819.cn:7788/609154353
+#EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="国际频道·教育",山东教育
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sdjyws/50/20250915/index.m3u8?msisdn=202612260402521baa1c657e7a4a00a93ff76299027342&mdspid=&spid=600697&netType=0&sid=5910022199&pid=2028597139&timestamp=20261226040252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609154353&ParentNodeID=-99&assertID=5910022199&client_ip=218.28.233.106&SecurityKey=20261226040252&promotionId=&mvid=2200208305&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=dfdc7254bf563f01518061581e6c3a45
+#EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="国际频道·教育",山东教育
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sdjyws/50/20250915/index.m3u8?msisdn=20261225080252352cc31741104701baff027ffb225426&mdspid=&spid=600697&netType=0&sid=5910022199&pid=2028597139&timestamp=20261225080252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609154353&ParentNodeID=-99&assertID=5910022199&client_ip=218.28.233.106&SecurityKey=20261225080252&promotionId=&mvid=2200208305&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=24288bffc39f341d2b90c9e6a0cd0004
 #EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东教育.png" group-title="国际频道·教育",山东教育
 http://z.b.bkpcp.top/m.php?id=sdjy
 #EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东教育.png" group-title="国际频道·教育",山东教育
@@ -106,7 +112,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbjy
 #EXTINF:-1 tvg-name="湖北教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8C%97%E6%95%99%E8%82%B2.png" group-title="国际频道·教育",湖北教育
 http://183.94.146.79:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖北教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8C%97%E6%95%99%E8%82%B2.png" group-title="国际频道·教育",湖北教育
-http://38.75.136.137:82/live2/hbtv.m3u8?id=hbjy&usign=p1ZNCrgOdFPyDkEz5YhgGA@@Referer=https://m.hbtv.com.cn/@@
+http://38.75.136.137:82/live2/hbtv.m3u8?id=hbjy&usign=HJHkrRvX-V7jzURZsH0CYg@@Referer=https://m.hbtv.com.cn/@@
 #EXTINF:-1 tvg-name="湖北教育" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/湖北教育.png" group-title="国际频道·教育",湖北教育
 http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN638072a6cbbf6/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUUAdKgLqNB5aOAUhcp5CeNKTFQuOKNd5i0HMa3ydMWIQ6kJ2fBJGJ77BLTXK72CqUYQsX3ZguYt0954s9hfZTfc
 #EXTINF:-1 tvg-name="湖北教育" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/湖北教育.png" group-title="国际频道·教育",湖北教育
@@ -136,9 +142,9 @@ http://38.75.136.137:98/gslb/dsdqbv/hnjy.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="湖南教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E6%95%99%E8%82%B2.png" group-title="国际频道·教育",湖南教育
 http://121.199.48.54/live1/jsbv2b.m3u8?id=hnjy&usign=4BWxuh9_gg-smcul3IYEag
 #EXTINF:-1 tvg-name="湖南教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E6%95%99%E8%82%B2.png" group-title="国际频道·教育",湖南教育
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hnjy&usign=p1ZNCrgOdFPyDkEz5YhgGA
+http://121.199.48.54/live1/jsbv2b.m3u8?id=hnjy&usign=HJHkrRvX-V7jzURZsH0CYg
 #EXTINF:-1 tvg-name="湖南教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E6%95%99%E8%82%B2.png" group-title="国际频道·教育",湖南教育
-http://121.199.48.54/live1/jsbv1.m3u8?id=hnjy&usign=p1ZNCrgOdFPyDkEz5YhgGA
+http://121.199.48.54/live1/jsbv1.m3u8?id=hnjy&usign=HJHkrRvX-V7jzURZsH0CYg
 #EXTINF:-1 tvg-name="湖南教育" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/湖南教育.png" group-title="国际频道·教育",湖南教育
 https://stream1.freetv.fun/hu-nan-jiao-yu-6.ctv
 #EXTINF:-1 tvg-name="湖南教育" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/湖南教育.png" group-title="国际频道·教育",湖南教育
@@ -164,9 +170,9 @@ http://121.199.48.54/live1/jsbv1.m3u8?id=lnjy&usign=4BWxuh9_gg-smcul3IYEag
 #EXTINF:-1 tvg-name="辽宁教育青少" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E6%95%99%E8%82%B2%E9%9D%92%E5%B0%91.png" group-title="国际频道·教育",辽宁教育青少
 http://38.75.136.137:98/gslb/dsdqpub/lnjy.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="辽宁教育青少" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E6%95%99%E8%82%B2%E9%9D%92%E5%B0%91.png" group-title="国际频道·教育",辽宁教育青少
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lnjy&usign=p1ZNCrgOdFPyDkEz5YhgGA
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lnjy&usign=HJHkrRvX-V7jzURZsH0CYg
 #EXTINF:-1 tvg-name="辽宁教育青少" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E6%95%99%E8%82%B2%E9%9D%92%E5%B0%91.png" group-title="国际频道·教育",辽宁教育青少
-http://121.199.48.54/live1/jsbv1.m3u8?id=lnjy&usign=p1ZNCrgOdFPyDkEz5YhgGA
+http://121.199.48.54/live1/jsbv1.m3u8?id=lnjy&usign=HJHkrRvX-V7jzURZsH0CYg
 #EXTINF:-1 tvg-name="辽宁教育青少" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/辽宁教育青少.png" group-title="国际频道·教育",辽宁教育青少
 https://stream1.freetv.fun/liao-zhu-jiao-yu-qing-shao-1.m3u8
 #EXTINF:-1 tvg-name="运城科技教育" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/运城科技教育.png" group-title="国际频道·教育",运城科技教育
