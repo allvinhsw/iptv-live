@@ -33,6 +33,10 @@ https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Christmas (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/1/1c/Tracechristmas2022.png" group-title="法国·音乐",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Christmas (1080p)
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS_hd/index.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Ivoire (1080p)" tvg-logo="https://i.imgur.com/W2l3rVx.png" group-title="法国·音乐",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Ivoire (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -135,7 +139,3 @@ https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/BRAZIL_sd/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Christmas" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/1/1c/Tracechristmas2022.png" group-title="法国·音乐",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Christmas
-#EXTVLCOPT:http-referrer=https://trace.plus
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8

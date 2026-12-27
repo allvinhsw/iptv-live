@@ -123,7 +123,7 @@ https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
 http://120.39.52.202:5140/福建综合
 #EXTINF:-1 tvg-name="Fujian Straits TV" tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="中国·综合",Fujian Straits TV
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
-#EXTINF:-1 tvg-name="Guangdong Satellite TV" tvg-logo="https://parco-zh.github.io/demo/guangdong.jpg" group-title="中国·综合",Guangdong Satellite TV
+#EXTINF:-1 tvg-name="Guangdong Satellite TV [Not 24/7]" tvg-logo="https://parco-zh.github.io/demo/guangdong.jpg" group-title="中国·综合",Guangdong Satellite TV [Not 24/7]
 https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
 #EXTINF:-1 tvg-name="Guangzhou TV" tvg-logo="https://i.imgur.com/ff3KQXp.png" group-title="中国·综合",Guangzhou TV
 https://tencentplaybusiness.gztv.com/live/zonghes.m3u8

@@ -19,3 +19,5 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
 https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
 #EXTINF:-1 tvg-name="Fujairah TV (720p)" tvg-logo="https://i.imgur.com/D2tOhbE.png" group-title="阿拉伯联合酋长国·娱乐",Fujairah TV (720p)
 https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Zee Alwan Egypt (576p)" tvg-logo="https://i.imgur.com/OLuCox7.png" group-title="阿拉伯联合酋长国·娱乐",Zee Alwan Egypt (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8
