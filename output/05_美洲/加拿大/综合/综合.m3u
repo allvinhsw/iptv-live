@@ -54,8 +54,6 @@ https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5
 https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8
 #EXTINF:-1 tvg-name="CBC Television CBNT-DT (720p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/CBNT-DT_2017.svg/960px-CBNT-DT_2017.svg.png" group-title="加拿大·综合",CBC Television CBNT-DT (720p) [Geo-blocked]
 https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
-#EXTINF:-1 tvg-name="CBC Television CBOT-DT (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/v3DJUa8.png" group-title="加拿大·综合",CBC Television CBOT-DT (720p) [Geo-blocked]
-https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8
 #EXTINF:-1 tvg-name="CBC Television CBRT-DT (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/ocq1x2B.png" group-title="加拿大·综合",CBC Television CBRT-DT (720p) [Geo-blocked]
 https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
 #EXTINF:-1 tvg-name="CBC Television CBUT-DT (720p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/CBUT_Logo_%28cleaned_up_ver%29.png" group-title="加拿大·综合",CBC Television CBUT-DT (720p) [Geo-blocked]
@@ -84,7 +82,7 @@ http://cdn6.live247stream.com/gaundapunjab/tv/playlist.m3u8
 https://jmp2.uk/plu-63934c218ef524000757b122.m3u8
 #EXTINF:-1 tvg-name="Knowledge Network (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/VfofmZZ.png" group-title="加拿大·综合",Knowledge Network (720p) [Geo-blocked]
 https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8
-#EXTINF:-1 tvg-name="Ontario Parliamentary Network (720p)" tvg-logo="https://i.imgur.com/xKXs6ER.png" group-title="加拿大·综合",Ontario Parliamentary Network (720p)
+#EXTINF:-1 tvg-name="Legislative Assembly of Ontario (720p)" tvg-logo="https://i.imgur.com/xKXs6ER.png" group-title="加拿大·综合",Legislative Assembly of Ontario (720p)
 https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
 #EXTINF:-1 tvg-name="Sikh Spiritual Centre Rexdale (720p)" tvg-logo="https://i.imgur.com/YKXoIsr.png" group-title="加拿大·综合",Sikh Spiritual Centre Rexdale (720p)
 https://cdn12.henico.net:8443/live/ssct/index.m3u8
@@ -106,6 +104,8 @@ http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
 https://pe-ak-lp01a-9c9media.akamaized.net/live/News1BNNDigi/p/dash/00000001/1bba52dc66e4c68e/manifest.mpd
 #EXTINF:-1 tvg-name="CBC News" tvg-logo="https://i.imgur.com/1EqQGKS.png" group-title="加拿大·综合",CBC News
 https://cbcnewshd-f.akamaihd.net/i/cbcnews_1@8981/index_2500_av-p.m3u8
+#EXTINF:-1 tvg-name="CBC Television CBOT-DT" tvg-logo="https://i.imgur.com/v3DJUa8.png" group-title="加拿大·综合",CBC Television CBOT-DT
+http://204.15.194.229:5004/auto/v5.1
 #EXTINF:-1 tvg-name="CBC Toronto Ⓖ" tvg-logo="https://i.imgur.com/H5yEbxf.png" group-title="加拿大·综合",CBC Toronto Ⓖ
 https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
 #EXTINF:-1 tvg-name="CHCH" tvg-logo="https://i.imgur.com/jYSXaga.png" group-title="加拿大·综合",CHCH
@@ -120,6 +120,8 @@ http://stream.cammonitorplus.net/1731/index.m3u8
 https://www.youtube.com/c/CTVNews/live
 #EXTINF:-1 tvg-name="CTV Toronto" tvg-logo="https://i.imgur.com/qOutOWN.png" group-title="加拿大·综合",CTV Toronto
 http://stream.cammonitorplus.net/1712/index.m3u8
+#EXTINF:-1 tvg-name="Citytv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Citytv_logo.svg/960px-Citytv_logo.svg.png" group-title="加拿大·综合",Citytv
+http://204.15.194.229:5004/auto/v57.1
 #EXTINF:-1 tvg-name="DesheBideshe TV" tvg-logo="https://i.imgur.com/Ek1Ohj6.png" group-title="加拿大·综合",DesheBideshe TV
 https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
 #EXTINF:-1 tvg-name="Global News" tvg-logo="https://i.imgur.com/IpfmG93.png" group-title="加拿大·综合",Global News
@@ -162,8 +164,6 @@ http://temp2.isilive.ca/live/nunavut/live-eng/index.m3u8
 https://cdn3.wowza.com/5/YldIU1hsTlljRWZF/hbs-prim-house-httpo/HouseP.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Legislative Assembly of British Columbia Committee A" group-title="加拿大·综合",Legislative Assembly of British Columbia Committee A
 https://cdn3.wowza.com/5/YldIU1hsTlljRWZF/hbs-prim-dougfir-httpo/DougFirP.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Legislative Assembly of Ontario" tvg-logo="https://i.imgur.com/xKXs6ER.png" group-title="加拿大·综合",Legislative Assembly of Ontario
-https://temp3.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
 #EXTINF:-1 tvg-name="NACTV" tvg-logo="https://i.imgur.com/FzM95rH.png" group-title="加拿大·综合",NACTV
 https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8
 #EXTINF:-1 tvg-name="NTV" tvg-logo="https://i.imgur.com/b8W3Aah.png" group-title="加拿大·综合",NTV

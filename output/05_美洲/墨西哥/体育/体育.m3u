@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="AyM Sports (1080p)" tvg-logo="https://i.imgur.com/yu3Bpbd.png" group-title="墨西哥·体育",AyM Sports (1080p)
-http://168.196.127.137:6001/play/a06v/index.m3u8
 #EXTINF:-1 tvg-name="Claro Sports (1080p)" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="墨西哥·体育",Claro Sports (1080p)
 http://45.171.64.30:6060/play/a00w/index.m3u8
 #EXTINF:-1 tvg-name="FOX (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="墨西哥·体育",FOX (1080p)

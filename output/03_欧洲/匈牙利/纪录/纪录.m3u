@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Investigation Discovery (Hungary)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="匈牙利·纪录",Investigation Discovery (Hungary)
 http://88.212.7.14/live/id_hun/index.m3u8
-#EXTINF:-1 tvg-name="Viasat History (Hungary)" tvg-logo="https://i.imgur.com/wRP9XA7.png" group-title="匈牙利·纪录",Viasat History (Hungary)
-http://193.33.39.108:9007/play/a00p
-#EXTINF:-1 tvg-name="Viasat Nature (Hungary)" tvg-logo="https://i.imgur.com/ousRqqD.png" group-title="匈牙利·纪录",Viasat Nature (Hungary)
-http://193.33.39.108:9000/play/a05r
 #EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Culture",Dikh TV" tvg-logo="https://i.imgur.com/aAcORTL.png" group-title="匈牙利·纪录",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Culture",Dikh TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/dikh/index.m3u8

@@ -9,8 +9,6 @@ http://91.235.165.117:8002/play/a024/index.m3u8
 http://91.235.165.117:8002/play/a026/index.m3u8
 #EXTINF:-1 tvg-name="Acces Direct (576p)" tvg-logo="https://assets.antenaplay.ro/2026/05/07/BBOXtLtkSKfKAK5pSBag.png" group-title="罗马尼亚·娱乐",Acces Direct (576p)
 https://live77cdn2.antenaplay.ro/live2_fast/ch6/stream.m3u8
-#EXTINF:-1 tvg-name="Antena Stars (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7e/A_Stars_2022.png/revision/latest/scale-to-width-down/300" group-title="罗马尼亚·娱乐",Antena Stars (576i)
-http://edge02.cdn.omxx.net/live/ro/ro/unit/antena_stars/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Channel (Romania) (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="罗马尼亚·娱乐",Discovery Channel (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8
 #EXTINF:-1 tvg-name="Diva SD (576i)" tvg-logo="https://i.imgur.com/bgBZgW0.png" group-title="罗马尼亚·娱乐",Diva SD (576i)

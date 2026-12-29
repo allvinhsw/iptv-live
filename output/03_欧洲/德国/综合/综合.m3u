@@ -79,8 +79,6 @@ http://58bd5b7a98e04.streamlock.net/medienasa-live/rbw_high/playlist.m3u8
 http://58bd5b7a98e04.streamlock.net/medienasa-live/RFH_high/playlist.m3u8
 #EXTINF:-1 tvg-name="RFO (1080p)" tvg-logo="https://i.imgur.com/902BHGL.png" group-title="德国·综合",RFO (1080p)
 https://stream01.stream.welocal.world/stream/fhd-rfo_66876/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-name="RTL Zwei HD (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png" group-title="德国·综合",RTL Zwei HD (576p)
-https://wer.hopslan.com/3/index.m3u8
 #EXTINF:-1 tvg-name="Radio Bremen Fernsehen (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/wsTOcuX.png" group-title="德国·综合",Radio Bremen Fernsehen (1080p) [Geo-blocked]
 https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
 #EXTINF:-1 tvg-name="Regio TV Bodensee (1080p)" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="德国·综合",Regio TV Bodensee (1080p)
@@ -383,8 +381,6 @@ https://jmp2.uk/plu-62f53dc6ee9a0400071dc22b.m3u8
 https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Western Serien" tvg-logo="https://images.pluto.tv/channels/682453215c646751955e1204/colorLogoPNG_1758265241676.png" group-title="德国·综合",Pluto TV Western Serien
 https://jmp2.uk/plu-682453215c646751955e1204.m3u8
-#EXTINF:-1 tvg-name="ProSieben Maxx (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/ProSieben_MAXX_Logo.svg/960px-ProSieben_MAXX_Logo.svg.png" group-title="德国·综合",ProSieben Maxx (576p)
-https://wer.hopslan.com/pro7maxxX/index.m3u8
 #EXTINF:-1 tvg-name="QVC Style (Germany) (540p)" tvg-logo="https://i.imgur.com/DwdkHGj.png" group-title="德国·综合",QVC Style (Germany) (540p)
 https://qvcde-live.akamaized.net/hls/live/2097104/qby/master.m3u8
 #EXTINF:-1 tvg-name="QVC Zwei (540p)" tvg-logo="https://i.imgur.com/f94kPed.png" group-title="德国·综合",QVC Zwei (540p)

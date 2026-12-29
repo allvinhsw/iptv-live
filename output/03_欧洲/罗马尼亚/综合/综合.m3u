@@ -25,8 +25,6 @@ https://www.livemetropolatv.ro/MetropolaTV/Metro/playlist.m3u8
 http://91.235.165.117:8002/play/a098/index.m3u8
 #EXTINF:-1 tvg-name="PRO TV HD (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8a/Pro_TV_Aug_2025.svg/revision/latest/scale-to-width-down/1000?cb=20250810105837" group-title="罗马尼亚·综合",PRO TV HD (1080p)
 http://91.235.165.117:8001/play/a08s/index.m3u8
-#EXTINF:-1 tvg-name="Prima TV (Romania) HD (1080i)" tvg-logo="https://i.imgur.com/p2umWAT.png" group-title="罗马尼亚·综合",Prima TV (Romania) HD (1080i)
-http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_tv/index.m3u8
 #EXTINF:-1 tvg-name="Pro Arena HD (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/PRO_Arena_Logo_%282022-present%29.svg/960px-PRO_Arena_Logo_%282022-present%29.svg.png" group-title="罗马尼亚·综合",Pro Arena HD (1080p)
 http://91.235.165.117:8001/play/a082/index.m3u8
 #EXTINF:-1 tvg-name="TVR 1 HD (1080i)" tvg-logo="https://i.imgur.com/CcUX1gB.png" group-title="罗马尼亚·综合",TVR 1 HD (1080i)
@@ -77,6 +75,8 @@ https://bihor-tv.ro/hls/bihortv.m3u8
 https://www.bucovinatv.ro/proxy/video/playlist.m3u8
 #EXTINF:-1 tvg-name="Chefi la cutite (576p)" tvg-logo="https://assets.antenaplay.ro/2026/11/04/G8N7skUwdPOXMI5hwmDm.png" group-title="罗马尼亚·综合",Chefi la cutite (576p)
 https://live77cdn2.antenaplay.ro/live2_sport05/live2_sport05.m3u8
+#EXTINF:-1 tvg-name="Comedy Central (Romania) (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="罗马尼亚·综合",Comedy Central (Romania) (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/comedi/usergenrx7zo1kr.m3u8
 #EXTINF:-1 tvg-name="Comedy Play (576i)" tvg-logo="https://i.imgur.com/6kAeVOk.png" group-title="罗马尼亚·综合",Comedy Play (576i)
 https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8
 #EXTINF:-1 tvg-name="Etno TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ec/ETNOTV.svg/revision/latest?cb=20240313112928" group-title="罗马尼亚·综合",Etno TV
@@ -117,8 +117,6 @@ https://hls01ns.antenaplay.ro/hls/n24-plus-sd/index.m3u8
 https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8
 #EXTINF:-1 tvg-name="Nova TV Brasov (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/33Vn0Ij.png" group-title="罗马尼亚·综合",Nova TV Brasov (576p) [Not 24/7]
 http://novapress.ro:2022/live/nova/playlist.m3u8
-#EXTINF:-1 tvg-name="PRO TV International (576p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4f/PRO_TV_Interna%C8%9Bional_%282017%29.svg/revision/latest/scale-to-width-down/1000?cb=20220821114700" group-title="罗马尼亚·综合",PRO TV International (576p)
-http://85.14.32.26:8800/udp/239.100.10.209:5000
 #EXTINF:-1 tvg-name="Prima TV (Romania)" tvg-logo="https://i.imgur.com/p2umWAT.png" group-title="罗马尼亚·综合",Prima TV (Romania)
 http://89.44.231.73:7000/primatv
 #EXTINF:-1 tvg-name="Pro TV" tvg-logo="https://i.imgur.com/aKAfKtW.png" group-title="罗马尼亚·综合",Pro TV

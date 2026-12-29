@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Canal 32 (1080p)" tvg-logo="https://i.imgur.com/lAsE6kN.png" group-title="法国·综合",Canal 32 (1080p)
+https://canal32-lineaire.b-cdn.net/master.m3u8
 #EXTINF:-1 tvg-name="Cannes Lerins TV (1080p)" tvg-logo="https://i.imgur.com/atlgnum.png" group-title="法国·综合",Cannes Lerins TV (1080p)
 https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8
 #EXTINF:-1 tvg-name="Comedy Central (France) HD (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="法国·综合",Comedy Central (France) HD (720p)
@@ -17,18 +19,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u
 https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-name="Le Figaro TV Ile-de-France (1080p)" tvg-logo="https://i.imgur.com/a8RuRUQ.png" group-title="法国·综合",Le Figaro TV Ile-de-France (1080p)
 https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8
-#EXTINF:-1 tvg-name="Novelas TV (1080p)" tvg-logo="https://i.imgur.com/HZw19jM.png" group-title="法国·综合",Novelas TV (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
-#EXTINF:-1 tvg-name="Piwi+ (1080p)" tvg-logo="https://i.imgur.com/Ahckjj2.png" group-title="法国·综合",Piwi+ (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
-#EXTINF:-1 tvg-name="Planete+ (1080p)" tvg-logo="https://i.imgur.com/RMbMGMg.png" group-title="法国·综合",Planete+ (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
-#EXTINF:-1 tvg-name="Planete+ Aventure (1080p)" tvg-logo="https://i.imgur.com/h09sbN0.png" group-title="法国·综合",Planete+ Aventure (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
-#EXTINF:-1 tvg-name="Planete+ Crime (1080p)" tvg-logo="https://i.imgur.com/xGGBbun.png" group-title="法国·综合",Planete+ Crime (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
-#EXTINF:-1 tvg-name="RFM TV (1080p)" tvg-logo="https://i.imgur.com/FVDTJxW.png" group-title="法国·综合",RFM TV (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
 #EXTINF:-1 tvg-name="RMC Decouverte (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png" group-title="法国·综合",RMC Decouverte (1080p)
 https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
 #EXTINF:-1 tvg-name="RMC Story (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png" group-title="法国·综合",RMC Story (1080p)
@@ -42,9 +32,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u
 #EXTINF:-1 tvg-name="TFX (1080p)" tvg-logo="https://i.imgur.com/d91GcVf.png" group-title="法国·综合",TFX (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="TMC (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png" group-title="法国·综合",TMC (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8
-#EXTINF:-1 tvg-name="TV5 Monde (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_TV5_Monde_-_2021.svg/960px-Logo_TV5_Monde_-_2021.svg.png" group-title="法国·综合",TV5 Monde (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="TV5Monde Asia (1080p)" tvg-logo="https://i.imgur.com/FRsRXRR.png" group-title="法国·综合",TV5Monde Asia (1080p)
 http://54.37.19.157/TV5MONDE/index.m3u8
 #EXTINF:-1 tvg-name="TV5Monde Europe (1080p)" tvg-logo="https://i.imgur.com/rPAbMSu.png" group-title="法国·综合",TV5Monde Europe (1080p)
@@ -68,6 +56,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01
 #EXTINF:-1 tvg-name="Automoto la chaine (720p)" tvg-logo="https://i.imgur.com/ebf2uc7.png" group-title="法国·综合",Automoto la chaine (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="BIP TV (720p)" tvg-logo="https://i.imgur.com/YQjm4U5.png" group-title="法国·综合",BIP TV (720p)
+https://hls-biptv.archistream.live/hls/master.m3u8
 #EXTINF:-1 tvg-name="Brionnais TV (720p)" tvg-logo="https://i.imgur.com/y94bhqX.jpg" group-title="法国·综合",Brionnais TV (720p)
 https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8
 #EXTINF:-1 tvg-name="Comedy Central (France) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="法国·综合",Comedy Central (France) (720p)
@@ -234,6 +224,6 @@ https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
 http://145.239.5.177/331a/index.m3u8
 #EXTINF:-1 tvg-name="franceinfo: Ⓨ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Franceinfo.svg/500px-Franceinfo.svg.png" group-title="法国·综合",franceinfo: Ⓨ
 https://www.youtube.com/c/franceinfo/live
-#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Undefined",Syfy (France)" tvg-logo="https://i.imgur.com/gUOXdjv.png" group-title="法国·综合",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Undefined",Syfy (France)
+#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Undefined",Syfy" tvg-logo="https://i.imgur.com/gUOXdjv.png" group-title="法国·综合",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Undefined",Syfy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://99.27.51.147:8080/SYFY/index.m3u8

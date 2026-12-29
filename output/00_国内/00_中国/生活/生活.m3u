@@ -9,6 +9,8 @@ http://74.91.26.218:82/live/cctv12hd.m3u8
 http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-name="Guangxi Variety & Travel Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/gxzypd.jpg" group-title="中国·生活",Guangxi Variety & Travel Channel
 http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-name="Harbin Lifestyle Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="中国·生活",Harbin Lifestyle Channel
+http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8
 #EXTINF:-1 tvg-name="Hunan Womens Channel [Geo-blocked]" tvg-logo="https://www.tvchinese.net/uploads/tv/csnxpd.jpg" group-title="中国·生活",Hunan Womens Channel [Geo-blocked]
 http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_349.m3u8
 #EXTINF:-1 tvg-name="Jilin City Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/jldspd.jpg" group-title="中国·生活",Jilin City Channel

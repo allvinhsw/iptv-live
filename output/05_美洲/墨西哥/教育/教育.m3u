@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Canal Once (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" group-title="墨西哥·教育",Canal Once (1080p)
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTINF:-1 tvg-name="TV BUAP (1080p)" tvg-logo="https://i.imgur.com/hHrIn0r.png" group-title="墨西哥·教育",TV BUAP (1080p)
 https://tvenvivo.buap.mx/livestream/stream/index.m3u8
 #EXTINF:-1 tvg-name="TV Cuatro 4.4 (1080p)" tvg-logo="https://i.imgur.com/Of044Jx.png" group-title="墨西哥·教育",TV Cuatro 4.4 (1080p)

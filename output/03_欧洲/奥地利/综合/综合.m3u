@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="ATV (Austria) HD (1080p)" tvg-logo="https://i.imgur.com/1pA0Tid.png" group-title="奥地利·综合",ATV (Austria) HD (1080p)
-http://212.186.45.34:9981/stream/channelid/692531719?profile=pass
 #EXTINF:-1 tvg-name="Landle TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/omLVQ4r.png" group-title="奥地利·综合",Landle TV (1080p) [Not 24/7]
 https://streaming13.huberwebmedia.at/LiveApp/streams/985585225397790082777809.m3u8
 #EXTINF:-1 tvg-name="ORF III HD (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/ORF_III_Logo_Monochrom.svg/960px-ORF_III_Logo_Monochrom.svg.png" group-title="奥地利·综合",ORF III HD (720p)
@@ -9,6 +7,8 @@ https://orf3.mdn.ors.at/orf/orf3/qxa/manifest.m3u8
 https://cdn3.wowza.com/1/MHFtazJReW5rOFhP/N2NWNDZ2/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-name="RTV (Austria) (1080p) [Not 24/7]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ed/RTV_OOE_Logo.png" group-title="奥地利·综合",RTV (Austria) (1080p) [Not 24/7]
 http://iptv.rtv-ooe.at/stream.m3u8
+#EXTINF:-1 tvg-name="ServusTV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/6W637Gn.png" group-title="奥地利·综合",ServusTV (1080p) [Geo-blocked]
+https://stv-live.akamaized.net/hls/live/20001604/lingeoSTVATwebPri-MSL5/master.m3u8
 #EXTINF:-1 tvg-name="Steiermark TV (1080p)" tvg-logo="https://i.imgur.com/AJrUPze.png" group-title="奥地利·综合",Steiermark TV (1080p)
 https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd4/playlist.m3u8?ref=
 #EXTINF:-1 tvg-name="Swamiji TV American (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/nrLcuzs.png" group-title="奥地利·综合",Swamiji TV American (1080p) [Not 24/7]
@@ -55,8 +55,6 @@ https://58b42f6c8c9bf.streamlock.net:8080/live/RTS2015/playlist.m3u8
 http://iptv.rtv-ooe.at/stream.m3u8
 #EXTINF:-1 tvg-name="Servus TV Ⓖ" tvg-logo="https://i.imgur.com/zDWhSxq.png" group-title="奥地利·综合",Servus TV Ⓖ
 https://rbmn-live.akamaized.net/hls/live/2002825/geoSTVATweb/master.m3u8
-#EXTINF:-1 tvg-name="ServusTV (576p)" tvg-logo="https://i.imgur.com/6W637Gn.png" group-title="奥地利·综合",ServusTV (576p)
-https://wer.hopslan.com/servuz1/index.m3u8
 #EXTINF:-1 tvg-name="Tirol TV Ⓖ" tvg-logo="https://i.imgur.com/1E7Nflo.jpg" group-title="奥地利·综合",Tirol TV Ⓖ
 https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8
 #EXTINF:-1 tvg-name="W24" tvg-logo="https://i.imgur.com/PGb4wYw.png" group-title="奥地利·综合",W24

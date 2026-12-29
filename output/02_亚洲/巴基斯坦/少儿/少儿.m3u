@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Kids Zone (720p)" tvg-logo="https://i.imgur.com/mJWBVH1.png" group-title="巴基斯坦·少儿",Kids Zone (720p)
-http://103.250.28.74:8000/play/a04m/index.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network (Pakistan)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="巴基斯坦·少儿",Cartoon Network (Pakistan)
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
 #EXTINF:-1 tvg-name="God Stands Kids Club TV" tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="巴基斯坦·少儿",God Stands Kids Club TV

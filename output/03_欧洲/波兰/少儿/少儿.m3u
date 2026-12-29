@@ -7,7 +7,5 @@ https://stream.4fun.tv:8889/hls/4fk.m3u8
 http://111.88.7.92:8000/play/a00o/index.m3u8
 #EXTINF:-1 tvg-name="Disney XD (Poland) (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" group-title="波兰·少儿",Disney XD (Poland) (576p)
 http://185.227.34.179:8080/disney-xd/index.m3u8
-#EXTINF:-1 tvg-name="Nickelodeon (Poland) (404p)" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="波兰·少儿",Nickelodeon (Poland) (404p)
-http://edge02.cdn.omxx.net/live/pl/pl/nickelodeon/nickelodeon/index.m3u8
 #EXTINF:-1 tvg-name="Polsat JimJam (576p)" tvg-logo="https://i.imgur.com/GjppUlg.png" group-title="波兰·少儿",Polsat JimJam (576p)
 http://185.227.34.179:8080/jimjam/index.m3u8

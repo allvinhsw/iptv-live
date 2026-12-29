@@ -15,11 +15,9 @@ https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
 http://200.57.28.141:8540/play/a0lo
 #EXTINF:-1 tvg-name="Golden Premier (1080p)" tvg-logo="https://i.imgur.com/JMa7jws.png" group-title="墨西哥·影视",Golden Premier (1080p)
 http://200.57.28.141:8540/play/a0ln
-#EXTINF:-1 tvg-name="MultiPremier (1080p)" tvg-logo="https://i.imgur.com/H3PzGZW.png" group-title="墨西哥·影视",MultiPremier (1080p)
-http://168.196.127.137:6001/play/a08n/index.m3u8
 #EXTINF:-1 tvg-name="Popcorn Central (1080p)" tvg-logo="https://i.imgur.com/ULGVjyC.png" group-title="墨西哥·影视",Popcorn Central (1080p)
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #EXTINF:-1 tvg-name="CineLatino (720p)" tvg-logo="https://i.imgur.com/2V0R0xT.png" group-title="墨西哥·影视",CineLatino (720p)
-http://168.196.127.137:6001/play/a08o/index.m3u8
+http://200.115.120.1:8000/play/ca129/index.m3u8
 #EXTINF:-1 tvg-name="MyTime Movie Network (Mexico) (720p)" tvg-logo="https://i.imgur.com/pw4NZK1.png" group-title="墨西哥·影视",MyTime Movie Network (Mexico) (720p)
 https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
