@@ -609,6 +609,9 @@ https://janya-digimix.akamaized.net/vglive-sk-109639/nepali/ngrp:angelnepali_all
 https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Angel TV Spanish" group-title="亚洲·印度",Angel TV Spanish
 https://janya-digimix.akamaized.net/vglive-sk-351398/spanish/ngrp:angelspanish_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Animal Planet" tvg-logo="http://192.168.1.3:8080/logo/52d1df7fff7b1ba3.png" group-title="亚洲·印度",Animal Planet
+http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8
+http://45.251.32.131:8096/ANIMAL_PLANET/index.m3u8
 #EXTINF:-1 tvg-name="Anjali TV" group-title="亚洲·印度",Anjali TV
 https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8
 #EXTINF:-1 tvg-name="Anjan TV" group-title="亚洲·印度",Anjan TV
@@ -929,8 +932,12 @@ https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8
 https://fta.ektv.in/live/378/master.m3u8
 #EXTINF:-1 tvg-name="Discovery Channel" group-title="亚洲·印度",Discovery Channel
 http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Kids" tvg-logo="http://192.168.1.3:8080/logo/1fe9c922cfa1b46a.png" group-title="亚洲·印度",Discovery Kids
+http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Science" tvg-logo="http://192.168.1.3:8080/logo/591ea4629824c691.png" group-title="亚洲·印度",Discovery Science
 http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Turbo" group-title="亚洲·印度",Discovery Turbo
+http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8
 #EXTINF:-1 tvg-name="Disha TV" group-title="亚洲·印度",Disha TV
 https://d1msejlow1t3l4.cloudfront.net/fta/dishatv/playlist.m3u8
 #EXTINF:-1 tvg-name="Disney International" group-title="亚洲·印度",Disney International
@@ -1178,6 +1185,9 @@ https://fta.ektv.in/live/94/94_0.m3u8
 https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
 #EXTINF:-1 tvg-name="Insync" tvg-logo="http://192.168.1.3:8080/logo/5be999d5609c1a45.png" group-title="亚洲·印度",Insync
 https://d1msejlow1t3l4.cloudfront.net/fta/insync/playlist.m3u8
+#EXTINF:-1 tvg-name="Investigation Discovery" tvg-logo="http://192.168.1.3:8080/logo/05715ee4d7ef339d.png" group-title="亚洲·印度",Investigation Discovery
+http://45.251.32.131:8096/INVESTIGATION_DISCOVERY/index.m3u8
+http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8
 #EXTINF:-1 tvg-name="Isai Aruvi" tvg-logo="http://192.168.1.3:8080/logo/0162871270a94d71.png" group-title="亚洲·印度",Isai Aruvi
 http://ptuf.ridsys.in/riptv/live/KALAIGNAR_ISAI_ARUVI/index.m3u8
 #EXTINF:-1 tvg-name="JK 24x7 News" group-title="亚洲·印度",JK 24x7 News
@@ -3195,6 +3205,8 @@ https://live.mnb.mn/hls/mnb.stream.m3u8
 https://live.mnb.mn/hls/mnb_world.stream.m3u8
 #EXTINF:-1 tvg-name="MNB Монголын Мэдээ" group-title="亚洲·蒙古",MNB Монголын Мэдээ
 https://live.mnb.mn/hls/mn2.stream.m3u8
+#EXTINF:-1 tvg-name="内蒙古农牧" tvg-logo="http://192.168.1.3:8080/logo/4f58ae57ad1c79d3.png" group-title="亚洲·蒙古",内蒙古农牧
+https://epg.pw/stream/f426a12024c3d2a6271d7b4e1514b8da71aeef77a9033c211e1e49a8386a8668.m3u8
 #EXTINF:-1 tvg-name="蒙古 · Aist Global" group-title="亚洲·蒙古",蒙古 · Aist Global
 https://cdn4.skygo.mn/live/disk1/GlobalTV/HLSv3-FTA/GlobalTV.m3u8
 https://cdn4.skygo.mn/live/disk1/AutoTV/HLSv3-FTA/AutoTV.m3u8
@@ -3323,24 +3335,44 @@ https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklis
 https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8
 #EXTINF:-1 tvg-name="365 News" group-title="亚洲·巴基斯坦",365 News
 https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
+#EXTINF:-1 tvg-name="A Sports" tvg-logo="http://192.168.1.3:8080/logo/ad0cd8a4662aa8b3.png" group-title="亚洲·巴基斯坦",A Sports
+https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 tvg-name="A-Plus TV" group-title="亚洲·巴基斯坦",A-Plus TV
 https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
 #EXTINF:-1 tvg-name="ABN News" group-title="亚洲·巴基斯坦",ABN News
 https://vodzong.mjunoon.tv:8087/streamtest/ABN-161/playlist.m3u8
+#EXTINF:-1 tvg-name="ARY News" group-title="亚洲·巴基斯坦",ARY News
+https://live.msnetworks.net/ary-news/master.m3u8
+#EXTINF:-1 tvg-name="AVT Khyber" tvg-logo="http://192.168.1.3:8080/logo/c878d3d50ae156bd.png" group-title="亚洲·巴基斯坦",AVT Khyber
+https://live.msnetworks.net/avy-khyber/master.m3u8
+#EXTINF:-1 tvg-name="Aaj News" group-title="亚洲·巴基斯坦",Aaj News
+https://live.msnetworks.net/aaj-news/master.m3u8
 #EXTINF:-1 tvg-name="Bol Entertainment" group-title="亚洲·巴基斯坦",Bol Entertainment
 https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8
 #EXTINF:-1 tvg-name="Capital TV" group-title="亚洲·巴基斯坦",Capital TV
 https://cdn4.mjunoon.tv:8087/streamtest/111M/chunks.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network" group-title="亚洲·巴基斯坦",Cartoon Network
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
+#EXTINF:-1 tvg-name="City 42" group-title="亚洲·巴基斯坦",City 42
+https://live.msnetworks.net/city-42/master.m3u8
 #EXTINF:-1 tvg-name="Discover Pakistan" tvg-logo="http://192.168.1.3:8080/logo/d7446bb383c28bd6.png" group-title="亚洲·巴基斯坦",Discover Pakistan
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
+https://live.msnetworks.net/discover-pk/master.m3u8
 #EXTINF:-1 tvg-name="Dunya News" group-title="亚洲·巴基斯坦",Dunya News
 https://intl.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
 https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+https://live.msnetworks.net/dunya-news/master.m3u8
 https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Express Entertainment" group-title="亚洲·巴基斯坦",Express Entertainment
+https://live.msnetworks.net/express-ent/master.m3u8
+#EXTINF:-1 tvg-name="Express News" group-title="亚洲·巴基斯坦",Express News
+https://live.msnetworks.net/express-news/master.m3u8
+#EXTINF:-1 tvg-name="Hum News" group-title="亚洲·巴基斯坦",Hum News
+https://live.msnetworks.net/hum-news/master.m3u8
 #EXTINF:-1 tvg-name="Hum TV" tvg-logo="http://192.168.1.3:8080/logo/7c21a6364fdeeb87.png" group-title="亚洲·巴基斯坦",Hum TV
 https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
+#EXTINF:-1 tvg-name="InPlus Pakistan" group-title="亚洲·巴基斯坦",InPlus Pakistan
+https://live.msnetworks.net/in-plus/master.m3u8
 #EXTINF:-1 tvg-name="Isaac TV" group-title="亚洲·巴基斯坦",Isaac TV
 https://livecdn.live247stream.com/isaac/tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Jalwa TV" tvg-logo="http://192.168.1.3:8080/logo/2e327a3911348a44.png" group-title="亚洲·巴基斯坦",Jalwa TV
@@ -3352,6 +3384,8 @@ https://livecdn.live247stream.com/joshua/tv/playlist.m3u8
 #EXTINF:-1 tvg-name="KTN News" group-title="亚洲·巴基斯坦",KTN News
 https://cdn4.mjunoon.tv:8087/streamtest/151M/chunks.m3u8
 https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8
+#EXTINF:-1 tvg-name="Kay2" group-title="亚洲·巴基斯坦",Kay2
+https://live.msnetworks.net/kay-2/master.m3u8
 #EXTINF:-1 tvg-name="King TV" group-title="亚洲·巴基斯坦",King TV
 https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8
 #EXTINF:-1 tvg-name="Lahore News" group-title="亚洲·巴基斯坦",Lahore News
@@ -3368,18 +3402,28 @@ https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8
 https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8
 #EXTINF:-1 tvg-name="PMI TV" group-title="亚洲·巴基斯坦",PMI TV
 https://cdn.live247stream.com/pmi/tv/playlist.m3u8
+#EXTINF:-1 tvg-name="PTV Global" group-title="亚洲·巴基斯坦",PTV Global
+https://live.msnetworks.net/ptv-global/master.m3u8
 #EXTINF:-1 tvg-name="PTV Home" group-title="亚洲·巴基斯坦",PTV Home
 http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62
+#EXTINF:-1 tvg-name="PTV News" group-title="亚洲·巴基斯坦",PTV News
+https://live.msnetworks.net/ptv-news/master.m3u8
 #EXTINF:-1 tvg-name="Paighan TV" tvg-logo="http://192.168.1.3:8080/logo/9d6ecd168d66a6dc.png" group-title="亚洲·巴基斯坦",Paighan TV
 https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8
 #EXTINF:-1 tvg-name="Praise TV" group-title="亚洲·巴基斯坦",Praise TV
 https://livecdn.live247stream.com/praise/tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Public News" group-title="亚洲·巴基斯坦",Public News
+https://live.msnetworks.net/public-tv/master.m3u8
 #EXTINF:-1 tvg-name="Samaa TV" group-title="亚洲·巴基斯坦",Samaa TV
 https://vodzong.mjunoon.tv:8087/streamtest/SAMAA-173/playlist.m3u8
 #EXTINF:-1 tvg-name="Such TV" group-title="亚洲·巴基斯坦",Such TV
 https://video.primexsports.com/suchnews/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Suno News" group-title="亚洲·巴基斯坦",Suno News
+https://live.msnetworks.net/suno-news/master.m3u8
 #EXTINF:-1 tvg-name="Zindagi TV" group-title="亚洲·巴基斯坦",Zindagi TV
 https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8
+#EXTINF:-1 tvg-name="aurLife" group-title="亚洲·巴基斯坦",aurLife
+https://live.msnetworks.net/aur-life/master.m3u8
 #EXTINF:-1 tvg-name="巴基斯坦 · PTV Sports" group-title="亚洲·巴基斯坦",巴基斯坦 · PTV Sports
 http://103.16.24.4:8083/4.m3u8
 #EXTINF:-1 tvg-name="巴勒斯坦 · Al Madina" group-title="亚洲·巴勒斯坦",巴勒斯坦 · Al Madina
@@ -3575,6 +3619,7 @@ https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u
 #EXTINF:-1 tvg-name="Al Saudiya" group-title="亚洲·沙特阿拉伯",Al Saudiya
 https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
+https://live.msnetworks.net/saudi-tv/master.m3u8
 #EXTINF:-1 tvg-name="Al Saudiya Alaan" group-title="亚洲·沙特阿拉伯",Al Saudiya Alaan
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8
 #EXTINF:-1 tvg-name="Al Sunnah Al Nabawiyah TV" group-title="亚洲·沙特阿拉伯",Al Sunnah Al Nabawiyah TV
@@ -3861,6 +3906,8 @@ http://176.65.153.40:6002/play/a013/index.m3u8
 https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Cine 1" group-title="亚洲·土耳其",Cine 1
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1 tvg-name="Cine 5 TV" group-title="亚洲·土耳其",Cine 5 TV
+https://host.onlineradyotv.net:8081/cine5tv/index.m3u8
 #EXTINF:-1 tvg-name="DHA" group-title="亚洲·土耳其",DHA
 https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 #EXTINF:-1 tvg-name="Deniz Postası TV" group-title="亚洲·土耳其",Deniz Postası TV
@@ -3942,6 +3989,8 @@ https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u
 https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Konya Olay TV" group-title="亚洲·土耳其",Konya Olay TV
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
+#EXTINF:-1 tvg-name="Koza TV" group-title="亚洲·土耳其",Koza TV
+https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8
 #EXTINF:-1 tvg-name="Lalegul TV" group-title="亚洲·土耳其",Lalegul TV
 https://lbl.netmedya.net/hls/lalegultv.m3u8
 #EXTINF:-1 tvg-name="Life TV" group-title="亚洲·土耳其",Life TV
@@ -4007,6 +4056,8 @@ https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="PowerTürk TV" group-title="亚洲·土耳其",PowerTürk TV
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
+#EXTINF:-1 tvg-name="Radyo Gunes" group-title="亚洲·土耳其",Radyo Gunes
+https://hls.radyogunes.com/live-video/visual.m3u8
 #EXTINF:-1 tvg-name="Sat7 Türk" group-title="亚洲·土耳其",Sat7 Türk
 https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
@@ -4396,6 +4447,8 @@ https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8
 https://live.vrtcdn.be/groupa/live/66a9668e-b37b-4de2-878e-0218563b2dd2/live.isml/.m3u8
 #EXTINF:-1 tvg-name="Sterk TV" group-title="欧洲·比利时",Sterk TV
 https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
+#EXTINF:-1 tvg-name="Sterk TV Kurdish" group-title="欧洲·比利时",Sterk TV Kurdish
+https://zindi.sterk.tv/live/sterk.m3u8
 #EXTINF:-1 tvg-name="StuBru" group-title="欧洲·比利时",StuBru
 https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8
 #EXTINF:-1 tvg-name="TV Lux" group-title="欧洲·比利时",TV Lux
@@ -5219,6 +5272,7 @@ https://channels.trace.plus/Traceprod/URBAN_SA_hd/index.m3u8
 http://50.7.38.210:8072/fashiontv_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="ARD-alpha" group-title="欧洲·德国",ARD-alpha
 https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 http://livestreams.br.de/i/bralpha_germany@119899/master.m3u8
 #EXTINF:-1 tvg-name="Alex Berlin" group-title="欧洲·德国",Alex Berlin
@@ -5261,6 +5315,7 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 http://138.121.15.230:9002/DW/index.m3u8
 #EXTINF:-1 tvg-name="Das Erste" group-title="欧洲·德国",Das Erste
 https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
+https://s5.hopslan.com/ARD0/index.m3u8
 https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
 #EXTINF:-1 tvg-name="Deluxe Dance" group-title="欧洲·德国",Deluxe Dance
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
@@ -5296,6 +5351,7 @@ https://everest.pa-hosting.de:3591/live/joseflive.m3u8
 https://elephant.t62a.com/hls/8103/index.m3u8
 #EXTINF:-1 tvg-name="KiKA" group-title="欧洲·德国",KiKA
 https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
+https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8
 #EXTINF:-1 tvg-name="KulturMD" group-title="欧洲·德国",KulturMD
 http://58bd5b7a98e04.streamlock.net/medienasa-live/kulturmd_high/playlist.m3u8
 #EXTINF:-1 tvg-name="Lausitzwelle" group-title="欧洲·德国",Lausitzwelle
@@ -5470,6 +5526,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
 https://zweiapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-name="hr-fernsehen" group-title="欧洲·德国",hr-fernsehen
 https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8
+https://hr-live.ard-mcdn.de/hr/live/hls/de/master540p1600.m3u8
 #EXTINF:-1 tvg-name="teltOwkanal" group-title="欧洲·德国",teltOwkanal
 https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd8/playlist.m3u8
 #EXTINF:-1 tvg-name="德国 · DW" group-title="欧洲·德国",德国 · DW
@@ -5968,6 +6025,8 @@ https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/p
 https://5db313b643fd8.streamlock.net/lmbiatv/lmbiatv/playlist.m3u8
 #EXTINF:-1 tvg-name="MadeinBO TV" group-title="欧洲·意大利",MadeinBO TV
 https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Match Music" group-title="欧洲·意大利",Match Music
+https://5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/playlist.m3u8
 #EXTINF:-1 tvg-name="Mediaset Extra" group-title="欧洲·意大利",Mediaset Extra
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_extra/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Mediaset Italia" group-title="欧洲·意大利",Mediaset Italia
@@ -6755,6 +6814,8 @@ https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/2103d417/index.m3u8
 https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/bad78523/index.m3u8
 #EXTINF:-1 tvg-name="Schie TV" group-title="欧洲·荷兰",Schie TV
 https://d2n2i1jp4j20kw.cloudfront.net/nlpo/clr-nlpo/schietv/index.m3u8
+#EXTINF:-1 tvg-name="Sleutelstad TV" group-title="欧洲·荷兰",Sleutelstad TV
+https://tv.sleutelstad.nl/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Streek TV" group-title="欧洲·荷兰",Streek TV
 http://cdn22.streampartner.nl/streektv/streektv/playlist.m3u8
 #EXTINF:-1 tvg-name="Streekstad Alkmaar Centraal" group-title="欧洲·荷兰",Streekstad Alkmaar Centraal
@@ -7605,6 +7666,8 @@ https://www.bucovinatv.ro/proxy/video/playlist.m3u8
 https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
 #EXTINF:-1 tvg-name="Chefi la cutite" group-title="欧洲·罗马尼亚",Chefi la cutite
 https://live77cdn2.antenaplay.ro/live2_sport05/live2_sport05.m3u8
+#EXTINF:-1 tvg-name="Christmas Magic" group-title="欧洲·罗马尼亚",Christmas Magic
+https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8
 #EXTINF:-1 tvg-name="CineMaraton" group-title="欧洲·罗马尼亚",CineMaraton
 https://live.colatvromania.com/cinemaraton/manifest
 #EXTINF:-1 tvg-name="CineWow" group-title="欧洲·罗马尼亚",CineWow
@@ -7627,12 +7690,20 @@ https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
 https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
 #EXTINF:-1 tvg-name="Digi Sport 1" group-title="欧洲·罗马尼亚",Digi Sport 1
 http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8
+https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp
 #EXTINF:-1 tvg-name="Digi Sport 2" group-title="欧洲·罗马尼亚",Digi Sport 2
 http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_2_hd/index.m3u8
+https://rundle.tv/proxy5.php?src=https://cdn.kandariki.shop/duk2/2x0ujysjf.asp
 #EXTINF:-1 tvg-name="Digi Sport 3" group-title="欧洲·罗马尼亚",Digi Sport 3
 http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8
+https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp
 #EXTINF:-1 tvg-name="Digi Sport 4" group-title="欧洲·罗马尼亚",Digi Sport 4
 http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8
+https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk4/v0zs285gok8g40g85.asp
+#EXTINF:-1 tvg-name="Disco Mix" group-title="欧洲·罗马尼亚",Disco Mix
+http://91.235.165.117:8002/play/a07w/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel" group-title="欧洲·罗马尼亚",Discovery Channel
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8
 #EXTINF:-1 tvg-name="Disney Junior" tvg-logo="http://192.168.1.3:8080/logo/1bda85700cf60d70.png" group-title="欧洲·罗马尼亚",Disney Junior
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
 #EXTINF:-1 tvg-name="Dotto TV" group-title="欧洲·罗马尼亚",Dotto TV
@@ -7731,6 +7802,8 @@ https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8
 https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8
 #EXTINF:-1 tvg-name="Magic TV" group-title="欧洲·罗马尼亚",Magic TV
 https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
+#EXTINF:-1 tvg-name="Marosvasarhelyi Radio Romania" group-title="欧洲·罗马尼亚",Marosvasarhelyi Radio Romania
+https://stream3.srr.ro/live/radio-muresm/playlist.m3u8
 #EXTINF:-1 tvg-name="MediCOOL TV" group-title="欧洲·罗马尼亚",MediCOOL TV
 https://live77cdn2.antenaplay.ro/live2_fast/ch1/stream.m3u8
 #EXTINF:-1 tvg-name="Medika TV" group-title="欧洲·罗马尼亚",Medika TV
@@ -7755,6 +7828,7 @@ https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
 https://hls01ns.antenaplay.ro/hls/ncn-sd/index.m3u8
 #EXTINF:-1 tvg-name="NHL AntenaPlay" tvg-logo="http://192.168.1.3:8080/logo/0379efb13e864510.png" group-title="欧洲·罗马尼亚",NHL AntenaPlay
 https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
+https://stream1.antenaplay.ro/promo/nhl-02-0301/chunklist.m3u8
 #EXTINF:-1 tvg-name="Nasul TV" group-title="欧洲·罗马尼亚",Nasul TV
 https://live.nasul.tv/live/stream.m3u8
 #EXTINF:-1 tvg-name="National 24 Plus" group-title="欧洲·罗马尼亚",National 24 Plus
@@ -7792,6 +7866,7 @@ http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
 #EXTINF:-1 tvg-name="Pro Arena" group-title="欧洲·罗马尼亚",Pro Arena
 http://91.235.165.117:8001/play/a082/index.m3u8
 #EXTINF:-1 tvg-name="Pro Cinema" tvg-logo="http://192.168.1.3:8080/logo/9193d83a930e4dde.png" group-title="欧洲·罗马尼亚",Pro Cinema
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/porkynema/usergenrnd0ek16ane0rfkew4l.m3u8
 http://edge02.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8
 #EXTINF:-1 tvg-name="Qub TV" group-title="欧洲·罗马尼亚",Qub TV
 https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8
@@ -7909,8 +7984,12 @@ https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8
 http://85.122.151.4:2323
 http://85.122.151.4:2323/
+#EXTINF:-1 tvg-name="Viasat History" group-title="欧洲·罗马尼亚",Viasat History
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8
 #EXTINF:-1 tvg-name="Viasat Kino" tvg-logo="http://192.168.1.3:8080/logo/1c94db3ab9196c87.png" group-title="欧洲·罗马尼亚",Viasat Kino
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8
+#EXTINF:-1 tvg-name="Viasat Nature" tvg-logo="http://192.168.1.3:8080/logo/452eae9082aa3170.png" group-title="欧洲·罗马尼亚",Viasat Nature
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8
 #EXTINF:-1 tvg-name="Zece TV" group-title="欧洲·罗马尼亚",Zece TV
 https://zecetv.ilink.ro:8088/hls/live.m3u8
 #EXTINF:-1 tvg-name="iRoast" group-title="欧洲·罗马尼亚",iRoast
@@ -8028,6 +8107,8 @@ http://178.217.49.7/1/index.m3u8
 #EXTINF:-1 tvg-name="Channel One Europa" group-title="欧洲·俄罗斯",Channel One Europa
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel" group-title="欧洲·俄罗斯",Discovery Channel
+http://217.113.17.129/Discovery/index.m3u8
 #EXTINF:-1 tvg-name="Doctor" group-title="欧洲·俄罗斯",Doctor
 http://178.134.1.158:8081/doktor/index.m3u8
 #EXTINF:-1 tvg-name="Dom kino" group-title="欧洲·俄罗斯",Dom kino
@@ -10322,6 +10403,8 @@ https://jmp2.uk/stvp-DEBA3300040CR
 https://jmp2.uk/stvp-DEBA3300039TT
 #EXTINF:-1 tvg-name="494. MyTime Movie Network" tvg-logo="http://192.168.1.3:8080/logo/0a99f4ed87926c47.png" group-title="欧洲·英国",494. MyTime Movie Network
 https://jmp2.uk/stvp-DEBA3300032UV
+#EXTINF:-1 tvg-name="4seven" group-title="欧洲·英国",4seven
+http://94.130.33.171:8089/29/index.m3u8
 #EXTINF:-1 tvg-name="500. Filmgold" tvg-logo="http://192.168.1.3:8080/logo/a4914f886987acb7.png" group-title="欧洲·英国",500. Filmgold
 https://jmp2.uk/stvp-DEBC35000020P
 #EXTINF:-1 tvg-name="5047. Bao Family" tvg-logo="http://192.168.1.3:8080/logo/f940851bf4268793.png" group-title="欧洲·英国",5047. Bao Family
@@ -10336,6 +10419,12 @@ https://jmp2.uk/stvp-DEBD1100002II
 https://jmp2.uk/stvp-DEBD4900001QV
 #EXTINF:-1 tvg-name="580. World Poker Tour" tvg-logo="http://192.168.1.3:8080/logo/ffb65afb313f36eb.png" group-title="欧洲·英国",580. World Poker Tour
 https://jmp2.uk/stvp-DEBD29000013S
+#EXTINF:-1 tvg-name="5Action" group-title="欧洲·英国",5Action
+http://94.130.33.171:8089/54/index.m3u8
+#EXTINF:-1 tvg-name="5STAR" group-title="欧洲·英国",5STAR
+http://94.130.33.171:8089/31/index.m3u8
+#EXTINF:-1 tvg-name="5USA" group-title="欧洲·英国",5USA
+http://94.130.33.171:8089/32/index.m3u8
 #EXTINF:-1 tvg-name="624. World Poker Tour" tvg-logo="http://192.168.1.3:8080/logo/b5e481133aba2fd0.png" group-title="欧洲·英国",624. World Poker Tour
 https://jmp2.uk/stvp-ESBD2900001P9
 #EXTINF:-1 tvg-name="631. Love the Planet" tvg-logo="http://192.168.1.3:8080/logo/bbdfe8576b391fc7.png" group-title="欧洲·英国",631. Love the Planet
@@ -10410,6 +10499,8 @@ https://jmp2.uk/stvp-GBBD500001F5
 https://jmp2.uk/stvp-GBBD1100002L5
 #EXTINF:-1 tvg-name="992. CNBC" tvg-logo="http://192.168.1.3:8080/logo/55ef61c79ddb7a32.png" group-title="欧洲·英国",992. CNBC
 https://jmp2.uk/stvp-GBBD3600001NO
+#EXTINF:-1 tvg-name="AMC Europe" group-title="欧洲·英国",AMC Europe
+http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8
 #EXTINF:-1 tvg-name="AMC Europe Bulgary" group-title="欧洲·英国",AMC Europe Bulgary
 http://213.91.179.28:8000/play/a0by
 http://212.70.131.37:8000/play/a05k
@@ -10419,6 +10510,8 @@ http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 http://88.212.7.14/live/amc_hun/index.m3u8
 #EXTINF:-1 tvg-name="AMC Europe Poland" group-title="欧洲·英国",AMC Europe Poland
 http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
+#EXTINF:-1 tvg-name="AMC Europe Romania" group-title="欧洲·英国",AMC Europe Romania
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8
 #EXTINF:-1 tvg-name="AMC Europe Spain" group-title="欧洲·英国",AMC Europe Spain
 http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8
 #EXTINF:-1 tvg-name="ATN Bangla UK" tvg-logo="http://192.168.1.3:8080/logo/8b26358ebdb4a725.png" group-title="欧洲·英国",ATN Bangla UK
@@ -10444,18 +10537,34 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 http://88.212.7.14/live/bbce_hun/index.m3u8
 #EXTINF:-1 tvg-name="BBC Earth Middle East" group-title="欧洲·英国",BBC Earth Middle East
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
+#EXTINF:-1 tvg-name="BBC Earth Romania" group-title="欧洲·英国",BBC Earth Romania
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm
 #EXTINF:-1 tvg-name="BBC First Romania" group-title="欧洲·英国",BBC First Romania
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8
 #EXTINF:-1 tvg-name="BBC First Turkiye" group-title="欧洲·英国",BBC First Turkiye
 http://88.212.7.14/live/bbc_first/index.m3u8
 #EXTINF:-1 tvg-name="BBC Four" tvg-logo="http://192.168.1.3:8080/logo/242b381a075fd20a.png" group-title="欧洲·英国",BBC Four
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
+http://94.130.33.171:8089/34/index.m3u8
+http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 #EXTINF:-1 tvg-name="BBC News UK" tvg-logo="http://192.168.1.3:8080/logo/7afd49c4e24d38d8.png" group-title="欧洲·英国",BBC News UK
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="BBC One" tvg-logo="http://192.168.1.3:8080/logo/a8f14a834d2d0905.png" group-title="欧洲·英国",BBC One
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+http://94.130.33.171:8089/98/index.m3u8
+http://94.130.33.171:8089/2/index.m3u8
+http://94.130.33.171:8089/99/index.m3u8
+http://94.130.33.171:8089/97/index.m3u8
+http://94.130.33.171:8089/1/index.m3u8
+#EXTINF:-1 tvg-name="BBC Three" group-title="欧洲·英国",BBC Three
+http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8
 #EXTINF:-1 tvg-name="BBC Two" group-title="欧洲·英国",BBC Two
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+http://94.130.33.171:8089/5/index.m3u8
+http://94.130.33.171:8089/4/index.m3u8
+http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8
+#EXTINF:-1 tvg-name="BabyTV" group-title="欧洲·英国",BabyTV
+http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
 #EXTINF:-1 tvg-name="BabyTV Latin America" group-title="欧洲·英国",BabyTV Latin America
 http://138.121.15.230:9002/BABY-TV/index.m3u8
 #EXTINF:-1 tvg-name="BabyTV MENA" group-title="欧洲·英国",BabyTV MENA
@@ -10470,6 +10579,8 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8
 http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
 #EXTINF:-1 tvg-name="CNBC Europe" group-title="欧洲·英国",CNBC Europe
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="CNBC UK" group-title="欧洲·英国",CNBC UK
+http://94.130.33.171:8089/202/index.m3u8
 #EXTINF:-1 tvg-name="Canaf54 TV" group-title="欧洲·英国",Canaf54 TV
 https://5caf24a595d94.streamlock.net:1937/pvyugfkzkc/pvyugfkzkc/playlist.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network" group-title="欧洲·英国",Cartoon Network
@@ -10501,6 +10612,14 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
 http://edge02.cdn.omxx.net/live/no/no/unit/cartoonito_hd/index.m3u8
 #EXTINF:-1 tvg-name="Celeb TV UK" group-title="欧洲·英国",Celeb TV UK
 https://tv.phil.rocks/live/stream.m3u8
+#EXTINF:-1 tvg-name="Challenge" group-title="欧洲·英国",Challenge
+http://94.130.33.171:8089/56/index.m3u8
+#EXTINF:-1 tvg-name="Channel 4" group-title="欧洲·英国",Channel 4
+http://94.130.33.171:8089/9/index.m3u8
+http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
+#EXTINF:-1 tvg-name="Channel 5" tvg-logo="http://192.168.1.3:8080/logo/5c2e49e212275e83.png" group-title="欧洲·英国",Channel 5
+http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
+http://94.130.33.171:8089/12/index.m3u8
 #EXTINF:-1 tvg-name="Channel Europe" tvg-logo="http://192.168.1.3:8080/logo/61b1d9fbfb42d7a4.png" group-title="欧洲·英国",Channel Europe
 https://stream.channeleuropetvboxlondon.co.uk/live/channeleurope/chunklist_w572284654.m3u8
 #EXTINF:-1 tvg-name="Comedy Central" tvg-logo="http://192.168.1.3:8080/logo/fa894851552e99b1.png" group-title="欧洲·英国",Comedy Central
@@ -10517,6 +10636,9 @@ http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 http://5.57.74.130/Disney/index.m3u8
 #EXTINF:-1 tvg-name="Disney Channel Scandinavia" group-title="欧洲·英国",Disney Channel Scandinavia
 http://edge02.cdn.omxx.net/live/se/se/disney/disney_channel/index.m3u8
+#EXTINF:-1 tvg-name="E4" group-title="欧洲·英国",E4
+http://94.130.33.171:8089/27/index.m3u8
+http://85.237.89.70:9590/uk-s/E4/index.m3u8
 #EXTINF:-1 tvg-name="ENT Channel" group-title="欧洲·英国",ENT Channel
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-name="ENT Family" group-title="欧洲·英国",ENT Family
@@ -10530,10 +10652,13 @@ https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-name="Faith World TV" group-title="欧洲·英国",Faith World TV
 https://faithworldtv.abs.tv/1826926230/index.m3u8
 #EXTINF:-1 tvg-name="GB News" group-title="欧洲·英国",GB News
+http://94.130.33.171:8089/178/index.m3u8
 https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
 https://amg01076-lightningintern-gbnews-samsunguk-0lu52.amagi.tv/playlist/amg01076-lightningintern-gbnews-samsunguk/playlist.m3u8
 https://hlspackager.akamaized.net/live/DB/GB_NEWS/HLS/GB_NEWS.m3u8
 https://live-gbnews.simplestreamcdn.com/s3/gbnews_subs/index.m3u8
+#EXTINF:-1 tvg-name="GOD TV" group-title="欧洲·英国",GOD TV
+https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8
 #EXTINF:-1 tvg-name="Garshom TV" group-title="欧洲·英国",Garshom TV
 https://j78dp856lq5r-hls-live.5centscdn.com/garshom/a3c0896531ed91d3470e8328ceeea5c9.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="Gems TV" group-title="欧洲·英国",Gems TV
@@ -10550,28 +10675,50 @@ https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
 https://ibc.massstream.net/IBC2/index.m3u8
 #EXTINF:-1 tvg-name="IBC Tamil" group-title="欧洲·英国",IBC Tamil
 https://ibc.massstream.net/IBC/index.m3u8
+#EXTINF:-1 tvg-name="ITV1" group-title="欧洲·英国",ITV1
+http://94.130.33.171:8089/6/index.m3u8
+#EXTINF:-1 tvg-name="ITV2" group-title="欧洲·英国",ITV2
+http://94.130.33.171:8089/23/index.m3u8
 #EXTINF:-1 tvg-name="ITV3" group-title="欧洲·英国",ITV3
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
+http://94.130.33.171:8089/24/index.m3u8
 #EXTINF:-1 tvg-name="ITV4" group-title="欧洲·英国",ITV4
 http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 #EXTINF:-1 tvg-name="Iran International" group-title="欧洲·英国",Iran International
 https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8
 #EXTINF:-1 tvg-name="IraneFarda TV" group-title="欧洲·英国",IraneFarda TV
 https://iranefardalive.com/stream/live.m3u8
+#EXTINF:-1 tvg-name="Islam Channel" group-title="欧洲·英国",Islam Channel
+https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index.m3u8
+#EXTINF:-1 tvg-name="KICC TV" group-title="欧洲·英国",KICC TV
+https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8
+https://stream.mdc.akamaized.net/live/ngrp:kicctv_web/playlist.m3u8
 #EXTINF:-1 tvg-name="Kanshi TV" group-title="欧洲·英国",Kanshi TV
 https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8
 #EXTINF:-1 tvg-name="Latest TV" group-title="欧洲·英国",Latest TV
 https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8
 #EXTINF:-1 tvg-name="LuaLua TV" group-title="欧洲·英国",LuaLua TV
 http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
+#EXTINF:-1 tvg-name="MTA1 World" group-title="欧洲·英国",MTA1 World
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta1_world_main/prod_mta1_world_main-origin-v1/index-hls.m3u8
+#EXTINF:-1 tvg-name="MTA2 Europe" group-title="欧洲·英国",MTA2 Europe
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-name="MTA3 Al-Arabia" group-title="欧洲·英国",MTA3 Al-Arabia
 https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta3_alarabia/prod_mta3_alarabia-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-name="MTA4 Africa" group-title="欧洲·英国",MTA4 Africa
 https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta4_africa/prod_mta4_africa-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-name="MTA5 Africa" group-title="欧洲·英国",MTA5 Africa
 https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta5_africa/prod_mta5_africa-origin-v1/index-hls.m3u8
+#EXTINF:-1 tvg-name="MTA6 Asia" group-title="欧洲·英国",MTA6 Asia
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta6_asia/prod_mta6_asia-origin-v1/index-hls.m3u8
+#EXTINF:-1 tvg-name="MTA7 Asia" group-title="欧洲·英国",MTA7 Asia
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta7_asia/prod_mta7_asia-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-name="MTA8 America" group-title="欧洲·英国",MTA8 America
 https://chlivemta.akamaized.net/hls/live/2016718/mta8/playlist.m3u8
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta8_america/prod_mta8_america-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-name="MTV" tvg-logo="http://192.168.1.3:8080/logo/b49882eae96bb41a.png" group-title="欧洲·英国",MTV
 http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 #EXTINF:-1 tvg-name="MUTV" group-title="欧洲·英国",MUTV
@@ -10583,6 +10730,8 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_030/Stream/playlist.m3u
 #EXTINF:-1 tvg-name="Moonbug Kids" group-title="欧洲·英国",Moonbug Kids
 http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8
 https://tvsen6.aynaott.com/MoonbugKids/index.m3u8
+#EXTINF:-1 tvg-name="More4" group-title="欧洲·英国",More4
+http://94.130.33.171:8089/28/index.m3u8
 #EXTINF:-1 tvg-name="Mr Bean Live Action" group-title="欧洲·英国",Mr Bean Live Action
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-name="National Geographic Middle East" group-title="欧洲·英国",National Geographic Middle East
@@ -10621,8 +10770,14 @@ https://qvcuk-live.akamaized.net/hls/live/2097112/qst/master.m3u8
 https://stream.mdc.akamaized.net/live/20260615/ngrp:revelationtvhd.stream_web/playlist.m3u8
 #EXTINF:-1 tvg-name="S4C" group-title="欧洲·英国",S4C
 https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd
+#EXTINF:-1 tvg-name="Sky Arts" group-title="欧洲·英国",Sky Arts
+http://94.130.33.171:8089/20/index.m3u8
 #EXTINF:-1 tvg-name="Sky Kids" group-title="欧洲·英国",Sky Kids
 http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
+#EXTINF:-1 tvg-name="Sky Mix" group-title="欧洲·英国",Sky Mix
+http://94.130.33.171:8089/43/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Main Event" group-title="欧洲·英国",Sky Sports Main Event
+http://94.130.33.171:8089/115/index.m3u8
 #EXTINF:-1 tvg-name="TJC" group-title="欧洲·英国",TJC
 https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8
 #EXTINF:-1 tvg-name="The Graham Norton Show" group-title="欧洲·英国",The Graham Norton Show
@@ -10637,6 +10792,16 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/mas
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-name="Travel Channel EMEA" group-title="欧洲·英国",Travel Channel EMEA
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+#EXTINF:-1 tvg-name="True Crime" group-title="欧洲·英国",True Crime
+http://94.130.33.171:8089/49/index.m3u8
+#EXTINF:-1 tvg-name="U&Dave" group-title="欧洲·英国",U&Dave
+http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
+#EXTINF:-1 tvg-name="U&Eden" group-title="欧洲·英国",U&Eden
+http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
+#EXTINF:-1 tvg-name="U&W" group-title="欧洲·英国",U&W
+http://94.130.33.171:8089/30/index.m3u8
+#EXTINF:-1 tvg-name="U&Yesterday" group-title="欧洲·英国",U&Yesterday
+http://94.130.33.171:8089/44/index.m3u8
 #EXTINF:-1 tvg-name="Utsav Bharat" group-title="欧洲·英国",Utsav Bharat
 https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="Viasat Epic Drama Poland" group-title="欧洲·英国",Viasat Epic Drama Poland
@@ -11491,6 +11656,8 @@ http://45.5.118.152:8000/play/a03i/index.m3u8
 https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal Parlamento del Congreso de Jalisco" group-title="北美洲·墨西哥",Canal Parlamento del Congreso de Jalisco
 https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Cine Mexicano" group-title="北美洲·墨西哥",Cine Mexicano
+https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8
 #EXTINF:-1 tvg-name="CineLatino" group-title="北美洲·墨西哥",CineLatino
 https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8
 #EXTINF:-1 tvg-name="Claro Cinema" group-title="北美洲·墨西哥",Claro Cinema
@@ -11925,6 +12092,8 @@ https://2-fss-1.streamhoster.com/pl_154/205722-2251224-1/playlist.m3u8
 #EXTINF:-1 tvg-name="Bloomberg TV" tvg-logo="http://192.168.1.3:8080/logo/9cac8b3bbb93051a.png" group-title="北美洲·美国",Bloomberg TV
 http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
 https://tvsen6.aynaott.com/bloombergtv/index.m3u8
+#EXTINF:-1 tvg-name="Bloomberg TV Europe" group-title="北美洲·美国",Bloomberg TV Europe
+http://94.130.33.171:8089/78/index.m3u8
 #EXTINF:-1 tvg-name="Boomerang" group-title="北美洲·美国",Boomerang
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-name="Botflix Kids" group-title="北美洲·美国",Botflix Kids
@@ -12031,6 +12200,7 @@ https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
 http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
 #EXTINF:-1 tvg-name="Comedy Central Latin America" group-title="北美洲·美国",Comedy Central Latin America
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
+https://streaming.onnethn.com/COMEDY_CENTRAL_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="Comercio TV" group-title="北美洲·美国",Comercio TV
 https://amg00082-tarima-amg00082c1-tunein-us-7960.playouts.now.amagi.tv/playlist/amg00082-tarima-comercio-tuneinus/playlist.m3u8
 https://amg00082-amg00082c1-zapitv-emea-7424.playouts.now.amagi.tv/playlist.m3u8
@@ -12085,6 +12255,9 @@ http://168.196.127.137:6001/play/a097/index.m3u8
 http://190.14.10.19:16000/play/a06z/index.m3u8
 #EXTINF:-1 tvg-name="Disney Junior" tvg-logo="http://192.168.1.3:8080/logo/1bda85700cf60d70.png" group-title="北美洲·美国",Disney Junior
 http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
+http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8
+#EXTINF:-1 tvg-name="Disney XD" group-title="北美洲·美国",Disney XD
+http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
 #EXTINF:-1 tvg-name="Diya TV" group-title="北美洲·美国",Diya TV
 https://stream.diyatvinc.com/diya.m3u8
 #EXTINF:-1 tvg-name="Documentary+" group-title="北美洲·美国",Documentary+
@@ -12429,6 +12602,8 @@ https://livestream.telvue.com/natickpegasus1/f7b44cfafd5c52223d5498196c8a2e7b.sd
 https://livestream.telvue.com/natickpegasus3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="Natick Public Access Channel" group-title="北美洲·美国",Natick Public Access Channel
 https://livestream.telvue.com/natickpegasus2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="National Geographic" tvg-logo="http://192.168.1.3:8080/logo/e08dd4627a3cf468.png" group-title="北美洲·美国",National Geographic
+http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
 #EXTINF:-1 tvg-name="National Geographic Latin America" group-title="北美洲·美国",National Geographic Latin America
 http://190.93.224.42/NAT-GEO/index.m3u8
 http://181.78.79.131:8000/play/a0pt
@@ -12451,6 +12626,7 @@ http://181.224.255.210:8001/play/a0fm
 #EXTINF:-1 tvg-name="Nicktoons" tvg-logo="http://192.168.1.3:8080/logo/9b37f14f4c74b819.png" group-title="北美洲·美国",Nicktoons
 http://88.212.7.14/live/nicktoons_hungary/index.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/nicktoons/index.m3u8
+http://85.237.89.70:9590/uk-s/Nicktoons/index.m3u8
 http://88.212.15.50/live/test_nicktoons/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
 http://41.205.93.154/NICKTOONS/index.m3u8
@@ -13793,12 +13969,14 @@ https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8
 #EXTINF:-1 tvg-name="El Gourmet" group-title="南美洲·阿根廷",El Gourmet
 http://138.121.15.230:9002/EL-GOURMET/index.m3u8
 http://38.250.174.39:8199/play/a01e/index.m3u8
+https://streaming.onnethn.com/EL_GOURMET/playlist.m3u8
 #EXTINF:-1 tvg-name="El Trece" group-title="南美洲·阿根廷",El Trece
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 #EXTINF:-1 tvg-name="El Trece Internacional Latin America" group-title="南美洲·阿根廷",El Trece Internacional Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8
 #EXTINF:-1 tvg-name="Europa Europa" group-title="南美洲·阿根廷",Europa Europa
 http://138.121.15.230:9002/EUROPA-EUROPA/index.m3u8
+https://streaming.onnethn.com/EUROPA/playlist.m3u8
 #EXTINF:-1 tvg-name="Garage TV Latin America" group-title="南美洲·阿根廷",Garage TV Latin America
 https://stream1.sersat.com/hls/garagetv.m3u8
 #EXTINF:-1 tvg-name="Itel TV Canal 2" group-title="南美洲·阿根廷",Itel TV Canal 2
@@ -14104,6 +14282,8 @@ https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
 https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
 #EXTINF:-1 tvg-name="Primer TV" group-title="南美洲·巴西",Primer TV
 http://200.194.238.229:8383/live/primer/playlist.m3u8
+#EXTINF:-1 tvg-name="REDE SBC" group-title="南美洲·巴西",REDE SBC
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 tvg-name="RFPtv" group-title="南美洲·巴西",RFPtv
 https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
 #EXTINF:-1 tvg-name="RS Sports 2" tvg-logo="http://192.168.1.3:8080/logo/98947b44a2bee932.png" group-title="南美洲·巴西",RS Sports 2
@@ -14742,6 +14922,8 @@ https://movil.ejeserver.com/live/elmundodelcampo.m3u8
 https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8
 #EXTINF:-1 tvg-name="Huila TV" group-title="南美洲·哥伦比亚",Huila TV
 https://server.asilivehd.com:3333/live/huilatvlive.m3u8
+#EXTINF:-1 tvg-name="KMTV" group-title="南美洲·哥伦比亚",KMTV
+https://live.ex.co/content/livestream_3d8e9203-08dc-4422-a32c-5d290031c95b_69dd0b62ebe90e64cc0d383b_standard/livea/main_720p30.m3u8
 #EXTINF:-1 tvg-name="La Morada Radio TV" group-title="南美洲·哥伦比亚",La Morada Radio TV
 https://movil.ejeserver.com/live/lamoradatv.m3u8
 #EXTINF:-1 tvg-name="MCI Television" group-title="南美洲·哥伦比亚",MCI Television
@@ -15678,6 +15860,8 @@ https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8
 https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithAfrica.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Homebase TV" group-title="非洲·南非",Homebase TV
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_022/Stream/playlist.m3u8
+#EXTINF:-1 tvg-name="JustGospel TV" group-title="非洲·南非",JustGospel TV
+https://tv.justgospelrtv.co.za/hls/stream.m3u8
 #EXTINF:-1 tvg-name="NuView TV" group-title="非洲·南非",NuView TV
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_002/Stream/playlist.m3u8
 #EXTINF:-1 tvg-name="ROV TV" group-title="非洲·南非",ROV TV
