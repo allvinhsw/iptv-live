@@ -43,6 +43,8 @@ http://91.235.165.117:8002/play/a07w/index.m3u8
 https://hls01ns.antenaplay.ro/hls/emi-tv-sd/index.m3u8
 #EXTINF:-1 tvg-name="H!t Music Channel (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/88/H%21T_Music_Channel_%282013%29.svg/revision/latest?cb=20210206133912" group-title="罗马尼亚·音乐",H!t Music Channel (576i)
 http://91.235.165.117:8001/play/a01e/index.m3u8
+#EXTINF:-1 tvg-name="Marosvasarhelyi Radio Romania (576p)" tvg-logo="https://www.marosvasarhelyiradio.ro/wp-content/uploads/2019/03/radio-logo-white.svg" group-title="罗马尼亚·音乐",Marosvasarhelyi Radio Romania (576p)
+https://stream3.srr.ro/live/radio-muresm/playlist.m3u8
 #EXTINF:-1 tvg-name="Mooz Hits" tvg-logo="https://i.imgur.com/GwATd3Y.png" group-title="罗马尼亚·音乐",Mooz Hits
 http://91.235.165.117:8001/play/a06g/index.m3u8
 #EXTINF:-1 tvg-name="Mooz Ro!" tvg-logo="https://i.imgur.com/Ft24x5T.png" group-title="罗马尼亚·音乐",Mooz Ro!
