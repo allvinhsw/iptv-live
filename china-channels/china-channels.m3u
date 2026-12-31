@@ -2120,6 +2120,7 @@ http://8.138.7.223/tv/dl/jstv.php?id=xz1
 #EXTINF:-1 tvg-name="无锡交通广播 FM106.9" group-title="江苏",无锡交通广播 FM106.9
 http://ls.qingting.fm/live/2780.m3u8
 #EXTINF:-1 tvg-name="无锡新闻广播 FM93.7" group-title="江苏",无锡新闻广播 FM93.7
+http://live.xmcdn.com/live/556/64.m3u8
 http://ls.qingting.fm/live/2777.m3u8
 #EXTINF:-1 tvg-name="无锡新闻综合" group-title="江苏",无锡新闻综合
 http://8.138.7.223/tv/dl/jstv.php?id=wx1
@@ -2818,8 +2819,12 @@ https://satellitepull.cnr.cn/live/wx32hljyygb/playlist.m3u8
 https://satellitepull.cnr.cn/live/wx32hljgxgb/playlist.m3u8
 #EXTINF:-1 tvg-name="龙广交通广播 FM99.8" group-title="黑龙江",龙广交通广播 FM99.8
 http://ls.qingting.fm/live/4973.m3u8
+#EXTINF:-1 tvg-name="龙广新闻广播 FM94.6" group-title="黑龙江",龙广新闻广播 FM94.6
+http://ls.qingting.fm/live/4974.m3u8
 #EXTINF:-1 tvg-name="龙广青苹果之声 FM104.6" group-title="黑龙江",龙广青苹果之声 FM104.6
 http://ls.qingting.fm/live/4976.m3u8
+#EXTINF:-1 tvg-name="龙广音乐广播 FM95.8" group-title="黑龙江",龙广音乐广播 FM95.8
+http://ls.qingting.fm/live/4969.m3u8
 #EXTINF:-1 tvg-name="福州广播电视台新闻综合频道" group-title="福建",福州广播电视台新闻综合频道
 http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 tvg-name="Fujian Straits TV" group-title="福建",Fujian Straits TV
