@@ -5064,8 +5064,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Mangas" group-title="欧洲·法国",Mangas
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="Melody" group-title="欧洲·法国",Melody
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Mezzo" group-title="欧洲·法国",Mezzo
 http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
 #EXTINF:-1 tvg-name="MyZen TV" group-title="欧洲·法国",MyZen TV
@@ -7703,6 +7701,8 @@ https://live.colatvromania.com/cinemaraton/manifest
 https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8
 #EXTINF:-1 tvg-name="Cinemaraton Plus" group-title="欧洲·罗马尼亚",Cinemaraton Plus
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
+#EXTINF:-1 tvg-name="Cinethronix" group-title="欧洲·罗马尼亚",Cinethronix
+http://91.235.165.117:8001/play/a00o/index.m3u8
 #EXTINF:-1 tvg-name="Columna TV" group-title="欧洲·罗马尼亚",Columna TV
 https://cdn.streamnet.pro/columnatv/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Comedy Play" group-title="欧洲·罗马尼亚",Comedy Play
@@ -8045,8 +8045,8 @@ http://178.134.1.158:8081/red/index.m3u8
 http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
 http://185.23.80.23:8080/2x2/index.m3u8
 #EXTINF:-1 tvg-name="360°" group-title="欧洲·俄罗斯",360°
-https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
 https://streaming.thestream.cyou/live/7000.m3u8
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
 #EXTINF:-1 tvg-name="A1" group-title="欧洲·俄罗斯",A1
 http://58.147.140.106:8000/play/a0ji/index.m3u8
 #EXTINF:-1 tvg-name="AIST TV" group-title="欧洲·俄罗斯",AIST TV
@@ -14095,6 +14095,8 @@ http://138.121.15.230:9002/SONY/index.m3u8
 http://190.121.140.222:8081/SPACE/index.m3u8
 #EXTINF:-1 tvg-name="T5 Satelital" group-title="南美洲·阿根廷",T5 Satelital
 https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
+#EXTINF:-1 tvg-name="TN" group-title="南美洲·阿根廷",TN
+https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 #EXTINF:-1 tvg-name="TV Maná Argentina" group-title="南美洲·阿根廷",TV Maná Argentina
 https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Publica Fueguina" group-title="南美洲·阿根廷",TV Publica Fueguina
