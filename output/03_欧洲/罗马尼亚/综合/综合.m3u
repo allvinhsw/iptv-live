@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="A7TV (1080p)" tvg-logo="https://i.imgur.com/RmFg8BN.png" group-title="罗马尼亚·综合",A7TV (1080p)
-https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 #EXTINF:-1 tvg-name="Alba Carolina TV (1080p)" tvg-logo="https://i.imgur.com/RyOsV0g.png" group-title="罗马尼亚·综合",Alba Carolina TV (1080p)
 https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
 #EXTINF:-1 tvg-name="Antena 1 (Romania) HD (1440p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/47/Antena_1_2022.svg/revision/latest?cb=20221028125414" group-title="罗马尼亚·综合",Antena 1 (Romania) HD (1440p)
@@ -39,6 +37,8 @@ http://91.235.165.117:8001/play/a08s/index.m3u8
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444016
 #EXTINF:-1 tvg-name="Pro Arena HD (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/PRO_Arena_Logo_%282022-present%29.svg/960px-PRO_Arena_Logo_%282022-present%29.svg.png" group-title="罗马尼亚·综合",Pro Arena HD (1080p)
 http://91.235.165.117:8001/play/a082/index.m3u8
+#EXTINF:-1 tvg-name="Sapte TV (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a3/Sapte_TV.svg/revision/latest?cb=20261224192551" group-title="罗马尼亚·综合",Sapte TV (1080p)
+https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 #EXTINF:-1 tvg-name="TVR 1 HD (1080i)" tvg-logo="https://i.imgur.com/CcUX1gB.png" group-title="罗马尼亚·综合",TVR 1 HD (1080i)
 https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8
 #EXTINF:-1 tvg-name="TVR 2 HD (1080i)" tvg-logo="https://i.imgur.com/mKouHIZ.png" group-title="罗马尼亚·综合",TVR 2 HD (1080i)

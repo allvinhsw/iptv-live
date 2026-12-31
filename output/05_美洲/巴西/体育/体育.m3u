@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Band Sports (1080p)" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="巴西·体育",Band Sports (1080p)
-https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
 #EXTINF:-1 tvg-name="Combate (1080p)" tvg-logo="https://i.imgur.com/ZPYK5jr.png" group-title="巴西·体育",Combate (1080p)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=960
 #EXTINF:-1 tvg-name="ESPN 3 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="巴西·体育",ESPN 3 (1080p)
@@ -13,6 +11,8 @@ http://181.78.197.59:8000/play/a07z/index.m3u8
 http://195.178.110.110/sportv2/index.m3u8
 #EXTINF:-1 tvg-name="SporTV 3 (1080p)" tvg-logo="https://i.imgur.com/mWOR8pi.png" group-title="巴西·体育",SporTV 3 (1080p)
 http://195.178.110.110/sportv3/index.m3u8
+#EXTINF:-1 tvg-name="Band Sports (720p)" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="巴西·体育",Band Sports (720p)
+http://170.83.16.50/BAND_SPORTS/index.m3u8
 #EXTINF:-1 tvg-name="TVMatic Fight (720p)" tvg-logo="https://i.imgur.com/l5PBcKN.png" group-title="巴西·体育",TVMatic Fight (720p)
 http://cdn.tvmatic.net/fight.m3u8
 #EXTINF:-1 tvg-name="Xsports (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png" group-title="巴西·体育",Xsports (576i)

@@ -9,8 +9,6 @@ http://141.94.193.53/HBO_HD/index.m3u8
 http://141.94.193.53/MAX4_HD/index.m3u8
 #EXTINF:-1 tvg-name="Film Cafe Romania (576i)" tvg-logo="https://i.imgur.com/jaKRnzU.png" group-title="匈牙利·影视",Film Cafe Romania (576i)
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
-#EXTINF:-1 tvg-name="Film Mania Romania (480p)" tvg-logo="https://i.imgur.com/crhsomk.png" group-title="匈牙利·影视",Film Mania Romania (480p)
-https://live.colatvromania.com/filmmania/manifest
 #EXTINF:-1 tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Movies",Film Cafe" tvg-logo="https://i.imgur.com/jaKRnzU.png" group-title="匈牙利·影视",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Movies",Film Cafe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/film_cafe/index.m3u8

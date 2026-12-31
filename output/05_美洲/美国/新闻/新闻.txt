@@ -26,6 +26,7 @@ Estrella News (1080p),https://estrella-news-oando.amagi.tv/playlist.m3u8
 Fox News International (1080p),http://138.59.177.78:9999/play/a0fx/index.m3u8
 HLN (1080p),http://23.237.104.106:8080/USA_HLN/index.m3u8
 LiveNOW from FOX (1080p),https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8
+NBC 5 Chicago News (1080p),https://nbcu-nbcchicagonews-firetv.amagi.tv/playlist.m3u8
 NBC News NOW (1080p),https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001
 NTD TV English (1080p),https://amg17596-ntdtv-amg17596c1-rakuten-gb-6741.playouts.now.amagi.tv/playlist/amg17596-newtangdynastytelevision-ntdtv-rakutengb/playlist.m3u8
 NTD TV English UK (1080p),https://ntd02.akamaized.net/NTD-UK/index.m3u8
@@ -62,7 +63,6 @@ USA TODAY (1080p),https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoin
 VoA TV (1080p),https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8
 VoA TV Persian (1080p),https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8
 WANF 46.1 (1080p) [Geo-blocked],https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8
-WFTS-TV 32.1 (1080p),https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8
 WSOC Now (1080p) [Geo-blocked],https://amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreaking-plex/playlist.m3u8
 30A Georgia Hollywood Review (720p),https://30a-tv.com/gh.m3u8
 ABC News Live (720p),https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8
@@ -89,6 +89,7 @@ Fox News Radio (720p),https://radiovid.foxnews.com/hls/live/661547/RADIOVID/inde
 Free Speech TV (720p),https://na.linear.zype.com/f2f02a72-71d0-45f3-829f-4ae51f721102/86ef0177-697d-41c4-be57-c4d1a2b83cad-hls4/live.m3u8
 HollyWire (720p),https://bozztv.com/hwotta/playlist/playlist.m3u8
 Lindell TV (720p),https://rumble.com/live-hls/6v67mu/playlist.m3u8
+NBC 4 Los Angeles News (720p),https://jmp2.uk/plu-65790cda6e4f6a0008768764.m3u8
 News12 Brooklyn (720p) [Geo-blocked],https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https
 News of the World (720p),https://nowhls.wns.live/hls/stream.m3u8
 News of the World Arabic (720p),https://live.nowtelly.com/now_arabic/live/playlist.m3u8
@@ -109,6 +110,7 @@ CBS News,https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m
 CNN Headlines International,https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8
 Channel One (United States),https://pemirateshls.persiana.live/hls/stream.m3u8
 Didgah TV (576p),https://media.streambrothers.com:1936/8276/8276/playlist.m3u8
+FOX 11 Local Los Angeles,https://jmp2.uk/plu-667f2c7b22acab0008b7072b.m3u8
 Fox News Channel,https://p14.usnlive.com/stream/foxnews.m3u8
 LiveNOW from FOX,https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 Local Now,https://3d09ae6be3ae489c9c7886da2331f0a5.mediatailor.us-east-1.amazonaws.com/v1/manifest/385c85a93929f94966d0fb186fc33b431e6f1eb9/DIST_LocalNow_SelectTV/4a923a6e-b992-41f0-9dd0-aa780f95d0c3/0.m3u8

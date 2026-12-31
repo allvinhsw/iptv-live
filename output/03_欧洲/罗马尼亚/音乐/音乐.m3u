@@ -74,3 +74,5 @@ https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8
 https://live.tele7music.ro/hls/stream/index.m3u8
 #EXTINF:-1 tvg-name="Tequila Music TV" tvg-logo="https://tequilamusic.net/imagini/tv-logo.png" group-title="罗马尼亚·音乐",Tequila Music TV
 https://stream.tequilamusic.net/hls/tequila_tv.m3u8
+#EXTINF:-1 tvg-name="Tezaur TV (Romania)" tvg-logo="https://i.imgur.com/t5eDZxU.png" group-title="罗马尼亚·音乐",Tezaur TV (Romania)
+http://91.235.165.117:8001/play/a091/index.m3u8

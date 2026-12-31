@@ -115,6 +115,8 @@ https://live.creacast.com/littoralfm-ch1/stream/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="P2M TV (720p)" tvg-logo="https://i.imgur.com/TrecSeG.png" group-title="法国·音乐",P2M TV (720p)
 https://vdo2.pro-fhi.net:3207/stream/play.m3u8
+#EXTINF:-1 tvg-name="ZikaTV (720p)" tvg-logo="https://tv.zikamansle.fr/antenne/habillage-v2/logo.svg" group-title="法国·音乐",ZikaTV (720p)
+https://tv.zikamansle.fr/flux-direct/live.m3u8
 #EXTINF:-1 tvg-name="4 Music" group-title="法国·音乐",4 Music
 https://musichls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Air Connect TV (576p)" tvg-logo="https://airconnectradio.com/img/ac-grand-rouge.png" group-title="法国·音乐",Air Connect TV (576p)
