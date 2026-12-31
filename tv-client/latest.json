@@ -1,10 +1,10 @@
 {
-  "version": "1.5.32",
-  "versionCode": 39,
+  "version": "1.5.33",
+  "versionCode": 40,
   "edition": "client",
   "downloadUrl": "https://github.com/allvinhsw/iptv-live/releases/latest/download/IPTV-TV-client.apk",
   "releasePage": "https://github.com/allvinhsw/iptv-live/releases/latest",
   "manualUrl": "https://github.com/allvinhsw/iptv-live/blob/main/tv-client/使用手册.md",
   "changelogUrl": "https://github.com/allvinhsw/iptv-live/blob/main/tv-client/更新日志.md",
-  "notes": "v1.5.32：新版本弹窗提供「立即更新」与「暂不更新」（立即更新二次确认，暂不更新 24 小时内自动检查不重复弹窗）；含 v1.5.31 下载进度弹窗、v1.5.30 更新日志分版本说明与 v1.5.29 多屏同播管理。"
+  "notes": "v1.5.33：修复切换窗口返回时非直播页弹出播放层并自动起播的问题（非直播页保持隐藏、不弹窗不后台起播）；含 v1.5.32 立即更新/暂不更新弹窗、v1.5.31 下载进度弹窗、v1.5.30 更新日志分版本与 v1.5.29 多屏同播管理。"
 }
