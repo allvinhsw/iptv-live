@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skins": [
+    {
+      "k": "aurora",
+      "n": "极光紫",
+      "tag": "在线",
+      "c": "#c084fc",
+      "bg2": "#1e1038",
+      "css": "html[data-skin=\"aurora\"]{--bg:#0b0618;--bg2:#1e1038;--card-grad:linear-gradient(165deg,#1d1038,#120a26 60%,#090412);--cyan:#c084fc;--cyan-rgb:192,132,252;--cyan-soft:#e9d5ff;--cyan-dim:#7e3fd6;--line:rgba(192,132,252,.62);--line-soft:rgba(192,132,252,.24);--glow:rgba(192,132,252,.2);--glow2:rgba(192,132,252,.36);--bg1:rgba(192,132,252,.12);--bg2g:rgba(244,114,182,.07)}"
+    },
+    {
+      "k": "glacier",
+      "n": "冰川蓝",
+      "tag": "在线",
+      "c": "#60a5fa",
+      "bg2": "#0c2340",
+      "css": "html[data-skin=\"glacier\"]{--bg:#050f1c;--bg2:#0c2340;--card-grad:linear-gradient(165deg,#0c2340,#071729 60%,#030b14);--cyan:#60a5fa;--cyan-rgb:96,165,250;--cyan-soft:#dbeafe;--cyan-dim:#2563eb;--line:rgba(96,165,250,.62);--line-soft:rgba(96,165,250,.24);--glow:rgba(96,165,250,.2);--glow2:rgba(96,165,250,.36);--bg1:rgba(96,165,250,.12);--bg2g:rgba(56,189,248,.07)}"
+    },
+    {
+      "k": "ember",
+      "n": "熔金橙",
+      "tag": "在线",
+      "c": "#fb923c",
+      "bg2": "#2c1708",
+      "css": "html[data-skin=\"ember\"]{--bg:#160a03;--bg2:#2c1708;--card-grad:linear-gradient(165deg,#2a1606,#1a0d04 60%,#0d0602);--cyan:#fb923c;--cyan-rgb:251,146,60;--cyan-soft:#ffe0bd;--cyan-dim:#b45309;--line:rgba(251,146,60,.62);--line-soft:rgba(251,146,60,.24);--glow:rgba(251,146,60,.2);--glow2:rgba(251,146,60,.36);--bg1:rgba(251,146,60,.12);--bg2g:rgba(251,191,36,.06)}"
+    }
+  ]
+}
