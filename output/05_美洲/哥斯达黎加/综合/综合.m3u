@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Agrotendencia TV (1080p)" tvg-logo="https://i.imgur.com/frd60hR.png" group-title="哥斯达黎加·综合",Agrotendencia TV (1080p)
 https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8
+#EXTINF:-1 tvg-name="Extra TV 42 (1080p)" tvg-logo="https://i.imgur.com/jjTodXj.png" group-title="哥斯达黎加·综合",Extra TV 42 (1080p)
+http://45.130.161.15:8000/play/a00r/index.m3u8
 #EXTINF:-1 tvg-name="Extrema Kids TV (1080p) [Not 24/7]" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg" group-title="哥斯达黎加·综合",Extrema Kids TV (1080p) [Not 24/7]
 https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 #EXTINF:-1 tvg-name="Limon TV (1080p) [Not 24/7]" tvg-logo="https://i.ibb.co/rdpcv7C/1689421727166.jpg" group-title="哥斯达黎加·综合",Limon TV (1080p) [Not 24/7]
@@ -12,6 +14,8 @@ https://tiquiciatv.com/hls/lstv.m3u8
 https://k20.usastreams.com:8081/tvsur/index.m3u8
 #EXTINF:-1 tvg-name="TicaVision (1080p)" tvg-logo="https://i.imgur.com/mev90pC.jpg" group-title="哥斯达黎加·综合",TicaVision (1080p)
 https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
+#EXTINF:-1 tvg-name="Trece Costa Rica Television (1080p)" tvg-logo="https://i.imgur.com/bgkNkLj.png" group-title="哥斯达黎加·综合",Trece Costa Rica Television (1080p)
+http://45.130.161.15:8000/play/a00q/index.m3u8
 #EXTINF:-1 tvg-name="Antena Seis TV (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/9Nh2mo9.png" group-title="哥斯达黎加·综合",Antena Seis TV (720p) [Geo-blocked]
 https://video1.azulstream.com:8081/antenaseistv/index.m3u8
 #EXTINF:-1 tvg-name="BestClasicosTV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/a/BRb8AVL.png" group-title="哥斯达黎加·综合",BestClasicosTV (720p) [Not 24/7]
@@ -94,8 +98,12 @@ https://video0.rogohosting.com:19360/8006/8006.m3u8
 https://videohd.live:19360/8076/8076.m3u8
 #EXTINF:-1 tvg-name="San Vito Television" tvg-logo="https://i.imgur.com/Yd7JOxr.png" group-title="哥斯达黎加·综合",San Vito Television
 https://stream.lamegatv.com/hls/sanvitotelevision/index.m3u8
+#EXTINF:-1 tvg-name="TD Mas 2" tvg-logo="https://i.imgur.com/zIYrbeX.png" group-title="哥斯达黎加·综合",TD Mas 2
+http://45.130.161.15:8000/play/a00l/index.m3u8
 #EXTINF:-1 tvg-name="TV Sur Canal 9 (620p) [Not 24/7]" tvg-logo="https://i.imgur.com/7HbISMV.png" group-title="哥斯达黎加·综合",TV Sur Canal 9 (620p) [Not 24/7]
 http://tv.ticosmedia.com:1935/TVSUR/TVSUR/playlist.m3u8
 #EXTINF:-1 tvg-name="Telered Television (576p) [Geo-blocked]" tvg-logo="https://i.imgur.com/cIvfnsa.jpg" group-title="哥斯达黎加·综合",Telered Television (576p) [Geo-blocked]
 #EXTVLCOPT:http-referrer=https://teleredtelevision.com/
 https://k20.usastreams.com:8081/telered/index.m3u8
+#EXTINF:-1 tvg-name="Teletica 7" tvg-logo="https://i.imgur.com/ctnvE3c.png" group-title="哥斯达黎加·综合",Teletica 7
+http://45.130.161.15:8000/play/a02g/index.m3u8

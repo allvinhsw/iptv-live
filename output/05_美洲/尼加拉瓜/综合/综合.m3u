@@ -21,6 +21,8 @@ https://hdbox.chunklistv.com/live?stream=tvone
 https://cdn.vivamediosni.com/viva_720p/index.m3u8
 #EXTINF:-1 tvg-name="Vos TV (Nicaragua) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Lbi87xv.png" group-title="尼加拉瓜·综合",Vos TV (Nicaragua) (720p) [Not 24/7]
 http://ott.streann.com:8080/loadbalancer/services/public/channels/59e60c4997381ef50d15c041/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 4 (Nicaragua)" tvg-logo="https://i.imgur.com/nhgtZdt.png" group-title="尼加拉瓜·综合",Canal 4 (Nicaragua)
+http://45.130.161.15:8000/play/a041/index.m3u8
 #EXTINF:-1 tvg-name="Canal 6 (Nicaragua) (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/6BWAZdq.png" group-title="尼加拉瓜·综合",Canal 6 (Nicaragua) (480p) [Not 24/7]
 http://138.117.4.70:8075/Canal06_CooTel/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 10 (Nicaragua) (480p)" tvg-logo="https://i.imgur.com/ztp781b.png" group-title="尼加拉瓜·综合",Canal 10 (Nicaragua) (480p)

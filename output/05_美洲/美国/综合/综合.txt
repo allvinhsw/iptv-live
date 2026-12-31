@@ -66,7 +66,6 @@ CBS KOLD-TV (1080p) [Geo-blocked],https://amg00312-amg00312c49-amgplt0022.playou
 CBS KPAX-TV (1080p),https://amg01438-amg01438c14-vizio-us-10931.playouts.now.amagi.tv/playlist.m3u8
 CBS KRTV (1080p),https://amg01438-amg01438c36-vizio-us-10859.playouts.now.amagi.tv/playlist.m3u8
 CBS KTVQ (1080p),https://amg01438-amg01438c27-vizio-us-10895.playouts.now.amagi.tv/playlist.m3u8
-CBS WANF (1080p) [Geo-blocked],https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8
 CBS WDBJ (1080p) [Geo-blocked],https://amg00312-amg00312c40-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c40-amgplt0022/playlist.m3u8
 CBS WFSB (1080p) [Geo-blocked],https://amg00312-amg00312c55-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c55-amgplt0022/playlist.m3u8
 CBS WHIO-TV (1080p),https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-whiobreaking-ono/playlist.m3u8
@@ -275,15 +274,15 @@ True Crime Network (1080p) [Geo-blocked],https://amg00979-amg00979c1-firetv-us-3
 True Crime Now (1080p),https://amg00376-magellan-amg00376c12-samsung-au-1725.playouts.now.amagi.tv/playlist/amg00376-magellantv-truecrimenowaunzin-samsungau/playlist.m3u8
 USA Network Latin America (1080p),http://138.121.15.230:9002/USA/index.m3u8
 UniMas KFTR-DT (1080p) [Geo-blocked],https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8
-UniMas KUVN-DT (1080p),https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8
 UniMas Mountain (1080p),http://168.228.44.241:9997/play/a09e/index.m3u8
-UniMas WXTV-DT (1080p),https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8
 UniMas West (1080p) [Geo-blocked],https://unidfp-nlds158.global.ssl.fastly.net/nlds/univisionnow/unimas_west2/as/live/unimas_west2_hd_pc.m3u8?t1=null
 Universal TV Latin America (1080p),http://38.250.174.39:8199/play/a01f/index.m3u8
 Universal TV Latin America Colombia (1080p),http://38.134.250.110:8000/play/a006/index.m3u8
 Univision (1080p) [Geo-blocked],https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8
 Univision KMEX-DT (1080p) [Geo-blocked],https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8
+Univision KUVN-DT (1080p),https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8
 Univision Tlnovelas (1080p),http://45.6.4.35/TELENOVELAS/index.m3u8
+Univision WXTV-DT (1080p),https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8
 Univision West (1080p) [Geo-blocked],https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest.m3u8
 VSCTV (1080p),https://reflect-vsctv.cablecast.tv/live-3/live/live.m3u8
 Vegas Life TV (1080p),https://cdn.vegasplus.us/vegas/vltv/playlist.m3u8
@@ -820,6 +819,7 @@ Studio Universal Latin America South,http://45.184.109.10/live/69393EAE6ADBC65A6
 Supernatural Drama,https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8
 TBCN (480p),https://reflect-tampa-bay-community.cablecast.tv/live-16/live/live.m3u8
 TBN Pacific,https://broadcast.tbnpacific.org.au:4430/stream/TBNPacificTV/playlist.m3u8
+TCM Latin America Brazil (1306p),https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8
 TV4 (United States) (360p),https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/bullheadcity/G0860_002/playlist.m3u8
 TV Hispanic [Not 24/7],https://livetv.305streamhd.com:3504/live/tvhispaniclive.m3u8
 TV Land Sitcoms,https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8

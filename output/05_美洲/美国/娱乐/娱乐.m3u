@@ -27,7 +27,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-bouncexl-tabl
 http://23.237.104.106:8080/USA_BUZZR/index.m3u8
 #EXTINF:-1 tvg-name="Canela TV (1080p)" tvg-logo="https://i.imgur.com/8Hllkpk.png" group-title="美国·娱乐",Canela TV (1080p)
 https://d3cx6yargdnl7q.cloudfront.net/canelatv.m3u8
-#EXTINF:-1 tvg-name="Circle (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Circle_Network_logo.svg/960px-Circle_Network_logo.svg.png" group-title="美国·娱乐",Circle (1080p)
+#EXTINF:-1 tvg-name="Circle Country (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Circle_Country_logo.webp/1280px-Circle_Country_logo.webp.png" group-title="美国·娱乐",Circle Country (1080p)
 https://circle-roku.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Comet (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Comet_logo.svg/960px-Comet_logo.svg.png" group-title="美国·娱乐",Comet (1080p)
 https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
@@ -37,7 +37,7 @@ http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 http://45.171.64.30:6060/play/a032/index.m3u8
 #EXTINF:-1 tvg-name="Discovery World (1080p)" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="美国·娱乐",Discovery World (1080p)
 http://38.250.174.39:8199/play/a01i/index.m3u8
-#EXTINF:-1 tvg-name="E! East (1080p)" tvg-logo="https://i.imgur.com/TWFDkap.png" group-title="美国·娱乐",E! East (1080p)
+#EXTINF:-1 tvg-name="E! (United States) East (1080p)" tvg-logo="https://i.imgur.com/TWFDkap.png" group-title="美国·娱乐",E! (United States) East (1080p)
 http://23.237.104.106:8080/USA_E/index.m3u8
 #EXTINF:-1 tvg-name="Electric Now (1080p) [Geo-blocked]" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7685b801-1ef6-4098-947a-4ccada912e33/Electric_Now_Logo_For_Dark_Background_EN.png" group-title="美国·娱乐",Electric Now (1080p) [Geo-blocked]
 https://pb-aexv6wqzkg929.akamaized.net/ElectricNOW.m3u8
@@ -111,6 +111,8 @@ http://38.250.174.39:8199/play/a03b/index.m3u8
 https://televisioncaribe.com/index.m3u8
 #EXTINF:-1 tvg-name="TheGrio TV FAST (1080p)" tvg-logo="https://i.imgur.com/8nqbi9b.png" group-title="美国·娱乐",TheGrio TV FAST (1080p)
 https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Universal Reality (1080p)" tvg-logo="https://i.imgur.com/mqfUD1R.png" group-title="美国·娱乐",Universal Reality (1080p)
+http://45.130.161.15:8000/play/a03h/index.m3u8
 #EXTINF:-1 tvg-name="Wipeout Xtra (1080p)" tvg-logo="https://i.imgur.com/UDeCRW1.png" group-title="美国·娱乐",Wipeout Xtra (1080p)
 https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-name="Xplore TV (1080p)" tvg-logo="https://i.imgur.com/WaGRlFO.png" group-title="美国·娱乐",Xplore TV (1080p)

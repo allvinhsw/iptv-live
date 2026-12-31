@@ -1,6 +1,7 @@
 中国·综合,#genre#
 CCTV-8K HD (1080p),http://192.151.150.154/live/cctv8k.m3u8
 CCTV-8K 超高清,http://ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
+Beijing Satellite TV HD (2160p),http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR
 CCTV-4K HD (1080p),http://198.204.240.250:82/live/cctv4k.m3u8
 CCTV-4K 超高清,http://27.222.3.214/liveali-tp4k.cctv.cn/live/4K10M.stream/playlist.m3u8
 CCTV-4K 超高清,http://ott.mobaibox.com/PLTV/3/224/3221228228/index.m3u8
@@ -9,7 +10,6 @@ Guizhou TV (2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 Hunan TV (2160p),http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 Shenzhen Satellite TV (2160p),https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8
 Anhui TV (1080p),https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
-Beijing Satellite TV HD (1080p),http://go.bkpcp.top/mg/bjws
 CCTV-1 HD (1080p),http://69.30.245.50/live/cctv1.m3u8
 CCTV-Culture of Quality SD (1080p),http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
 CCTV-Nostalgia Theater (1080p),http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
@@ -55,6 +55,7 @@ CCTV-17 农业农村,http://74.91.26.218:82/live/cctv17hd.m3u8
 CGTN Documentary English Ⓢ,https://news.cgtn.com/resource/live/document/cgtn-doc.m3u8
 CGTN Français,https://news.cgtn.com/resource/live/french/cgtn-f.m3u8
 CGTN Pусский,https://news.cgtn.com/resource/live/russian/cgtn-r.m3u8
+Chaozhou Comprehensive Channel,http://27.41.251.17:1080/hls/503/index.m3u8
 Chaozhou Public Channel,http://113.64.146.48:1688/hls/4/index.m3u8
 China Weather Channel (576p) [Not 24/7],http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8
 Chuzhou Public Channel (400p),http://live.cztv.cc:85/live/ggpd.m3u8

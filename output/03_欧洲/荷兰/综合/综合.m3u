@@ -199,7 +199,8 @@ https://live.salto.nl/hls/at5.m3u8
 #EXTINF:-1 tvg-name="Siris TV (720p)" tvg-logo="https://i.imgur.com/4qKe18X.png" group-title="荷兰·综合",Siris TV (720p)
 https://cdn.streammy.events/siris/playout/playlist.m3u8
 #EXTINF:-1 tvg-name="Sleutelstad TV (720p)" tvg-logo="https://i.imgur.com/ljVGMWV.png" group-title="荷兰·综合",Sleutelstad TV (720p)
-https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8
+#EXTVLCOPT:http-referrer=https://sleutelstad.nl
+https://tv.sleutelstad.nl/hls/stream.m3u8
 #EXTINF:-1 tvg-name="StreekTV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/48lkh57.png" group-title="荷兰·综合",StreekTV (720p) [Not 24/7]
 http://cdn22.streampartner.nl/streektv/streektv/playlist.m3u8
 #EXTINF:-1 tvg-name="Studio040 TV (720p)" tvg-logo="https://i.imgur.com/NBludRL.png" group-title="荷兰·综合",Studio040 TV (720p)
