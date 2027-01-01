@@ -1,10 +1,10 @@
 {
-  "version": "1.5.36",
-  "versionCode": 43,
+  "version": "1.5.37",
+  "versionCode": 44,
   "edition": "client",
   "downloadUrl": "https://github.com/allvinhsw/iptv-live/releases/latest/download/IPTV-TV-client.apk",
   "releasePage": "https://github.com/allvinhsw/iptv-live/releases/latest",
   "manualUrl": "https://github.com/allvinhsw/iptv-live/blob/main/tv-client/使用手册.md",
   "changelogUrl": "https://github.com/allvinhsw/iptv-live/blob/main/tv-client/更新日志.md",
-  "notes": "v1.5.36：电视遥控重做——金色独立焦点框不裁切、分区导航不跳窗、长按不跨区，遥控可达中间播放器/AI 托管/点播采集站；非直播页右侧新增可聚焦的上下翻页进度条；PIN 锁/家长锁不再叠加并可用遥控输入；直播播放器白块改纯黑屏。"
+  "notes": "v1.5.37：遥控手感提速——焦点框即时定位不再滞后，长按连发 50ms，快速连按不吞键；修复焦点框浮在选中项下面（中间播放器由原生层画金框，永远在最上层）；时钟/进度刷新不再拖慢遥控。 APP 更新改为全自动：自动检测、测速选线、下载校验并拉起安装，无需手动确认或选线路。"
 }
