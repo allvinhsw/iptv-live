@@ -1,10 +1,10 @@
 {
-  "version": "1.5.34",
-  "versionCode": 41,
+  "version": "1.5.35",
+  "versionCode": 42,
   "edition": "client",
   "downloadUrl": "https://github.com/allvinhsw/iptv-live/releases/latest/download/IPTV-TV-client.apk",
   "releasePage": "https://github.com/allvinhsw/iptv-live/releases/latest",
   "manualUrl": "https://github.com/allvinhsw/iptv-live/blob/main/tv-client/使用手册.md",
   "changelogUrl": "https://github.com/allvinhsw/iptv-live/blob/main/tv-client/更新日志.md",
-  "notes": "v1.5.34：新增原生扫一扫、真实 PIN 锁（应用启动/切回解锁与锁定分组验证）、关于/客户使用手册独立下拉折叠条、更新下载自动选最优线路与手动选线路、修复自动托管页底部窗口被挤没、播放器去台标框与符号并台名置顶、移除直播页底部重复快捷按钮排。"
+  "notes": "v1.5.35：恢复播放器顶部「全屏 ⛶ / 退出全屏 ▭」与「关闭 ✕」符号按钮，与台名同排置顶；直播节目条新增金色「节目单」按钮，点击直达当前频道节目单，并修复节目单页 ID 冲突导致节目单入口/信息条被覆盖的问题。"
 }
