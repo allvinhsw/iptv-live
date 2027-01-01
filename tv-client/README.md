@@ -2,6 +2,8 @@
 
 本目录只存放**客户端版**安装包说明、更新日志与客户使用手册；客户端版不包含任何个人隐私信息。
 
+> 当前发布版本：v1.5.33（回退版，按要求回退）。
+
 ## 下载
 
 - 固定最新版客户端 APK：<https://github.com/allvinhsw/iptv-live/releases/latest/download/IPTV-TV-client.apk>
