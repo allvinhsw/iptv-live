@@ -1,10 +1,10 @@
 {
-  "version": "1.5.35",
-  "versionCode": 42,
+  "version": "1.5.36",
+  "versionCode": 43,
   "edition": "client",
   "downloadUrl": "https://github.com/allvinhsw/iptv-live/releases/latest/download/IPTV-TV-client.apk",
   "releasePage": "https://github.com/allvinhsw/iptv-live/releases/latest",
   "manualUrl": "https://github.com/allvinhsw/iptv-live/blob/main/tv-client/使用手册.md",
   "changelogUrl": "https://github.com/allvinhsw/iptv-live/blob/main/tv-client/更新日志.md",
-  "notes": "v1.5.35：恢复播放器顶部「全屏 ⛶ / 退出全屏 ▭」与「关闭 ✕」符号按钮，与台名同排置顶；直播节目条新增金色「节目单」按钮，点击直达当前频道节目单，并修复节目单页 ID 冲突导致节目单入口/信息条被覆盖的问题。"
+  "notes": "v1.5.36：电视遥控重做——金色独立焦点框不裁切、分区导航不跳窗、长按不跨区，遥控可达中间播放器/AI 托管/点播采集站；非直播页右侧新增可聚焦的上下翻页进度条；PIN 锁/家长锁不再叠加并可用遥控输入；直播播放器白块改纯黑屏。"
 }
