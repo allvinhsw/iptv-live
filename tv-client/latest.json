@@ -1,10 +1,10 @@
 {
-  "version": "1.5.38",
-  "versionCode": 45,
+  "version": "1.5.39",
+  "versionCode": 46,
   "edition": "client",
   "downloadUrl": "https://github.com/allvinhsw/iptv-live/releases/latest/download/IPTV-TV-client.apk",
   "releasePage": "https://github.com/allvinhsw/iptv-live/releases/latest",
   "manualUrl": "https://github.com/allvinhsw/iptv-live/blob/main/tv-client/使用手册.md",
   "changelogUrl": "https://github.com/allvinhsw/iptv-live/blob/main/tv-client/更新日志.md",
-  "notes": "v1.5.38：遥控响应再提速——候选收集/列表步进/跨区冷却/长按连发优化，WebView 渲染进程可见优先级；遥控操作时后台刷新自动让路；顶栏/抽屉/开关动效精简。"
+  "notes": "v1.5.39：播放器与界面同平面（抽屉/PIN 打开时视频让位、画面圆角贴合卡片）；遥控光标常驻中间（默认焦点在播放器、列表选中行固定居中）；焦点项去滤镜、频道列表独立合成层；右侧面板可进入上下翻页条。"
 }
