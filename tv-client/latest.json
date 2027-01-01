@@ -1,10 +1,10 @@
 {
-  "version": "1.5.40",
-  "versionCode": 47,
+  "version": "1.5.41",
+  "versionCode": 48,
   "edition": "client",
   "downloadUrl": "https://github.com/allvinhsw/iptv-live/releases/latest/download/IPTV-TV-client.apk",
   "releasePage": "https://github.com/allvinhsw/iptv-live/releases/latest",
   "manualUrl": "https://github.com/allvinhsw/iptv-live/blob/main/tv-client/使用手册.md",
   "changelogUrl": "https://github.com/allvinhsw/iptv-live/blob/main/tv-client/更新日志.md",
-  "notes": "v1.5.40：4K 电视界面默认按 1080p 渲染再放大（像素量降到手机级，遥控移动与列表滚动更顺），视频画面不受影响；设置页新增「界面按 4K 渲染」开关可随时切回。"
+  "notes": "v1.5.41：修复底部节目单栏在播节目名/下一档不显示或变空，EPG 数据到达与定时刷新后立即回填。"
 }
