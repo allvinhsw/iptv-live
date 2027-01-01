@@ -1,10 +1,10 @@
 {
-  "version": "1.5.39",
-  "versionCode": 46,
+  "version": "1.5.40",
+  "versionCode": 47,
   "edition": "client",
   "downloadUrl": "https://github.com/allvinhsw/iptv-live/releases/latest/download/IPTV-TV-client.apk",
   "releasePage": "https://github.com/allvinhsw/iptv-live/releases/latest",
   "manualUrl": "https://github.com/allvinhsw/iptv-live/blob/main/tv-client/使用手册.md",
   "changelogUrl": "https://github.com/allvinhsw/iptv-live/blob/main/tv-client/更新日志.md",
-  "notes": "v1.5.39：播放器与界面同平面（抽屉/PIN 打开时视频让位、画面圆角贴合卡片）；遥控光标常驻中间（默认焦点在播放器、列表选中行固定居中）；焦点项去滤镜、频道列表独立合成层；右侧面板可进入上下翻页条。"
+  "notes": "v1.5.40：4K 电视界面默认按 1080p 渲染再放大（像素量降到手机级，遥控移动与列表滚动更顺），视频画面不受影响；设置页新增「界面按 4K 渲染」开关可随时切回。"
 }
