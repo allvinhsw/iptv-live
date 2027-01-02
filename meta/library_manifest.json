@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "updated": "2027-01-02 18:22:04",
+  "date": "2027-01-02",
+  "repo": "allvinhsw/iptv-live",
+  "branch": "main",
+  "raw_base": "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/",
+  "proxy_base": "https://gh-proxy.com/",
+  "subscriptions": {
+    "all": "all-channels/all-channels.m3u",
+    "foreign": "foreign-channels/foreign-channels.m3u",
+    "china": "china-channels/china-channels.m3u"
+  },
+  "stats": {
+    "channels": 30377,
+    "countries": 231,
+    "with_logo": 29160,
+    "with_epg": 8609,
+    "with_alias": 3254
+  },
+  "files": [
+    {
+      "path": "meta/global_channels.json.gz",
+      "bytes": 1539039,
+      "sha256": "7b9d970fed2be496f1ec1a45375d87e14377b2a5d6444fb9438669af9af44fd5",
+      "note": "全球频道库(30377台/231国家, 台名/别名/台标/EPG)"
+    },
+    {
+      "path": "meta/global_names.json.gz",
+      "bytes": 801675,
+      "sha256": "a74e4c76dcefce8de4a2aa479692c9fad18bc9423d5a2d6f903dc3121fb21b94",
+      "note": "全球电视台名(本地语/官方名)"
+    },
+    {
+      "path": "meta/global_mapping.json.gz",
+      "bytes": 1776805,
+      "sha256": "fd9303752445fb0461e4c437c446e3309f4e695c3f0f8e544a00aa201c012f5f",
+      "note": "全球映射(国家索引/候选台标/EPG源)"
+    },
+    {
+      "path": "meta/logo_stats.json.gz",
+      "bytes": 6150,
+      "sha256": "29d5016f87f939eb2e979f53cd3d2e8dd4a80051e70ae987605cec92848a7ec3",
+      "note": "台标合并统计"
+    },
+    {
+      "path": "meta/cn_logo_list.json.gz",
+      "bytes": 32667,
+      "sha256": "72c40e44614476af37c49a786a83bbfe575f403a050ac0df2978ea1fff1f1a3d",
+      "note": "中国台标图片清单"
+    },
+    {
+      "path": "meta/epg_extras.json.gz",
+      "bytes": 12135,
+      "sha256": "84ea2b0cf02d3cb8270b8af8e69ca517156c0adf695f54ff68b8a134e8b642d2",
+      "note": "EPG补充映射"
+    },
+    {
+      "path": "meta/epg_sources.json",
+      "bytes": 1570,
+      "sha256": "c96cef47aa3dceff1a17a56fcb74a4361de01fafb625ac262de775fdb608e5e2",
+      "note": "EPG国家源"
+    }
+  ]
+}
