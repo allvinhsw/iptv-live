@@ -1,0 +1,78 @@
+{
+ "AU": {
+  "url": "https://epg.pw/xmltv/epg_AU.xml.gz",
+  "bytes": 778665
+ },
+ "BR": {
+  "url": "https://epg.pw/xmltv/epg_BR.xml.gz",
+  "bytes": 770719
+ },
+ "CA": {
+  "url": "https://epg.pw/xmltv/epg_CA.xml.gz",
+  "bytes": 3056902
+ },
+ "CN": {
+  "url": "https://epg.pw/xmltv/epg_CN.xml.gz",
+  "bytes": 453315
+ },
+ "DE": {
+  "url": "https://epg.pw/xmltv/epg_DE.xml.gz",
+  "bytes": 1638934
+ },
+ "FR": {
+  "url": "https://epg.pw/xmltv/epg_FR.xml.gz",
+  "bytes": 711313
+ },
+ "HK": {
+  "url": "https://epg.pw/xmltv/epg_HK.xml.gz",
+  "bytes": 1650002
+ },
+ "ID": {
+  "url": "https://epg.pw/xmltv/epg_ID.xml.gz",
+  "bytes": 211252
+ },
+ "IN": {
+  "url": "https://epg.pw/xmltv/epg_IN.xml.gz",
+  "bytes": 689550
+ },
+ "JP": {
+  "url": "https://epg.pw/xmltv/epg_JP.xml.gz",
+  "bytes": 2195556
+ },
+ "MY": {
+  "url": "https://epg.pw/xmltv/epg_MY.xml.gz",
+  "bytes": 1355240
+ },
+ "NZ": {
+  "url": "https://epg.pw/xmltv/epg_NZ.xml.gz",
+  "bytes": 215176
+ },
+ "PH": {
+  "url": "https://epg.pw/xmltv/epg_PH.xml.gz",
+  "bytes": 50217
+ },
+ "RU": {
+  "url": "https://epg.pw/xmltv/epg_RU.xml.gz",
+  "bytes": 15905799
+ },
+ "SG": {
+  "url": "https://epg.pw/xmltv/epg_SG.xml.gz",
+  "bytes": 1118594
+ },
+ "TW": {
+  "url": "https://epg.pw/xmltv/epg_TW.xml.gz",
+  "bytes": 1560060
+ },
+ "US": {
+  "url": "https://epg.pw/xmltv/epg_US.xml.gz",
+  "bytes": 23815429
+ },
+ "VN": {
+  "url": "https://epg.pw/xmltv/epg_VN.xml.gz",
+  "bytes": 1722
+ },
+ "ZA": {
+  "url": "https://epg.pw/xmltv/epg_ZA.xml.gz",
+  "bytes": 1073934
+ }
+}
