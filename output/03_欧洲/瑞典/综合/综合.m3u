@@ -9,9 +9,9 @@ https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/play
 https://svt-live-channel.akamaized.net/l6/se/svtk/master-fmp4.m3u8?defaultSubLang=1&format=hls
 #EXTINF:-1 tvg-name="Miracle Channel (1080p)" tvg-logo="https://i.imgur.com/yrt7Rw9.png" group-title="瑞典·综合",Miracle Channel (1080p)
 https://live.miracleonline.org/hls/miracle1.m3u8
-#EXTINF:-1 tvg-name="SVT1 HD (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/j6KusQX.png" group-title="瑞典·综合",SVT1 HD (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-name="SVT1 HD (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/ci0wMnc.png" group-title="瑞典·综合",SVT1 HD (1080p) [Geo-blocked]
 https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLang=1&format=hls
-#EXTINF:-1 tvg-name="SVT2 HD (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/pGWvCxp.png" group-title="瑞典·综合",SVT2 HD (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-name="SVT2 HD (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/qgZpqEx.png" group-title="瑞典·综合",SVT2 HD (1080p) [Geo-blocked]
 https://svt-live-channel.akamaized.net/l6/se/svt2/master-fmp4.m3u8?defaultSubLang=1&format=hls
 #EXTINF:-1 tvg-name="SVT Barn/SVT24 (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/uMEwuTH.png" group-title="瑞典·综合",SVT Barn/SVT24 (1080p) [Geo-blocked]
 https://svt-live-channel.akamaized.net/l6/se/svtb/master-fmp4.m3u8?defaultSubLang=1&format=hls

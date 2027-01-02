@@ -3,7 +3,7 @@
 http://38.250.174.39:8199/play/a03x/index.m3u8
 #EXTINF:-1 tvg-name="ATV Sur (1080p)" tvg-logo="https://i.imgur.com/LnyVa5H.png" group-title="秘鲁·综合",ATV Sur (1080p)
 http://190.93.224.42/ATV-SUR/index.m3u8
-#EXTINF:-1 tvg-name="America Television (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Am%C3%A9rica_HD.svg/960px-Am%C3%A9rica_HD.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="秘鲁·综合",America Television (1080p)
+#EXTINF:-1 tvg-name="America Television (1080p)" tvg-logo="https://i.imgur.com/vr0g3u1.png" group-title="秘鲁·综合",America Television (1080p)
 http://38.250.174.39:8199/play/a017/index.m3u8
 #EXTINF:-1 tvg-name="CNC Cajamarca (1080p)" tvg-logo="https://i.imgur.com/l9OJjoT.png" group-title="秘鲁·综合",CNC Cajamarca (1080p)
 https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8
@@ -88,7 +88,7 @@ https://live.obslivestream.com/autenticatvmux/index.m3u8
 https://live-evg8.tv360.bitel.com.pe/bitel/bnbSRT/playlist.m3u8
 #EXTINF:-1 tvg-name="Bella Abanquina TV (720p)" tvg-logo="https://i.imgur.com/bORM4rt.png" group-title="秘鲁·综合",Bella Abanquina TV (720p)
 https://live-evg8.tv360.bitel.com.pe/bitel/bellaabanquinaSRT/playlist.m3u8
-#EXTINF:-1 tvg-name="Bethel TV (720p)" tvg-logo="https://i.imgur.com/zCVh765.png" group-title="秘鲁·综合",Bethel TV (720p)
+#EXTINF:-1 tvg-name="Bethel TV (720p)" tvg-logo="https://i.imgur.com/RYqyAaZ.jpeg" group-title="秘鲁·综合",Bethel TV (720p)
 https://alfa.betheltv.tv/srt/3_abr/playlist.m3u8
 #EXTINF:-1 tvg-name="CANAL M Television (720p)" tvg-logo="https://i.imgur.com/EcdNFuJ.png" group-title="秘鲁·综合",CANAL M Television (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/anqaratv/playlist.m3u8

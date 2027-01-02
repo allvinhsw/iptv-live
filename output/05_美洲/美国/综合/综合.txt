@@ -313,7 +313,6 @@ like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="Series",Universal Crime
 30A Ridiculous TV (720p),https://30a-tv.com/feeds/720p/63.m3u8
 30A The Beach Show (720p),https://30a-tv.com/beachy.m3u8
 30A We Love Cars (720p),https://30a-tv.com/feeds/vidaa/cars.m3u8
-ABC (720p),http://23.237.104.27:8080/USA_ABC/index.m3u8
 ABC KITV (720p),https://fuel-streaming-prod01.fuelmedia.io/v1/sem/c4067ddc-0e67-4928-b7ec-624481f721a6.m3u8
 ABC KMGH-TV (720p),https://content.uplynk.com/channel/64ca339f04964a5e961c3207a7771bf1.m3u8
 ABC KRGV-TV (720p),https://d3svnrf3rmq619.cloudfront.net/krgv-live/smil:krgv-live.smil/playlist.m3u8
@@ -463,6 +462,7 @@ Pluto TV Storage Wars (720p),https://jmp2.uk/plu-6887aaf4e3703b7d42b71a1e.m3u8
 Pomona Internet Streaming Channel (720p),https://reflect-pomona.cablecast.tv/live-1/live/live.m3u8
 Pursuit Channel (720p),https://a-cdn.klowdtv.com/live3/pursuit_720p/playlist.m3u8
 QVC2 (720p),https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
+RAINPORT (720p),https://r7ai.xyz/rainport/live.m3u8
 RAV Espanol (720p),https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8
 RCTV (United States) (720p),https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 RVTV Civic (720p),https://livestream.telvue.com/roguevalleycmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
@@ -492,7 +492,6 @@ TBN Ukraine (720p),https://5d23269b3ec0c.streamlock.net/WEB_Ukraine24/ngrp:Ukrai
 TBS (720p) [Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
 TBS West (720p) [Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
 TM TV (United States) (720p),https://hls.tmtv.live/hls/stream.m3u8
-TNT (United States) (720p) [Geo-blocked],http://212.5.144.156/tnt/index.m3u8
 TNT (United States) West (720p) [Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
 TNT Series Latin America Mexico (720p),https://streaming.onnethn.com/TNT_SERIES/index.m3u8
 TSTV (720p),https://reflector.watchtstv.com/hls/livestream.m3u8
@@ -827,6 +826,7 @@ Supernatural Drama,https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8
 TBCN (480p),https://reflect-tampa-bay-community.cablecast.tv/live-16/live/live.m3u8
 TBN Pacific,https://broadcast.tbnpacific.org.au:4430/stream/TBNPacificTV/playlist.m3u8
 TCM Latin America Brazil (1306p),https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8
+TNT (United States) (480i),https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8
 TV4 (United States) (360p),https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/bullheadcity/G0860_002/playlist.m3u8
 TV Hispanic [Not 24/7],https://livetv.305streamhd.com:3504/live/tvhispaniclive.m3u8
 TV Land Sitcoms,https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8

@@ -11,5 +11,5 @@ https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8
 https://live.muzickatv.mk/live/StarMusic2.m3u8
 #EXTINF:-1 tvg-name="Sky Folk TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/ya5xpUL.png" group-title="北马其顿·音乐",Sky Folk TV (720p) [Not 24/7]
 https://eu.live.skyfolk.mk/live.m3u8
-#EXTINF:-1 tvg-name="TopEstrada TV (720p)" tvg-logo="https://i.imgur.com/0Dh1FJZ.png" group-title="北马其顿·音乐",TopEstrada TV (720p)
+#EXTINF:-1 tvg-name="TopEstrada TV (720p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu5Regf9pPTMfNnFdU23otlXsvGzUmjsuHxfYaTdrWwA&s" group-title="北马其顿·音乐",TopEstrada TV (720p)
 http://live.topestrada.com/live/topestrada/playlist.m3u8
